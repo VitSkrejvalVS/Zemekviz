@@ -1,0 +1,225 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project outputs/GeographyQuiz/GeographyQuiz.xcodeproj -scheme GeographyQuiz -destination "platform=iOS Simulator,id=09633198-4399-4D53-940A-750F39CCEAF6" -derivedDataPath work/DarkThemeDerivedData "-only-testing:GeographyQuizUITests/GeographyQuizUITests/testNextButtonRespondsAcrossItsFullArea" -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO test
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'GeographyQuizUITests' in project 'GeographyQuiz'
+        ➜ Explicit dependency on target 'GeographyQuiz' in project 'GeographyQuiz'
+    Target 'GeographyQuizTests' in project 'GeographyQuiz'
+        ➜ Explicit dependency on target 'GeographyQuiz' in project 'GeographyQuiz'
+    Target 'GeographyQuiz' in project 'GeographyQuiz' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz/GeographyQuiz/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: fd6644622c50e4c8a5febadda73c0130
+Build description path: /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/XCBuildData/fd6644622c50e4c8a5febadda73c0130.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz/GeographyQuiz.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+CompileAssetCatalogVariant thinned /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz/GeographyQuiz/Resources/Assets.xcassets (in target 'GeographyQuiz' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz/GeographyQuiz/Resources/Assets.xcassets --compile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.5 --development-region cs --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist_thinned
+/Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/thinned/Assets.car
+
+
+LinkAssetCatalog /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz/GeographyQuiz/Resources/Assets.xcassets (in target 'GeographyQuiz' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-linkAssetCatalog --thinned /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/thinned --thinned-dependencies /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist_unthinned --output /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app --plist-output /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Assets.car (in target 'GeographyQuiz' from project 'GeographyQuiz')
+note: Emplaced /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/AppIcon60x60@2x.png (in target 'GeographyQuiz' from project 'GeographyQuiz')
+note: Emplaced /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/AppIcon76x76@2x~ipad.png (in target 'GeographyQuiz' from project 'GeographyQuiz')
+
+ProcessInfoPlistFile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Info.plist /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/empty-GeographyQuiz.plist (in target 'GeographyQuiz' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-infoPlistUtility /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/empty-GeographyQuiz.plist -producttype com.apple.product-type.application -genpkginfo /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/assetcatalog_generated_info.plist -o /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Info.plist
+
+CopySwiftLibs /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app (in target 'GeographyQuiz' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/GeographyQuiz.debug.dylib --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Frameworks --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/SystemExtensions --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuiz.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ProcessInfoPlistFile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/Info.plist /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizTests.build/empty-GeographyQuizTests.plist (in target 'GeographyQuizTests' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-infoPlistUtility /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizTests.build/empty-GeographyQuizTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/Info.plist
+
+CopySwiftLibs /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest (in target 'GeographyQuizTests' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/GeographyQuizTests --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/Frameworks --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/PlugIns --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/SystemExtensions --scan-folder /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuiz.app/PlugIns/GeographyQuizTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ProcessInfoPlistFile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuizUITests-Runner.app/PlugIns/GeographyQuizUITests.xctest/Info.plist /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizUITests.build/empty-GeographyQuizUITests.plist (in target 'GeographyQuizUITests' from project 'GeographyQuiz')
+    cd /Users/vitek/Documents/Codex/2026-11-08/ch/outputs/GeographyQuiz
+    builtin-infoPlistUtility /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizUITests.build/empty-GeographyQuizUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/GeographyQuiz.build/Debug-iphonesimulator/GeographyQuizUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Products/Debug-iphonesimulator/GeographyQuizUITests-Runner.app/PlugIns/GeographyQuizUITests.xctest/Info.plist
+
+PruneExplicitPrecompiledModules /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+2026-11-08 19:53:15.093270+0100 GeographyQuizUITests-Runner[20124:1662488] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-11-08 19:53:15.495.
+Test Suite 'GeographyQuizUITests.xctest' started at 2026-11-08 19:53:15.495.
+Test Suite 'GeographyQuizUITests' started at 2026-11-08 19:53:15.495.
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testNextButtonRespondsAcrossItsFullArea]' started.
+    t =     0.00s Start Test at 2026-11-08 19:53:15.496
+    t =     0.02s Set Up
+    t =     0.02s     Open cz.geographyquiz.app
+    t =     0.02s         Launch cz.geographyquiz.app
+2026-11-08 19:53:15.574 xcodebuild[20107:1661993] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-08 19:53:15.574 xcodebuild[20107:1661993] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[20124]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105f74310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106010398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.48s             Setting up automation session
+    t =     1.05s             Wait for cz.geographyquiz.app to idle
+    t =     2.22s Terminate cz.geographyquiz.app:20128
+    t =     3.27s Open cz.geographyquiz.app
+    t =     3.28s     Launch cz.geographyquiz.app
+2026-11-08 19:53:18.775 xcodebuild[20107:1661993] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-08 19:53:18.776 xcodebuild[20107:1661993] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     3.49s         Setting up automation session
+    t =     4.02s         Wait for cz.geographyquiz.app to idle
+    t =     5.20s Waiting 5.0s for "progress" StaticText to exist
+    t =     6.23s     Checking `Expect predicate `existsNoRetry == 1` for object "progress" StaticText`
+    t =     6.23s         Checking existence of `"progress" StaticText`
+    t =     6.27s Tap Button (First Match)
+    t =     6.27s     Wait for cz.geographyquiz.app to idle
+    t =     6.27s     Find the Button (First Match)
+    t =     6.29s     Check for interrupting elements affecting "answer.OM" Button
+    t =     6.30s     Synthesize event
+    t =     6.59s     Wait for cz.geographyquiz.app to idle
+    t =     6.59s Waiting 3.0s for "next" Button to exist
+    t =     7.62s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =     7.62s         Checking existence of `"next" Button`
+    t =     7.65s Find the "next" Button
+    t =     7.66s Find the Window (First Match)
+    t =     7.67s Find the "progress" StaticText
+    t =     7.68s Tap "next" Button[0.05, 0.50]
+    t =     7.68s     Wait for cz.geographyquiz.app to idle
+    t =     7.69s     Find the "next" Button
+    t =     7.70s     Check for interrupting elements affecting "next" Button
+    t =     7.71s     Synthesize event
+    t =     7.71s         Find the "next" Button
+    t =     7.72s         Find the "next" Button
+    t =     7.74s         Find the "next" Button
+    t =     8.03s     Wait for cz.geographyquiz.app to idle
+    t =     9.07s Checking `Expect predicate `label != "Otázka 1"` for object "progress" StaticText`
+    t =     9.07s     Find the "progress" StaticText
+    t =     9.09s Tap Button (First Match)
+    t =     9.09s     Wait for cz.geographyquiz.app to idle
+    t =     9.09s     Find the Button (First Match)
+    t =     9.11s     Check for interrupting elements affecting "answer.ML" Button
+    t =     9.13s     Synthesize event
+    t =     9.42s     Wait for cz.geographyquiz.app to idle
+    t =     9.42s Waiting 3.0s for "next" Button to exist
+    t =    10.46s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    10.46s         Checking existence of `"next" Button`
+    t =    10.48s Find the "next" Button
+    t =    10.50s Find the Window (First Match)
+    t =    10.51s Find the "progress" StaticText
+    t =    10.52s Tap "next" Button[0.95, 0.50]
+    t =    10.52s     Wait for cz.geographyquiz.app to idle
+    t =    10.52s     Find the "next" Button
+    t =    10.54s     Check for interrupting elements affecting "next" Button
+    t =    10.55s     Synthesize event
+    t =    10.55s         Find the "next" Button
+    t =    10.56s         Find the "next" Button
+    t =    10.57s         Find the "next" Button
+    t =    10.87s     Wait for cz.geographyquiz.app to idle
+    t =    11.91s Checking `Expect predicate `label != "Otázka 2"` for object "progress" StaticText`
+    t =    11.91s     Find the "progress" StaticText
+    t =    11.94s Tap Button (First Match)
+    t =    11.94s     Wait for cz.geographyquiz.app to idle
+    t =    11.94s     Find the Button (First Match)
+    t =    11.96s     Check for interrupting elements affecting "answer.AM" Button
+    t =    11.97s     Synthesize event
+    t =    12.26s     Wait for cz.geographyquiz.app to idle
+    t =    12.26s Waiting 3.0s for "next" Button to exist
+    t =    13.30s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    13.30s         Checking existence of `"next" Button`
+    t =    13.31s Find the "next" Button
+    t =    13.33s Find the Window (First Match)
+    t =    13.34s Find the "progress" StaticText
+    t =    13.35s Tap "next" Button[0.20, 0.15]
+    t =    13.35s     Wait for cz.geographyquiz.app to idle
+    t =    13.36s     Find the "next" Button
+    t =    13.37s     Check for interrupting elements affecting "next" Button
+    t =    13.38s     Synthesize event
+    t =    13.38s         Find the "next" Button
+    t =    13.39s         Find the "next" Button
+    t =    13.41s         Find the "next" Button
+    t =    13.70s     Wait for cz.geographyquiz.app to idle
+    t =    14.73s Checking `Expect predicate `label != "Otázka 3"` for object "progress" StaticText`
+    t =    14.73s     Find the "progress" StaticText
+    t =    14.75s Tap Button (First Match)
+    t =    14.75s     Wait for cz.geographyquiz.app to idle
+    t =    14.76s     Find the Button (First Match)
+    t =    14.77s     Check for interrupting elements affecting "answer.AT" Button
+    t =    14.79s     Synthesize event
+    t =    15.08s     Wait for cz.geographyquiz.app to idle
+    t =    15.08s Waiting 3.0s for "next" Button to exist
+    t =    16.12s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    16.12s         Checking existence of `"next" Button`
+    t =    16.15s Find the "next" Button
+    t =    16.16s Find the Window (First Match)
+    t =    16.17s Find the "progress" StaticText
+    t =    16.18s Tap "next" Button[0.80, 0.85]
+    t =    16.18s     Wait for cz.geographyquiz.app to idle
+    t =    16.19s     Find the "next" Button
+    t =    16.20s     Check for interrupting elements affecting "next" Button
+    t =    16.21s     Synthesize event
+    t =    16.21s         Find the "next" Button
+    t =    16.22s         Find the "next" Button
+    t =    16.24s         Find the "next" Button
+    t =    16.53s     Wait for cz.geographyquiz.app to idle
+    t =    17.57s Checking `Expect predicate `label != "Otázka 4"` for object "progress" StaticText`
+    t =    17.57s     Find the "progress" StaticText
+    t =    17.60s Tear Down
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testNextButtonRespondsAcrossItsFullArea]' passed (17.849 seconds).
+Test Suite 'GeographyQuizUITests' passed at 2026-11-08 19:53:33.345.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.849 (17.849) seconds
+Test Suite 'GeographyQuizUITests.xctest' passed at 2026-11-08 19:53:33.345.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.849 (17.850) seconds
+Test Suite 'Selected tests' passed at 2026-11-08 19:53:33.346.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.849 (17.851) seconds
+2026-11-08 19:53:33.625 xcodebuild[20107:1661993] [MT] IDETestOperationsObserverDebug: 19.098 elapsed -- Testing started completed.
+2026-11-08 19:53:33.625 xcodebuild[20107:1661993] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-08 19:53:33.625 xcodebuild[20107:1661993] [MT] IDETestOperationsObserverDebug: 19.098 sec, +19.098 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/vitek/Documents/Codex/2026-11-08/ch/work/DarkThemeDerivedData/Logs/Test/Test-GeographyQuiz-2026.11.08_19-53-06-+0100.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

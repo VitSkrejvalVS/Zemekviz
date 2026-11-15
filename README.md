@@ -1,0 +1,63 @@
+# Zeměkvíz
+
+Native SwiftUI geography game for iPhone and iPad, iOS/iPadOS 17+. All interface text is Czech. No network, accounts, advertising SDKs or external application dependencies are required.
+
+## Open and run
+
+1. Open `GeographyQuiz.xcodeproj` in Xcode 15 or newer (verified using Xcode 26.5 and 27.2).
+2. Select the shared **GeographyQuiz** scheme and an iPhone or iPad simulator, then Run.
+3. For a physical device, choose your development team under Signing & Capabilities and set a unique bundle identifier if required.
+4. Select a continent, Capitals, Flags or Country (Země), and a session length. Press START. Answer once, review the feedback and advance manually. The Home button remains visible during play and confirms abandoning a session. Unlimited sessions have a separate finish-and-results button.
+
+Ten questions, Všechny země and unlimited play work for all six regions. Všechny země asks each eligible country once in random order and finishes: 12 questions for South America, 14 for Australia/Oceania, or 197 for All Continents. It works in Capitals, Flags and Country and retains the same finite-session results/replay flow. Twenty distinct questions are available where at least 20 sovereign states exist. South America (12) and Australia/Oceania (14) explicitly disable 20 rather than repeating countries. Changing to either region changes an existing 20 selection to 10.
+
+## Features
+
+- Six continent pools and a combined 197-country pool, including all UN members, Vatican City/Holy See, Palestine, Kosovo and Taiwan.
+- Capital and flag modes with four distinct options, exactly one correct choice, and same-continent distractors even in combined play.
+- Country mode: offline Natural Earth vector maps, blue target, a searchable alphabetical answer list, explicit Submit, microstate inset/focus, pinch/pan/reset and balanced regional rounds. iPhone is portrait-only. iPad landscape places the map left and controls right, based on available dimensions.
+- All 197 offline high-resolution PNG flags preserve their aspect ratios, including Nepal and square flags.
+- Injectable seeded randomness, no repeated countries in finite play, complete shuffled cycles without immediate boundary repeats in unlimited play.
+- Duplicate-tap protection, manual next question, final-answer review, accurate results and replay.
+- Persisted region, mode, question count and capital-mode country-name visibility. Všechny země is a distinct finite-length choice that recomputes its total from the selected region.
+- Adaptive layouts, iPad content limits and larger vertically stacked answers, light/dark appearance, Dynamic Type, VoiceOver labels, non-colour answer feedback and Reduce Motion support.
+
+## Code map
+
+- `GeographyQuiz/Core`: Codable models, JSON repository, question strategies, seeded engine and value-type session rules. No UI dependency.
+- `GeographyQuiz/State`: main-actor view model owns navigation, preferences and session lifecycle and is included in the portable test target.
+- `GeographyQuiz/UI`: SwiftUI screens and reusable components render that state.
+- `GeographyQuiz/Resources`: local database and compiled flag asset catalog. Original SVG sources are retained in `Documentation/FlagSources`.
+- `Tests`: rule tests and separately enumerated reference inventory.
+- `UITests`: native XCTest UI journeys including both answer outcomes, finite results, unlimited finish, replay, home confirmation and country-name visibility.
+- `Scripts/validate_data.py`: independent coverage and flag audit, producing JSON and Markdown reports.
+- `Documentation/DATA-POLICY.md`: classifications, special capitals and source trail.
+
+Capitals and Flags use `QuestionStrategy` for four-option questions. Country supplies the complete regional answer pool and balanced scheduling. All modes share scoring, answer locking, session progression, results and navigation.
+
+## Validation
+
+From this directory:
+
+```sh
+python3 Scripts/validate_data.py
+swift test --enable-code-coverage
+xcodebuild -project GeographyQuiz.xcodeproj -scheme GeographyQuiz \
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro' test
+```
+
+Use any installed simulator name. If command-line tools point to the standalone tools, prefix Swift/Xcode commands with `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`. The Swift package is a companion for portable core tests; the app itself opens directly through the Xcode project without package installation or a project generator.
+
+See `Documentation/COUNTRY-MODULE.md` for map architecture, provenance, geometry policy and modified files; `Documentation/COUNTRY-VALIDATION.md` records the new module verification. `Documentation/ALL-COUNTRIES.md` describes the finite Všechny země option and its tests. Earlier validation is retained in `Documentation/VALIDATION.md`; `Documentation/coverage-report.md` lists exact per-region inventory coverage. Simulator screenshots are in `Documentation/Screenshots`. Real system text-size tests, the bounded shared header and remaining extreme-size issues are documented in `Documentation/DYNAMIC-TYPE.md`.
+
+## Data and licensing
+
+The independent inventory is 45 Europe, 49 Asia, 54 Africa, 23 North America, 12 South America and 14 Australia/Oceania. Countries have exactly one continent. North America includes Central America and the Caribbean; South America includes Guyana and Suriname. Territories are excluded.
+
+Read `Documentation/DATA-POLICY.md` for Russia, Turkey, Caucasus, Cyprus, disputed status and complex capital conventions. The dataset is a dated snapshot; future capital or flag changes require an offline resource update and a new audit.
+
+Country metadata attribution: mledoze/countries, ODbL 1.0. Adapted database remains ODbL 1.0. Flags: hampusborgos/country-flags (upstream public-domain statement). Licence texts and source attribution are included under `Documentation`, and credits are accessible from the menu. Map geometry: Natural Earth 1:50m Admin 0 Countries, public domain; pinned source, checksums and reproducible preparation are documented in `Documentation/MAPS-LICENSE.md`. Application code was created for this project. The approved app icon and generation notes are included in `Documentation/Branding`.
+
+## Distribution
+
+The project is ready for local builds and simulator use. App Store distribution requires your Apple signing team, provisioning, store listing and submission. No distribution credentials are embedded.

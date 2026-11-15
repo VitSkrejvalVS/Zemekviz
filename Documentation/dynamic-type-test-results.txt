@@ -1,0 +1,16 @@
+
+phone-header-verified.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testHeaderStaysCompactAtLargeSystemText]' passed (7.619 seconds).
+** TEST EXECUTE SUCCEEDED **
+
+ipad-header-after.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testHeaderStaysCompactAtLargeSystemText]' passed (13.944 seconds).
+** TEST SUCCEEDED **
+
+normal-header-regression.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (9.167 seconds).
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testMenuConfirmsCancelAndExitBeforeAndAfterAnswer]' passed (21.657 seconds).
+** TEST EXECUTE SUCCEEDED **
+
+release-header.log
+** BUILD SUCCEEDED **

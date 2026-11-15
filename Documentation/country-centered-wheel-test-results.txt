@@ -1,0 +1,12 @@
+
+ipad-center-after.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testNarrowWindowCountryLayout]' passed (7.668 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (11.172 seconds).
+** TEST SUCCEEDED **
+
+phone-center-regression.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (10.111 seconds).
+** TEST SUCCEEDED **
+
+release-centered-wheel.log
+** BUILD SUCCEEDED **

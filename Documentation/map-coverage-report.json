@@ -1,0 +1,1214 @@
+{
+  "passed": true,
+  "sourceRevision": "9380cca83db5f9aef52d5e762765100745f84b27",
+  "sourceURL": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_admin_0_countries.geojson",
+  "sourceSHA256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+  "processedSHA256": "4d0bb62388527785abcb522daef316c8aa69bc763827d3da8c0402c8d5de5c1a",
+  "sourceFeatureCount": 242,
+  "playableCountries": 197,
+  "contextFeatures": 45,
+  "coordinateCount": 99613,
+  "missingIDs": [],
+  "unexpectedIDs": [],
+  "duplicateIDs": [],
+  "regions": {
+    "europe": 45,
+    "asia": 49,
+    "africa": 54,
+    "northAmerica": 23,
+    "southAmerica": 12,
+    "oceania": 14
+  },
+  "mappingExceptions": {
+    "AU": "AUS",
+    "XK": "KOS",
+    "FR": "FRA",
+    "NO": "NOR"
+  },
+  "mappings": {
+    "ZW": {
+      "naturalEarthADM0_A3": "ZWE",
+      "sourceISO_A2": "ZW",
+      "sourceISO_A2_EH": "ZW",
+      "polygonCount": 1
+    },
+    "ZM": {
+      "naturalEarthADM0_A3": "ZMB",
+      "sourceISO_A2": "ZM",
+      "sourceISO_A2_EH": "ZM",
+      "polygonCount": 1
+    },
+    "YE": {
+      "naturalEarthADM0_A3": "YEM",
+      "sourceISO_A2": "YE",
+      "sourceISO_A2_EH": "YE",
+      "polygonCount": 5
+    },
+    "VN": {
+      "naturalEarthADM0_A3": "VNM",
+      "sourceISO_A2": "VN",
+      "sourceISO_A2_EH": "VN",
+      "polygonCount": 8
+    },
+    "VE": {
+      "naturalEarthADM0_A3": "VEN",
+      "sourceISO_A2": "VE",
+      "sourceISO_A2_EH": "VE",
+      "polygonCount": 5
+    },
+    "VA": {
+      "naturalEarthADM0_A3": "VAT",
+      "sourceISO_A2": "VA",
+      "sourceISO_A2_EH": "VA",
+      "polygonCount": 1
+    },
+    "VU": {
+      "naturalEarthADM0_A3": "VUT",
+      "sourceISO_A2": "VU",
+      "sourceISO_A2_EH": "VU",
+      "polygonCount": 14
+    },
+    "UZ": {
+      "naturalEarthADM0_A3": "UZB",
+      "sourceISO_A2": "UZ",
+      "sourceISO_A2_EH": "UZ",
+      "polygonCount": 3
+    },
+    "UY": {
+      "naturalEarthADM0_A3": "URY",
+      "sourceISO_A2": "UY",
+      "sourceISO_A2_EH": "UY",
+      "polygonCount": 1
+    },
+    "FM": {
+      "naturalEarthADM0_A3": "FSM",
+      "sourceISO_A2": "FM",
+      "sourceISO_A2_EH": "FM",
+      "polygonCount": 5
+    },
+    "MH": {
+      "naturalEarthADM0_A3": "MHL",
+      "sourceISO_A2": "MH",
+      "sourceISO_A2_EH": "MH",
+      "polygonCount": 5
+    },
+    "US": {
+      "naturalEarthADM0_A3": "USA",
+      "sourceISO_A2": "US",
+      "sourceISO_A2_EH": "US",
+      "polygonCount": 127
+    },
+    "GB": {
+      "naturalEarthADM0_A3": "GBR",
+      "sourceISO_A2": "GB",
+      "sourceISO_A2_EH": "GB",
+      "polygonCount": 23
+    },
+    "AE": {
+      "naturalEarthADM0_A3": "ARE",
+      "sourceISO_A2": "AE",
+      "sourceISO_A2_EH": "AE",
+      "polygonCount": 5
+    },
+    "UA": {
+      "naturalEarthADM0_A3": "UKR",
+      "sourceISO_A2": "UA",
+      "sourceISO_A2_EH": "UA",
+      "polygonCount": 2
+    },
+    "UG": {
+      "naturalEarthADM0_A3": "UGA",
+      "sourceISO_A2": "UG",
+      "sourceISO_A2_EH": "UG",
+      "polygonCount": 1
+    },
+    "TM": {
+      "naturalEarthADM0_A3": "TKM",
+      "sourceISO_A2": "TM",
+      "sourceISO_A2_EH": "TM",
+      "polygonCount": 2
+    },
+    "TR": {
+      "naturalEarthADM0_A3": "TUR",
+      "sourceISO_A2": "TR",
+      "sourceISO_A2_EH": "TR",
+      "polygonCount": 3
+    },
+    "TN": {
+      "naturalEarthADM0_A3": "TUN",
+      "sourceISO_A2": "TN",
+      "sourceISO_A2_EH": "TN",
+      "polygonCount": 3
+    },
+    "TT": {
+      "naturalEarthADM0_A3": "TTO",
+      "sourceISO_A2": "TT",
+      "sourceISO_A2_EH": "TT",
+      "polygonCount": 2
+    },
+    "TO": {
+      "naturalEarthADM0_A3": "TON",
+      "sourceISO_A2": "TO",
+      "sourceISO_A2_EH": "TO",
+      "polygonCount": 3
+    },
+    "TG": {
+      "naturalEarthADM0_A3": "TGO",
+      "sourceISO_A2": "TG",
+      "sourceISO_A2_EH": "TG",
+      "polygonCount": 1
+    },
+    "TL": {
+      "naturalEarthADM0_A3": "TLS",
+      "sourceISO_A2": "TL",
+      "sourceISO_A2_EH": "TL",
+      "polygonCount": 3
+    },
+    "TH": {
+      "naturalEarthADM0_A3": "THA",
+      "sourceISO_A2": "TH",
+      "sourceISO_A2_EH": "TH",
+      "polygonCount": 10
+    },
+    "TZ": {
+      "naturalEarthADM0_A3": "TZA",
+      "sourceISO_A2": "TZ",
+      "sourceISO_A2_EH": "TZ",
+      "polygonCount": 4
+    },
+    "TJ": {
+      "naturalEarthADM0_A3": "TJK",
+      "sourceISO_A2": "TJ",
+      "sourceISO_A2_EH": "TJ",
+      "polygonCount": 3
+    },
+    "TW": {
+      "naturalEarthADM0_A3": "TWN",
+      "sourceISO_A2": "CN-TW",
+      "sourceISO_A2_EH": "TW",
+      "polygonCount": 2
+    },
+    "SY": {
+      "naturalEarthADM0_A3": "SYR",
+      "sourceISO_A2": "SY",
+      "sourceISO_A2_EH": "SY",
+      "polygonCount": 1
+    },
+    "CH": {
+      "naturalEarthADM0_A3": "CHE",
+      "sourceISO_A2": "CH",
+      "sourceISO_A2_EH": "CH",
+      "polygonCount": 1
+    },
+    "SE": {
+      "naturalEarthADM0_A3": "SWE",
+      "sourceISO_A2": "SE",
+      "sourceISO_A2_EH": "SE",
+      "polygonCount": 6
+    },
+    "SZ": {
+      "naturalEarthADM0_A3": "SWZ",
+      "sourceISO_A2": "SZ",
+      "sourceISO_A2_EH": "SZ",
+      "polygonCount": 1
+    },
+    "SR": {
+      "naturalEarthADM0_A3": "SUR",
+      "sourceISO_A2": "SR",
+      "sourceISO_A2_EH": "SR",
+      "polygonCount": 1
+    },
+    "SS": {
+      "naturalEarthADM0_A3": "SDS",
+      "sourceISO_A2": "SS",
+      "sourceISO_A2_EH": "SS",
+      "polygonCount": 1
+    },
+    "SD": {
+      "naturalEarthADM0_A3": "SDN",
+      "sourceISO_A2": "SD",
+      "sourceISO_A2_EH": "SD",
+      "polygonCount": 1
+    },
+    "LK": {
+      "naturalEarthADM0_A3": "LKA",
+      "sourceISO_A2": "LK",
+      "sourceISO_A2_EH": "LK",
+      "polygonCount": 3
+    },
+    "ES": {
+      "naturalEarthADM0_A3": "ESP",
+      "sourceISO_A2": "ES",
+      "sourceISO_A2_EH": "ES",
+      "polygonCount": 12
+    },
+    "KR": {
+      "naturalEarthADM0_A3": "KOR",
+      "sourceISO_A2": "KR",
+      "sourceISO_A2_EH": "KR",
+      "polygonCount": 11
+    },
+    "ZA": {
+      "naturalEarthADM0_A3": "ZAF",
+      "sourceISO_A2": "ZA",
+      "sourceISO_A2_EH": "ZA",
+      "polygonCount": 2
+    },
+    "SO": {
+      "naturalEarthADM0_A3": "SOM",
+      "sourceISO_A2": "SO",
+      "sourceISO_A2_EH": "SO",
+      "polygonCount": 1
+    },
+    "SB": {
+      "naturalEarthADM0_A3": "SLB",
+      "sourceISO_A2": "SB",
+      "sourceISO_A2_EH": "SB",
+      "polygonCount": 21
+    },
+    "SK": {
+      "naturalEarthADM0_A3": "SVK",
+      "sourceISO_A2": "SK",
+      "sourceISO_A2_EH": "SK",
+      "polygonCount": 1
+    },
+    "SI": {
+      "naturalEarthADM0_A3": "SVN",
+      "sourceISO_A2": "SI",
+      "sourceISO_A2_EH": "SI",
+      "polygonCount": 1
+    },
+    "SG": {
+      "naturalEarthADM0_A3": "SGP",
+      "sourceISO_A2": "SG",
+      "sourceISO_A2_EH": "SG",
+      "polygonCount": 1
+    },
+    "SL": {
+      "naturalEarthADM0_A3": "SLE",
+      "sourceISO_A2": "SL",
+      "sourceISO_A2_EH": "SL",
+      "polygonCount": 2
+    },
+    "SC": {
+      "naturalEarthADM0_A3": "SYC",
+      "sourceISO_A2": "SC",
+      "sourceISO_A2_EH": "SC",
+      "polygonCount": 1
+    },
+    "RS": {
+      "naturalEarthADM0_A3": "SRB",
+      "sourceISO_A2": "RS",
+      "sourceISO_A2_EH": "RS",
+      "polygonCount": 1
+    },
+    "SN": {
+      "naturalEarthADM0_A3": "SEN",
+      "sourceISO_A2": "SN",
+      "sourceISO_A2_EH": "SN",
+      "polygonCount": 1
+    },
+    "SA": {
+      "naturalEarthADM0_A3": "SAU",
+      "sourceISO_A2": "SA",
+      "sourceISO_A2_EH": "SA",
+      "polygonCount": 4
+    },
+    "ST": {
+      "naturalEarthADM0_A3": "STP",
+      "sourceISO_A2": "ST",
+      "sourceISO_A2_EH": "ST",
+      "polygonCount": 2
+    },
+    "SM": {
+      "naturalEarthADM0_A3": "SMR",
+      "sourceISO_A2": "SM",
+      "sourceISO_A2_EH": "SM",
+      "polygonCount": 1
+    },
+    "WS": {
+      "naturalEarthADM0_A3": "WSM",
+      "sourceISO_A2": "WS",
+      "sourceISO_A2_EH": "WS",
+      "polygonCount": 2
+    },
+    "VC": {
+      "naturalEarthADM0_A3": "VCT",
+      "sourceISO_A2": "VC",
+      "sourceISO_A2_EH": "VC",
+      "polygonCount": 3
+    },
+    "LC": {
+      "naturalEarthADM0_A3": "LCA",
+      "sourceISO_A2": "LC",
+      "sourceISO_A2_EH": "LC",
+      "polygonCount": 1
+    },
+    "KN": {
+      "naturalEarthADM0_A3": "KNA",
+      "sourceISO_A2": "KN",
+      "sourceISO_A2_EH": "KN",
+      "polygonCount": 2
+    },
+    "RW": {
+      "naturalEarthADM0_A3": "RWA",
+      "sourceISO_A2": "RW",
+      "sourceISO_A2_EH": "RW",
+      "polygonCount": 1
+    },
+    "RU": {
+      "naturalEarthADM0_A3": "RUS",
+      "sourceISO_A2": "RU",
+      "sourceISO_A2_EH": "RU",
+      "polygonCount": 101
+    },
+    "RO": {
+      "naturalEarthADM0_A3": "ROU",
+      "sourceISO_A2": "RO",
+      "sourceISO_A2_EH": "RO",
+      "polygonCount": 1
+    },
+    "QA": {
+      "naturalEarthADM0_A3": "QAT",
+      "sourceISO_A2": "QA",
+      "sourceISO_A2_EH": "QA",
+      "polygonCount": 1
+    },
+    "PT": {
+      "naturalEarthADM0_A3": "PRT",
+      "sourceISO_A2": "PT",
+      "sourceISO_A2_EH": "PT",
+      "polygonCount": 9
+    },
+    "PL": {
+      "naturalEarthADM0_A3": "POL",
+      "sourceISO_A2": "PL",
+      "sourceISO_A2_EH": "PL",
+      "polygonCount": 1
+    },
+    "PH": {
+      "naturalEarthADM0_A3": "PHL",
+      "sourceISO_A2": "PH",
+      "sourceISO_A2_EH": "PH",
+      "polygonCount": 48
+    },
+    "PE": {
+      "naturalEarthADM0_A3": "PER",
+      "sourceISO_A2": "PE",
+      "sourceISO_A2_EH": "PE",
+      "polygonCount": 1
+    },
+    "PY": {
+      "naturalEarthADM0_A3": "PRY",
+      "sourceISO_A2": "PY",
+      "sourceISO_A2_EH": "PY",
+      "polygonCount": 1
+    },
+    "PG": {
+      "naturalEarthADM0_A3": "PNG",
+      "sourceISO_A2": "PG",
+      "sourceISO_A2_EH": "PG",
+      "polygonCount": 26
+    },
+    "PA": {
+      "naturalEarthADM0_A3": "PAN",
+      "sourceISO_A2": "PA",
+      "sourceISO_A2_EH": "PA",
+      "polygonCount": 5
+    },
+    "PW": {
+      "naturalEarthADM0_A3": "PLW",
+      "sourceISO_A2": "PW",
+      "sourceISO_A2_EH": "PW",
+      "polygonCount": 2
+    },
+    "PK": {
+      "naturalEarthADM0_A3": "PAK",
+      "sourceISO_A2": "PK",
+      "sourceISO_A2_EH": "PK",
+      "polygonCount": 1
+    },
+    "OM": {
+      "naturalEarthADM0_A3": "OMN",
+      "sourceISO_A2": "OM",
+      "sourceISO_A2_EH": "OM",
+      "polygonCount": 4
+    },
+    "NO": {
+      "naturalEarthADM0_A3": "NOR",
+      "sourceISO_A2": "-99",
+      "sourceISO_A2_EH": "NO",
+      "polygonCount": 32
+    },
+    "KP": {
+      "naturalEarthADM0_A3": "PRK",
+      "sourceISO_A2": "KP",
+      "sourceISO_A2_EH": "KP",
+      "polygonCount": 2
+    },
+    "NG": {
+      "naturalEarthADM0_A3": "NGA",
+      "sourceISO_A2": "NG",
+      "sourceISO_A2_EH": "NG",
+      "polygonCount": 2
+    },
+    "NE": {
+      "naturalEarthADM0_A3": "NER",
+      "sourceISO_A2": "NE",
+      "sourceISO_A2_EH": "NE",
+      "polygonCount": 1
+    },
+    "NI": {
+      "naturalEarthADM0_A3": "NIC",
+      "sourceISO_A2": "NI",
+      "sourceISO_A2_EH": "NI",
+      "polygonCount": 1
+    },
+    "NZ": {
+      "naturalEarthADM0_A3": "NZL",
+      "sourceISO_A2": "NZ",
+      "sourceISO_A2_EH": "NZ",
+      "polygonCount": 13
+    },
+    "NL": {
+      "naturalEarthADM0_A3": "NLD",
+      "sourceISO_A2": "NL",
+      "sourceISO_A2_EH": "NL",
+      "polygonCount": 12
+    },
+    "NP": {
+      "naturalEarthADM0_A3": "NPL",
+      "sourceISO_A2": "NP",
+      "sourceISO_A2_EH": "NP",
+      "polygonCount": 1
+    },
+    "NR": {
+      "naturalEarthADM0_A3": "NRU",
+      "sourceISO_A2": "NR",
+      "sourceISO_A2_EH": "NR",
+      "polygonCount": 1
+    },
+    "NA": {
+      "naturalEarthADM0_A3": "NAM",
+      "sourceISO_A2": "NA",
+      "sourceISO_A2_EH": "NA",
+      "polygonCount": 1
+    },
+    "MZ": {
+      "naturalEarthADM0_A3": "MOZ",
+      "sourceISO_A2": "MZ",
+      "sourceISO_A2_EH": "MZ",
+      "polygonCount": 1
+    },
+    "MA": {
+      "naturalEarthADM0_A3": "MAR",
+      "sourceISO_A2": "MA",
+      "sourceISO_A2_EH": "MA",
+      "polygonCount": 1
+    },
+    "ME": {
+      "naturalEarthADM0_A3": "MNE",
+      "sourceISO_A2": "ME",
+      "sourceISO_A2_EH": "ME",
+      "polygonCount": 1
+    },
+    "MN": {
+      "naturalEarthADM0_A3": "MNG",
+      "sourceISO_A2": "MN",
+      "sourceISO_A2_EH": "MN",
+      "polygonCount": 1
+    },
+    "MD": {
+      "naturalEarthADM0_A3": "MDA",
+      "sourceISO_A2": "MD",
+      "sourceISO_A2_EH": "MD",
+      "polygonCount": 1
+    },
+    "MC": {
+      "naturalEarthADM0_A3": "MCO",
+      "sourceISO_A2": "MC",
+      "sourceISO_A2_EH": "MC",
+      "polygonCount": 1
+    },
+    "MX": {
+      "naturalEarthADM0_A3": "MEX",
+      "sourceISO_A2": "MX",
+      "sourceISO_A2_EH": "MX",
+      "polygonCount": 16
+    },
+    "MU": {
+      "naturalEarthADM0_A3": "MUS",
+      "sourceISO_A2": "MU",
+      "sourceISO_A2_EH": "MU",
+      "polygonCount": 1
+    },
+    "MR": {
+      "naturalEarthADM0_A3": "MRT",
+      "sourceISO_A2": "MR",
+      "sourceISO_A2_EH": "MR",
+      "polygonCount": 2
+    },
+    "MT": {
+      "naturalEarthADM0_A3": "MLT",
+      "sourceISO_A2": "MT",
+      "sourceISO_A2_EH": "MT",
+      "polygonCount": 2
+    },
+    "ML": {
+      "naturalEarthADM0_A3": "MLI",
+      "sourceISO_A2": "ML",
+      "sourceISO_A2_EH": "ML",
+      "polygonCount": 1
+    },
+    "MV": {
+      "naturalEarthADM0_A3": "MDV",
+      "sourceISO_A2": "MV",
+      "sourceISO_A2_EH": "MV",
+      "polygonCount": 2
+    },
+    "MY": {
+      "naturalEarthADM0_A3": "MYS",
+      "sourceISO_A2": "MY",
+      "sourceISO_A2_EH": "MY",
+      "polygonCount": 9
+    },
+    "MW": {
+      "naturalEarthADM0_A3": "MWI",
+      "sourceISO_A2": "MW",
+      "sourceISO_A2_EH": "MW",
+      "polygonCount": 3
+    },
+    "MG": {
+      "naturalEarthADM0_A3": "MDG",
+      "sourceISO_A2": "MG",
+      "sourceISO_A2_EH": "MG",
+      "polygonCount": 3
+    },
+    "MK": {
+      "naturalEarthADM0_A3": "MKD",
+      "sourceISO_A2": "MK",
+      "sourceISO_A2_EH": "MK",
+      "polygonCount": 1
+    },
+    "LU": {
+      "naturalEarthADM0_A3": "LUX",
+      "sourceISO_A2": "LU",
+      "sourceISO_A2_EH": "LU",
+      "polygonCount": 1
+    },
+    "LT": {
+      "naturalEarthADM0_A3": "LTU",
+      "sourceISO_A2": "LT",
+      "sourceISO_A2_EH": "LT",
+      "polygonCount": 2
+    },
+    "LI": {
+      "naturalEarthADM0_A3": "LIE",
+      "sourceISO_A2": "LI",
+      "sourceISO_A2_EH": "LI",
+      "polygonCount": 1
+    },
+    "LY": {
+      "naturalEarthADM0_A3": "LBY",
+      "sourceISO_A2": "LY",
+      "sourceISO_A2_EH": "LY",
+      "polygonCount": 1
+    },
+    "LR": {
+      "naturalEarthADM0_A3": "LBR",
+      "sourceISO_A2": "LR",
+      "sourceISO_A2_EH": "LR",
+      "polygonCount": 1
+    },
+    "LS": {
+      "naturalEarthADM0_A3": "LSO",
+      "sourceISO_A2": "LS",
+      "sourceISO_A2_EH": "LS",
+      "polygonCount": 1
+    },
+    "LB": {
+      "naturalEarthADM0_A3": "LBN",
+      "sourceISO_A2": "LB",
+      "sourceISO_A2_EH": "LB",
+      "polygonCount": 1
+    },
+    "LV": {
+      "naturalEarthADM0_A3": "LVA",
+      "sourceISO_A2": "LV",
+      "sourceISO_A2_EH": "LV",
+      "polygonCount": 1
+    },
+    "LA": {
+      "naturalEarthADM0_A3": "LAO",
+      "sourceISO_A2": "LA",
+      "sourceISO_A2_EH": "LA",
+      "polygonCount": 1
+    },
+    "KG": {
+      "naturalEarthADM0_A3": "KGZ",
+      "sourceISO_A2": "KG",
+      "sourceISO_A2_EH": "KG",
+      "polygonCount": 1
+    },
+    "KW": {
+      "naturalEarthADM0_A3": "KWT",
+      "sourceISO_A2": "KW",
+      "sourceISO_A2_EH": "KW",
+      "polygonCount": 2
+    },
+    "XK": {
+      "naturalEarthADM0_A3": "KOS",
+      "sourceISO_A2": "-99",
+      "sourceISO_A2_EH": "XK",
+      "polygonCount": 1
+    },
+    "KI": {
+      "naturalEarthADM0_A3": "KIR",
+      "sourceISO_A2": "KI",
+      "sourceISO_A2_EH": "KI",
+      "polygonCount": 19
+    },
+    "KE": {
+      "naturalEarthADM0_A3": "KEN",
+      "sourceISO_A2": "KE",
+      "sourceISO_A2_EH": "KE",
+      "polygonCount": 2
+    },
+    "KZ": {
+      "naturalEarthADM0_A3": "KAZ",
+      "sourceISO_A2": "KZ",
+      "sourceISO_A2_EH": "KZ",
+      "polygonCount": 4
+    },
+    "JO": {
+      "naturalEarthADM0_A3": "JOR",
+      "sourceISO_A2": "JO",
+      "sourceISO_A2_EH": "JO",
+      "polygonCount": 1
+    },
+    "JP": {
+      "naturalEarthADM0_A3": "JPN",
+      "sourceISO_A2": "JP",
+      "sourceISO_A2_EH": "JP",
+      "polygonCount": 34
+    },
+    "JM": {
+      "naturalEarthADM0_A3": "JAM",
+      "sourceISO_A2": "JM",
+      "sourceISO_A2_EH": "JM",
+      "polygonCount": 1
+    },
+    "IT": {
+      "naturalEarthADM0_A3": "ITA",
+      "sourceISO_A2": "IT",
+      "sourceISO_A2_EH": "IT",
+      "polygonCount": 8
+    },
+    "IL": {
+      "naturalEarthADM0_A3": "ISR",
+      "sourceISO_A2": "IL",
+      "sourceISO_A2_EH": "IL",
+      "polygonCount": 1
+    },
+    "PS": {
+      "naturalEarthADM0_A3": "PSX",
+      "sourceISO_A2": "PS",
+      "sourceISO_A2_EH": "PS",
+      "polygonCount": 2
+    },
+    "IE": {
+      "naturalEarthADM0_A3": "IRL",
+      "sourceISO_A2": "IE",
+      "sourceISO_A2_EH": "IE",
+      "polygonCount": 2
+    },
+    "IQ": {
+      "naturalEarthADM0_A3": "IRQ",
+      "sourceISO_A2": "IQ",
+      "sourceISO_A2_EH": "IQ",
+      "polygonCount": 1
+    },
+    "IR": {
+      "naturalEarthADM0_A3": "IRN",
+      "sourceISO_A2": "IR",
+      "sourceISO_A2_EH": "IR",
+      "polygonCount": 2
+    },
+    "ID": {
+      "naturalEarthADM0_A3": "IDN",
+      "sourceISO_A2": "ID",
+      "sourceISO_A2_EH": "ID",
+      "polygonCount": 133
+    },
+    "IN": {
+      "naturalEarthADM0_A3": "IND",
+      "sourceISO_A2": "IN",
+      "sourceISO_A2_EH": "IN",
+      "polygonCount": 14
+    },
+    "IS": {
+      "naturalEarthADM0_A3": "ISL",
+      "sourceISO_A2": "IS",
+      "sourceISO_A2_EH": "IS",
+      "polygonCount": 1
+    },
+    "HU": {
+      "naturalEarthADM0_A3": "HUN",
+      "sourceISO_A2": "HU",
+      "sourceISO_A2_EH": "HU",
+      "polygonCount": 1
+    },
+    "HN": {
+      "naturalEarthADM0_A3": "HND",
+      "sourceISO_A2": "HN",
+      "sourceISO_A2_EH": "HN",
+      "polygonCount": 3
+    },
+    "HT": {
+      "naturalEarthADM0_A3": "HTI",
+      "sourceISO_A2": "HT",
+      "sourceISO_A2_EH": "HT",
+      "polygonCount": 3
+    },
+    "GY": {
+      "naturalEarthADM0_A3": "GUY",
+      "sourceISO_A2": "GY",
+      "sourceISO_A2_EH": "GY",
+      "polygonCount": 1
+    },
+    "GW": {
+      "naturalEarthADM0_A3": "GNB",
+      "sourceISO_A2": "GW",
+      "sourceISO_A2_EH": "GW",
+      "polygonCount": 7
+    },
+    "GN": {
+      "naturalEarthADM0_A3": "GIN",
+      "sourceISO_A2": "GN",
+      "sourceISO_A2_EH": "GN",
+      "polygonCount": 1
+    },
+    "GT": {
+      "naturalEarthADM0_A3": "GTM",
+      "sourceISO_A2": "GT",
+      "sourceISO_A2_EH": "GT",
+      "polygonCount": 1
+    },
+    "GD": {
+      "naturalEarthADM0_A3": "GRD",
+      "sourceISO_A2": "GD",
+      "sourceISO_A2_EH": "GD",
+      "polygonCount": 1
+    },
+    "GR": {
+      "naturalEarthADM0_A3": "GRC",
+      "sourceISO_A2": "GR",
+      "sourceISO_A2_EH": "GR",
+      "polygonCount": 40
+    },
+    "GH": {
+      "naturalEarthADM0_A3": "GHA",
+      "sourceISO_A2": "GH",
+      "sourceISO_A2_EH": "GH",
+      "polygonCount": 1
+    },
+    "DE": {
+      "naturalEarthADM0_A3": "DEU",
+      "sourceISO_A2": "DE",
+      "sourceISO_A2_EH": "DE",
+      "polygonCount": 6
+    },
+    "GE": {
+      "naturalEarthADM0_A3": "GEO",
+      "sourceISO_A2": "GE",
+      "sourceISO_A2_EH": "GE",
+      "polygonCount": 1
+    },
+    "GM": {
+      "naturalEarthADM0_A3": "GMB",
+      "sourceISO_A2": "GM",
+      "sourceISO_A2_EH": "GM",
+      "polygonCount": 1
+    },
+    "GA": {
+      "naturalEarthADM0_A3": "GAB",
+      "sourceISO_A2": "GA",
+      "sourceISO_A2_EH": "GA",
+      "polygonCount": 1
+    },
+    "FR": {
+      "naturalEarthADM0_A3": "FRA",
+      "sourceISO_A2": "-99",
+      "sourceISO_A2_EH": "FR",
+      "polygonCount": 10
+    },
+    "FI": {
+      "naturalEarthADM0_A3": "FIN",
+      "sourceISO_A2": "FI",
+      "sourceISO_A2_EH": "FI",
+      "polygonCount": 8
+    },
+    "FJ": {
+      "naturalEarthADM0_A3": "FJI",
+      "sourceISO_A2": "FJ",
+      "sourceISO_A2_EH": "FJ",
+      "polygonCount": 21
+    },
+    "ET": {
+      "naturalEarthADM0_A3": "ETH",
+      "sourceISO_A2": "ET",
+      "sourceISO_A2_EH": "ET",
+      "polygonCount": 1
+    },
+    "EE": {
+      "naturalEarthADM0_A3": "EST",
+      "sourceISO_A2": "EE",
+      "sourceISO_A2_EH": "EE",
+      "polygonCount": 4
+    },
+    "ER": {
+      "naturalEarthADM0_A3": "ERI",
+      "sourceISO_A2": "ER",
+      "sourceISO_A2_EH": "ER",
+      "polygonCount": 3
+    },
+    "GQ": {
+      "naturalEarthADM0_A3": "GNQ",
+      "sourceISO_A2": "GQ",
+      "sourceISO_A2_EH": "GQ",
+      "polygonCount": 2
+    },
+    "SV": {
+      "naturalEarthADM0_A3": "SLV",
+      "sourceISO_A2": "SV",
+      "sourceISO_A2_EH": "SV",
+      "polygonCount": 1
+    },
+    "EG": {
+      "naturalEarthADM0_A3": "EGY",
+      "sourceISO_A2": "EG",
+      "sourceISO_A2_EH": "EG",
+      "polygonCount": 1
+    },
+    "EC": {
+      "naturalEarthADM0_A3": "ECU",
+      "sourceISO_A2": "EC",
+      "sourceISO_A2_EH": "EC",
+      "polygonCount": 9
+    },
+    "DO": {
+      "naturalEarthADM0_A3": "DOM",
+      "sourceISO_A2": "DO",
+      "sourceISO_A2_EH": "DO",
+      "polygonCount": 1
+    },
+    "DM": {
+      "naturalEarthADM0_A3": "DMA",
+      "sourceISO_A2": "DM",
+      "sourceISO_A2_EH": "DM",
+      "polygonCount": 1
+    },
+    "DJ": {
+      "naturalEarthADM0_A3": "DJI",
+      "sourceISO_A2": "DJ",
+      "sourceISO_A2_EH": "DJ",
+      "polygonCount": 1
+    },
+    "DK": {
+      "naturalEarthADM0_A3": "DNK",
+      "sourceISO_A2": "DK",
+      "sourceISO_A2_EH": "DK",
+      "polygonCount": 12
+    },
+    "CZ": {
+      "naturalEarthADM0_A3": "CZE",
+      "sourceISO_A2": "CZ",
+      "sourceISO_A2_EH": "CZ",
+      "polygonCount": 1
+    },
+    "CY": {
+      "naturalEarthADM0_A3": "CYP",
+      "sourceISO_A2": "CY",
+      "sourceISO_A2_EH": "CY",
+      "polygonCount": 1
+    },
+    "CU": {
+      "naturalEarthADM0_A3": "CUB",
+      "sourceISO_A2": "CU",
+      "sourceISO_A2_EH": "CU",
+      "polygonCount": 7
+    },
+    "HR": {
+      "naturalEarthADM0_A3": "HRV",
+      "sourceISO_A2": "HR",
+      "sourceISO_A2_EH": "HR",
+      "polygonCount": 13
+    },
+    "CI": {
+      "naturalEarthADM0_A3": "CIV",
+      "sourceISO_A2": "CI",
+      "sourceISO_A2_EH": "CI",
+      "polygonCount": 2
+    },
+    "CR": {
+      "naturalEarthADM0_A3": "CRI",
+      "sourceISO_A2": "CR",
+      "sourceISO_A2_EH": "CR",
+      "polygonCount": 1
+    },
+    "CD": {
+      "naturalEarthADM0_A3": "COD",
+      "sourceISO_A2": "CD",
+      "sourceISO_A2_EH": "CD",
+      "polygonCount": 1
+    },
+    "CG": {
+      "naturalEarthADM0_A3": "COG",
+      "sourceISO_A2": "CG",
+      "sourceISO_A2_EH": "CG",
+      "polygonCount": 1
+    },
+    "KM": {
+      "naturalEarthADM0_A3": "COM",
+      "sourceISO_A2": "KM",
+      "sourceISO_A2_EH": "KM",
+      "polygonCount": 3
+    },
+    "CO": {
+      "naturalEarthADM0_A3": "COL",
+      "sourceISO_A2": "CO",
+      "sourceISO_A2_EH": "CO",
+      "polygonCount": 2
+    },
+    "CN": {
+      "naturalEarthADM0_A3": "CHN",
+      "sourceISO_A2": "CN",
+      "sourceISO_A2_EH": "CN",
+      "polygonCount": 13
+    },
+    "CL": {
+      "naturalEarthADM0_A3": "CHL",
+      "sourceISO_A2": "CL",
+      "sourceISO_A2_EH": "CL",
+      "polygonCount": 31
+    },
+    "TD": {
+      "naturalEarthADM0_A3": "TCD",
+      "sourceISO_A2": "TD",
+      "sourceISO_A2_EH": "TD",
+      "polygonCount": 1
+    },
+    "CF": {
+      "naturalEarthADM0_A3": "CAF",
+      "sourceISO_A2": "CF",
+      "sourceISO_A2_EH": "CF",
+      "polygonCount": 1
+    },
+    "CV": {
+      "naturalEarthADM0_A3": "CPV",
+      "sourceISO_A2": "CV",
+      "sourceISO_A2_EH": "CV",
+      "polygonCount": 8
+    },
+    "CA": {
+      "naturalEarthADM0_A3": "CAN",
+      "sourceISO_A2": "CA",
+      "sourceISO_A2_EH": "CA",
+      "polygonCount": 141
+    },
+    "CM": {
+      "naturalEarthADM0_A3": "CMR",
+      "sourceISO_A2": "CM",
+      "sourceISO_A2_EH": "CM",
+      "polygonCount": 1
+    },
+    "KH": {
+      "naturalEarthADM0_A3": "KHM",
+      "sourceISO_A2": "KH",
+      "sourceISO_A2_EH": "KH",
+      "polygonCount": 3
+    },
+    "MM": {
+      "naturalEarthADM0_A3": "MMR",
+      "sourceISO_A2": "MM",
+      "sourceISO_A2_EH": "MM",
+      "polygonCount": 19
+    },
+    "BI": {
+      "naturalEarthADM0_A3": "BDI",
+      "sourceISO_A2": "BI",
+      "sourceISO_A2_EH": "BI",
+      "polygonCount": 1
+    },
+    "BF": {
+      "naturalEarthADM0_A3": "BFA",
+      "sourceISO_A2": "BF",
+      "sourceISO_A2_EH": "BF",
+      "polygonCount": 1
+    },
+    "BG": {
+      "naturalEarthADM0_A3": "BGR",
+      "sourceISO_A2": "BG",
+      "sourceISO_A2_EH": "BG",
+      "polygonCount": 1
+    },
+    "BN": {
+      "naturalEarthADM0_A3": "BRN",
+      "sourceISO_A2": "BN",
+      "sourceISO_A2_EH": "BN",
+      "polygonCount": 2
+    },
+    "BR": {
+      "naturalEarthADM0_A3": "BRA",
+      "sourceISO_A2": "BR",
+      "sourceISO_A2_EH": "BR",
+      "polygonCount": 17
+    },
+    "BW": {
+      "naturalEarthADM0_A3": "BWA",
+      "sourceISO_A2": "BW",
+      "sourceISO_A2_EH": "BW",
+      "polygonCount": 1
+    },
+    "BA": {
+      "naturalEarthADM0_A3": "BIH",
+      "sourceISO_A2": "BA",
+      "sourceISO_A2_EH": "BA",
+      "polygonCount": 1
+    },
+    "BO": {
+      "naturalEarthADM0_A3": "BOL",
+      "sourceISO_A2": "BO",
+      "sourceISO_A2_EH": "BO",
+      "polygonCount": 1
+    },
+    "BT": {
+      "naturalEarthADM0_A3": "BTN",
+      "sourceISO_A2": "BT",
+      "sourceISO_A2_EH": "BT",
+      "polygonCount": 1
+    },
+    "BJ": {
+      "naturalEarthADM0_A3": "BEN",
+      "sourceISO_A2": "BJ",
+      "sourceISO_A2_EH": "BJ",
+      "polygonCount": 1
+    },
+    "BZ": {
+      "naturalEarthADM0_A3": "BLZ",
+      "sourceISO_A2": "BZ",
+      "sourceISO_A2_EH": "BZ",
+      "polygonCount": 3
+    },
+    "BE": {
+      "naturalEarthADM0_A3": "BEL",
+      "sourceISO_A2": "BE",
+      "sourceISO_A2_EH": "BE",
+      "polygonCount": 1
+    },
+    "BY": {
+      "naturalEarthADM0_A3": "BLR",
+      "sourceISO_A2": "BY",
+      "sourceISO_A2_EH": "BY",
+      "polygonCount": 1
+    },
+    "BB": {
+      "naturalEarthADM0_A3": "BRB",
+      "sourceISO_A2": "BB",
+      "sourceISO_A2_EH": "BB",
+      "polygonCount": 1
+    },
+    "BD": {
+      "naturalEarthADM0_A3": "BGD",
+      "sourceISO_A2": "BD",
+      "sourceISO_A2_EH": "BD",
+      "polygonCount": 7
+    },
+    "BH": {
+      "naturalEarthADM0_A3": "BHR",
+      "sourceISO_A2": "BH",
+      "sourceISO_A2_EH": "BH",
+      "polygonCount": 1
+    },
+    "BS": {
+      "naturalEarthADM0_A3": "BHS",
+      "sourceISO_A2": "BS",
+      "sourceISO_A2_EH": "BS",
+      "polygonCount": 15
+    },
+    "AZ": {
+      "naturalEarthADM0_A3": "AZE",
+      "sourceISO_A2": "AZ",
+      "sourceISO_A2_EH": "AZ",
+      "polygonCount": 3
+    },
+    "AT": {
+      "naturalEarthADM0_A3": "AUT",
+      "sourceISO_A2": "AT",
+      "sourceISO_A2_EH": "AT",
+      "polygonCount": 1
+    },
+    "AU": {
+      "naturalEarthADM0_A3": "AUS",
+      "sourceISO_A2": "AU",
+      "sourceISO_A2_EH": "AU",
+      "polygonCount": 42
+    },
+    "AM": {
+      "naturalEarthADM0_A3": "ARM",
+      "sourceISO_A2": "AM",
+      "sourceISO_A2_EH": "AM",
+      "polygonCount": 2
+    },
+    "AR": {
+      "naturalEarthADM0_A3": "ARG",
+      "sourceISO_A2": "AR",
+      "sourceISO_A2_EH": "AR",
+      "polygonCount": 4
+    },
+    "AG": {
+      "naturalEarthADM0_A3": "ATG",
+      "sourceISO_A2": "AG",
+      "sourceISO_A2_EH": "AG",
+      "polygonCount": 2
+    },
+    "AO": {
+      "naturalEarthADM0_A3": "AGO",
+      "sourceISO_A2": "AO",
+      "sourceISO_A2_EH": "AO",
+      "polygonCount": 2
+    },
+    "AD": {
+      "naturalEarthADM0_A3": "AND",
+      "sourceISO_A2": "AD",
+      "sourceISO_A2_EH": "AD",
+      "polygonCount": 1
+    },
+    "DZ": {
+      "naturalEarthADM0_A3": "DZA",
+      "sourceISO_A2": "DZ",
+      "sourceISO_A2_EH": "DZ",
+      "polygonCount": 1
+    },
+    "AL": {
+      "naturalEarthADM0_A3": "ALB",
+      "sourceISO_A2": "AL",
+      "sourceISO_A2_EH": "AL",
+      "polygonCount": 1
+    },
+    "AF": {
+      "naturalEarthADM0_A3": "AFG",
+      "sourceISO_A2": "AF",
+      "sourceISO_A2_EH": "AF",
+      "polygonCount": 1
+    },
+    "TV": {
+      "naturalEarthADM0_A3": "TUV",
+      "sourceISO_A2": "TV",
+      "sourceISO_A2_EH": "TV",
+      "polygonCount": 1
+    }
+  },
+  "precision": "5 decimal degrees; no polygon/ring removal or artificial enlargement",
+  "bytes": 2078825
+}

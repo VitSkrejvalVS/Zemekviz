@@ -1,0 +1,63 @@
+Building for debugging...
+[Planning deferred tasks]
+[3 / 6] GeographyQuizCore
+[4 / 7] GeographyQuizCore
+[9 / 12] GeographyQuizCore
+[13 / 15] GeographyQuizCoreTests-product
+[16 / 18] GeographyQuizCoreTests-product
+[20 / 21] GeographyQuizCoreTests-product
+Build complete! (1,33 s)
+Test Suite 'All tests' started at 2026-11-10 19:21:28.595.
+Test Suite 'GeographyQuizCoreTests.xctest' started at 2026-11-10 19:21:28.595.
+Test Suite 'CountryMapTests' started at 2026-11-10 19:21:28.595.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testBalancedFiniteGamesAndAtomicQuestionContext]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testBalancedFiniteGamesAndAtomicQuestionContext]' passed (0.260 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCameraClampsAndResets]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCameraClampsAndResets]' passed (0.000 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCompleteMapCoverageAndCachedRegionalIdentity]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCompleteMapCoverageAndCachedRegionalIdentity]' passed (0.249 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCountryWheelSelectionSubmissionAndAtomicAdvance]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testCountryWheelSelectionSubmissionAndAtomicAdvance]' passed (0.255 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testMicrostateInsetsAndViewportClipping]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testMicrostateInsetsAndViewportClipping]' passed (0.252 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testMissingDuplicateAndInvalidMapDataFailExplicitly]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testMissingDuplicateAndInvalidMapDataFailExplicitly]' passed (0.248 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testPolygonHolesDateLineAndProjection]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testPolygonHolesDateLineAndProjection]' passed (0.000 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testSingleRegionCountryGameUsesWholeSortedAnswerPool]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testSingleRegionCountryGameUsesWholeSortedAnswerPool]' passed (0.011 seconds).
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testUnlimitedBalancedRoundsAndPerRegionCycles]' started.
+Test Case '-[GeographyQuizCoreTests.CountryMapTests testUnlimitedBalancedRoundsAndPerRegionCycles]' passed (0.137 seconds).
+Test Suite 'CountryMapTests' passed at 2026-11-10 19:21:30.008.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.411 (1.412) seconds
+Test Suite 'QuizTests' started at 2026-11-10 19:21:30.008.
+Test Case '-[GeographyQuizCoreTests.QuizTests testAppNavigationConfigurationAndReplay]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testAppNavigationConfigurationAndReplay]' passed (0.038 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testCombinedFiniteAndUnlimitedSessionBoundaries]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testCombinedFiniteAndUnlimitedSessionBoundaries]' passed (0.072 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testEvaluationManualFinishAndReset]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testEvaluationManualFinishAndReset]' passed (0.062 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testEveryCountryBothModesAndDistractors]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testEveryCountryBothModesAndDistractors]' passed (0.092 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testEverySelectionAndFiniteNoRepeats]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testEverySelectionAndFiniteNoRepeats]' passed (0.084 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testIndependentInventory]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testIndependentInventory]' passed (0.001 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testInvalidConfigurationsAndReproducibility]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testInvalidConfigurationsAndReproducibility]' passed (0.093 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testMalformedDatabaseAndAmbiguousPoolsAreRejected]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testMalformedDatabaseAndAmbiguousPoolsAreRejected]' passed (0.002 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testPersistedSettings]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testPersistedSettings]' passed (0.001 seconds).
+Test Case '-[GeographyQuizCoreTests.QuizTests testSmallPoolCyclesWithoutImmediateRepeat]' started.
+Test Case '-[GeographyQuizCoreTests.QuizTests testSmallPoolCyclesWithoutImmediateRepeat]' passed (0.009 seconds).
+Test Suite 'QuizTests' passed at 2026-11-10 19:21:30.462.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.454 (0.455) seconds
+Test Suite 'GeographyQuizCoreTests.xctest' passed at 2026-11-10 19:21:30.462.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 1.866 (1.867) seconds
+Test Suite 'All tests' passed at 2026-11-10 19:21:30.462.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 1.866 (1.867) seconds
+◇ Test run started.
+↳ Testing Library Version: 2403
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

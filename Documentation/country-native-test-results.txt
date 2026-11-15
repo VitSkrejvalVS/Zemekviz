@@ -1,0 +1,36 @@
+
+=== phone-final.log ===
+Selected acceptance evidence from this invocation. Its rotation assertion failure was superseded by the corrected, fresh phone-verified run below.
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testAllContinentsTwentyQuestionsSwitchAtomically]' passed (85.379 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testMicrostateFocusDarkAppearanceAndHome]' passed (12.587 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testNarrowWindowCountryLayout]' passed (5.793 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' failed (11.477 seconds).
+
+=== phone-verified.log ===
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testCountryModeStartsFromExistingMenu]' passed (9.749 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testMicrostateFocusDarkAppearanceAndHome]' passed (14.552 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (9.955 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 34.256 (34.260) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 34.256 (34.261) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 34.256 (34.262) seconds
+** TEST SUCCEEDED **
+
+=== ipad-verified.log ===
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testCountryModeStartsFromExistingMenu]' passed (5.276 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testNarrowWindowCountryLayout]' passed (6.055 seconds).
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (11.864 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 23.194 (23.197) seconds
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testNextButtonRespondsAcrossItsFullArea]' passed (18.720 seconds).
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testTenQuestionsCorrectAndIncorrectFeedback]' passed (23.788 seconds).
+Test Case '-[GeographyQuizUITests.GeographyQuizUITests testUnlimitedGameplayAndResults]' passed (9.211 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 51.720 (51.723) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 74.914 (74.921) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 74.914 (74.922) seconds
+** TEST SUCCEEDED **
+
+=== ipad-rotation-verified.log ===
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testPortraitLandscapePreservesSelectionAndSubmittedState]' passed (10.957 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.957 (10.958) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.957 (10.958) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.957 (10.959) seconds
+** TEST EXECUTE SUCCEEDED **

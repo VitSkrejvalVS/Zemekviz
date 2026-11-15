@@ -1,0 +1,11 @@
+
+phone-verified.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testAllCountriesCountryModeCompletesAndReplays]' passed (43.244 seconds).
+** TEST SUCCEEDED **
+
+ipad-verified.log
+Test Case '-[GeographyQuizUITests.CountryQuizUITests testAllCountriesFlagsModeCompletes]' passed (33.385 seconds).
+** TEST EXECUTE SUCCEEDED **
+
+release.log
+** BUILD SUCCEEDED **

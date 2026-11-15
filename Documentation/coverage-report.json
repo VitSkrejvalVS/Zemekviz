@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "masterCount": 197,
+  "playableCount": 197,
+  "duplicateIDs": [],
+  "continents": [
+    {
+      "continent": "europe",
+      "expectedCount": 45,
+      "actualCount": 45,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": [
+        "CH",
+        "ME",
+        "NL",
+        "VA",
+        "XK"
+      ]
+    },
+    {
+      "continent": "asia",
+      "expectedCount": 49,
+      "actualCount": 49,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": [
+        "AF",
+        "ID",
+        "IL",
+        "LK",
+        "MY",
+        "PS",
+        "TW",
+        "YE"
+      ]
+    },
+    {
+      "continent": "africa",
+      "expectedCount": 54,
+      "actualCount": 54,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": [
+        "BJ",
+        "CI",
+        "GQ",
+        "SZ",
+        "TZ",
+        "ZA"
+      ]
+    },
+    {
+      "continent": "northAmerica",
+      "expectedCount": 23,
+      "actualCount": 23,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": []
+    },
+    {
+      "continent": "southAmerica",
+      "expectedCount": 12,
+      "actualCount": 12,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": [
+        "BO"
+      ]
+    },
+    {
+      "continent": "oceania",
+      "expectedCount": 14,
+      "actualCount": 14,
+      "missingIDs": [],
+      "unexpectedIDs": [],
+      "duplicateIDs": [],
+      "missingFlagAssets": [],
+      "invalidCapitalData": [],
+      "documentedSpecialCases": [
+        "NR"
+      ]
+    }
+  ]
+}

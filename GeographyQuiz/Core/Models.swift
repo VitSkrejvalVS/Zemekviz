@@ -1,0 +1,195 @@
+import Foundation
+
+enum Continent: String, Codable, CaseIterable, Identifiable {
+    case europe, asia, africa, northAmerica, southAmerica, oceania
+    var id: String { rawValue }
+    var isPlayable: Bool { true }
+    static var playable: [Continent] { allCases.filter(\.isPlayable) }
+    /// The stored North America selection represents both Americas in Moře.
+    var seaSelection: Continent { self == .southAmerica ? .northAmerica : self }
+    var title: String {
+        switch self {
+        case .europe: return "Evropa"
+        case .asia: return "Asie"
+        case .africa: return "Afrika"
+        case .northAmerica: return "Severní Amerika"
+        case .southAmerica: return "Jižní Amerika"
+        case .oceania: return "Austrálie a Oceánie"
+        }
+    }
+}
+struct Country: Codable, Identifiable, Equatable {
+    let id: String
+    let nameCs: String
+    let nameEn: String
+    let continent: Continent
+    let capital: String
+    let alternativeCapitals: [String]
+    let flagAsset: String
+    let notes: String?
+    let status: String
+    var acceptedCapitals: [String] { [capital] + alternativeCapitals }
+}
+struct Sea: Decodable, Identifiable, Equatable {
+    let id: String
+    let nameCs: String
+    /// The first region is the default map for worldwide questions.
+    let regions: [Continent]
+
+    func mapRegion(for selection: Continent?, mergeAmericas: Bool = true) -> Continent? {
+        guard let selection else { return regions.first }
+        if !mergeAmericas { return regions.first { $0 == selection } }
+        return regions.first { $0.seaSelection == selection.seaSelection }
+    }
+}
+
+enum QuizSubject: Equatable {
+    case country(Country)
+    case sea(Sea, Continent)
+
+    var id: String {
+        switch self {
+        case .country(let country): return country.id
+        case .sea(let sea, _): return sea.id
+        }
+    }
+
+    var nameCs: String {
+        switch self {
+        case .country(let country): return country.nameCs
+        case .sea(let sea, _): return sea.nameCs
+        }
+    }
+
+    var continent: Continent {
+        switch self {
+        case .country(let country): return country.continent
+        case .sea(_, let continent): return continent
+        }
+    }
+
+    var country: Country? {
+        if case .country(let country) = self { return country }
+        return nil
+    }
+}
+
+enum GameMode: String, Codable, CaseIterable, Identifiable {
+    case capitals, flags, country, seas, aroundWorld
+    var id: String { rawValue }
+    var title: String {
+        switch self { case .capitals: return "Hlavní města"; case .flags: return "Vlajky"; case .country: return "Země"; case .seas: return "Moře"; case .aroundWorld: return "Kolem světa" }
+    }
+    var isMapQuiz: Bool { self == .country || self == .seas }
+    var continentChoices: [Continent] {
+        Continent.playable.filter { self != .seas || $0 == $0.seaSelection }
+    }
+    var minimumPoolCount: Int {
+        switch self {
+        case .country, .aroundWorld: return 1
+        case .seas: return 2
+        case .flags, .capitals: return 4
+        }
+    }
+    var titleEn: String {
+        switch self { case .capitals: return "Capital Cities"; case .flags: return "Flags"; case .country: return "Country"; case .seas: return "Seas"; case .aroundWorld: return "Around the World" }
+    }
+    var icon: String {
+        switch self { case .capitals: return "building.2.crop.circle"; case .flags: return "flag.circle"; case .country: return "map.circle"; case .seas: return "water.waves"; case .aroundWorld: return "globe" }
+    }
+    var detail: String {
+        switch self {
+        case .capitals: return "Poznejte města, kde se rozhoduje."
+        case .flags: return "Objevte svět podle jeho barev."
+        case .country: return "Poznejte státy na slepé mapě."
+        case .seas: return "Poznejte moře na slepé mapě."
+        case .aroundWorld: return "Střídejte hlavní města, vlajky, země a moře."
+        }
+    }
+    var prompt: String {
+        switch self {
+        case .capitals: return "Jaké je hlavní město tohoto státu?"
+        case .flags: return "Kterému státu patří tato vlajka?"
+        case .country: return "Která země je zvýrazněna na mapě?"
+        case .seas: return "Které moře je zvýrazněno na mapě?"
+        case .aroundWorld: return "Kolem světa"
+        }
+    }
+}
+struct GameSettings: Codable, Equatable {
+    static let allCountriesQuestionCount = -1
+    static let questionCountChoices = [10, 20, 0, allCountriesQuestionCount]
+    static func questionCountTitle(_ count: Int, mode: GameMode = .country) -> String {
+        if count == allCountriesQuestionCount {
+            switch mode {
+            case .seas: return "Všechna moře"
+            case .aroundWorld: return "Všechny otázky"
+            default: return "Všechny země"
+            }
+        }
+        return count == 0 ? "Neomezeně" : "\(count) otázek"
+    }
+    var isAllCountries: Bool { questionCount == Self.allCountriesQuestionCount }
+    var continent: Continent? = nil
+    var mode: GameMode = .capitals
+    /// Zero means unlimited; allCountriesQuestionCount resolves to the selected pool size.
+    var questionCount: Int = 0
+    var showCountryName: Bool = true
+    func save(to defaults: UserDefaults = .standard) {
+        if let data = try? JSONEncoder().encode(self) { defaults.set(data, forKey: "gameSettings") }
+    }
+    static func restore(from defaults: UserDefaults = .standard) -> GameSettings {
+        guard let data = defaults.data(forKey: "gameSettings"), var value = try? JSONDecoder().decode(Self.self, from: data), questionCountChoices.contains(value.questionCount), value.continent?.isPlayable != false else { return Self() }
+        if value.mode == .seas { value.continent = value.continent?.seaSelection }
+        return value
+    }
+}
+struct AnswerOption: Identifiable, Equatable {
+    let id: String
+    let text: String
+
+    static func matching(_ query: String, in options: [AnswerOption]) -> [AnswerOption] {
+        let locale = Locale(identifier: "cs_CZ")
+        let folding: String.CompareOptions = [.caseInsensitive, .diacriticInsensitive]
+        let terms = query.folding(options: folding, locale: locale).split(whereSeparator: \.isWhitespace)
+        guard !terms.isEmpty else { return options }
+        return options.filter { option in
+            let name = option.text.folding(options: folding, locale: locale)
+            return terms.allSatisfy { name.contains($0) }
+        }
+    }
+}
+struct QuizQuestion: Identifiable, Equatable {
+    let id: Int
+    let mode: GameMode
+    let subject: QuizSubject
+    let options: [AnswerOption]
+    let correctID: String
+}
+struct GameResult: Equatable {
+    let answered: Int
+    let correct: Int
+    let elapsedTime: Duration?
+    var incorrect: Int { answered - correct }
+    var accuracy: Int { answered == 0 ? 0 : Int((Double(correct) / Double(answered) * 100).rounded()) }
+}
+enum QuizError: LocalizedError {
+    case invalidData, invalidSettings, insufficientCountries, insufficientSeas, insufficientQuestions, insufficientAnswers
+    var errorDescription: String? {
+        switch self {
+        case .invalidData: return "Databázi států se nepodařilo načíst."
+        case .invalidSettings: return "Zvolte platný kontinent a počet otázek."
+        case .insufficientCountries: return "Pro tento počet otázek není dostatek různých států. Zvolte 10 otázek, Všechny země nebo neomezenou hru."
+        case .insufficientSeas: return "Pro tuto hru není v oblasti dostatek moří."
+        case .insufficientQuestions: return "Pro zvolenou délku hry není v oblasti dostatek otázek."
+        case .insufficientAnswers: return "Pro otázku nelze sestavit čtyři jednoznačné odpovědi."
+        }
+    }
+}
+
+extension Country {
+    static func localizedOrder(_ lhs: Country, _ rhs: Country) -> Bool {
+        let comparison=lhs.nameCs.compare(rhs.nameCs,options:[.caseInsensitive],range:nil,locale:Locale(identifier:"cs_CZ"))
+        return comparison == .orderedSame ? lhs.id < rhs.id : comparison == .orderedAscending
+    }
+}

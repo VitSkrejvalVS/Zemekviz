@@ -1,0 +1,483 @@
+import XCTest
+import UIKit
+
+final class CountryQuizUITests: XCTestCase {
+    private var app: XCUIApplication!
+    override func setUpWithError() throws {
+        continueAfterFailure=false
+        app=XCUIApplication()
+        XCUIDevice.shared.orientation = .portrait
+    }
+    private func launch(region: Continent? = nil, seed: UInt64 = 42, finite: Bool = false, dark: Bool = false, narrow: Bool = false) {
+        app.launchArguments=["--ui-testing","--snapshot-game","--snapshot-country","--quiz-seed",String(seed)]
+        if let region { app.launchArguments += ["--snapshot-region",region.rawValue] }
+        if finite { app.launchArguments.append("--snapshot-20") }
+        app.launchArguments += ["-AppleInterfaceStyle",dark ? "Dark":"Light"]
+        if narrow { app.launchArguments.append("--narrow-window") }
+        app.launch()
+        XCTAssertTrue(app.buttons["country.submit"].waitForExistence(timeout:10))
+    }
+    private func countries() throws -> [Country] {
+        let url=try XCTUnwrap(Bundle(for:Self.self).url(forResource:"countries",withExtension:"json"))
+        return try JSONDecoder().decode([Country].self,from:Data(contentsOf:url))
+    }
+    private func element(_ id: String) -> XCUIElement { app.descendants(matching:.any).matching(identifier:id).firstMatch }
+    private func capture(_ name: String) {
+        let a=XCTAttachment(screenshot:XCUIScreen.main.screenshot()); a.name=name; a.lifetime = .keepAlways; add(a)
+    }
+    private func assertLayout(landscape: Bool) {
+        let map=app.otherElements.matching(NSPredicate(format:"identifier BEGINSWITH %@","country.map.")).firstMatch
+        let action=app.buttons["country.submit"].exists ? app.buttons["country.submit"]:app.buttons["next"]
+        XCTAssertTrue(map.exists)
+        let settled=NSPredicate { _,_ in
+            let m=map.frame, a=action.frame
+            return landscape ? m.maxX<=a.minX+2 : m.maxY<=a.minY+2
+        }
+        expectation(for:settled,evaluatedWith:nil)
+        waitForExpectations(timeout:5)
+        if landscape { XCTAssertLessThanOrEqual(map.frame.maxX,action.frame.minX+2) }
+        else { XCTAssertLessThanOrEqual(map.frame.maxY,action.frame.minY+2) }
+        XCTAssertTrue(app.buttons["home"].isHittable)
+        XCTAssertTrue(app.windows.firstMatch.frame.contains(action.frame))
+    }
+    private func mapSearchField() -> XCUIElement {
+        let search = app.textFields["country.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        return search
+    }
+
+    private func chooseMapAnswer(_ text: String) {
+        let search = mapSearchField()
+        let row = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND label == %@", "country.option.", text)).firstMatch
+        if !row.isHittable {
+            let clear = app.buttons["country.clearSearch"]
+            if clear.exists { clear.tap() }
+            search.tap()
+            search.typeText(text.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "cs_CZ")))
+        }
+        XCTAssertTrue(row.waitForExistence(timeout: 5))
+        row.tap()
+    }
+
+    private var selectedMapAnswer: String {
+        app.staticTexts["country.selection"].label
+    }
+
+    private func assertLockedSelection() {
+        XCTAssertFalse(app.textFields["country.search"].exists)
+        XCTAssertFalse(app.buttons["country.submit"].exists)
+        XCTAssertTrue(app.buttons["next"].exists)
+    }
+
+    private func tapMenuChoice(_ id: String) {
+        let button=app.buttons[id]
+        for _ in 0..<10 {
+            if button.isHittable && app.windows.firstMatch.frame.insetBy(dx:0,dy:8).contains(button.frame) {
+                button.tap(); return
+            }
+            app.swipeUp()
+        }
+        XCTFail("Button is not reachable: \(id)")
+    }
+    func testAllCountriesCountryModeCompletesAndReplays() throws {
+        app.launchArguments=["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.country")
+        tapMenuChoice("continent.southAmerica")
+        tapMenuChoice("count.all")
+        capture("All countries menu choice")
+        tapMenuChoice("start")
+        let all=try countries()
+        var engine=try QuizEngine(countries:all,settings:GameSettings(continent:.southAmerica,mode:.country,questionCount:GameSettings.allCountriesQuestionCount),seed:42)
+        for index in 0..<12 {
+            let question=try engine.nextQuestion()
+            XCTAssertTrue(app.buttons["country.submit"].waitForExistence(timeout:5))
+            XCTAssertEqual(app.staticTexts["progress"].label,"Otázka \(index+1) z 12")
+            XCTAssertFalse(app.buttons["finish"].exists)
+            XCTAssertTrue(element("country.map.southAmerica").exists)
+            chooseMapAnswer(question.subject.nameCs)
+            app.buttons["country.submit"].tap()
+            XCTAssertEqual(app.staticTexts["score"].label,"Skóre: \(index+1)")
+            if index==11 {
+                XCTAssertTrue(app.buttons["next"].label.contains("Zobrazit výsledky"))
+                capture("All twelve countries final answer")
+            }
+            app.buttons["next"].tap()
+        }
+        XCTAssertTrue(app.staticTexts["results.summary"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.staticTexts["results.summary"].label,"12 / 12 správně")
+        capture("All countries completed results")
+        tapMenuChoice("playAgain")
+        XCTAssertEqual(app.staticTexts["progress"].label,"Otázka 1 z 12")
+        XCTAssertEqual(app.staticTexts["score"].label,"Skóre: 0")
+        app.buttons["home"].tap(); app.buttons["Ukončit hru"].tap()
+        tapMenuChoice("continent.all")
+        tapMenuChoice("start")
+        XCTAssertTrue(app.buttons["country.submit"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.staticTexts["progress"].label,"Otázka 1 z 197")
+        XCTAssertFalse(app.buttons["finish"].exists)
+        capture("All 197 countries start")
+    }
+    func testAllCountriesFlagsModeCompletes() {
+        app.launchArguments=["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.flags")
+        tapMenuChoice("continent.oceania")
+        XCTAssertFalse(app.buttons["count.20"].isEnabled)
+        tapMenuChoice("count.all")
+        tapMenuChoice("start")
+        for index in 0..<14 {
+            let flag=app.images.matching(NSPredicate(format:"identifier BEGINSWITH %@","question.flag.")).firstMatch
+            XCTAssertTrue(flag.waitForExistence(timeout:5))
+            XCTAssertEqual(app.staticTexts["progress"].label,"Otázka \(index+1) z 14")
+            XCTAssertFalse(app.buttons["finish"].exists)
+            let id=String(flag.identifier.split(separator:".").last ?? "")
+            tapMenuChoice("answer.\(id)")
+            XCTAssertEqual(app.staticTexts["score"].label,"Skóre: \(index+1)")
+            if index==13 { XCTAssertTrue(app.buttons["next"].label.contains("Zobrazit výsledky")) }
+            tapMenuChoice("next")
+        }
+        XCTAssertTrue(app.staticTexts["results.summary"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.staticTexts["results.summary"].label,"14 / 14 správně")
+        capture("All Oceania flags completed results")
+    }
+    func testLandscapeFlagsAndCapitalsKeepFlagBesideAnswers() throws {
+        guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("Requires iPad") }
+        for mode in [GameMode.flags, .capitals] {
+            XCUIDevice.shared.orientation = .landscapeLeft
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-20"]
+            if mode == .flags { app.launchArguments.append("--snapshot-flags") }
+            app.launch()
+            let flag = app.images.matching(NSPredicate(format: "identifier BEGINSWITH %@", "question.flag.")).firstMatch
+            XCTAssertTrue(flag.waitForExistence(timeout: 5))
+            let answers = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "answer."))
+            XCTAssertEqual(answers.count, 4)
+            XCTAssertGreaterThanOrEqual(flag.frame.height, 250)
+            XCTAssertLessThan(flag.frame.maxX, answers.firstMatch.frame.minX)
+            capture("\(mode.rawValue) landscape maximum text")
+            let flagFrame = flag.frame
+            let fourth = answers.element(boundBy: 3)
+            let answerScroll = app.scrollViews["quiz.landscape.answers"]
+            for _ in 0..<5 where !fourth.isHittable { answerScroll.swipeUp() }
+            XCTAssertTrue(fourth.isHittable)
+            XCTAssertEqual(flag.frame, flagFrame)
+            fourth.tap()
+            XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+            let answeredFlagFrame = flag.frame
+            answerScroll.swipeUp()
+            let feedback = element("feedback")
+            XCTAssertTrue(feedback.exists)
+            XCTAssertTrue(answerScroll.frame.intersects(feedback.frame))
+            XCTAssertEqual(flag.frame, answeredFlagFrame)
+            app.buttons["next"].tap()
+            XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 20")
+            XCTAssertTrue(answers.firstMatch.isHittable)
+            XCUIDevice.shared.orientation = .portrait
+            let stacked = NSPredicate { _, _ in
+                flag.frame.maxY <= answers.firstMatch.frame.minY
+            }
+            expectation(for: stacked, evaluatedWith: nil)
+            waitForExpectations(timeout: 5)
+            XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 20")
+        }
+    }
+
+    func testHeaderStaysCompactAtLargeSystemText() {
+        launch(finite:true)
+        let isPad=app.windows.firstMatch.frame.width>600
+        let orientations: [UIDeviceOrientation]=isPad ? [.portrait,.landscapeLeft]:[.portrait]
+        for orientation in orientations {
+            XCUIDevice.shared.orientation=orientation
+            assertLayout(landscape:orientation == .landscapeLeft)
+            let window=app.windows.firstMatch.frame
+            let progress=app.staticTexts["progress"]
+            let score=app.staticTexts["score"]
+            let map=app.otherElements.matching(NSPredicate(format:"identifier BEGINSWITH %@","country.map.")).firstMatch
+            XCTAssertLessThanOrEqual(progress.frame.height,26)
+            XCTAssertLessThanOrEqual(score.frame.height,64,"Score must remain on one compact line")
+            XCTAssertGreaterThan(map.frame.height,window.height*0.25,"The header must leave usable height for the map")
+            capture("Country largest system text compact header \(orientation.rawValue)")
+            app.buttons["home"].tap()
+            XCTAssertTrue(app.buttons["Pokračovat ve hře"].waitForExistence(timeout:3))
+            app.buttons["Pokračovat ve hře"].tap()
+            XCTAssertTrue(app.buttons["country.submit"].exists)
+        }
+    }
+    func testAroundWorldSwitchesQuestionLayoutsAndKeepsProgress() {
+        app.launchArguments = ["--ui-testing"]
+        let isIPad = UIDevice.current.userInterfaceIdiom == .pad
+        if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
+        app.launch()
+        tapMenuChoice("mode.aroundWorld")
+        tapMenuChoice("continent.europe")
+        tapMenuChoice("count.10")
+        tapMenuChoice("start")
+
+        var modes = Set<String>()
+        for index in 1...4 {
+            let mode = app.staticTexts["question.mode"]
+            XCTAssertTrue(mode.waitForExistence(timeout: 5))
+            XCTAssertEqual(app.staticTexts["progress"].label, "Otázka \(index) z 10")
+            let title = mode.label
+            modes.insert(title)
+            if title == "Moře" || title == "Země" {
+                assertLayout(landscape: isIPad)
+                XCTAssertTrue(element("country.map.europe").exists)
+                chooseMapAnswer(title == "Moře" ? "Baltské moře" : "Norsko")
+                app.buttons["country.submit"].tap()
+                XCTAssertTrue(element("country.feedback").exists)
+            } else {
+                let answer = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "answer.")).firstMatch
+                XCTAssertTrue(answer.waitForExistence(timeout: 5))
+                answer.tap()
+                XCTAssertTrue(app.buttons["next"].exists)
+            }
+            app.buttons["next"].tap()
+        }
+        XCTAssertEqual(modes, ["Hlavní města", "Vlajky", "Země", "Moře"])
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 5 z 10")
+    }
+
+    func testSeasAmericasMenuAndQuiz() {
+        app.launchArguments = ["--ui-testing"]
+        let isIPad = UIDevice.current.userInterfaceIdiom == .pad
+        if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
+        app.launch()
+        tapMenuChoice("mode.seas")
+        tapMenuChoice("continent.america")
+        XCTAssertTrue(app.buttons["continent.america"].label.contains("10 moří"))
+        XCTAssertFalse(app.buttons["continent.northAmerica"].exists)
+        XCTAssertFalse(app.buttons["continent.southAmerica"].exists)
+        tapMenuChoice("count.all")
+        tapMenuChoice("start")
+
+        let submit = app.buttons["country.submit"]
+        XCTAssertTrue(submit.waitForExistence(timeout: 10))
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 10")
+        XCTAssertTrue(element("country.map.northAmerica").exists || element("country.map.southAmerica").exists)
+        assertLayout(landscape: isIPad)
+        chooseMapAnswer("Argentinské moře")
+        XCTAssertTrue(submit.isEnabled)
+        submit.tap()
+        XCTAssertTrue(element("country.feedback").exists)
+        app.buttons["next"].tap()
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 10")
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label, "100 %")
+    }
+
+    func testSeasMenuAndAnswerFlow() {
+        app.launchArguments = ["--ui-testing"]
+        let isIPad = UIDevice.current.userInterfaceIdiom == .pad
+        if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
+        app.launch()
+        tapMenuChoice("mode.seas")
+        tapMenuChoice("continent.europe")
+        tapMenuChoice("count.all")
+        XCTAssertTrue(app.buttons["count.all"].label.contains("Všechna moře"))
+        tapMenuChoice("start")
+
+        let submit = app.buttons["country.submit"]
+        XCTAssertTrue(submit.waitForExistence(timeout: 10))
+        XCTAssertFalse(submit.isEnabled)
+        XCTAssertEqual(app.staticTexts["question.mode"].label, "Moře")
+        XCTAssertTrue(app.staticTexts["Které moře je zvýrazněno na mapě?"].exists)
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 20")
+        assertLayout(landscape: isIPad)
+
+        if isIPad {
+            let map = element("country.map.europe").frame
+            XCTAssertLessThanOrEqual(map.maxX, app.textFields["country.search"].frame.minX + 2)
+        }
+        let search = mapSearchField()
+        search.tap()
+        search.typeText("cerne")
+        let blackSea = app.buttons["country.option.sea-black-sea"]
+        XCTAssertTrue(blackSea.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["country.option.sea-alboran-sea"].exists)
+        capture(isIPad ? "Sea search beside map" : "Sea search below map")
+        blackSea.tap()
+        XCTAssertTrue(submit.isEnabled)
+        submit.tap()
+        XCTAssertTrue(element("country.feedback").exists)
+        app.buttons["next"].tap()
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 20")
+        XCTAssertFalse(submit.isEnabled)
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label, "100 %")
+    }
+
+    func testMapFirstLayoutExpandsAnswersAndResetsForNextQuestion() {
+        guard UIDevice.current.userInterfaceIdiom == .phone else { return }
+        launch(region: .europe, finite: true)
+        let map = element("country.map.europe")
+        let initialHeight = map.frame.height
+        let toggle = app.buttons["country.expandAnswers"]
+        XCTAssertTrue(app.textFields["country.search"].isHittable)
+        XCTAssertTrue(app.buttons["country.option.AL"].isHittable)
+        XCTAssertEqual(toggle.label, "Rozbalit odpovědi")
+        app.buttons["country.zoomIn"].tap()
+        toggle.tap()
+        XCTAssertEqual(toggle.label, "Zvětšit mapu")
+        expectation(for: NSPredicate { _, _ in map.frame.height < initialHeight - 20 }, evaluatedWith: nil)
+        waitForExpectations(timeout: 5)
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label, "160 %")
+        app.buttons["country.option.AL"].tap()
+        toggle.tap()
+        expectation(for: NSPredicate { _, _ in abs(map.frame.height - initialHeight) < 2 }, evaluatedWith: nil)
+        waitForExpectations(timeout: 5)
+        XCTAssertTrue(selectedMapAnswer.contains("Albánie"))
+        toggle.tap()
+        app.buttons["country.submit"].tap()
+        app.buttons["next"].tap()
+        XCTAssertEqual(toggle.label, "Rozbalit odpovědi")
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label, "100 %")
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+    }
+
+    func testCountrySearchCanClearAndChangeAnUnconfirmedSelection() {
+        launch(region: .europe, finite: true)
+        if UIDevice.current.userInterfaceIdiom == .pad {
+            XCUIDevice.shared.orientation = .landscapeLeft
+            assertLayout(landscape: true)
+        } else {
+            assertLayout(landscape: false)
+            let map = element("country.map.europe")
+            let firstAnswer = app.buttons["country.option.AL"]
+            XCTAssertTrue(firstAnswer.isHittable)
+            XCTAssertGreaterThanOrEqual(firstAnswer.frame.minY, map.frame.maxY)
+        }
+        XCTAssertTrue(app.textFields["country.search"].isHittable)
+        let search = mapSearchField()
+        search.tap()
+        search.typeText("zzzzzz")
+        XCTAssertTrue(app.staticTexts["country.noMatches"].exists)
+        app.buttons["country.clearSearch"].tap()
+        search.tap()
+        search.typeText("cesko")
+        let czechia = app.buttons["country.option.CZ"]
+        XCTAssertTrue(czechia.waitForExistence(timeout: 5))
+        czechia.tap()
+        XCTAssertTrue(selectedMapAnswer.contains("Česko"))
+        XCTAssertEqual(app.staticTexts["score"].label, "Skóre: 0")
+        chooseMapAnswer("Norsko")
+        XCTAssertTrue(selectedMapAnswer.contains("Norsko"))
+        XCTAssertTrue(app.buttons["country.submit"].isEnabled)
+        XCTAssertFalse(app.buttons["next"].exists)
+    }
+
+    func testCountryModeStartsFromExistingMenu() {
+        app.launchArguments=["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.country")
+        tapMenuChoice("continent.europe")
+        tapMenuChoice("count.10")
+        tapMenuChoice("start")
+        XCTAssertTrue(app.buttons["country.submit"].waitForExistence(timeout:10))
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+        XCTAssertEqual(app.staticTexts["question.mode"].label,"Země")
+        XCTAssertTrue(element("country.map.europe").exists)
+        XCTAssertEqual(app.staticTexts["progress"].label,"Otázka 1 z 10")
+        capture("Country started from menu")
+    }
+    func testAllContinentsTwentyQuestionsSwitchAtomically() throws {
+        let all=try countries()
+        var expected=try QuizEngine(countries:all,settings:GameSettings(mode:.country,questionCount:20),seed:42)
+        launch(finite:true)
+        var regions=Set<Continent>(); var score=0
+        for index in 0..<20 {
+            let q=try expected.nextQuestion(); let region=q.subject.continent
+            XCTAssertTrue(element("country.map.\(region.rawValue)").waitForExistence(timeout:5))
+            XCTAssertEqual(app.staticTexts["country.region"].label,region.title)
+            XCTAssertTrue(app.textFields["country.search"].exists)
+            XCTAssertFalse(app.staticTexts["country.selection"].exists)
+            XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+            XCTAssertFalse(element("country.feedback").exists)
+            XCTAssertEqual(app.staticTexts["country.zoomState"].label,"100 %")
+            if regions.insert(region).inserted { capture("Country \(region.rawValue) portrait") }
+            let answer=index%5==0 ? try XCTUnwrap(q.options.first { $0.id != q.correctID }):try XCTUnwrap(q.options.first { $0.id == q.correctID })
+            chooseMapAnswer(answer.text)
+            XCTAssertTrue(app.buttons["country.submit"].isEnabled)
+            app.buttons["country.submit"].tap()
+            assertLockedSelection()
+            XCTAssertTrue(element("country.feedback").exists)
+            if answer.id==q.correctID { score += 1 }
+            XCTAssertEqual(app.staticTexts["score"].label,"Skóre: \(score)")
+            app.buttons["next"].tap()
+        }
+        XCTAssertEqual(regions.count,6)
+        XCTAssertTrue(app.staticTexts["results.summary"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.staticTexts["results.summary"].label,"16 / 20 správně")
+        capture("Country all continents results")
+    }
+    func testPortraitLandscapePreservesSelectionAndSubmittedState() throws {
+        let all=try countries()
+        var expected=try QuizEngine(countries:all,settings:GameSettings(mode:.country),seed:42)
+        let first=try expected.nextQuestion(); let second=try expected.nextQuestion()
+        launch()
+        assertLayout(landscape:false)
+        chooseMapAnswer(first.subject.nameCs)
+        app.buttons["country.zoomIn"].tap()
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label,"160 %")
+        let expectsLandscape=app.windows.firstMatch.frame.width>600
+        XCUIDevice.shared.orientation = .landscapeLeft
+        assertLayout(landscape:expectsLandscape)
+        if expectsLandscape {
+            let map=element("country.map.\(first.subject.continent.rawValue)").frame
+            XCTAssertLessThanOrEqual(map.maxX, app.textFields["country.search"].frame.minX + 2)
+        }
+        XCTAssertTrue(selectedMapAnswer.contains(first.subject.nameCs))
+        XCTAssertTrue(element("country.map.\(first.subject.continent.rawValue)").exists)
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label,"160 %")
+        capture(expectsLandscape ? "Country iPad landscape selection":"Country iPhone remains portrait")
+        app.buttons["country.submit"].tap()
+        XCTAssertEqual(app.staticTexts["score"].label,"Skóre: 1")
+        capture("Country rotated submitted")
+        XCUIDevice.shared.orientation = .portrait
+        assertLayout(landscape:false)
+        XCTAssertTrue(app.buttons["next"].exists)
+        XCTAssertTrue(element("country.feedback").exists)
+        XCTAssertEqual(app.staticTexts["score"].label,"Skóre: 1")
+        capture("Country portrait submitted")
+        app.buttons["next"].tap()
+        XCTAssertTrue(element("country.map.\(second.subject.continent.rawValue)").exists)
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label,"100 %")
+    }
+    func testMicrostateFocusDarkAppearanceAndHome() throws {
+        let all=try countries(); var selectedSeed: UInt64?
+        for seed in 0..<1000 {
+            var e=try QuizEngine(countries:all,settings:GameSettings(continent:.europe,mode:.country),seed:UInt64(seed))
+            if try e.nextQuestion().subject.id=="VA" { selectedSeed=UInt64(seed); break }
+        }
+        launch(region:.europe,seed:try XCTUnwrap(selectedSeed),dark:true)
+        XCTAssertTrue(element("country.map.europe").exists)
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+        capture("Country Vatican contextual inset dark")
+        app.buttons["country.focus"].tap()
+        capture("Country Vatican focused dark")
+        let progress=app.staticTexts["progress"].label
+        app.buttons["country.zoomIn"].tap()
+        let map=element("country.map.europe")
+        let previousZoom=app.staticTexts["country.zoomState"].label
+        map.pinch(withScale:1.3,velocity:1)
+        XCTAssertNotEqual(app.staticTexts["country.zoomState"].label,previousZoom)
+        map.coordinate(withNormalizedOffset:CGVector(dx:0.6,dy:0.6)).press(forDuration:0.1,thenDragTo:map.coordinate(withNormalizedOffset:CGVector(dx:0.7,dy:0.5)))
+        XCTAssertEqual(app.staticTexts["progress"].label,progress)
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+        capture("Country Vatican zoomed and panned dark")
+        app.buttons["country.resetMap"].tap()
+        XCTAssertEqual(app.staticTexts["country.zoomState"].label,"100 %")
+        app.buttons["home"].tap()
+        XCTAssertTrue(app.buttons["Ukončit hru"].waitForExistence(timeout:3))
+        app.buttons["Ukončit hru"].tap()
+        XCTAssertTrue(app.scrollViews["mainMenu"].waitForExistence(timeout:5))
+        for _ in 0..<3 where !app.buttons["mode.country"].exists { app.swipeUp() }
+        XCTAssertTrue(app.buttons["mode.country"].exists)
+    }
+    func testNarrowWindowCountryLayout() {
+        launch(narrow:true)
+        assertLayout(landscape:false)
+        capture("Country narrow window")
+        XCTAssertTrue(app.textFields["country.search"].exists)
+        XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+    }
+}
