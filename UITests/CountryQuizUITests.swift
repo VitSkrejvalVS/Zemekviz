@@ -540,6 +540,37 @@ extension CountryQuizUITests {
         XCTAssertNotEqual(target.label, "Alboránské moře")
     }
 
+    func testMapTapRevealCanBeTurnedOffFromTheMenu() throws {
+        guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
+        app.launchArguments = ["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.country")
+        tapMenuChoice("continent.europe")
+        tapMenuChoice("count.10")
+
+        let toggle = app.switches["settings.showMapAnswerAfterMiss"]
+        for _ in 0..<6 {
+            let visible = app.windows.firstMatch.frame.insetBy(dx: 0, dy: 16)
+            if toggle.isHittable && visible.contains(toggle.frame) { break }
+            app.swipeUp()
+        }
+        XCTAssertTrue(toggle.isHittable)
+        XCTAssertEqual(toggle.value as? String, "1")
+        toggle.tap()
+        if toggle.value as? String == "1" {
+            toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.91, dy: 0.5)).tap()
+        }
+        XCTAssertEqual(toggle.value as? String, "0")
+        capture("Map answer reveal turned off")
+        tapMenuChoice("start")
+        XCTAssertEqual(app.staticTexts["mapTap.target"].label, "Spojené království")
+        let map = tapMapElement()
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.37, dy: 0.56)).tap() // France
+        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Nesprávně"].exists)
+        XCTAssertFalse(app.staticTexts["Správná odpověď: Spojené království"].exists)
+    }
+
     func testMapTapIPadKeepsMapLeftInLandscape() throws {
         guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("iPad layout") }
         XCUIDevice.shared.orientation = .landscapeLeft

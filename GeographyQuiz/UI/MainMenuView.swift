@@ -58,6 +58,15 @@ struct MainMenuView: View {
                             .font(.footnote).foregroundStyle(.secondary)
                     }
                 }
+                if model.showsMapTapSettings {
+                    Toggle(isOn: $model.settings.showMapAnswerAfterMiss) {
+                        Label("Po chybě zvýraznit správné území", systemImage: "map")
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(18)
+                    .background(Palette.card, in: RoundedRectangle(cornerRadius: 18))
+                    .accessibilityIdentifier("settings.showMapAnswerAfterMiss")
+                }
                 VStack(spacing: 14) {
                     PrimaryButton(title: "START", icon: "arrow.up.right") { model.start() }
                         .accessibilityIdentifier("start")

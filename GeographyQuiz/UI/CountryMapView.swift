@@ -143,7 +143,7 @@ struct CountryMapView: View {
                 graphics.stroke(Path(shape.path), with: .color(Palette.correct), lineWidth: 2 / scale)
             }
         case .incorrect(_, let correct):
-            if let shape = map.shape(for: correct) {
+            if let correct, let shape = map.shape(for: correct) {
                 graphics.stroke(Path(shape.path), with: .color(Palette.correct), lineWidth: 2.5 / scale)
             }
         case nil: break

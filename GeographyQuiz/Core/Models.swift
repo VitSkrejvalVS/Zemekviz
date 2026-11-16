@@ -135,6 +135,7 @@ struct GameSettings: Codable, Equatable {
     /// Zero means unlimited; allCountriesQuestionCount resolves to the selected pool size.
     var questionCount: Int = 0
     var showCountryName: Bool = true
+    var showMapAnswerAfterMiss: Bool = true
     func save(to defaults: UserDefaults = .standard) {
         if let data = try? JSONEncoder().encode(self) { defaults.set(data, forKey: "gameSettings") }
     }
@@ -142,6 +143,16 @@ struct GameSettings: Codable, Equatable {
         guard let data = defaults.data(forKey: "gameSettings"), var value = try? JSONDecoder().decode(Self.self, from: data), questionCountChoices.contains(value.questionCount), value.continent?.isPlayable != false else { return Self() }
         if value.mode == .seas { value.continent = value.continent?.seaSelection }
         return value
+    }
+}
+extension GameSettings {
+    init(from decoder: Decoder) throws {
+        let values = try decoder.container(keyedBy: CodingKeys.self)
+        continent = try values.decodeIfPresent(Continent.self, forKey: .continent)
+        mode = try values.decode(GameMode.self, forKey: .mode)
+        questionCount = try values.decode(Int.self, forKey: .questionCount)
+        showCountryName = try values.decode(Bool.self, forKey: .showCountryName)
+        showMapAnswerAfterMiss = try values.decodeIfPresent(Bool.self, forKey: .showMapAnswerAfterMiss) ?? true
     }
 }
 struct AnswerOption: Identifiable, Equatable {

@@ -7,7 +7,7 @@ enum MapAnswerInteraction {
 struct MapTapFeedback: Equatable {
     enum Temporary: Equatable {
         case correct(String)
-        case incorrect(selected: String, correct: String)
+        case incorrect(selected: String, correct: String?)
     }
 
     let completed: Set<String>
@@ -44,7 +44,7 @@ struct QuizSession {
         if let selectedID, let question {
             temporary = selectedID == question.correctID
                 ? .correct(selectedID)
-                : .incorrect(selected: selectedID, correct: question.correctID)
+                : .incorrect(selected: selectedID, correct: settings.showMapAnswerAfterMiss ? question.correctID : nil)
         } else {
             temporary = nil
         }

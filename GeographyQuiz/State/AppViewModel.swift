@@ -78,6 +78,7 @@ final class AppViewModel: ObservableObject {
         prepareSnapshotIfRequested()
         #endif
     }
+    var showsMapTapSettings: Bool { settings.mode.isMapQuiz && preferredMapInteraction == .tapMap }
     var poolCount: Int { count(for: settings.continent) }
     func count(for continent: Continent?) -> Int {
         if settings.mode == .aroundWorld {

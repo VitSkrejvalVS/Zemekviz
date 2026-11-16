@@ -88,7 +88,7 @@ struct MapTapQuizView: View {
                 .accessibilityIdentifier("mapTap.completed")
             }
             if let selected = session.selectedID, let question = session.question {
-                answerFeedback(question, selected: selected)
+                answerFeedback(question, selected: selected, revealAfterMiss: session.settings.showMapAnswerAfterMiss)
                 PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
                     .accessibilityIdentifier("next")
             }
@@ -100,11 +100,14 @@ struct MapTapQuizView: View {
         .frame(maxWidth: .infinity)
     }
 
-    private func answerFeedback(_ question: QuizQuestion, selected: String) -> some View {
+    private func answerFeedback(_ question: QuizQuestion, selected: String, revealAfterMiss: Bool) -> some View {
         let correct = selected == question.correctID
         let name = question.subject.nameCs
-        return Label(correct ? "Správně! \(name)" : "Správná odpověď: \(name)",
-                     systemImage: correct ? "checkmark.circle.fill" : "xmark.circle.fill")
+        let message: String
+        if correct { message = "Správně! \(name)" }
+        else if revealAfterMiss { message = "Správná odpověď: \(name)" }
+        else { message = "Nesprávně" }
+        return Label(message, systemImage: correct ? "checkmark.circle.fill" : "xmark.circle.fill")
             .font(.headline)
             .foregroundStyle(correct ? Palette.correct : Palette.incorrect)
             .frame(maxWidth: .infinity, alignment: .leading)
