@@ -22,6 +22,16 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 - Persisted region, mode, question count and capital-mode country-name visibility. Všechny země is a distinct finite-length choice that recomputes its total from the selected region.
 - Adaptive layouts, iPad content limits and larger vertically stacked answers, light/dark appearance, Dynamic Type, VoiceOver labels, non-colour answer feedback and Reduce Motion support.
 
+## Reverse-map prototype on dev
+
+Run the shared GeographyQuiz scheme on an iPhone or iPad simulator. In **Země** or **Moře**, choose a region and length, then tap the named area on the map. The next question appears only after you advance. Use the zoom buttons or pinch, drag to pan, and reset to return to the regional view. On iPad in landscape, the map is on the left.
+
+10, 20, and Unlimited show temporary feedback and use the standard question order. All mode keeps correctly identified areas green and ignores taps on completed areas. A miss goes to the back of the retry queue. The initial seeded deck is asked once before retries, and the challenge ends when every unique area is correct. Results show accuracy across attempts, mistakes, and completion time. **Kolem světa** still uses the name picker for its map questions. Experimental map-tap sessions do not contribute to player XP or history.
+
+The canvas and hit tests use the same fitted projection, camera, and viewport clipping. Even-odd path containment respects polygon holes and separate islands. Land masks sea hit targets. Where bundled seas overlap, the smaller visible projected area wins, with stable IDs breaking ties. For example, the Irish Sea gets priority in its overlap with the Celtic Sea. Small areas may require substantial zoom. Outlines beyond the current zoomed view can be seen after panning or resetting. The visual map offers VoiceOver direct touch and feedback labels. A nonvisual way to solve geographical taps is outside this prototype.
+
+Run `swift test --filter MapTapTests` for geometry and session rules. The shared Xcode test scheme also includes map-tap UI tests for iPhone and iPad. The checkout uses the local `dev` branch of the existing repository.
+
 ## Player progression
 
 Open **Profil hráče** to edit the local name or emblem, view rank progress, filter statistics and inspect saved answers. Each level L starts at `50 × (L − 1) × L` XP. Level 100 starts at 495,000 XP. Lifetime XP continues to accumulate.

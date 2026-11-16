@@ -12,10 +12,14 @@ final class AppViewModel: ObservableObject {
     @Published private(set) var countrySelection: String?
     @Published private(set) var profileState: ProfileState?
     @Published private(set) var profileError: String?
+    private let preferredMapInteraction: MapAnswerInteraction
     private let injectedProfileRepository: (any ProfileRepository)?
     private var progression: ProgressionCoordinator?
     private var profileUpdates: AnyCancellable?
-    var recordedRun: QuizSessionRecord? { progression?.current }
+    var recordedRun: QuizSessionRecord? {
+        guard session?.mapInteraction == .chooseName else { return nil }
+        return progression?.current
+    }
     var recordedAwards: [XPTransaction] {
         guard let id = recordedRun?.id else { return [] }
         return profileState?.ledger.filter { $0.id.sessionID == id } ?? []
@@ -32,18 +36,24 @@ final class AppViewModel: ObservableObject {
         return try? CountryQuestionContext(question:question,map:map)
     }
     var canSubmitCountry: Bool {
-        guard let session, session.question?.mode.isMapQuiz == true, !session.isFinished, session.selectedID == nil,
+        guard let session, session.mapInteraction == .chooseName, session.question?.mode.isMapQuiz == true, !session.isFinished, session.selectedID == nil,
               let countrySelection else { return false }
         return session.question?.options.contains { $0.id==countrySelection } == true
     }
     func selectCountry(_ id: String?) {
-        guard let session, session.question?.mode.isMapQuiz == true, session.selectedID == nil, !session.isFinished else { return }
+        guard let session, session.mapInteraction == .chooseName, session.question?.mode.isMapQuiz == true, session.selectedID == nil, !session.isFinished else { return }
         countrySelection=session.question?.options.contains(where: { $0.id==id }) == true ? id : nil
     }
     func submitSelectedCountry() {
         guard canSubmitCountry, let countrySelection else { return }
         accept(countrySelection)
     }
+    func submitMapTap(_ id: String, questionID: Int) {
+        guard session?.mapInteraction == .tapMap, let context = countryQuestion,
+              context.question.id == questionID, context.map.countryIDs.contains(id) else { return }
+        accept(id)
+    }
+
     private let testing = ProcessInfo.processInfo.arguments.contains("--ui-testing")
 
     private var sessionSeed: UInt64 {
@@ -53,7 +63,12 @@ final class AppViewModel: ObservableObject {
         #endif
         return testing ? 42 : .random(in:.min ... .max)
     }
-    init(profileRepository: (any ProfileRepository)? = nil) {
+    init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap) {
+        #if DEBUG
+        preferredMapInteraction = ProcessInfo.processInfo.arguments.contains("--legacy-map-answers") ? .chooseName : mapInteraction
+        #else
+        preferredMapInteraction = mapInteraction
+        #endif
         injectedProfileRepository = profileRepository
         settings = ProcessInfo.processInfo.arguments.contains("--ui-testing") ? GameSettings() : GameSettings.restore()
         reload()
@@ -139,7 +154,7 @@ final class AppViewModel: ObservableObject {
     }
 
     func questionPresented(_ id: Int) {
-        guard screen == .quiz, session?.selectedID == nil, session?.question?.id == id else { return }
+        guard screen == .quiz, session?.mapInteraction == .chooseName, session?.selectedID == nil, session?.question?.id == id else { return }
         progression?.present(questionID: id)
     }
 
@@ -153,10 +168,13 @@ final class AppViewModel: ObservableObject {
             if (settings.mode == .country || settings.mode == .aroundWorld) && mapRepository == nil { mapRepository = try CountryMapRepository.load(countries:countries) }
             if (settings.mode == .seas || settings.mode == .aroundWorld) && seaMapRepository == nil { seaMapRepository = try SeaMapRepository.load() }
             let seed = sessionSeed
-            let next = try QuizSession(countries: countries, seas: seas, settings: settings, seed: seed)
-            if let progression {
-                try progression.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
-                    }
+            let next = try QuizSession(countries: countries, seas: seas, settings: settings, seed: seed,
+                                       mapInteraction: preferredMapInteraction)
+            if next.mapInteraction == .tapMap {
+                if screen == .quiz && session?.mapInteraction == .chooseName { try progression?.leave() }
+            } else {
+                try progression?.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
+            }
             countrySelection = nil
             session = next
             error = nil
@@ -172,7 +190,9 @@ final class AppViewModel: ObservableObject {
         guard screen == .quiz, var updated = session, let question = updated.question, updated.submit(id) else { return }
         do {
             // The engine's accepted answer and its reward become visible only after the durable write.
-            try progression?.submit(question: question, selectedID: id, sequence: updated.answered)
+            if updated.mapInteraction == .chooseName {
+                try progression?.submit(question: question, selectedID: id, sequence: updated.answered)
+            }
             session = updated
         } catch { self.error = error.localizedDescription }
     }
@@ -198,6 +218,7 @@ final class AppViewModel: ObservableObject {
     }
 
     private func closeRun() -> Bool {
+        guard session?.mapInteraction == .chooseName else { return true }
         do {
             try progression?.leave()
             return true
@@ -219,22 +240,27 @@ final class AppViewModel: ObservableObject {
         let region=regionIndex.flatMap { args.indices.contains($0+1) ? Continent(rawValue:args[$0+1]):nil }
         settings = GameSettings(continent: region ?? (args.contains("--snapshot-oceania") ? .oceania : nil),
                                 mode: args.contains("--snapshot-seas") ? .seas : args.contains("--snapshot-country") ? .country : args.contains("--snapshot-flags") ? .flags : .capitals,
-                                questionCount: args.contains("--snapshot-20") ? 20 : args.contains("--snapshot-results") ? 10 : 0)
+                                questionCount: args.contains("--snapshot-all") ? -1 : args.contains("--snapshot-20") ? 20
+                                    : args.contains("--snapshot-results") || args.contains("--snapshot-10") ? 10 : 0)
         start()
         if args.contains("--snapshot-feedback"), let question = session?.question {
-            if question.mode.isMapQuiz {
-                selectCountry(question.options.first { $0.id != question.correctID }?.id); submitSelectedCountry()
-            } else { submit(question.options.first { $0.id != question.correctID }!.id) }
+            if let wrong = question.options.first(where: { $0.id != question.correctID && (countryQuestion?.map.countryIDs.contains($0.id) ?? true) }) {
+                submitSnapshotAnswer(wrong.id, question: question)
+            }
         }
         if args.contains("--snapshot-results") {
             for index in 0..<10 {
                 guard let question = session?.question else { break }
                 let answer=index < 8 ? question.correctID : question.options.first { $0.id != question.correctID }!.id
-                if question.mode.isMapQuiz { selectCountry(answer); submitSelectedCountry() }
-                else { submit(answer) }
+                submitSnapshotAnswer(answer, question: question)
                 advance()
             }
         }
+    }
+    private func submitSnapshotAnswer(_ id: String, question: QuizQuestion) {
+        if session?.mapInteraction == .tapMap { submitMapTap(id, questionID: question.id) }
+        else if question.mode.isMapQuiz { selectCountry(id); submitSelectedCountry() }
+        else { submit(id) }
     }
     #endif
 

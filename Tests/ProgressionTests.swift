@@ -311,7 +311,7 @@ extension ProgressionTests {
         let previous = defaults.object(forKey: "gameSettings")
         defer { defaults.set(previous, forKey: "gameSettings") }
         let store = MemoryProfileRepository()
-        let model = AppViewModel(profileRepository: store)
+        let model = AppViewModel(profileRepository: store, mapInteraction: .chooseName)
         model.settings = GameSettings(continent: .oceania, mode: .country, questionCount: 0)
         model.start()
         XCTAssertEqual(model.screen, .quiz)

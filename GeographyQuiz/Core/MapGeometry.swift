@@ -172,6 +172,11 @@ struct ProjectedMapShape {
     let bounds: MapBounds
     let largestBounds: MapBounds
     let area: Double
+    func contains(_ point: MapPoint) -> Bool {
+        guard (bounds.minX...bounds.maxX).contains(point.x), (bounds.minY...bounds.maxY).contains(point.y) else { return false }
+        return path.contains(point.cgPoint, using: .evenOdd)
+    }
+
     init?(featureID: String, geometry: MapGeometry, window: MapWindow) throws {
         let projection=MapProjection(window:window)
         let path=CGMutablePath(); var all: [MapPoint]=[]; var largest: (Double,MapBounds)?; var totalArea=0.0
@@ -210,9 +215,9 @@ struct MapCamera: Equatable {
     private(set) var zoom: Double = 1
     private(set) var offset: MapPoint = .zero
     mutating func reset() { zoom=1; offset = .zero }
-    mutating func zoom(by factor: Double) {
+    mutating func zoom(by factor: Double, maximum: Double = 16) {
         guard factor.isFinite, factor>0 else { return }
-        zoom=min(16,max(1,zoom*factor)); clamp()
+        zoom=min(maximum,max(1,zoom*factor)); clamp()
     }
     mutating func pan(by delta: MapPoint) {
         guard delta.x.isFinite, delta.y.isFinite else { return }
@@ -221,5 +226,35 @@ struct MapCamera: Equatable {
     private mutating func clamp() {
         let limit=(zoom-1)/2
         offset.x=min(limit,max(-limit,offset.x)); offset.y=min(limit,max(-limit,offset.y))
+    }
+}
+
+
+// Canvas drawing and hit-testing share the same fitted viewport, including the
+// clamped pan at the letterbox edges.
+struct MapViewport {
+    let size: CGSize
+    let scale: Double
+    let origin: MapPoint
+
+    init(bounds: MapBounds, size: CGSize, zoom: Double = 1, offset: MapPoint = .zero, translation: CGSize = .zero) {
+        self.size = size
+        let fitted = min(max(1, size.width - 20) / bounds.width, max(1, size.height - 20) / bounds.height)
+        scale = fitted * zoom
+        let limitX = max(0, (bounds.width * scale - size.width) / 2)
+        let limitY = max(0, (bounds.height * scale - size.height) / 2)
+        let x = min(limitX, max(-limitX, offset.x * size.width + translation.width))
+        let y = min(limitY, max(-limitY, offset.y * size.height + translation.height))
+        origin = MapPoint(x: size.width / 2 + x - bounds.center.x * scale,
+                          y: size.height / 2 + y - bounds.center.y * scale)
+    }
+
+    func projectedPoint(_ point: CGPoint) -> MapPoint? {
+        guard CGRect(origin: .zero, size: size).contains(point) else { return nil }
+        return MapPoint(x: (point.x - origin.x) / scale, y: (point.y - origin.y) / scale)
+    }
+
+    func screenPoint(_ point: MapPoint) -> CGPoint {
+        CGPoint(x: origin.x + point.x * scale, y: origin.y + point.y * scale)
     }
 }

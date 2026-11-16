@@ -1,9 +1,28 @@
 import Foundation
 
+enum MapAnswerInteraction {
+    case chooseName, tapMap
+}
+
+struct MapTapFeedback: Equatable {
+    enum Temporary: Equatable {
+        case correct(String)
+        case incorrect(selected: String, correct: String)
+    }
+
+    let completed: Set<String>
+    let temporary: Temporary?
+}
+
 struct QuizSession {
     let settings: GameSettings
     /// Resolved finite length; zero retains the existing unlimited behavior.
     let questionLimit: Int
+    let mapInteraction: MapAnswerInteraction
+    private(set) var completedMapIDs: Set<String> = []
+    private var remainingFreshQuestions = 0
+    private var retries: [QuizQuestion] = []
+
     private var engine: any QuizQuestionSource
     private let now: () -> ContinuousClock.Instant
     private let startedAt: ContinuousClock.Instant?
@@ -14,10 +33,27 @@ struct QuizSession {
     private(set) var answered = 0
     private(set) var isFinished = false
     var result: GameResult { GameResult(answered: answered, correct: score, elapsedTime: elapsedTime) }
-    var isLastQuestion: Bool { questionLimit > 0 && answered >= questionLimit }
+    var isMapCompletion: Bool { mapInteraction == .tapMap && settings.isAllCountries }
+    var isLastQuestion: Bool {
+        isMapCompletion ? completedMapIDs.count == questionLimit : questionLimit > 0 && answered >= questionLimit
+    }
+
+    var mapFeedback: MapTapFeedback? {
+        guard mapInteraction == .tapMap else { return nil }
+        let temporary: MapTapFeedback.Temporary?
+        if let selectedID, let question {
+            temporary = selectedID == question.correctID
+                ? .correct(selectedID)
+                : .incorrect(selected: selectedID, correct: question.correctID)
+        } else {
+            temporary = nil
+        }
+        return MapTapFeedback(completed: completedMapIDs, temporary: temporary)
+    }
     init(countries: [Country], seas: [Sea] = [], settings: GameSettings,
-         seed: UInt64 = .random(in: .min ... .max), now: @escaping () -> ContinuousClock.Instant = { .now }) throws {
+         seed: UInt64 = .random(in: .min ... .max), mapInteraction: MapAnswerInteraction = .chooseName, now: @escaping () -> ContinuousClock.Instant = { .now }) throws {
         self.settings = settings
+        self.mapInteraction = settings.mode.isMapQuiz ? mapInteraction : .chooseName
         if settings.mode == .aroundWorld {
             self.engine = try MixedQuizEngine(countries: countries, seas: seas, settings: settings, seed: seed)
         } else {
@@ -27,13 +63,20 @@ struct QuizSession {
         self.question = try engine.nextQuestion()
         self.now = now
         self.startedAt = questionLimit > 0 ? now() : nil
+        if isMapCompletion { remainingFreshQuestions = questionLimit - 1 }
     }
     /// The only score mutation path. Invalid and duplicate submissions are ignored.
     @discardableResult mutating func submit(_ optionID: String) -> Bool {
-        guard !isFinished, selectedID == nil, let question, question.options.contains(where: { $0.id == optionID }) else { return false }
+        guard !isFinished, selectedID == nil, !completedMapIDs.contains(optionID),
+              let question, question.options.contains(where: { $0.id == optionID }) else { return false }
         selectedID = optionID
         answered += 1
-        if optionID == question.correctID { score += 1 }
+        if optionID == question.correctID {
+            score += 1
+            if isMapCompletion { completedMapIDs.insert(optionID) }
+        } else if isMapCompletion {
+            retries.append(question)
+        }
         if isLastQuestion, let startedAt {
             elapsedTime = startedAt.duration(to: now())
         }
@@ -42,7 +85,15 @@ struct QuizSession {
     mutating func advance() throws {
         guard !isFinished, selectedID != nil else { return }
         if isLastQuestion { finish(); return }
-        question = try engine.nextQuestion()
+        if isMapCompletion && remainingFreshQuestions == 0 {
+            guard !retries.isEmpty else { throw QuizError.insufficientQuestions }
+            let retry = retries.removeFirst()
+            question = QuizQuestion(id: answered + 1, mode: retry.mode, subject: retry.subject,
+                                    options: retry.options, correctID: retry.correctID)
+        } else {
+            question = try engine.nextQuestion()
+            if isMapCompletion { remainingFreshQuestions -= 1 }
+        }
         selectedID = nil
     }
     mutating func finish() { isFinished = true }

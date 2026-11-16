@@ -48,7 +48,14 @@ struct ResultsView: View {
                         }
                     }
                     VStack(spacing: 16) {
-                        stat("Celkem otázek", value: result.answered, icon: "square.stack")
+                        if let session = model.session, session.isMapCompletion {
+                            stat("Území v mapě", value: session.questionLimit, icon: "map")
+                            Divider()
+                            stat("Dokončená území", value: session.completedMapIDs.count, icon: "checkmark.seal", color: Palette.correct)
+                            Divider()
+                        }
+                        stat(model.session?.isMapCompletion == true ? "Celkem pokusů" : "Celkem otázek",
+                             value: result.answered, icon: "square.stack")
                         Divider()
                         stat("Správné odpovědi", value: result.correct, icon: "checkmark.circle", color: Palette.correct)
                         Divider()

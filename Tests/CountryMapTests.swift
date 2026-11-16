@@ -163,7 +163,7 @@ final class CountryMapTests: XCTestCase {
     }
     @MainActor func testCountryWheelSelectionSubmissionAndAtomicAdvance() async throws {
         let original = GameSettings.restore(); defer { original.save() }
-        let model = AppViewModel(profileRepository: MemoryProfileRepository()); model.settings = GameSettings(mode: .country, questionCount: 20)
+        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mapInteraction: .chooseName); model.settings = GameSettings(mode: .country, questionCount: 20)
         model.start(); XCTAssertNil(model.error); XCTAssertEqual(model.screen, .quiz)
         var regions = Set<Continent>(); var previousContext: CountryQuestionContext?
         for i in 0..<20 {
@@ -207,7 +207,7 @@ final class MapAnswerSearchTests: XCTestCase {
 final class SeaQuizTests: XCTestCase {
     @MainActor
     func testAmericasShareASeaPoolAndKeepSeparateMaps() throws {
-        let model = AppViewModel(profileRepository: MemoryProfileRepository())
+        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mapInteraction: .chooseName)
         let previous = model.settings
         defer { model.settings = previous }
         let americas: Set<Continent> = [.northAmerica, .southAmerica]
@@ -336,7 +336,7 @@ final class SeaQuizTests: XCTestCase {
 
     @MainActor
     func testSwitchingToSmallSeaRegionNormalizesLengthAndCanPlayAgain() throws {
-        let model = AppViewModel(profileRepository: MemoryProfileRepository())
+        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mapInteraction: .chooseName)
         let previous = model.settings
         defer { model.settings = previous }
         model.settings = GameSettings(questionCount: 20)

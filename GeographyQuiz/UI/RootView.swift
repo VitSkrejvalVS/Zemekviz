@@ -12,7 +12,8 @@ struct RootView: View {
             case .quiz:
                 let id = model.session?.question?.id
                 Group {
-                    if model.session?.question?.mode.isMapQuiz == true { CountryQuizView(model: model) }
+                    if model.session?.mapInteraction == .tapMap { MapTapQuizView(model: model) }
+                    else if model.session?.question?.mode.isMapQuiz == true { CountryQuizView(model: model) }
                     else { QuizView(model: model) }
                 }
                 .task(id: id) {

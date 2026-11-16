@@ -9,7 +9,7 @@ final class CountryQuizUITests: XCTestCase {
         XCUIDevice.shared.orientation = .portrait
     }
     private func launch(region: Continent? = nil, seed: UInt64 = 42, finite: Bool = false, dark: Bool = false, narrow: Bool = false) {
-        app.launchArguments=["--ui-testing","--snapshot-game","--snapshot-country","--quiz-seed",String(seed)]
+        app.launchArguments=["--ui-testing", "--legacy-map-answers","--snapshot-game","--snapshot-country","--quiz-seed",String(seed)]
         if let region { app.launchArguments += ["--snapshot-region",region.rawValue] }
         if finite { app.launchArguments.append("--snapshot-20") }
         app.launchArguments += ["-AppleInterfaceStyle",dark ? "Dark":"Light"]
@@ -80,7 +80,7 @@ final class CountryQuizUITests: XCTestCase {
         XCTFail("Button is not reachable: \(id)")
     }
     func testAllCountriesCountryModeCompletesAndReplays() throws {
-        app.launchArguments=["--ui-testing"]
+        app.launchArguments=["--ui-testing", "--legacy-map-answers"]
         app.launch()
         tapMenuChoice("mode.country")
         tapMenuChoice("continent.southAmerica")
@@ -119,7 +119,7 @@ final class CountryQuizUITests: XCTestCase {
         capture("All 197 countries start")
     }
     func testAllCountriesFlagsModeCompletes() {
-        app.launchArguments=["--ui-testing"]
+        app.launchArguments=["--ui-testing", "--legacy-map-answers"]
         app.launch()
         tapMenuChoice("mode.flags")
         tapMenuChoice("continent.oceania")
@@ -145,7 +145,7 @@ final class CountryQuizUITests: XCTestCase {
         guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("Requires iPad") }
         for mode in [GameMode.flags, .capitals] {
             XCUIDevice.shared.orientation = .landscapeLeft
-            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-20"]
+            app.launchArguments = ["--ui-testing", "--legacy-map-answers", "--snapshot-game", "--snapshot-20"]
             if mode == .flags { app.launchArguments.append("--snapshot-flags") }
             app.launch()
             let flag = app.images.matching(NSPredicate(format: "identifier BEGINSWITH %@", "question.flag.")).firstMatch
@@ -204,7 +204,7 @@ final class CountryQuizUITests: XCTestCase {
         }
     }
     func testAroundWorldSwitchesQuestionLayoutsAndKeepsProgress() {
-        app.launchArguments = ["--ui-testing"]
+        app.launchArguments = ["--ui-testing", "--legacy-map-answers"]
         let isIPad = UIDevice.current.userInterfaceIdiom == .pad
         if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
         app.launch()
@@ -239,7 +239,7 @@ final class CountryQuizUITests: XCTestCase {
     }
 
     func testSeasAmericasMenuAndQuiz() {
-        app.launchArguments = ["--ui-testing"]
+        app.launchArguments = ["--ui-testing", "--legacy-map-answers"]
         let isIPad = UIDevice.current.userInterfaceIdiom == .pad
         if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
         app.launch()
@@ -266,7 +266,7 @@ final class CountryQuizUITests: XCTestCase {
     }
 
     func testSeasMenuAndAnswerFlow() {
-        app.launchArguments = ["--ui-testing"]
+        app.launchArguments = ["--ui-testing", "--legacy-map-answers"]
         let isIPad = UIDevice.current.userInterfaceIdiom == .pad
         if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
         app.launch()
@@ -365,7 +365,7 @@ final class CountryQuizUITests: XCTestCase {
     }
 
     func testCountryModeStartsFromExistingMenu() {
-        app.launchArguments=["--ui-testing"]
+        app.launchArguments=["--ui-testing", "--legacy-map-answers"]
         app.launch()
         tapMenuChoice("mode.country")
         tapMenuChoice("continent.europe")
@@ -479,5 +479,85 @@ final class CountryQuizUITests: XCTestCase {
         capture("Country narrow window")
         XCTAssertTrue(app.textFields["country.search"].exists)
         XCTAssertFalse(app.buttons["country.submit"].isEnabled)
+    }
+}
+
+extension CountryQuizUITests {
+    func testMapTapCountryLocksARealTapAndClearsFeedbackOnNext() throws {
+        guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
+        XCUIDevice.shared.orientation = .portrait
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-country", "--snapshot-region", "europe", "--snapshot-10"]
+        app.launch()
+
+        let target = app.staticTexts["mapTap.target"]
+        XCTAssertTrue(target.waitForExistence(timeout: 8))
+        XCTAssertEqual(target.label, "Spojené království")
+        let map = tapMapElement()
+        XCTAssertFalse(app.buttons["country.focus"].exists)
+        XCTAssertFalse(app.buttons["country.submit"].exists)
+        XCTAssertFalse(app.buttons["next"].exists)
+        let britain = map.coordinate(withNormalizedOffset: CGVector(dx: 0.337, dy: 0.519))
+        let nextPosition = map.coordinate(withNormalizedOffset: CGVector(dx: 0.46, dy: 0.56))
+        britain.press(forDuration: 0.1, thenDragTo: nextPosition)
+        XCTAssertFalse(app.buttons["next"].exists)
+
+        app.buttons["country.zoomIn"].tap()
+        XCTAssertTrue(app.staticTexts["country.zoomState"].label.contains("160"))
+        map.pinch(withScale: 1.4, velocity: 1)
+        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertNotEqual(app.staticTexts["country.zoomState"].label, "160 %")
+        app.buttons["country.resetMap"].tap()
+        britain.tap()
+        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
+        capture("Country map tap · correct")
+        nextPosition.tap()
+        XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
+        app.buttons["next"].tap()
+        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.staticTexts["mapTap.feedback"].exists)
+        XCTAssertNotEqual(target.label, "Spojené království")
+    }
+
+    func testMapTapSeaIgnoresLandAndShowsWrongWaterAnswer() throws {
+        guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
+        XCUIDevice.shared.orientation = .portrait
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-seas", "--snapshot-region", "europe", "--snapshot-10"]
+        app.launch()
+
+        let target = app.staticTexts["mapTap.target"]
+        XCTAssertTrue(target.waitForExistence(timeout: 8))
+        XCTAssertEqual(target.label, "Alboránské moře")
+        let map = tapMapElement()
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.39, dy: 0.545)).tap() // France
+        XCTAssertFalse(app.buttons["next"].exists)
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.51, dy: 0.49)).tap() // Baltic Sea
+        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["score"].label.contains("0"))
+        capture("Seas map tap · wrong")
+        app.buttons["next"].tap()
+        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertNotEqual(target.label, "Alboránské moře")
+    }
+
+    func testMapTapIPadKeepsMapLeftInLandscape() throws {
+        guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("iPad layout") }
+        XCUIDevice.shared.orientation = .landscapeLeft
+        defer { XCUIDevice.shared.orientation = .portrait }
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-country", "--snapshot-region", "europe", "--snapshot-all"]
+        app.launch()
+        let target = app.staticTexts["mapTap.target"]
+        XCTAssertTrue(target.waitForExistence(timeout: 8))
+        let map = tapMapElement()
+        XCTAssertLessThan(map.frame.maxX, target.frame.minX)
+        XCTAssertGreaterThan(map.frame.height, 250)
+        XCTAssertTrue(app.staticTexts["progress"].label.contains("0"))
+        capture("Country map tap · iPad landscape")
+    }
+
+    private func tapMapElement() -> XCUIElement {
+        let map = app.descendants(matching: .any).matching(identifier: "mapTap.map").firstMatch
+        XCTAssertTrue(map.waitForExistence(timeout: 5))
+        return map
     }
 }

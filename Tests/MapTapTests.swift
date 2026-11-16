@@ -36,9 +36,10 @@ final class MapTapTests: XCTestCase {
         }
         XCTAssertEqual(try hit(19, 57.3), "sea-baltic-sea")
         XCTAssertNil(try hit(2.35, 48.85))
-        let insideAdriatic = try projection.project(.init(longitude: 16, latitude: 43))
-        XCTAssertGreaterThan(europe.countryIDs.compactMap { europe.shape(for: $0) }.filter { $0.contains(insideAdriatic) }.count, 1)
-        XCTAssertEqual(try hit(16, 43), "sea-adriatic-sea")
+        let overlap = try projection.project(.init(longitude: -6.36231, latitude: 51.7449))
+        let matches = europe.selectableShapes.filter { $0.contains(overlap) }
+        XCTAssertEqual(Set(matches.map(\.id)), ["sea-celtic-sea", "sea-irish-sea"])
+        XCTAssertEqual(try hit(-6.36231, 51.7449), "sea-irish-sea")
 
         let pacific = try repository.region(for: .northAmerica)
         let pacificView = MapViewport(bounds: pacific.bounds, size: CGSize(width: 900, height: 600))
@@ -47,6 +48,93 @@ final class MapTapTests: XCTestCase {
         let east = try pacificProjection.project(.init(longitude: -179, latitude: 55))
         XCTAssertEqual(pacific.hitID(at: pacificView.screenPoint(west), viewport: pacificView, isSea: true), "sea-bering-sea")
         XCTAssertEqual(pacific.hitID(at: pacificView.screenPoint(east), viewport: pacificView, isSea: true), "sea-bering-sea")
+    }
+
+    func testMultiPolygonHitTestingRespectsHolesAndSeparateIslands() throws {
+        let json = #"{"type":"MultiPolygon","coordinates":[[[[1,1],[5,1],[5,5],[1,5],[1,1]],[[2,2],[4,2],[4,4],[2,4],[2,2]]],[[[6,1],[8,1],[8,3],[6,3],[6,1]]]]}"#
+        let window = MapWindow(west: 0, east: 10, south: 0, north: 10, centerLongitude: 5, centerLatitude: 5)
+        let geometry = try JSONDecoder().decode(MapGeometry.self, from: Data(json.utf8))
+        let shape = try XCTUnwrap(ProjectedMapShape(featureID: "test", geometry: geometry, window: window))
+        let projection = MapProjection(window: window)
+        func contains(_ lon: Double, _ lat: Double) throws -> Bool {
+            shape.contains(try projection.project(.init(longitude: lon, latitude: lat)))
+        }
+        XCTAssertTrue(try contains(1.5, 1.5))
+        XCTAssertFalse(try contains(3, 3))
+        XCTAssertFalse(try contains(5.5, 2))
+        XCTAssertTrue(try contains(7, 2))
+    }
+
+    func testEverySeaHasAWaterHitInItsQuestionRegion() throws {
+        let repository = try SeaMapRepository.load()
+        for region in Continent.playable {
+            let map = try repository.region(for: region)
+            for shape in map.selectableShapes {
+                let bounds = shape.bounds
+                var found = false
+                search: for row in 1..<48 {
+                    let y = bounds.minY + bounds.height * Double(row) / 48
+                    for column in 1..<48 {
+                        let x = bounds.minX + bounds.width * Double(column) / 48
+                        let point = MapPoint(x: x, y: y)
+                        if shape.contains(point) && map.hitID(at: point, isSea: true) == shape.id {
+                            found = true
+                            break search
+                        }
+                    }
+                }
+                XCTAssertTrue(found, "\(region.rawValue), \(shape.id)")
+            }
+        }
+    }
+
+    func testEveryCountryHasAHitInItsQuestionRegion() throws {
+        let countries = try CountryRepository.load()
+        let repository = try CountryMapRepository.load(countries: countries)
+        for country in countries {
+            let map = try repository.region(for: country.continent)
+            let shape = try XCTUnwrap(map.shape(for: country.id))
+            let bounds = shape.largestBounds
+            var found = false
+            search: for row in 1..<16 {
+                let y = bounds.minY + bounds.height * Double(row) / 16
+                for column in 1..<16 {
+                    let x = bounds.minX + bounds.width * Double(column) / 16
+                    if map.hitID(at: MapPoint(x: x, y: y), isSea: false) == country.id {
+                        found = true
+                        break search
+                    }
+                }
+            }
+            XCTAssertTrue(found, country.id)
+        }
+    }
+
+    func testAllSeasCompletesTheCombinedAmericasWithoutDuplicateCredit() throws {
+        let countries = try CountryRepository.load()
+        let seas = try SeaMapRepository.loadCatalog()
+        let expected = Set(seas.filter { $0.mapRegion(for: .northAmerica) != nil }.map(\.id))
+        var session = try QuizSession(countries: countries, seas: seas,
+                                      settings: .init(continent: .northAmerica, mode: .seas, questionCount: -1),
+                                      seed: 42, mapInteraction: .tapMap)
+        XCTAssertEqual(session.questionLimit, expected.count)
+        let first = try XCTUnwrap(session.question)
+        let map = try SeaMapRepository.load().region(for: first.subject.continent)
+        let other = try XCTUnwrap(map.selectableShapes.first { $0.id != first.correctID })
+        XCTAssertTrue(session.submit(other.id))
+        try session.advance()
+        var visited: Set<Continent> = []
+        for _ in expected {
+            let question = try XCTUnwrap(session.question)
+            visited.insert(question.subject.continent)
+            XCTAssertTrue(session.submit(question.correctID))
+            try session.advance()
+        }
+        XCTAssertEqual(visited, [.northAmerica, .southAmerica])
+        XCTAssertEqual(session.completedMapIDs, expected)
+        XCTAssertEqual(session.result.answered, expected.count + 1)
+        XCTAssertEqual(session.result.incorrect, 1)
+        XCTAssertTrue(session.isFinished)
     }
 
     func testFiniteAndUnlimitedFeedbackClearOnAdvance() throws {
@@ -100,6 +188,30 @@ final class MapTapTests: XCTestCase {
         XCTAssertEqual(session.result.answered, session.questionLimit + 1)
         XCTAssertEqual(session.result.incorrect, 1)
         XCTAssertNotNil(session.result.elapsedTime)
+    }
+
+    @MainActor
+    func testPrototypeDoesNotWriteXPAndReplayStartsASeparateChallenge() throws {
+        let defaults = UserDefaults.standard
+        let old = defaults.object(forKey: "gameSettings")
+        defer { defaults.set(old, forKey: "gameSettings") }
+        let repository = MemoryProfileRepository()
+        let model = AppViewModel(profileRepository: repository)
+        model.settings = .init(continent: .africa, mode: .seas, questionCount: -1)
+        model.start()
+        let first = try XCTUnwrap(model.countryQuestion)
+        XCTAssertEqual(model.session?.mapInteraction, .tapMap)
+        model.submitMapTap(first.countryID, questionID: first.question.id + 1)
+        XCTAssertNil(model.session?.selectedID)
+        model.submitMapTap(first.countryID, questionID: first.question.id)
+        XCTAssertEqual(model.session?.completedMapIDs, [first.countryID])
+        model.advance()
+        XCTAssertEqual(model.session?.completedMapIDs, [first.countryID])
+        model.home()
+        XCTAssertEqual(model.screen, .menu)
+        model.start()
+        XCTAssertEqual(model.session?.completedMapIDs, [])
+        XCTAssertTrue(try XCTUnwrap(repository.load()).sessions.isEmpty)
     }
 
     func testMixedMapQuestionsKeepTheNamePicker() throws {

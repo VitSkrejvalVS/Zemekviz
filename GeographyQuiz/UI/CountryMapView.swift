@@ -4,10 +4,14 @@ struct CountryMapView: View {
     let context: CountryQuestionContext
     @Binding var camera: MapCamera
     @Binding var focused: Bool
+    var tapFeedback: MapTapFeedback? = nil
+    var onMapTap: ((String) -> Void)? = nil
     @GestureState private var magnification: CGFloat = 1
     @GestureState private var translation: CGSize = .zero
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.colorScheme) private var colorScheme
+
+    private var zoomLimit: Double { tapFeedback == nil ? 16 : 96 }
 
     private var isSea: Bool {
         if case .sea = context.question.subject { return true }
@@ -17,18 +21,31 @@ struct CountryMapView: View {
     var body: some View {
         GeometryReader { geometry in
             let map=context.map
-            let detail=map.needsDetail(for:context.countryID)
-            let bounds=focused ? map.detailBounds(for:context.countryID):map.bounds
-            ZStack(alignment:.bottomLeading) {
-                mapCanvas(map,bounds:bounds,size:geometry.size,interactive:true)
-                    .contentShape(Rectangle())
-                    .gesture(MagnificationGesture().updating($magnification) { value,state,_ in state=value }
-                        .onEnded { camera.zoom(by:Double($0)) })
-                    .simultaneousGesture(DragGesture(minimumDistance:5).updating($translation) { value,state,_ in state=value.translation }
-                        .onEnded { camera.pan(by:MapPoint(x:Double($0.translation.width/max(1,geometry.size.width)),y:Double($0.translation.height/max(1,geometry.size.height)))) })
-                    .accessibilityElement(children:.ignore)
-                    .accessibilityLabel("Slepá mapa: \(context.region.title). Zvýrazněné území určuje otázku.")
-                    .accessibilityIdentifier("country.map.\(context.region.rawValue)")
+            let detail = tapFeedback == nil && map.needsDetail(for: context.countryID)
+            let bounds = tapFeedback == nil && focused ? map.detailBounds(for: context.countryID) : map.bounds
+            ZStack(alignment: .bottomLeading) {
+                let drag = DragGesture(minimumDistance: 6)
+                    .updating($translation) { value, state, _ in state = value.translation }
+                    .onEnded {
+                        camera.pan(by: MapPoint(x: $0.translation.width / max(1, geometry.size.width),
+                                                y: $0.translation.height / max(1, geometry.size.height)))
+                    }
+                let tap = SpatialTapGesture().onEnded { value in
+                    guard let onMapTap, magnification == 1, let id = map.hitID(at: value.location,
+                        viewport: viewport(bounds: bounds, size: geometry.size, interactive: true), isSea: isSea) else { return }
+                    onMapTap(id)
+                }
+                mapCanvas(map, bounds: bounds, size: geometry.size, interactive: true)
+                    .contentShape(RoundedRectangle(cornerRadius: 24))
+                    .gesture(drag.exclusively(before: tap))
+                    .simultaneousGesture(MagnificationGesture().updating($magnification) { value, state, _ in state = value }
+                        .onEnded { camera.zoom(by: Double($0), maximum: zoomLimit) })
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityDirectTouch(tapFeedback != nil)
+                    .accessibilityLabel(tapFeedback == nil
+                        ? "Slepá mapa: \(context.region.title). Zvýrazněné území určuje otázku."
+                        : "Slepá mapa: \(context.region.title). Klepněte na hledané území.")
+                    .accessibilityIdentifier(tapFeedback == nil ? "country.map.\(context.region.rawValue)" : "mapTap.map")
                 if detail && !focused {
                     VStack(alignment:.leading,spacing:3) {
                         Text("Detail").font(.caption2.bold()).foregroundStyle(.secondary)
@@ -44,11 +61,14 @@ struct CountryMapView: View {
                         Spacer()
                         VStack(spacing:4) {
                             HStack(spacing:4) {
-                                mapButton("plus",label:"Přiblížit mapu",id:"country.zoomIn") { camera.zoom(by:1.6) }
-                                mapButton("minus",label:"Oddálit mapu",id:"country.zoomOut") { camera.zoom(by:1/1.6) }
+                                mapButton("plus",label:"Přiblížit mapu",id:"country.zoomIn") { camera.zoom(by:1.6,maximum:zoomLimit) }
+                                mapButton("minus",label:"Oddálit mapu",id:"country.zoomOut") { camera.zoom(by:1/1.6,maximum:zoomLimit) }
                             }
                             HStack(spacing:4) {
-                                mapButton("scope",label:focused ? "Zobrazit celý kontinent":"Přiblížit zvýrazněné území",id:"country.focus") { focused.toggle(); camera.reset() }
+                                if tapFeedback == nil {
+                                    mapButton("scope", label: focused ? "Zobrazit celý kontinent" : "Přiblížit zvýrazněné území",
+                                              id: "country.focus") { focused.toggle(); camera.reset() }
+                                }
                                 mapButton("arrow.counterclockwise",label:"Obnovit výchozí mapu",id:"country.resetMap") { focused=false; camera.reset() }
                             }
                         }
@@ -80,22 +100,78 @@ struct CountryMapView: View {
         graphics.stroke(path, with: .color(Palette.mapHighlight), lineWidth: 1.3 / scale)
     }
 
-    private func mapCanvas(_ map: CountryMapRegion,bounds: MapBounds,size: CGSize,interactive: Bool) -> some View {
+    private func viewport(bounds: MapBounds, size: CGSize, interactive: Bool) -> MapViewport {
+        MapViewport(bounds: bounds, size: size,
+                    zoom: interactive ? min(zoomLimit, max(1, camera.zoom * Double(magnification))) : 1,
+                    offset: interactive ? camera.offset : .zero,
+                    translation: interactive ? translation : .zero)
+    }
+
+    private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, scale: Double) {
+        let border = colorScheme == .light ? 1.2 : 0.7
+        let neutralWater = colorScheme == .light ? Palette.mapWater : Palette.background
+        if !isSea { drawLand(map, in: graphics, scale: scale, border: border) }
+        // Paint the same smaller-area priority used for taps. A pending sea
+        // remains neutral even where it overlaps a filled, larger sea.
+        for shape in map.selectableShapes.reversed() {
+            let fill: Color?
+            switch feedback.temporary {
+            case .correct(let id) where id == shape.id: fill = Palette.correct
+            case .incorrect(let selected, _) where selected == shape.id: fill = Palette.incorrect
+            default:
+                if feedback.completed.contains(shape.id) {
+                    fill = isSea ? Palette.correct : Palette.correct.opacity(0.75)
+                } else {
+                    fill = isSea ? neutralWater : nil
+                }
+            }
+            if let fill {
+                graphics.fill(Path(shape.path), with: .color(fill), style: FillStyle(eoFill: true))
+            }
+            if isSea {
+                graphics.stroke(Path(shape.path), with: .color(Palette.mapBorder), lineWidth: border / scale)
+            }
+        }
+        if !isSea {
+            for shape in map.shapes {
+                graphics.stroke(Path(shape.path), with: .color(Palette.mapBorder.opacity(0.7)), lineWidth: border / scale)
+            }
+        }
+        switch feedback.temporary {
+        case .correct(let id):
+            if let shape = map.shape(for: id) {
+                graphics.stroke(Path(shape.path), with: .color(Palette.correct), lineWidth: 2 / scale)
+            }
+        case .incorrect(_, let correct):
+            if let shape = map.shape(for: correct) {
+                graphics.stroke(Path(shape.path), with: .color(Palette.correct), lineWidth: 2.5 / scale)
+            }
+        case nil: break
+        }
+        if isSea { drawLand(map, in: graphics, scale: scale, border: border) }
+    }
+
+    private func drawLand(_ map: CountryMapRegion, in graphics: GraphicsContext, scale: Double, border: Double) {
+        for shape in map.shapes {
+            graphics.fill(Path(shape.path), with: .color(Palette.mapLand), style: FillStyle(eoFill: true))
+        }
+        for shape in map.shapes {
+            graphics.stroke(Path(shape.path), with: .color(Palette.mapBorder), lineWidth: border / scale)
+        }
+    }
+
+    private func mapCanvas(_ map: CountryMapRegion, bounds: MapBounds, size: CGSize, interactive: Bool) -> some View {
         Canvas { graphics, actualSize in
-            let z=interactive ? min(16,max(1,camera.zoom*Double(magnification))):1
-            let base=min(max(1,actualSize.width-20)/bounds.width,max(1,actualSize.height-20)/bounds.height)
-            let scale=base*z
-            let rawX=interactive ? camera.offset.x*actualSize.width+Double(translation.width):0
-            let rawY=interactive ? camera.offset.y*actualSize.height+Double(translation.height):0
-            // Clamp using the actual fitted map extents, including letterboxing.
-            let limitX=max(0,(bounds.width*scale-actualSize.width)/2)
-            let limitY=max(0,(bounds.height*scale-actualSize.height)/2)
-            let offsetX=min(limitX,max(-limitX,rawX)), offsetY=min(limitY,max(-limitY,rawY))
-            graphics.clip(to:Path(CGRect(origin:.zero,size:actualSize)))
-            graphics.translateBy(x:actualSize.width/2+offsetX,y:actualSize.height/2+offsetY)
-            graphics.scaleBy(x:scale,y:scale)
-            graphics.translateBy(x:-bounds.center.x,y:-bounds.center.y)
-            graphics.clip(to:Path(map.clipPath))
+            let viewport = viewport(bounds: bounds, size: actualSize, interactive: interactive)
+            let scale = viewport.scale
+            graphics.clip(to: Path(CGRect(origin: .zero, size: actualSize)))
+            graphics.translateBy(x: viewport.origin.x, y: viewport.origin.y)
+            graphics.scaleBy(x: scale, y: scale)
+            graphics.clip(to: Path(map.clipPath))
+            if let tapFeedback {
+                drawTapMap(map, feedback: tapFeedback, in: graphics, scale: scale)
+                return
+            }
             let target = map.shape(for: context.countryID)
             // Paint the water first so land polygons mask small differences in the coastlines.
             if isSea, let target { drawHighlight(target, in: graphics, scale: scale) }

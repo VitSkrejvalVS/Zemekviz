@@ -63,11 +63,23 @@ struct QuizHeaderView: View {
     }
 
     private func progressLabel(_ s: QuizSession) -> some View {
-        Text(s.questionLimit > 0 ? "\(s.question?.id ?? 1) / \(s.questionLimit)" : "\(s.question?.id ?? 1)")
+        let progress: String
+        let label: String
+        if s.isMapCompletion {
+            progress = "\(s.completedMapIDs.count) / \(s.questionLimit)"
+            label = "Dokončeno \(s.completedMapIDs.count) z \(s.questionLimit) území"
+        } else if s.questionLimit > 0 {
+            progress = "\(s.question?.id ?? 1) / \(s.questionLimit)"
+            label = "Otázka \(s.question?.id ?? 1) z \(s.questionLimit)"
+        } else {
+            progress = "\(s.question?.id ?? 1)"
+            label = "Otázka \(s.question?.id ?? 1)"
+        }
+        return Text(progress)
             .font(.subheadline.bold()).monospacedDigit().foregroundStyle(.secondary)
             .dynamicTypeSize(...DynamicTypeSize.large)
             .lineLimit(1)
-            .accessibilityLabel(s.questionLimit > 0 ? "Otázka \(s.question?.id ?? 1) z \(s.questionLimit)" : "Otázka \(s.question?.id ?? 1)")
+            .accessibilityLabel(label)
             .accessibilityIdentifier("progress")
     }
 

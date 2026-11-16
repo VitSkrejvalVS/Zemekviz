@@ -24,6 +24,7 @@ final class CountryMapRegion {
     let countryIDs: Set<String>
     let answerIDs: Set<String>
     private let index: [String: ProjectedMapShape]
+    let selectableShapes: [ProjectedMapShape]
     fileprivate init(region: Continent, countryIDs: Set<String>, shapes: [ProjectedMapShape],
                      targets: [ProjectedMapShape] = [], window: MapWindow? = nil, answerIDs: Set<String>? = nil) {
         self.region=region; self.countryIDs=countryIDs; self.shapes=shapes
@@ -32,8 +33,22 @@ final class CountryMapRegion {
         bounds = projection.defaultBounds
         clipPath = projection.windowPath
         index = Dictionary(uniqueKeysWithValues: (shapes + targets).map { ($0.id, $0) })
+        // More specific shapes win where two marine regions (or enclaves) overlap.
+        selectableShapes = (targets.isEmpty ? shapes : targets).filter { countryIDs.contains($0.id) }
+            .sorted { $0.area == $1.area ? $0.id < $1.id : $0.area < $1.area }
     }
     func shape(for id: String) -> ProjectedMapShape? { countryIDs.contains(id) ? index[id] : nil }
+    func hitID(at point: CGPoint, viewport: MapViewport, isSea: Bool) -> String? {
+        guard let point = viewport.projectedPoint(point) else { return nil }
+        return hitID(at: point, isSea: isSea)
+    }
+
+    func hitID(at point: MapPoint, isSea: Bool) -> String? {
+        guard clipPath.contains(point.cgPoint),
+              !isSea || !shapes.contains(where: { $0.contains(point) }) else { return nil }
+        return selectableShapes.first(where: { $0.contains(point) })?.id
+    }
+
     func detailBounds(for id: String) -> MapBounds { (index[id]?.largestBounds ?? bounds).expanded(by:0.9) }
     func needsDetail(for id: String) -> Bool {
         guard let s=index[id] else { return false }
@@ -149,7 +164,7 @@ final class SeaMapRepository {
     }
 }
 
-private extension Continent {
+extension Continent {
     var seaMapWindow: MapWindow {
         switch self {
         case .europe: return MapWindow(west: -36, east: 73, south: 27, north: 85, centerLongitude: 18, centerLatitude: 55)
