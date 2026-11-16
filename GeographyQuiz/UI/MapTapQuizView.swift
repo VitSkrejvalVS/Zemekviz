@@ -100,8 +100,9 @@ struct MapTapQuizView: View {
             }
             if let question = session.question {
                 Group {
-                    if let selected = session.selectedID {
-                        answerFeedback(question, selected: selected, revealAfterMiss: session.settings.showMapAnswerAfterMiss)
+                    if let selectedID = session.selectedID,
+                       let selected = question.options.first(where: { $0.id == selectedID }) {
+                        answerFeedback(selected, correct: selected.id == question.correctID)
                     } else if !typeSize.isAccessibilitySize {
                         Color.clear.frame(height: 48).accessibilityHidden(true)
                     }
@@ -119,13 +120,8 @@ struct MapTapQuizView: View {
         .frame(maxWidth: .infinity)
     }
 
-    private func answerFeedback(_ question: QuizQuestion, selected: String, revealAfterMiss: Bool) -> some View {
-        let correct = selected == question.correctID
-        let name = question.subject.nameCs
-        let message: String
-        if correct { message = "Správně! \(name)" }
-        else if revealAfterMiss { message = "Správná odpověď: \(name)" }
-        else { message = "Nesprávně" }
+    private func answerFeedback(_ selected: AnswerOption, correct: Bool) -> some View {
+        let message = correct ? "Správně! \(selected.text)" : "Nesprávně. Vybráno: \(selected.text)"
         return Label(message, systemImage: correct ? "checkmark.circle.fill" : "xmark.circle.fill")
             .font(.headline)
             .foregroundStyle(correct ? Palette.correct : Palette.incorrect)

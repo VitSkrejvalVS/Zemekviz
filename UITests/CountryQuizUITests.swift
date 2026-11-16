@@ -538,6 +538,7 @@ extension CountryQuizUITests {
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.51, dy: 0.49)).tap() // Baltic Sea
         XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["score"].label.contains("0"))
+        XCTAssertEqual(app.staticTexts["mapTap.feedback"].label, "Nesprávně. Vybráno: Baltské moře")
         capture("Seas map tap · wrong")
         app.buttons["next"].tap()
         XCTAssertFalse(app.buttons["next"].isEnabled)
@@ -609,8 +610,7 @@ extension CountryQuizUITests {
         let map = tapMapElement()
         try countryCoordinate(on: map, longitude: 2.4, latitude: 46.6).tap()
         XCTAssertTrue(app.buttons["next"].isEnabled)
-        XCTAssertTrue(app.staticTexts["Nesprávně"].exists)
-        XCTAssertFalse(app.staticTexts["Správná odpověď: Spojené království"].exists)
+        XCTAssertEqual(app.staticTexts["mapTap.feedback"].label, "Nesprávně. Vybráno: Francie")
     }
 
     func testMapTapIPadKeepsMapLeftInLandscape() throws {
