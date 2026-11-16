@@ -7,46 +7,52 @@ import XCTest
 #endif
 
 final class MapTapTests: XCTestCase {
-    func testRevealPreferenceRestoresFromOlderSavedSettingsAndPersistsOff() throws {
-        let name = "MapRevealTests.\(UUID().uuidString)"
+    func testCompletedAreaHighlightPreferenceRestoresFromOlderSavedSettingsAndPersistsOff() throws {
+        let name = "MapCompletedHighlightTests.\(UUID().uuidString)"
         let defaults = try XCTUnwrap(UserDefaults(suiteName: name))
         defer { defaults.removePersistentDomain(forName: name) }
         let old = #"{"mode":"seas","continent":"europe","questionCount":20,"showCountryName":false}"#
         defaults.set(Data(old.utf8), forKey: "gameSettings")
         var settings = GameSettings.restore(from: defaults)
-        XCTAssertTrue(settings.showMapAnswerAfterMiss)
+        XCTAssertTrue(settings.keepCompletedMapAreasHighlighted)
         XCTAssertEqual(settings.mode, .seas)
         XCTAssertEqual(settings.continent, .europe)
         XCTAssertEqual(settings.questionCount, 20)
         XCTAssertFalse(settings.showCountryName)
 
-        settings.showMapAnswerAfterMiss = false
+        settings.keepCompletedMapAreasHighlighted = false
         settings.save(to: defaults)
         XCTAssertEqual(GameSettings.restore(from: defaults), settings)
     }
 
-    func testTurningOffRevealHidesOnlyTheCorrectOutlineAfterAMiss() throws {
+    func testTurningOffCompletedHighlightsPreservesCurrentFeedbackAndProgress() throws {
         let countries = try CountryRepository.load()
         let seas = try SeaMapRepository.loadCatalog()
         for mode in [GameMode.country, .seas] {
             var session = try QuizSession(countries: countries, seas: seas,
                                           settings: .init(continent: .europe, mode: mode, questionCount: -1,
-                                                          showMapAnswerAfterMiss: false),
+                                                          keepCompletedMapAreasHighlighted: false),
                                           seed: 42, mapInteraction: .tapMap)
             let first = try XCTUnwrap(session.question)
             XCTAssertTrue(session.submit(first.correctID))
             XCTAssertEqual(session.mapFeedback?.temporary, .correct(first.correctID))
             try session.advance()
+            XCTAssertNil(session.mapFeedback?.temporary)
+            XCTAssertEqual(session.mapFeedback?.completed, [])
+            XCTAssertEqual(session.completedMapIDs, [first.correctID])
+            XCTAssertFalse(session.submit(first.correctID))
 
             let next = try XCTUnwrap(session.question)
             let wrong = try XCTUnwrap(next.options.first { $0.id != next.correctID && $0.id != first.correctID })
             XCTAssertTrue(session.submit(wrong.id))
-            XCTAssertEqual(session.mapFeedback?.temporary, .incorrect(selected: wrong.id, correct: nil))
-            XCTAssertEqual(session.mapFeedback?.completed, [first.correctID])
+            XCTAssertEqual(session.mapFeedback?.temporary, .incorrect(selected: wrong.id, correct: next.correctID))
+            XCTAssertEqual(session.mapFeedback?.completed, [])
+            XCTAssertEqual(session.completedMapIDs, [first.correctID])
             XCTAssertEqual(session.result.incorrect, 1)
             try session.advance()
             XCTAssertNil(session.mapFeedback?.temporary)
-            XCTAssertEqual(session.mapFeedback?.completed, [first.correctID])
+            XCTAssertEqual(session.mapFeedback?.completed, [])
+            XCTAssertEqual(session.completedMapIDs, [first.correctID])
         }
     }
 

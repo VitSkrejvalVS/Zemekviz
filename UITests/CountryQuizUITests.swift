@@ -540,15 +540,15 @@ extension CountryQuizUITests {
         XCTAssertNotEqual(target.label, "Alboránské moře")
     }
 
-    func testMapTapRevealCanBeTurnedOffFromTheMenu() throws {
+    func testMapTapCompletedHighlightsCanBeTurnedOffFromTheMenu() throws {
         guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
         app.launchArguments = ["--ui-testing"]
         app.launch()
         tapMenuChoice("mode.country")
         tapMenuChoice("continent.europe")
-        tapMenuChoice("count.10")
+        tapMenuChoice("count.all")
 
-        let toggle = app.switches["settings.showMapAnswerAfterMiss"]
+        let toggle = app.switches["settings.keepCompletedMapAreasHighlighted"]
         for _ in 0..<6 {
             let visible = app.windows.firstMatch.frame.insetBy(dx: 0, dy: 16)
             if toggle.isHittable && visible.contains(toggle.frame) { break }
@@ -561,14 +561,21 @@ extension CountryQuizUITests {
             toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.91, dy: 0.5)).tap()
         }
         XCTAssertEqual(toggle.value as? String, "0")
-        capture("Map answer reveal turned off")
         tapMenuChoice("start")
         XCTAssertEqual(app.staticTexts["mapTap.target"].label, "Spojené království")
         let map = tapMapElement()
-        map.coordinate(withNormalizedOffset: CGVector(dx: 0.37, dy: 0.56)).tap() // France
+        let britain = map.coordinate(withNormalizedOffset: CGVector(dx: 0.337, dy: 0.526))
+        britain.tap()
         XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["Nesprávně"].exists)
-        XCTAssertFalse(app.staticTexts["Správná odpověď: Spojené království"].exists)
+        XCTAssertTrue(app.staticTexts["Správně! Spojené království"].exists)
+        capture("Completed highlights off · correct feedback")
+        app.buttons["next"].tap()
+        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.staticTexts["Správně! Spojené království"].exists)
+        XCTAssertTrue(app.staticTexts["progress"].label.contains("1 z 45"))
+        capture("Completed highlights off · next question")
+        britain.tap()
+        XCTAssertFalse(app.buttons["next"].exists)
     }
 
     func testMapTapIPadKeepsMapLeftInLandscape() throws {
