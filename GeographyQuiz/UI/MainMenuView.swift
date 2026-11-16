@@ -12,6 +12,10 @@ struct MainMenuView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
                 hero
+                if model.profileError != nil {
+                    Text("Profil je nedostupný. Hry se teď neuloží do historie.")
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
                 VStack(alignment: .leading, spacing: 16) {
                     SectionTitle(number: "01", title: "Co chcete poznávat?")
                     LazyVGrid(columns: modeColumns, spacing: 12) { modeCards }
@@ -82,8 +86,17 @@ struct MainMenuView: View {
                 Label("MALÁ VÝPRAVA. VELKÝ SVĚT.", systemImage: "safari")
                     .font(.caption.bold()).tracking(1).foregroundStyle(Palette.highlight)
                 Spacer(minLength: 0)
-                Image(systemName: "globe.europe.africa.fill").font(.system(size: 45)).foregroundStyle(Palette.highlight)
-                    .accessibilityHidden(true)
+                Button { model.openProfile() } label: {
+                    Image(systemName: "person.crop.circle")
+                        .font(.system(size: 32))
+                        .foregroundStyle(Palette.highlight)
+                        .frame(width: 45, height: 45)
+                        .background(Palette.card, in: Circle())
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Profil hráče")
+                .accessibilityIdentifier("profile.open")
             }
             Text("Kolik světa\nznáte?").font(.system(.largeTitle, design: .rounded, weight: .bold))
                 .accessibilityAddTraits(.isHeader)

@@ -3,13 +3,24 @@ import Combine
 
 @MainActor
 final class AppViewModel: ObservableObject {
-    enum Screen: Equatable { case menu, quiz, results }
+    enum Screen: Equatable { case menu, quiz, results, profile }
     @Published var settings: GameSettings { didSet { settings.save() } }
     @Published private(set) var countries: [Country] = []
     @Published private(set) var session: QuizSession?
     @Published private(set) var screen: Screen = .menu
     @Published var error: String?
     @Published private(set) var countrySelection: String?
+    @Published private(set) var profileState: ProfileState?
+    @Published private(set) var profileError: String?
+    private let injectedProfileRepository: (any ProfileRepository)?
+    private var progression: ProgressionCoordinator?
+    private var profileUpdates: AnyCancellable?
+    var recordedRun: QuizSessionRecord? { progression?.current }
+    var recordedAwards: [XPTransaction] {
+        guard let id = recordedRun?.id else { return [] }
+        return profileState?.ledger.filter { $0.id.sessionID == id } ?? []
+    }
+
     private var mapRepository: CountryMapRepository?
     private var seaMapRepository: SeaMapRepository?
     @Published private(set) var seas: [Sea] = []
@@ -31,7 +42,7 @@ final class AppViewModel: ObservableObject {
     }
     func submitSelectedCountry() {
         guard canSubmitCountry, let countrySelection else { return }
-        session?.submit(countrySelection)
+        accept(countrySelection)
     }
     private let testing = ProcessInfo.processInfo.arguments.contains("--ui-testing")
 
@@ -42,10 +53,12 @@ final class AppViewModel: ObservableObject {
         #endif
         return testing ? 42 : .random(in:.min ... .max)
     }
-    init() {
+    init(profileRepository: (any ProfileRepository)? = nil) {
+        injectedProfileRepository = profileRepository
         settings = ProcessInfo.processInfo.arguments.contains("--ui-testing") ? GameSettings() : GameSettings.restore()
         reload()
         normalizeQuestionCount()
+        loadProfile()
         #if DEBUG && !SWIFT_PACKAGE
         prepareSnapshotIfRequested()
         #endif
@@ -98,17 +111,71 @@ final class AppViewModel: ObservableObject {
             error = nil
         } catch { self.error = error.localizedDescription }
     }
+    func loadProfile() {
+        guard progression == nil else { return }
+        do {
+            let coordinator: ProgressionCoordinator
+            if let injectedProfileRepository {
+                coordinator = try ProgressionCoordinator(repository: injectedProfileRepository)
+            } else if testing || ProcessInfo.processInfo.arguments.contains("--snapshot-game")
+                        || ProcessInfo.processInfo.arguments.contains("--snapshot-results") {
+                coordinator = try ProgressionCoordinator(repository: MemoryProfileRepository())
+            } else {
+                coordinator = try ProgressionCoordinator.applicationSupport()
+            }
+            progression = coordinator
+            profileUpdates = coordinator.updates.sink { [weak self] value in self?.profileState = value }
+            profileError = nil
+        } catch {
+            profileError = (error as? ProfileStoreError)?.localizedDescription ?? ProfileStoreError.unavailable.localizedDescription
+        }
+    }
+
+    func openProfile() { screen = .profile }
+
+    func editProfile(name: String, avatar: ProfileAvatar) throws {
+        guard let progression else { throw ProfileStoreError.unavailable }
+        try progression.edit(name: name, avatar: avatar)
+    }
+
+    func questionPresented(_ id: Int) {
+        guard screen == .quiz, session?.selectedID == nil, session?.question?.id == id else { return }
+        progression?.present(questionID: id)
+    }
+
+    func sceneFocusChanged(active: Bool) {
+        do { try progression?.focusChanged(active: active) }
+        catch { self.error = error.localizedDescription }
+    }
+
     func start() {
         do {
             if (settings.mode == .country || settings.mode == .aroundWorld) && mapRepository == nil { mapRepository = try CountryMapRepository.load(countries:countries) }
             if (settings.mode == .seas || settings.mode == .aroundWorld) && seaMapRepository == nil { seaMapRepository = try SeaMapRepository.load() }
+            let seed = sessionSeed
+            let next = try QuizSession(countries: countries, seas: seas, settings: settings, seed: seed)
+            if let progression {
+                try progression.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
+                    }
             countrySelection = nil
-            session = try QuizSession(countries: countries, seas: seas, settings: settings, seed: sessionSeed)
+            session = next
             error = nil
             screen = .quiz
         } catch { self.error = error.localizedDescription }
     }
-    func submit(_ id: String) { guard session?.question?.mode.isMapQuiz == false else { return }; session?.submit(id) }
+    func submit(_ id: String) {
+        guard session?.question?.mode.isMapQuiz == false else { return }
+        accept(id)
+    }
+
+    private func accept(_ id: String) {
+        guard screen == .quiz, var updated = session, let question = updated.question, updated.submit(id) else { return }
+        do {
+            // The engine's accepted answer and its reward become visible only after the durable write.
+            try progression?.submit(question: question, selectedID: id, sequence: updated.answered)
+            session = updated
+        } catch { self.error = error.localizedDescription }
+    }
     func advance() {
         do {
             let previous=session?.question?.id
@@ -117,8 +184,28 @@ final class AppViewModel: ObservableObject {
             if session?.isFinished == true { screen = .results }
         } catch { self.error = error.localizedDescription }
     }
-    func finish() { session?.finish(); screen = .results }
-    func home() { session = nil; countrySelection=nil; screen = .menu }
+    func finish() {
+        guard screen == .quiz, closeRun() else { return }
+        session?.finish()
+        screen = .results
+    }
+
+    func home() {
+        guard screen != .quiz || closeRun() else { return }
+        session = nil
+        countrySelection = nil
+        screen = .menu
+    }
+
+    private func closeRun() -> Bool {
+        do {
+            try progression?.leave()
+            return true
+        } catch {
+            self.error = error.localizedDescription
+            return false
+        }
+    }
     func playAgain() {
         if let session { settings = session.settings }
         start()

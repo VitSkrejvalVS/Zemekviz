@@ -36,8 +36,47 @@ final class GeographyQuizUITests: XCTestCase {
         app.buttons["Pokračovat ve hře"].tap()
         XCTAssertTrue(app.buttons["home"].exists)
         tap("home"); app.buttons["Ukončit hru"].tap()
-        XCTAssertTrue(app.buttons["continent.all"].exists)
+        XCTAssertTrue(app.scrollViews["mainMenu"].waitForExistence(timeout: 5))
     }
+    func testProfileEditingXPAndHistory() {
+        tap("profile.open")
+        XCTAssertEqual(app.staticTexts["profile.name"].label, "Cestovatel")
+        tap("profile.edit")
+        let name = app.textFields["profile.edit.name"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: "Cestovatel".count) + "Jana")
+        tap("profile.edit.save")
+        XCTAssertEqual(app.staticTexts["profile.name"].label, "Jana")
+        tap("profile.home")
+
+        tap("mode.flags")
+        tap("start")
+        for _ in 0..<3 {
+            let flag = app.images.matching(NSPredicate(format: "identifier BEGINSWITH 'question.flag.'")).firstMatch
+            XCTAssertTrue(flag.waitForExistence(timeout: 5))
+            let countryID = String(flag.identifier.split(separator: ".").last!)
+            tap("answer.\(countryID)")
+            tap("next")
+        }
+        tap("finish")
+        XCTAssertTrue(app.staticTexts["results.summary"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["results.summary"].label, "3 / 3 správně")
+        let xp = app.descendants(matching: .any).matching(identifier: "results.xp").firstMatch
+        for _ in 0..<5 where !xp.isHittable { app.swipeUp() }
+        XCTAssertEqual(xp.value as? String, "+26 XP")
+
+        app.swipeDown(velocity: .fast)
+        app.swipeDown(velocity: .fast)
+        tap("results.home")
+        tap("profile.open")
+        XCTAssertTrue(app.staticTexts["profile.level"].label.contains("26 XP"))
+        tap("Historie")
+        tap("profile.history.run")
+        XCTAssertTrue(app.staticTexts["Ukončeno hráčem"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Vlajky"].exists)
+    }
+
     func testTenQuestionsCorrectAndIncorrectFeedback() throws {
         tap("count.10"); tap("start")
         let data = try Data(contentsOf: Bundle(for: Self.self).url(forResource: "countries", withExtension: "json")!)
@@ -64,19 +103,35 @@ final class GeographyQuizUITests: XCTestCase {
         XCTAssertTrue(app.scrollViews["mainMenu"].waitForExistence(timeout: 5))
     }
     func testOceaniaAndCountryNameVisibility() {
-        let toggle = app.switches["settings.showCountryName"]
-        if !toggle.isHittable { app.swipeUp() }
-        toggle.tap()
+        setCountryNameVisibility(false)
         tap("continent.oceania")
-        XCTAssertFalse(app.buttons["count.20"].isEnabled)
+        let twenty = app.buttons["count.20"]
+        for _ in 0..<4 where !twenty.exists { app.swipeUp() }
+        XCTAssertTrue(twenty.exists)
+        XCTAssertFalse(twenty.isEnabled)
         tap("start")
         XCTAssertFalse(app.staticTexts["question.countryName"].exists)
         tap("home"); app.buttons["Ukončit hru"].tap()
-        if !toggle.isHittable { app.swipeUp() }
-        toggle.tap()
+        setCountryNameVisibility(true)
         tap("start")
         XCTAssertTrue(app.staticTexts["question.countryName"].exists)
     }
+
+    private func setCountryNameVisibility(_ enabled: Bool) {
+        let toggle = app.switches["settings.showCountryName"]
+        for _ in 0..<4 {
+            let visible = app.windows.firstMatch.frame.insetBy(dx: 0, dy: 24)
+            if toggle.isHittable && visible.contains(toggle.frame) { break }
+            app.swipeUp()
+        }
+        let value = enabled ? "1" : "0"
+        if toggle.value as? String != value { toggle.tap() }
+        if toggle.value as? String != value {
+            toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.91, dy: 0.5)).tap()
+        }
+        XCTAssertEqual(toggle.value as? String, value)
+    }
+
     func testIPadAnswersAreLargeAndVerticallyStacked() throws {
         guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("Kontrola rozvržení pro iPad") }
         tap("mode.flags"); tap("start")
@@ -131,13 +186,13 @@ final class GeographyQuizUITests: XCTestCase {
         let exit = app.buttons["Ukončit hru"]
         XCTAssertTrue(exit.waitForExistence(timeout: 3))
         exit.tap()
-        XCTAssertTrue(app.buttons["continent.all"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.scrollViews["mainMenu"].waitForExistence(timeout: 5))
         tap("start")
         XCTAssertTrue(home.waitForExistence(timeout: 5))
         home.tap()
         XCTAssertTrue(exit.waitForExistence(timeout: 3))
         exit.tap()
-        XCTAssertTrue(app.buttons["continent.all"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.scrollViews["mainMenu"].waitForExistence(timeout: 5))
     }
 
     private func captureDarkAppearance(_ name: String) {

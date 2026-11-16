@@ -3,19 +3,30 @@ import SwiftUI
 struct RootView: View {
     @StateObject private var model = AppViewModel()
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.scenePhase) private var scenePhase
     var body: some View {
         ZStack {
             Palette.background.ignoresSafeArea()
             switch model.screen {
             case .menu: MainMenuView(model: model)
             case .quiz:
-                if model.session?.question?.mode.isMapQuiz == true { CountryQuizView(model:model) }
-                else { QuizView(model:model) }
+                let id = model.session?.question?.id
+                Group {
+                    if model.session?.question?.mode.isMapQuiz == true { CountryQuizView(model: model) }
+                    else { QuizView(model: model) }
+                }
+                .task(id: id) {
+                    if let id, !Task.isCancelled { model.questionPresented(id) }
+                }
             case .results: ResultsView(model: model)
+            case .profile: ProfileView(model: model)
             }
         }
-        .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: model.screen)
-        .alert("Hru se nepodařilo připravit", isPresented: Binding(get: { model.error != nil }, set: { if !$0 { model.error = nil } })) {
+        .animation(reduceMotion || model.screen == .quiz ? nil : .easeInOut(duration: 0.2), value: model.screen)
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            model.sceneFocusChanged(active: phase == .active)
+        }
+        .alert("Hru se nepodařilo zpracovat", isPresented: Binding(get: { model.error != nil }, set: { if !$0 { model.error = nil } })) {
             Button("Zavřít", role: .cancel) { model.error = nil }
             Button("Zkusit znovu") { model.reload() }
         } message: { Text(model.error ?? "") }

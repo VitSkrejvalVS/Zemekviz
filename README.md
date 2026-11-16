@@ -22,6 +22,18 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 - Persisted region, mode, question count and capital-mode country-name visibility. Všechny země is a distinct finite-length choice that recomputes its total from the selected region.
 - Adaptive layouts, iPad content limits and larger vertically stacked answers, light/dark appearance, Dynamic Type, VoiceOver labels, non-colour answer feedback and Reduce Motion support.
 
+## Player progression
+
+Open **Profil hráče** to edit the local name or emblem, view rank progress, filter statistics and inspect saved answers. Each level L starts at `50 × (L − 1) × L` XP. Level 100 starts at 495,000 XP. Lifetime XP continues to accumulate.
+
+XP is calculated for a segment of Q submitted answers and C correct answers. Base XP is `2Q + 10C` and accuracy XP is `5C²/Q`, rounded half up. A completed segment adds Q XP at 50% accuracy or above. An uninterrupted, timed segment with at least 10 answers and at least 70% accuracy can earn up to 10% of base plus accuracy XP for speed. Unlimited and all-eligible games save full ten-answer checkpoints. The final all-eligible remainder is a completed segment. An early exit or recovered interruption earns half the base plus accuracy XP for the unawarded remainder, rounded half up, if it has at least three submitted answers.
+
+The app writes a versioned profile, session history, and XP ledger together to `Application Support/Zemekviz/profile.json`. Open windows have independent quizzes and share the same serialized profile store. Quiz preferences still use UserDefaults. History starts with this version. The last accepted answer in a finite game saves completion before the player advances to Results. After a relaunch, any open game becomes interrupted and keeps its saved answers and eligible XP. Its wall duration ends at the last saved activity.
+
+Active answer time excludes feedback and time away from the app. Initial per-question speed references are provisional and configurable in `TimingReferences`: Flags 6 s, Capitals 8 s, Country 18 s, Seas 16 s. Mixed games use the actual question type and Seas statistics use the displayed map. Changing quiz content, generation rules, or timing references requires updating the corresponding version for comparable personal records.
+
+The data model reserves a separate Speed Run style and timing policy, with seeded set comparison by accuracy and then continuous elapsed time. Public leaderboard verification and Speed Run gameplay are outside this release.
+
 ## Code map
 
 - `GeographyQuiz/Core`: Codable models, JSON repository, question strategies, seeded engine and value-type session rules. No UI dependency.

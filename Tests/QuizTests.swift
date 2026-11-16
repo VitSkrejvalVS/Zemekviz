@@ -99,7 +99,7 @@ final class QuizTests: XCTestCase {
 
     @MainActor
     func testAroundWorldUsesBothMapRepositoriesAndClassicAnswers() throws {
-        let model = AppViewModel()
+        let model = AppViewModel(profileRepository: MemoryProfileRepository())
         let previous = model.settings
         defer { model.settings = previous }
         model.settings = GameSettings(continent: .europe, mode: .aroundWorld, questionCount: 10)
@@ -293,7 +293,7 @@ extension QuizTests {
     @MainActor func testAppNavigationConfigurationAndReplay() async throws {
         let original = GameSettings.restore()
         defer { original.save() }
-        let model = AppViewModel()
+        let model = AppViewModel(profileRepository: MemoryProfileRepository())
         model.settings = GameSettings(questionCount: 20)
         model.selectContinent(.oceania)
         XCTAssertEqual(model.settings.questionCount, 10)
@@ -377,7 +377,7 @@ extension QuizTests {
     }
     @MainActor func testAllCountriesRecomputesLengthAfterRegionChangesAndReplay() async throws {
         let original=GameSettings.restore(); defer { original.save() }
-        let model=AppViewModel()
+        let model=AppViewModel(profileRepository: MemoryProfileRepository())
         model.settings=GameSettings(continent:.southAmerica,mode:.country,questionCount:GameSettings.allCountriesQuestionCount)
         for region: Continent? in [.southAmerica,.oceania,.europe,nil] {
             model.selectContinent(region)

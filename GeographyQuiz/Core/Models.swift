@@ -1,6 +1,6 @@
 import Foundation
 
-enum Continent: String, Codable, CaseIterable, Identifiable {
+enum Continent: String, Codable, CaseIterable, Identifiable, Sendable {
     case europe, asia, africa, northAmerica, southAmerica, oceania
     var id: String { rawValue }
     var isPlayable: Bool { true }
@@ -74,7 +74,7 @@ enum QuizSubject: Equatable {
     }
 }
 
-enum GameMode: String, Codable, CaseIterable, Identifiable {
+enum GameMode: String, Codable, CaseIterable, Identifiable, Sendable {
     case capitals, flags, country, seas, aroundWorld
     var id: String { rawValue }
     var title: String {
