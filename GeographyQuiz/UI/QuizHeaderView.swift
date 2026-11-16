@@ -9,54 +9,47 @@ struct QuizHeaderView: View {
     private var compactHome: Bool { availableWidth < 600 && typeSize >= .xxLarge }
 
     var body: some View {
-        header(session, availableWidth: availableWidth)
-            // Navigation and status stay compact; question/answer text keeps the
-            // user's full Dynamic Type setting in the surrounding quiz screen.
-            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
-    }
-
-    @ViewBuilder
-    private func header(_ s: QuizSession, availableWidth: CGFloat) -> some View {
-        // Exactly one active Menu button, with no duplicate layout candidates.
-        if availableWidth >= 360 {
+        VStack(spacing: 4) {
             HStack(spacing: 8) {
                 homeButton
                 Spacer(minLength: 0)
-                headerInfo(s)
+                headerInfo
+                    .layoutPriority(1)
                 Spacer(minLength: 0)
-                score(s)
+                VStack(alignment: .trailing, spacing: 2) {
+                    progressLabel(session)
+                    score(session)
+                }
             }
-        } else {
-            VStack(spacing: 8) {
-                HStack { homeButton; Spacer(); score(s) }
-                headerInfo(s)
-            }
+            AtlasRule()
         }
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }
 
-    private func headerInfo(_ s: QuizSession) -> some View {
-        VStack(spacing: 3) {
-            Text(s.question?.mode.title ?? s.settings.mode.title)
-                .font(.caption.weight(.semibold)).foregroundStyle(Palette.highlight)
-                .lineLimit(1).minimumScaleFactor(0.8)
+    private var headerInfo: some View {
+        VStack(spacing: 1) {
+            Text(session.question?.mode.title ?? session.settings.mode.title)
+                .font(.subheadline.weight(.semibold))
+                .lineLimit(1).minimumScaleFactor(0.72)
                 .accessibilityIdentifier("question.mode")
-            progressLabel(s)
+            if let region = session.question?.subject.continent {
+                Text(region.title).font(.caption).foregroundStyle(Palette.muted)
+                    .lineLimit(1).minimumScaleFactor(0.72)
+            }
         }
         .multilineTextAlignment(.center)
-        .fixedSize(horizontal: true, vertical: false)
     }
 
     private var homeButton: some View {
         Button(action: onHome) {
-            Group {
-                if compactHome { Image(systemName: "house") }
-                else { Label("Menu", systemImage: "house") }
+            HStack(spacing: 5) {
+                Image(systemName: "chevron.left").accessibilityHidden(true)
+                if !compactHome { Text("Menu") }
             }
-            .font(.subheadline.bold()).lineLimit(1)
-            .padding(.horizontal, compactHome ? 0 : 12)
-            .frame(minWidth: 44, minHeight: 44)
-            .background(Palette.card, in: Capsule())
-            .contentShape(Capsule())
+            .font(.subheadline.weight(.semibold)).lineLimit(1)
+            .foregroundStyle(Palette.highlight)
+            .frame(minWidth: 44, minHeight: 44, alignment: .leading)
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Hlavní menu").accessibilityIdentifier("home")
@@ -84,10 +77,10 @@ struct QuizHeaderView: View {
     }
 
     private func score(_ s: QuizSession) -> some View {
-        Label("Skóre: \(s.score)", systemImage: "sparkles")
-            .font(.subheadline.bold()).lineLimit(1).minimumScaleFactor(0.8)
-            .foregroundStyle(Palette.highlight).padding(12)
-            .background(Palette.accent.opacity(0.10), in: Capsule())
+        Text("Skóre: \(s.score)")
+            .font(.caption.monospacedDigit()).lineLimit(1).minimumScaleFactor(0.75)
+            .dynamicTypeSize(...DynamicTypeSize.large)
+            .foregroundStyle(Palette.muted)
             .accessibilityIdentifier("score")
     }
 }

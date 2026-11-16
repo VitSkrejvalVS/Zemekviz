@@ -3,6 +3,7 @@ import SwiftUI
 struct MapTapQuizView: View {
     @ObservedObject var model: AppViewModel
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var camera = MapCamera()
     @State private var confirmHome = false
 
@@ -12,16 +13,16 @@ struct MapTapQuizView: View {
                 VStack(spacing: 8) {
                     QuizHeaderView(session: session, availableWidth: geometry.size.width) { confirmHome = true }
                     if sizeClass == .regular && geometry.size.width > geometry.size.height {
-                        HStack(spacing: 16) {
+                        HStack(spacing: 24) {
                             map(context, feedback: feedback)
-                                .frame(width: geometry.size.width * 0.57)
-                            ScrollView {
-                                VStack(spacing: 16) {
-                                    prompt(context)
-                                    controls(session)
-                                }.frame(maxWidth: .infinity).padding(.vertical, 12)
+                                .frame(width: (geometry.size.width - 68) * 0.65)
+                            ViewThatFits(in: .vertical) {
+                                tabletDetails(context, session: session)
+                                ScrollView { tabletDetails(context, session: session) }
                             }
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
                         }
+                        .padding(.top, 8)
                     } else {
                         ViewThatFits(in: .vertical) {
                             VStack(spacing: 10) {
@@ -39,7 +40,7 @@ struct MapTapQuizView: View {
                         }
                     }
                 }
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 22)
                 .padding(.vertical, 8)
                 .onChange(of: context.region) { _, _ in camera.reset() }
             } else {
@@ -57,17 +58,27 @@ struct MapTapQuizView: View {
         }
     }
 
+    private func tabletDetails(_ context: CountryQuestionContext, session: QuizSession) -> some View {
+        VStack(alignment: .leading, spacing: 22) {
+            prompt(context)
+            AtlasRule()
+            controls(session)
+        }
+        .padding(.vertical, 12)
+    }
+
     private func prompt(_ context: CountryQuestionContext) -> some View {
-        VStack(spacing: 3) {
-            Text("\(context.region.title) · Najděte na mapě")
-                .font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
+        VStack(alignment: .leading, spacing: 4) {
             Text(context.question.subject.nameCs)
-                .font(.title2.bold())
+                .font(AtlasTypography.display(sizeClass == .regular ? 60 : 54))
+                .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("mapTap.target")
+            Text(context.question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
+                .font(.subheadline).foregroundStyle(Palette.muted)
+                .fixedSize(horizontal: false, vertical: true)
         }
-        .frame(maxWidth: .infinity)
-        .multilineTextAlignment(.center)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     private func map(_ context: CountryQuestionContext, feedback: MapTapFeedback) -> some View {
@@ -87,11 +98,19 @@ struct MapTapQuizView: View {
                 .accessibilityValue("\(session.completedMapIDs.count) z \(session.questionLimit)")
                 .accessibilityIdentifier("mapTap.completed")
             }
-            if let selected = session.selectedID, let question = session.question {
-                answerFeedback(question, selected: selected, revealAfterMiss: session.settings.showMapAnswerAfterMiss)
-                PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
-                    .accessibilityIdentifier("next")
+            if let question = session.question {
+                Group {
+                    if let selected = session.selectedID {
+                        answerFeedback(question, selected: selected, revealAfterMiss: session.settings.showMapAnswerAfterMiss)
+                    } else if !typeSize.isAccessibilitySize {
+                        Color.clear.frame(height: 48).accessibilityHidden(true)
+                    }
+                }
+                .frame(minHeight: typeSize.isAccessibilitySize ? 0 : 48)
             }
+            PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
+                .disabled(session.selectedID == nil)
+                .accessibilityIdentifier("next")
             if session.questionLimit == 0 {
                 Button("Ukončit a zobrazit výsledky") { model.finish() }
                     .font(.subheadline).frame(minHeight: 44).accessibilityIdentifier("finish")

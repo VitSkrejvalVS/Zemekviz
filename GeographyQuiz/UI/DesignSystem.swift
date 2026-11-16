@@ -1,68 +1,99 @@
+import CoreText
 import SwiftUI
 
 enum Palette {
-    static let accent = Color(red: 0.03, green: 0.43, blue: 0.39)
-    static let highlight = Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.45, green: 0.84, blue: 0.75, alpha: 1) : UIColor(red: 0.03, green: 0.43, blue: 0.39, alpha: 1) })
-    // No blue existed in the original palette; use Apple's adaptive semantic blue.
-    static let mapHighlight = Color(uiColor: .systemBlue)
-    static let mapLand = Color(uiColor: .secondarySystemGroupedBackground)
-    static let mapWater = Color(red: 0.79, green: 0.88, blue: 0.92)
-    static let mapBorder = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor.white.withAlphaComponent(0.28)
-            : UIColor(red: 0.28, green: 0.35, blue: 0.40, alpha: 1)
-    })
-    static let background = Color(uiColor: .systemGroupedBackground)
-    static let card = Color(uiColor: .secondarySystemGroupedBackground)
-    static let correct = Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.45, green: 0.86, blue: 0.55, alpha: 1) : UIColor(red: 0.08, green: 0.43, blue: 0.22, alpha: 1) })
-    static let incorrect = Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 1, green: 0.48, blue: 0.50, alpha: 1) : UIColor(red: 0.72, green: 0.12, blue: 0.16, alpha: 1) })
-}
-struct CardStyle: ViewModifier {
-    func body(content: Content) -> some View {
-        content.padding(20).background(Palette.card, in: RoundedRectangle(cornerRadius: 24))
-            .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(.primary.opacity(0.04)))
+    static let background = adaptive(0xF6F2E7, 0x192823)
+    static let card = adaptive(0xECE7D9, 0x24362F)
+    static let ink = adaptive(0x162E2A, 0xF3EDDC)
+    static let muted = adaptive(0x4E6158, 0xBACABE)
+    static let separator = adaptive(0xC9CFC2, 0x495B50)
+    static let accent = adaptive(0x075A4B, 0x85D1B3)
+    static let highlight = accent
+    static let onAccent = adaptive(0xFFFFFF, 0x16342A)
+    static let selection = adaptive(0xDCE9DD, 0x274C40)
+    static let selectionBorder = adaptive(0x78988A, 0x8BA79C)
+    static let mapHighlight = adaptive(0x246C95, 0x8DCFF1)
+    static let mapLand = adaptive(0xF4EFDC, 0x3F5045)
+    static let mapWater = adaptive(0xC7DEDF, 0x27454E)
+    static let mapBorder = adaptive(0x617E77, 0x8BA79C)
+    static let correct = adaptive(0x216947, 0x6BC999)
+    static let incorrect = adaptive(0xA13634, 0xFF9389)
+
+    private static func adaptive(_ light: UInt32, _ dark: UInt32) -> Color {
+        Color(uiColor: UIColor { traits in
+            let value = traits.userInterfaceStyle == .dark ? dark : light
+            return UIColor(red: CGFloat((value >> 16) & 255) / 255,
+                           green: CGFloat((value >> 8) & 255) / 255,
+                           blue: CGFloat(value & 255) / 255, alpha: 1)
+        })
     }
 }
-extension View { func quizCard() -> some View { modifier(CardStyle()) } }
+
+enum AtlasTypography {
+    private static let displayName: String? = {
+        let name = "InstrumentSerif-Regular"
+        if let url = Bundle.main.url(forResource: name, withExtension: "ttf") {
+            CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
+        }
+        return UIFont(name: name, size: 17) == nil ? nil : name
+    }()
+
+    static func display(_ size: CGFloat, relativeTo style: Font.TextStyle = .largeTitle) -> Font {
+        if let displayName { return .custom(displayName, size: size, relativeTo: style) }
+        return .system(style, design: .serif)
+    }
+}
+
+struct CardStyle: ViewModifier {
+    func body(content: Content) -> some View {
+        content.padding(16)
+            .background(Palette.card, in: RoundedRectangle(cornerRadius: 12))
+    }
+}
+
+extension View {
+    func quizCard() -> some View { modifier(CardStyle()) }
+}
+
+struct AtlasRule: View {
+    var body: some View {
+        Rectangle().fill(Palette.separator).frame(height: 1)
+            .accessibilityHidden(true)
+    }
+}
+
 struct PrimaryButton: View {
     let title: String
-    var icon: String = "arrow.right"
+    var icon: String? = nil
     let action: () -> Void
+    @Environment(\.isEnabled) private var isEnabled
+
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 12) {
+            HStack(spacing: 10) {
                 Text(title).font(.headline)
-                Image(systemName: icon).accessibilityHidden(true)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let icon { Image(systemName: icon).accessibilityHidden(true) }
             }
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 18).padding(.horizontal)
-            .foregroundStyle(.white)
-            .background(Palette.accent, in: RoundedRectangle(cornerRadius: 18))
-            .contentShape(RoundedRectangle(cornerRadius: 18))
+            .frame(maxWidth: .infinity, minHeight: 49)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 4)
+            .foregroundStyle(isEnabled ? Palette.onAccent : Palette.muted)
+            .background(isEnabled ? Palette.accent : Palette.card, in: RoundedRectangle(cornerRadius: 10))
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
     }
 }
-struct SectionTitle: View {
-    let number: String
-    let title: String
-    var body: some View {
-        HStack(spacing: 10) {
-            Text(number).font(.caption.bold()).foregroundStyle(Palette.highlight)
-                .padding(8).background(Palette.accent.opacity(0.10), in: Circle())
-            Text(title).font(.title3.bold())
-        }.accessibilityElement(children: .combine).accessibilityAddTraits(.isHeader)
-    }
-}
+
 struct FlagView: View {
     let country: Country
+
     var body: some View {
         Image(country.flagAsset).resizable().scaledToFit()
-            .padding(20).frame(maxWidth: .infinity, maxHeight: 310)
-            .background(Color.white.opacity(0.94), in: RoundedRectangle(cornerRadius: 24))
-            .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(.black.opacity(0.06)))
-            .shadow(color: .black.opacity(0.07), radius: 16, y: 8)
-            // Naming the country here would disclose the answer to VoiceOver users.
+            .padding(.horizontal, 46).padding(.vertical, 20)
+            .frame(maxWidth: .infinity, maxHeight: 310)
+            .background(Palette.card, in: RoundedRectangle(cornerRadius: 10))
             .accessibilityLabel("Vlajka hledaného státu")
             .accessibilityIdentifier("question.flag.\(country.id)")
     }

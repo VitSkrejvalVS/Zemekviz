@@ -36,7 +36,7 @@ struct CountryMapView: View {
                     onMapTap(id)
                 }
                 mapCanvas(map, bounds: bounds, size: geometry.size, interactive: true)
-                    .contentShape(RoundedRectangle(cornerRadius: 24))
+                    .contentShape(RoundedRectangle(cornerRadius: 12))
                     .gesture(drag.exclusively(before: tap))
                     .simultaneousGesture(MagnificationGesture().updating($magnification) { value, state, _ in state = value }
                         .onEnded { camera.zoom(by: Double($0), maximum: zoomLimit) })
@@ -59,17 +59,20 @@ struct CountryMapView: View {
                 VStack {
                     HStack {
                         Spacer()
-                        VStack(spacing:4) {
-                            HStack(spacing:4) {
-                                mapButton("plus",label:"Přiblížit mapu",id:"country.zoomIn") { camera.zoom(by:1.6,maximum:zoomLimit) }
-                                mapButton("minus",label:"Oddálit mapu",id:"country.zoomOut") { camera.zoom(by:1/1.6,maximum:zoomLimit) }
+                        HStack(spacing: 4) {
+                            mapButton("plus", label: "Přiblížit mapu", id: "country.zoomIn") {
+                                camera.zoom(by: 1.6, maximum: zoomLimit)
                             }
-                            HStack(spacing:4) {
-                                if tapFeedback == nil {
-                                    mapButton("scope", label: focused ? "Zobrazit celý kontinent" : "Přiblížit zvýrazněné území",
-                                              id: "country.focus") { focused.toggle(); camera.reset() }
-                                }
-                                mapButton("arrow.counterclockwise",label:"Obnovit výchozí mapu",id:"country.resetMap") { focused=false; camera.reset() }
+                            mapButton("minus", label: "Oddálit mapu", id: "country.zoomOut") {
+                                camera.zoom(by: 1/1.6, maximum: zoomLimit)
+                            }
+                            if tapFeedback == nil {
+                                mapButton("scope", label: focused ? "Zobrazit celý kontinent" : "Přiblížit zvýrazněné území",
+                                          id: "country.focus") { focused.toggle(); camera.reset() }
+                            }
+                            mapButton("arrow.counterclockwise", label: "Obnovit výchozí mapu", id: "country.resetMap") {
+                                focused = false
+                                camera.reset()
                             }
                         }
                     }
@@ -83,14 +86,15 @@ struct CountryMapView: View {
                 }.padding(8)
             }
             .background(Palette.background)
-            .clipShape(RoundedRectangle(cornerRadius:24))
-            .overlay(RoundedRectangle(cornerRadius:24).strokeBorder(Palette.mapBorder.opacity(0.5)))
+            .clipShape(RoundedRectangle(cornerRadius:12))
+            .overlay(RoundedRectangle(cornerRadius:12).strokeBorder(Palette.mapBorder.opacity(0.5)))
         }
     }
     private func mapButton(_ icon: String,label: String,id: String,action: @escaping () -> Void) -> some View {
         Button(action:action) {
             Image(systemName:icon).font(.system(size: 17, weight: .bold)).frame(width:44,height:44)
-                .foregroundStyle(Palette.highlight).background(Palette.card,in:RoundedRectangle(cornerRadius:10))
+                .foregroundStyle(Palette.ink).background(Palette.background, in: RoundedRectangle(cornerRadius: 7))
+                .overlay(RoundedRectangle(cornerRadius: 7).strokeBorder(Palette.mapBorder))
                 .contentShape(Rectangle())
         }.buttonStyle(.plain).accessibilityLabel(label).accessibilityIdentifier(id)
     }
@@ -109,7 +113,6 @@ struct CountryMapView: View {
 
     private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, scale: Double) {
         let border = colorScheme == .light ? 1.2 : 0.7
-        let neutralWater = colorScheme == .light ? Palette.mapWater : Palette.background
         if !isSea { drawLand(map, in: graphics, scale: scale, border: border) }
         // Paint the same smaller-area priority used for taps. A pending sea
         // remains neutral even where it overlaps a filled, larger sea.
@@ -122,7 +125,7 @@ struct CountryMapView: View {
                 if feedback.completed.contains(shape.id) {
                     fill = isSea ? Palette.correct : Palette.correct.opacity(0.75)
                 } else {
-                    fill = isSea ? neutralWater : nil
+                    fill = isSea ? Palette.mapWater : nil
                 }
             }
             if let fill {
@@ -194,6 +197,6 @@ struct CountryMapView: View {
             }
         }
         .frame(width: size.width, height: size.height)
-        .background(colorScheme == .light ? Palette.mapWater : .clear)
+        .background(Palette.mapWater)
     }
 }

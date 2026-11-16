@@ -14,6 +14,12 @@ struct MapTapFeedback: Equatable {
     let temporary: Temporary?
 }
 
+struct MissedQuizAnswer: Identifiable, Equatable {
+    let id: Int
+    let selected: String
+    let correct: String
+}
+
 struct QuizSession {
     let settings: GameSettings
     /// Resolved finite length; zero retains the existing unlimited behavior.
@@ -31,6 +37,7 @@ struct QuizSession {
     private(set) var selectedID: String?
     private(set) var score = 0
     private(set) var answered = 0
+    private(set) var missedAnswers: [MissedQuizAnswer] = []
     private(set) var isFinished = false
     var result: GameResult { GameResult(answered: answered, correct: score, elapsedTime: elapsedTime) }
     var isMapCompletion: Bool { mapInteraction == .tapMap && settings.isAllCountries }
@@ -69,14 +76,16 @@ struct QuizSession {
     /// The only score mutation path. Invalid and duplicate submissions are ignored.
     @discardableResult mutating func submit(_ optionID: String) -> Bool {
         guard !isFinished, selectedID == nil, !completedMapIDs.contains(optionID),
-              let question, question.options.contains(where: { $0.id == optionID }) else { return false }
+              let question, let option = question.options.first(where: { $0.id == optionID }) else { return false }
         selectedID = optionID
         answered += 1
         if optionID == question.correctID {
             score += 1
             if isMapCompletion { completedMapIDs.insert(optionID) }
-        } else if isMapCompletion {
-            retries.append(question)
+        } else {
+            let correct = question.options.first { $0.id == question.correctID }?.text ?? question.subject.nameCs
+            missedAnswers.append(MissedQuizAnswer(id: question.id, selected: option.text, correct: correct))
+            if isMapCompletion { retries.append(question) }
         }
         if isLastQuestion, let startedAt {
             elapsedTime = startedAt.duration(to: now())

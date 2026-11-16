@@ -6,93 +6,136 @@ struct ResultsView: View {
     @State private var milestoneVisible = false
 
     var body: some View {
+        VStack(spacing: 0) {
+            resultsContent
+            resultActions
+        }
+    }
+
+    private var resultsContent: some View {
         ScrollView {
-            if let result = model.session?.result {
-                VStack(spacing: 28) {
+            if let session = model.session {
+                let result = session.result
+                VStack(alignment: .leading, spacing: 18) {
                     HStack {
-                        Button { model.home() } label: { Label("Hlavní menu", systemImage: "house") }.accessibilityIdentifier("results.home")
+                        Button { model.home() } label: { Label("Menu", systemImage: "chevron.left") }
+                            .frame(minHeight: 44)
+                            .accessibilityLabel("Hlavní menu")
+                            .accessibilityIdentifier("results.home")
                         Spacer()
+                        Text(session.settings.mode.title).font(.subheadline.weight(.semibold))
                     }
-                    Image(systemName: "globe.europe.africa.fill").font(.system(size: 58)).foregroundStyle(Palette.highlight).accessibilityHidden(true)
-                    VStack(spacing: 10) {
-                        Text(model.recordedRun?.status == .endedByUser ? "Výprava ukončena" : "Výprava dokončena").font(.caption.bold()).tracking(2).foregroundStyle(Palette.highlight)
-                        Text("Výsledky").font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
-                        Text(result.answered == 0 ? "Každá cesta začíná první otázkou." : "Každá otázka vás posouvá o kousek dál.").foregroundStyle(.secondary).multilineTextAlignment(.center)
-                    }
-                    ZStack {
-                        Circle().stroke(Palette.accent.opacity(0.10), lineWidth: 18)
-                        Circle().trim(from: 0, to: Double(result.accuracy) / 100)
-                            .stroke(Palette.accent, style: StrokeStyle(lineWidth: 18, lineCap: .round)).rotationEffect(.degrees(-90))
-                        VStack(spacing: 6) {
-                            Text("\(result.accuracy) %").font(.system(.largeTitle, design: .rounded, weight: .bold))
-                            Text("Úspěšnost").font(.subheadline).foregroundStyle(.secondary)
-                        }
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                        .padding(.horizontal, 28)
-                        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-                    }.frame(width: 205, height: 205).padding(12)
-                        .accessibilityElement(children: .ignore).accessibilityLabel("Úspěšnost: \(result.accuracy) procent")
-                    VStack(spacing: 8) {
-                        Text("\(result.correct) / \(result.answered) správně")
-                            .font(.title2.bold()).accessibilityIdentifier("results.summary")
+                    AtlasRule()
+                    Text("Výsledky").font(AtlasTypography.display(56)).accessibilityAddTraits(.isHeader)
+                    Text("\(Text("\(result.correct) / \(result.answered)").font(AtlasTypography.display(60))) správně")
+                        .font(.body).accessibilityIdentifier("results.summary")
+                    if (1...20).contains(result.answered) { answerStrip(session) }
+                    VStack(alignment: .leading, spacing: 12) {
+                        AtlasRule()
+                        resultRow("Úspěšnost", "\(result.accuracy) %")
                         if let elapsed = result.elapsedTime {
                             let time = elapsed.formatted(.time(pattern: elapsed >= .seconds(3600) ? .hourMinuteSecond : .minuteSecond))
-                            Label("Čas hry \(time)", systemImage: "stopwatch")
-                                .font(.headline.monospacedDigit())
-                                .foregroundStyle(Palette.highlight)
+                            resultRow("Čas hry", time)
                                 .accessibilityIdentifier("results.elapsed")
                         }
-                        if let run = model.recordedRun, let total = run.endingLifetimeXP {
-                            progressionSummary(totalXP: total)
+                        if session.isMapCompletion {
+                            resultRow("Dokončená území", "\(session.completedMapIDs.count) / \(session.questionLimit)")
                         }
+                        resultRow("Nesprávné odpovědi", result.incorrect.formatted())
+                        AtlasRule()
                     }
-                    VStack(spacing: 16) {
-                        if let session = model.session, session.isMapCompletion {
-                            stat("Území v mapě", value: session.questionLimit, icon: "map")
-                            Divider()
-                            stat("Dokončená území", value: session.completedMapIDs.count, icon: "checkmark.seal", color: Palette.correct)
-                            Divider()
-                        }
-                        stat(model.session?.isMapCompletion == true ? "Celkem pokusů" : "Celkem otázek",
-                             value: result.answered, icon: "square.stack")
-                        Divider()
-                        stat("Správné odpovědi", value: result.correct, icon: "checkmark.circle", color: Palette.correct)
-                        Divider()
-                        stat("Nesprávné odpovědi", value: result.incorrect, icon: "xmark.circle", color: Palette.incorrect)
-                    }.quizCard()
-                    VStack(spacing: 12) {
-                        PrimaryButton(title: "Hrát znovu", icon: "arrow.clockwise") { model.playAgain() }.accessibilityIdentifier("playAgain")
-                        Button("Hlavní menu") { model.home() }.font(.headline).padding(16).frame(maxWidth: .infinity)
-                            .background(Palette.card, in: RoundedRectangle(cornerRadius: 18)).accessibilityIdentifier("results.menu")
-                    }
+                    if !session.missedAnswers.isEmpty { missedAnswers(session.missedAnswers) }
                     if let run = model.recordedRun, let total = run.endingLifetimeXP {
-                        VStack(alignment: .leading, spacing: 16) {
+                        VStack(alignment: .leading, spacing: 12) {
+                            progressionSummary(totalXP: total)
                             XPBreakdownView(breakdown: earnedXP)
-                            Divider()
-                            Text("\(total.formatted()) XP celkem").foregroundStyle(.secondary)
+                            AtlasRule()
+                            Text("\(total.formatted()) XP celkem").foregroundStyle(Palette.muted)
                             RunTimeView(run: run)
                         }.quizCard()
                     } else if let error = model.profileError {
-                        Text(error).font(.footnote).foregroundStyle(.secondary)
+                        Text(error).font(.footnote).foregroundStyle(Palette.muted)
                     }
-                }.padding(24).frame(maxWidth: 580).frame(maxWidth: .infinity)
+                }
+                .padding(.horizontal, 22).padding(.bottom, 24)
+                .frame(maxWidth: 640).frame(maxWidth: .infinity)
             }
-        }.accessibilityIdentifier("resultsScreen")
+        }
+        .accessibilityIdentifier("resultsScreen")
     }
+
+    private var resultActions: some View {
+        VStack(spacing: 4) {
+            AtlasRule()
+            PrimaryButton(title: "Hrát znovu") { model.playAgain() }.accessibilityIdentifier("playAgain")
+            Button("Hlavní menu") { model.home() }
+                .font(.subheadline.weight(.semibold))
+                .frame(minHeight: 44)
+                .accessibilityIdentifier("results.menu")
+        }
+        .padding(.horizontal, 22).padding(.top, 8)
+        .frame(maxWidth: 640).frame(maxWidth: .infinity)
+        .background(Palette.background)
+    }
+
+    private func resultRow(_ title: String, _ value: String) -> some View {
+        HStack {
+            Text(title)
+            Spacer(minLength: 8)
+            Text(value).font(.headline.monospacedDigit())
+        }
+        .accessibilityElement(children: .combine)
+    }
+
+    private func answerStrip(_ session: QuizSession) -> some View {
+        let missedIDs = Set(session.missedAnswers.map(\.id))
+        return HStack(spacing: 4) {
+            ForEach(1...session.answered, id: \.self) { id in
+                RoundedRectangle(cornerRadius: 2)
+                    .fill(missedIDs.contains(id) ? Palette.incorrect : Palette.correct)
+                    .frame(height: 6)
+            }
+        }
+        .accessibilityHidden(true)
+    }
+
+    private func missedAnswers(_ answers: [MissedQuizAnswer]) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Chybné odpovědi").font(.headline).accessibilityAddTraits(.isHeader)
+            LazyVStack(alignment: .leading, spacing: 12) {
+                ForEach(answers.prefix(3)) { answer in missedAnswerRow(answer) }
+                if answers.count > 3 {
+                    DisclosureGroup("Další chyby (\(answers.count - 3))") {
+                        ForEach(answers.dropFirst(3)) { answer in missedAnswerRow(answer) }
+                    }
+                }
+            }
+            .accessibilityIdentifier("results.missedAnswers")
+        }
+    }
+
+    private func missedAnswerRow(_ answer: MissedQuizAnswer) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(answer.correct).font(.body.weight(.semibold))
+            Text("Vybráno: \(answer.selected)").font(.subheadline).foregroundStyle(Palette.muted)
+            AtlasRule()
+        }
+        .accessibilityElement(children: .combine)
+    }
+
     private var earnedXP: XPBreakdown { .sum(model.recordedAwards.map(\.breakdown)) }
 
     private func progressionSummary(totalXP: Int64) -> some View {
         let before = PlayerLevel(xp: totalXP - earnedXP.total)
         let after = PlayerLevel(xp: totalXP)
         let newRank = before.rank.id != after.rank.id
-        return VStack(spacing: 8) {
+        return VStack(alignment: .leading, spacing: 8) {
             Label("+\(earnedXP.total.formatted()) XP", systemImage: "sparkles")
                 .font(.title3.bold())
                 .foregroundStyle(Palette.highlight)
                 .accessibilityIdentifier("results.earnedXP")
             if before.number != after.number {
-                VStack(spacing: 6) {
+                VStack(alignment: .leading, spacing: 6) {
                     Label(newRank ? "Nová hodnost" : "Vyšší úroveň",
                           systemImage: newRank ? after.rank.icon : "arrow.up.circle")
                         .font(newRank ? .title2.bold() : .headline)
@@ -109,14 +152,7 @@ struct ResultsView: View {
             } else {
                 Text("Úroveň \(after.number) · \(after.title)").font(.headline)
             }
-        }.multilineTextAlignment(.center)
+        }
     }
 
-    private func stat(_ title: String, value: Int, icon: String, color: Color = .primary) -> some View {
-        HStack {
-            Label(title, systemImage: icon).foregroundStyle(color)
-            Spacer()
-            Text("\(value)").font(.headline)
-        }.accessibilityElement(children: .combine)
-    }
 }

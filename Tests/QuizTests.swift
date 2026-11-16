@@ -9,6 +9,22 @@ import UIKit
 #endif
 
 final class QuizTests: XCTestCase {
+    func testMissReviewRecordsOnlyAcceptedWrongAnswersAndSurvivesAdvancing() throws {
+        let countries = try CountryRepository.load()
+        var session = try QuizSession(countries: countries, settings: .init(mode: .capitals, questionCount: 10), seed: 42)
+        let question = try XCTUnwrap(session.question)
+        let correct = try XCTUnwrap(question.options.first { $0.id == question.correctID })
+        let wrong = try XCTUnwrap(question.options.first { $0.id != question.correctID })
+        XCTAssertFalse(session.submit("invalid"))
+        XCTAssertTrue(session.submit(wrong.id))
+        XCTAssertFalse(session.submit(correct.id))
+        try session.advance()
+        XCTAssertTrue(session.submit(try XCTUnwrap(session.question).correctID))
+        XCTAssertEqual(session.missedAnswers, [
+            MissedQuizAnswer(id: question.id, selected: wrong.text, correct: correct.text)
+        ])
+    }
+
     func testEveryFiniteModuleMeasuresTimeThroughTheFinalAnswer() throws {
         let countries = try countries()
         let seas = try SeaMapRepository.loadCatalog()

@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
 import PackageDescription
 let package = Package(name: "GeographyQuizCore", platforms: [.macOS(.v13), .iOS(.v17)], products: [.library(name: "GeographyQuizCore", targets: ["GeographyQuizCore"])], targets: [
-    .target(name: "GeographyQuizCore", path: "GeographyQuiz", exclude: ["App", "UI", "Resources/Assets.xcassets", "Resources/PrivacyInfo.xcprivacy"], sources: ["Core", "State"], resources: [.copy("Resources/countries.json"), .copy("Resources/country-maps.geojson"), .copy("Resources/sea-maps.geojson")]),
+    .target(name: "GeographyQuizCore", path: "GeographyQuiz", exclude: ["App", "UI", "Resources/Assets.xcassets", "Resources/PrivacyInfo.xcprivacy", "Resources/Fonts"], sources: ["Core", "State"], resources: [.copy("Resources/countries.json"), .copy("Resources/country-maps.geojson"), .copy("Resources/sea-maps.geojson")]),
     .testTarget(name: "GeographyQuizCoreTests", dependencies: ["GeographyQuizCore"], path: "Tests", resources: [.copy("reference-inventory.json")])
 ])

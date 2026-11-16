@@ -18,9 +18,15 @@ struct ProfileView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                Button { model.home() } label: { Label("Hlavní menu", systemImage: "chevron.left") }
-                    .accessibilityIdentifier("profile.home")
-                Text("Profil hráče").font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
+                HStack {
+                    Button { model.home() } label: { Label("Menu", systemImage: "chevron.left") }
+                        .frame(minHeight: 44)
+                        .accessibilityLabel("Hlavní menu")
+                        .accessibilityIdentifier("profile.home")
+                    Spacer()
+                    Text("Profil hráče").font(.subheadline.weight(.semibold))
+                }
+                AtlasRule()
                 if let state = model.profileState {
                     header(state)
                     sections
@@ -53,12 +59,20 @@ struct ProfileView: View {
 
     private func header(_ state: ProfileState) -> some View {
         VStack(alignment: .leading, spacing: 14) {
-            Label(state.player.displayName, systemImage: state.player.avatar.icon)
-                .font(.title2.bold()).accessibilityIdentifier("profile.name")
+            HStack(alignment: .firstTextBaseline) {
+                Text(state.player.displayName).font(AtlasTypography.display(52))
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier("profile.name")
+                Spacer(minLength: 8)
+                Image(systemName: state.player.avatar.icon).font(.title2)
+                    .foregroundStyle(Palette.highlight).accessibilityHidden(true)
+            }
             LevelProgressView(level: PlayerLevel(xp: state.lifetimeXP))
             Button { editing = true } label: { Label("Upravit profil", systemImage: "pencil") }
+                .frame(minHeight: 44)
                 .accessibilityIdentifier("profile.edit")
-        }.quizCard()
+            AtlasRule()
+        }
     }
 
     private var sections: some View {
@@ -68,9 +82,9 @@ struct ProfileView: View {
                     Text(item.rawValue).font(.subheadline.bold())
                         .frame(maxWidth: .infinity, minHeight: 44)
                         .padding(.horizontal, 4)
-                        .foregroundStyle(section == item ? Color.white : Color.primary)
-                        .background(section == item ? Palette.accent : Palette.card,
-                                    in: RoundedRectangle(cornerRadius: 14))
+                        .foregroundStyle(section == item ? Palette.highlight : Palette.ink)
+                        .background(section == item ? Palette.selection : Color.clear,
+                                    in: RoundedRectangle(cornerRadius: 8))
                         .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
@@ -81,7 +95,14 @@ struct ProfileView: View {
 
     @ViewBuilder private func overview(_ state: ProfileState) -> some View {
         let stats = PlayerStatistics(sessions: state.sessions)
-        metrics(stats)
+        VStack(alignment: .leading, spacing: 12) {
+            title("Statistiky")
+            AtlasRule()
+            metric("Úspěšnost", accuracy(stats.answers.accuracy))
+            AtlasRule()
+            metric("Dokončené hry", stats.completed.formatted())
+            AtlasRule()
+        }
         title("Poslední hry")
         if state.sessions.isEmpty {
             Text("Odehrajte první hru a objeví se tu váš postup.").foregroundStyle(.secondary).quizCard()
@@ -208,7 +229,7 @@ struct ProfileView: View {
                 Spacer()
                 Image(systemName: "chevron.right").accessibilityHidden(true)
             }
-            .quizCard()
+                        .padding(.vertical, 7)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -267,9 +288,10 @@ struct LevelProgressView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Label(level.title, systemImage: level.rank.icon).font(.title3.bold()).foregroundStyle(Palette.highlight)
+            Label(level.title, systemImage: level.rank.icon).font(.subheadline.weight(.semibold)).foregroundStyle(Palette.highlight)
             Text("Úroveň \(level.number) · \(level.lifetimeXP.formatted()) XP")
-                .font(.headline).accessibilityIdentifier("profile.level")
+                .font(AtlasTypography.display(32, relativeTo: .title2))
+                .accessibilityIdentifier("profile.level")
             ProgressView(value: level.progress)
                 .tint(Palette.accent)
                 .accessibilityLabel("Postup v úrovni")

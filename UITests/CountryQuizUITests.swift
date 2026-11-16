@@ -71,6 +71,9 @@ final class CountryQuizUITests: XCTestCase {
 
     private func tapMenuChoice(_ id: String) {
         let button=app.buttons[id]
+        if id.hasPrefix("continent.") && !button.exists {
+            tapMenuChoice("region.picker")
+        }
         for _ in 0..<10 {
             if button.isHittable && app.windows.firstMatch.frame.insetBy(dx:0,dy:8).contains(button.frame) {
                 button.tap(); return
@@ -244,10 +247,11 @@ final class CountryQuizUITests: XCTestCase {
         if isIPad { XCUIDevice.shared.orientation = .landscapeLeft }
         app.launch()
         tapMenuChoice("mode.seas")
-        tapMenuChoice("continent.america")
+        tapMenuChoice("region.picker")
         XCTAssertTrue(app.buttons["continent.america"].label.contains("10 moří"))
         XCTAssertFalse(app.buttons["continent.northAmerica"].exists)
         XCTAssertFalse(app.buttons["continent.southAmerica"].exists)
+        tapMenuChoice("continent.america")
         tapMenuChoice("count.all")
         tapMenuChoice("start")
 
@@ -495,26 +499,26 @@ extension CountryQuizUITests {
         let map = tapMapElement()
         XCTAssertFalse(app.buttons["country.focus"].exists)
         XCTAssertFalse(app.buttons["country.submit"].exists)
-        XCTAssertFalse(app.buttons["next"].exists)
-        let britain = map.coordinate(withNormalizedOffset: CGVector(dx: 0.337, dy: 0.519))
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        let britain = try countryCoordinate(on: map, longitude: -1.8, latitude: 52.9)
         let nextPosition = map.coordinate(withNormalizedOffset: CGVector(dx: 0.46, dy: 0.56))
         britain.press(forDuration: 0.1, thenDragTo: nextPosition)
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
 
         app.buttons["country.zoomIn"].tap()
         XCTAssertTrue(app.staticTexts["country.zoomState"].label.contains("160"))
         map.pinch(withScale: 1.4, velocity: 1)
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
         XCTAssertNotEqual(app.staticTexts["country.zoomState"].label, "160 %")
         app.buttons["country.resetMap"].tap()
         britain.tap()
-        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
         capture("Country map tap · correct")
         nextPosition.tap()
         XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
         app.buttons["next"].tap()
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
         XCTAssertFalse(app.staticTexts["mapTap.feedback"].exists)
         XCTAssertNotEqual(target.label, "Spojené království")
     }
@@ -530,13 +534,13 @@ extension CountryQuizUITests {
         XCTAssertEqual(target.label, "Alboránské moře")
         let map = tapMapElement()
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.39, dy: 0.545)).tap() // France
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.51, dy: 0.49)).tap() // Baltic Sea
-        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["score"].label.contains("0"))
         capture("Seas map tap · wrong")
         app.buttons["next"].tap()
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
         XCTAssertNotEqual(target.label, "Alboránské moře")
     }
 
@@ -564,18 +568,18 @@ extension CountryQuizUITests {
         tapMenuChoice("start")
         XCTAssertEqual(app.staticTexts["mapTap.target"].label, "Spojené království")
         let map = tapMapElement()
-        let britain = map.coordinate(withNormalizedOffset: CGVector(dx: 0.337, dy: 0.526))
+        let britain = try countryCoordinate(on: map, longitude: -1.8, latitude: 52.9)
         britain.tap()
-        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["Správně! Spojené království"].exists)
         capture("Completed highlights off · correct feedback")
         app.buttons["next"].tap()
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
         XCTAssertFalse(app.staticTexts["Správně! Spojené království"].exists)
         XCTAssertTrue(app.staticTexts["progress"].label.contains("1 z 45"))
         capture("Completed highlights off · next question")
         britain.tap()
-        XCTAssertFalse(app.buttons["next"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
     }
 
     func testMapTapRevealCanBeTurnedOffFromTheMenu() throws {
@@ -603,8 +607,8 @@ extension CountryQuizUITests {
         tapMenuChoice("start")
         XCTAssertEqual(app.staticTexts["mapTap.target"].label, "Spojené království")
         let map = tapMapElement()
-        map.coordinate(withNormalizedOffset: CGVector(dx: 0.37, dy: 0.56)).tap() // France
-        XCTAssertTrue(app.buttons["next"].waitForExistence(timeout: 5))
+        try countryCoordinate(on: map, longitude: 2.4, latitude: 46.6).tap()
+        XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["Nesprávně"].exists)
         XCTAssertFalse(app.staticTexts["Správná odpověď: Spojené království"].exists)
     }
@@ -622,6 +626,15 @@ extension CountryQuizUITests {
         XCTAssertGreaterThan(map.frame.height, 250)
         XCTAssertTrue(app.staticTexts["progress"].label.contains("0"))
         capture("Country map tap · iPad landscape")
+    }
+
+    private func countryCoordinate(on map: XCUIElement, longitude: Double, latitude: Double) throws -> XCUICoordinate {
+        let projection = MapProjection(window: Continent.europe.mapWindow)
+        let point = try projection.project(MapCoordinate(longitude: longitude, latitude: latitude))
+        let size = map.frame.size
+        let local = MapViewport(bounds: projection.defaultBounds, size: size).screenPoint(point)
+        return map.coordinate(withNormalizedOffset: .zero)
+            .withOffset(CGVector(dx: local.x, dy: local.y))
     }
 
     private func tapMapElement() -> XCUIElement {

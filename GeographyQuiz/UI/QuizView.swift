@@ -40,7 +40,6 @@ struct QuizView: View {
     private func quizContent(_ question: QuizQuestion, _ session: QuizSession, availableSize: CGSize) -> some View {
         if availableSize.width > 740 && availableSize.width > availableSize.height {
             VStack(spacing: 24) {
-                progressBar(session)
                 GeometryReader { columns in
                     let columnWidth = max(1, (columns.size.width - 32) / 2)
                     HStack(alignment: .top, spacing: 32) {
@@ -66,7 +65,6 @@ struct QuizView: View {
         } else {
             ScrollView {
                 VStack(spacing: sizeClass == .regular ? 24 : 16) {
-                    progressBar(session)
                     let flagHeight: CGFloat = sizeClass == .regular
                         ? (typeSize.isAccessibilitySize ? 180 : 300)
                         : max(100, min(170, availableSize.height * 0.21))
@@ -81,33 +79,30 @@ struct QuizView: View {
         }
     }
 
-    @ViewBuilder
-    private func progressBar(_ session: QuizSession) -> some View {
-        if session.questionLimit > 0 {
-            ProgressView(value: Double(session.answered), total: Double(session.questionLimit))
-                .accessibilityLabel("Dokončeno \(session.answered) z \(session.questionLimit) otázek")
-        }
-    }
-
-    private func questionArea(_ q: QuizQuestion, _ s: QuizSession, flagHeight: CGFloat) -> some View {
-        VStack(spacing: sizeClass == .regular ? 18 : 10) {
-            if let country = q.subject.country {
-                FlagView(country: country).frame(height: flagHeight)
-            }
-            if q.mode == .capitals && s.settings.showCountryName {
-                Text(q.subject.nameCs).font(sizeClass == .regular ? .title.bold() : .title2.bold()).multilineTextAlignment(.center)
+    private func questionArea(_ question: QuizQuestion, _ session: QuizSession, flagHeight: CGFloat) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(question.mode.prompt)
+                .font(AtlasTypography.display(sizeClass == .regular ? 48 : 42, relativeTo: .title))
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader)
+            if question.mode == .capitals && session.settings.showCountryName {
+                Text(question.subject.nameCs).font(.title3.weight(.semibold))
                     .accessibilityIdentifier("question.countryName")
             }
-            Text(q.mode.prompt).font(sizeClass == .regular ? .title3.weight(.semibold) : .headline).multilineTextAlignment(.center)
-                .accessibilityAddTraits(.isHeader)
-        }.frame(maxWidth: .infinity)
+            if let country = question.subject.country {
+                FlagView(country: country).frame(height: flagHeight)
+            }
+        }.frame(maxWidth: .infinity, alignment: .leading)
     }
+
     private func answerArea(_ q: QuizQuestion, _ s: QuizSession) -> some View {
         VStack(spacing: sizeClass == .regular ? 18 : 12) {
-            VStack(spacing: sizeClass == .regular ? 16 : 8) {
-                ForEach(Array(q.options.enumerated()), id: \.element.id) { index, option in
-                    AnswerButton(option: option, index: index, answered: s.selectedID != nil,
+            VStack(spacing: 0) {
+                AtlasRule()
+                ForEach(q.options) { option in
+                    AnswerButton(option: option, answered: s.selectedID != nil,
                                  selected: s.selectedID == option.id, correct: option.id == q.correctID) { model.submit(option.id) }
+                    AtlasRule()
                 }
             }
             if s.selectedID != nil {
@@ -119,10 +114,7 @@ struct QuizView: View {
                     if q.mode == .capitals, let note = q.subject.country?.notes {
                         Text(note).font(.footnote).foregroundStyle(.secondary)
                     }
-                }.frame(maxWidth: .infinity, alignment: .leading).padding(18)
-                    .background(Palette.card, in: RoundedRectangle(cornerRadius: 18))
-            } else {
-                Text("Vyberte jednu ze čtyř odpovědí.").font(.footnote).foregroundStyle(.secondary)
+                }.frame(maxWidth: .infinity, alignment: .leading).padding(.vertical, 6)
             }
             if s.questionLimit == 0 {
                 Button("Ukončit a zobrazit výsledky") { model.finish() }
@@ -134,29 +126,28 @@ struct QuizView: View {
 struct AnswerButton: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     let option: AnswerOption
-    let index: Int
     let answered: Bool
     let selected: Bool
     let correct: Bool
     let action: () -> Void
     private var revealedCorrect: Bool { answered && correct }
     private var revealedWrong: Bool { answered && selected && !correct }
-    private var color: Color { revealedCorrect ? Palette.correct : revealedWrong ? Palette.incorrect : .primary }
+    private var color: Color { revealedCorrect ? Palette.correct : revealedWrong ? Palette.incorrect : Palette.ink }
     var body: some View {
         Button(action: action) {
             HStack(spacing: 14) {
-                Text(String(UnicodeScalar(65 + index)!)).font(sizeClass == .regular ? .title3.bold() : .subheadline.bold())
-                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
-                    .frame(width: sizeClass == .regular ? 44 : 30, height: sizeClass == .regular ? 44 : 30).background(color.opacity(0.08), in: RoundedRectangle(cornerRadius: 10)).accessibilityHidden(true)
                 Text(option.text).font(sizeClass == .regular ? .title2.weight(.semibold) : .headline).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if revealedCorrect || revealedWrong {
                     Image(systemName: revealedCorrect ? "checkmark.circle.fill" : "xmark.circle.fill").accessibilityHidden(true)
                 }
-            }.padding(sizeClass == .regular ? 22 : 12).frame(maxWidth: .infinity, minHeight: sizeClass == .regular ? 104 : 56, alignment: .leading)
-                .foregroundStyle(color)
-                .background(revealedCorrect ? Palette.correct.opacity(0.09) : revealedWrong ? Palette.incorrect.opacity(0.08) : Palette.card, in: RoundedRectangle(cornerRadius: 18))
-                .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(revealedCorrect || revealedWrong ? color : Color.primary.opacity(0.10), lineWidth: revealedCorrect || revealedWrong ? 2 : 1))
+            }
+            .padding(.horizontal, 10)
+            .padding(.vertical, sizeClass == .regular ? 16 : 8)
+            .frame(maxWidth: .infinity, minHeight: sizeClass == .regular ? 104 : 49, alignment: .leading)
+            .foregroundStyle(color)
+            .background(revealedCorrect ? Palette.correct.opacity(0.12) : revealedWrong ? Palette.incorrect.opacity(0.10) : .clear)
+            .contentShape(Rectangle())
         }.buttonStyle(AnswerCardStyle()).disabled(answered)
             .accessibilityLabel(option.text)
             .accessibilityValue(revealedCorrect ? "Správná odpověď" : revealedWrong ? "Vaše odpověď, nesprávně" : "")

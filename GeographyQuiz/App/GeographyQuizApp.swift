@@ -6,6 +6,7 @@ struct GeographyQuizApp: App {
         WindowGroup {
             RootView()
                 .frame(width: testWindowWidth, height: testWindowHeight)
+                .foregroundStyle(Palette.ink)
                 .tint(Palette.highlight).environment(\.locale, Locale(identifier: "cs_CZ"))
         }
     }

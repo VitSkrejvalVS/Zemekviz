@@ -2,89 +2,42 @@ import SwiftUI
 
 struct MainMenuView: View {
     @ObservedObject var model: AppViewModel
-    @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.dynamicTypeSize) private var typeSize
-    private var columns: [GridItem] { Array(repeating: GridItem(.flexible(), spacing: 10), count: typeSize.isAccessibilitySize ? 1 : sizeClass == .regular ? 3 : 2) }
-    private var modeColumns: [GridItem] {
-        Array(repeating: GridItem(.flexible(), spacing: 10), count: typeSize.isAccessibilitySize ? 1 : sizeClass == .regular ? 3 : 2)
-    }
+    @State private var mapHintsExpanded = true
+
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 28) {
-                hero
+            VStack(alignment: .leading, spacing: 16) {
+                HStack {
+                    Text("Zeměkvíz").font(.headline)
+                    Spacer()
+                    Button("Profil") { model.openProfile() }
+                        .frame(minHeight: 44)
+                        .accessibilityLabel("Profil hráče")
+                        .accessibilityIdentifier("profile.open")
+                }
+                AtlasRule()
+                Text("Hrát").font(AtlasTypography.display(56)).accessibilityAddTraits(.isHeader)
+                topicPicker
+                AtlasRule()
+                regionPicker
+                AtlasRule()
+                lengthPicker
+                if model.showsMapTapSettings { mapHints }
+                if model.settings.mode == .capitals || model.settings.mode == .aroundWorld {
+                    Toggle("Zobrazovat název státu", isOn: $model.settings.showCountryName)
+                        .frame(minHeight: 44)
+                        .accessibilityIdentifier("settings.showCountryName")
+                }
+                PrimaryButton(title: "Hrát kvíz") { model.start() }
+                    .accessibilityIdentifier("start")
+                    .disabled(!model.canUseCount(model.settings.questionCount))
+                Text(model.countLabel(for: model.settings.continent))
+                    .font(.footnote).foregroundStyle(Palette.muted)
+                    .frame(maxWidth: .infinity)
                 if model.profileError != nil {
                     Text("Profil je nedostupný. Hry se teď neuloží do historie.")
-                        .font(.footnote).foregroundStyle(.secondary)
-                }
-                VStack(alignment: .leading, spacing: 16) {
-                    SectionTitle(number: "01", title: "Co chcete poznávat?")
-                    LazyVGrid(columns: modeColumns, spacing: 12) { modeCards }
-                    if model.settings.mode == .capitals || model.settings.mode == .aroundWorld {
-                        Toggle(isOn: $model.settings.showCountryName) {
-                            Label("Zobrazovat název státu", systemImage: "textformat.abc")
-                        }.padding(18).background(Palette.card, in: RoundedRectangle(cornerRadius: 18))
-                            .accessibilityIdentifier("settings.showCountryName")
-                    }
-                }
-                VStack(alignment: .leading, spacing: 16) {
-                    SectionTitle(number: "02", title: "Kam se vydáme?")
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        continentCard(nil)
-                        ForEach(model.settings.mode.continentChoices) { continentCard($0) }
-                    }
-                }
-                VStack(alignment: .leading, spacing: 16) {
-                    SectionTitle(number: "03", title: "Jak dlouhá bude výprava?")
-                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: typeSize.isAccessibilitySize ? 1 : sizeClass == .regular ? 4 : 2), spacing: 10) {
-                        ForEach(GameSettings.questionCountChoices, id: \.self) { count in
-                            Button { model.settings.questionCount = count } label: {
-                                Text(GameSettings.questionCountTitle(count, mode: model.settings.mode)).font(.subheadline.bold())
-                                    .multilineTextAlignment(.center).fixedSize(horizontal:false,vertical:true)
-                                    .padding(8).frame(maxWidth: .infinity, minHeight: 54)
-                                    .foregroundStyle(model.settings.questionCount == count ? Color.white : Color.primary)
-                                    .background(model.settings.questionCount == count ? Palette.accent : Palette.card, in: RoundedRectangle(cornerRadius: 16))
-                            }.buttonStyle(.plain).disabled(!model.canUseCount(count))
-                                .opacity(model.canUseCount(count) ? 1 : 0.4)
-                                .accessibilityAddTraits(model.settings.questionCount == count ? .isSelected : [])
-                                .accessibilityIdentifier(count == GameSettings.allCountriesQuestionCount ? "count.all" : "count.\(count)")
-                        }
-                    }
-                    if model.poolCount < 20 {
-                        let available = [10, GameSettings.allCountriesQuestionCount, 0]
-                            .filter(model.canUseCount)
-                            .map { GameSettings.questionCountTitle($0, mode: model.settings.mode) }
-                            .joined(separator: " · ")
-                        Text(available.isEmpty ? "V této oblasti není dostatek otázek." : "Dostupné délky hry: \(available)")
-                            .font(.footnote).foregroundStyle(.secondary)
-                    }
-                }
-                if model.showsMapTapSettings {
-                    VStack(spacing: 14) {
-                        Toggle(isOn: $model.settings.showMapAnswerAfterMiss) {
-                            Label("Po chybě zvýraznit správné území", systemImage: "map")
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        .accessibilityIdentifier("settings.showMapAnswerAfterMiss")
-
-                        if model.settings.isAllCountries {
-                            Divider()
-                            Toggle(isOn: $model.settings.keepCompletedMapAreasHighlighted) {
-                                Label("Ponechat správně určená území zelená", systemImage: "checkmark.seal")
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
-                            .accessibilityHint("Po přechodu na další otázku")
-                            .accessibilityIdentifier("settings.keepCompletedMapAreasHighlighted")
-                        }
-                    }
-                    .padding(18)
-                    .background(Palette.card, in: RoundedRectangle(cornerRadius: 18))
-                }
-                VStack(spacing: 14) {
-                    PrimaryButton(title: "START", icon: "arrow.up.right") { model.start() }
-                        .accessibilityIdentifier("start")
-                        .disabled(!model.canUseCount(model.settings.questionCount))
-                    Label("\(model.countLabel(for: model.settings.continent)) · Bez internetu · Vlastním tempem", systemImage: "globe.europe.africa")
-                        .font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                        .font(.footnote).foregroundStyle(Palette.muted)
                 }
                 DisclosureGroup("O datech a zdrojích") {
                     VStack(alignment: .leading, spacing: 10) {
@@ -96,73 +49,153 @@ struct MainMenuView: View {
                         Link("Zdroj vlajek", destination: URL(string: "https://github.com/hampusborgos/country-flags")!)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.top, 12)
                 }.font(.subheadline).quizCard()
-                Text("Zeměkvíz • Objevujte svět, otázku po otázce.")
-                    .font(.caption).foregroundStyle(.secondary).frame(maxWidth: .infinity).padding(.bottom, 12)
-            }.padding(24).frame(maxWidth: 960).frame(maxWidth: .infinity)
-        }.accessibilityIdentifier("mainMenu")
-    }
-    private var hero: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack {
-                Label("MALÁ VÝPRAVA. VELKÝ SVĚT.", systemImage: "safari")
-                    .font(.caption.bold()).tracking(1).foregroundStyle(Palette.highlight)
-                Spacer(minLength: 0)
-                Button { model.openProfile() } label: {
-                    Image(systemName: "person.crop.circle")
-                        .font(.system(size: 32))
-                        .foregroundStyle(Palette.highlight)
-                        .frame(width: 45, height: 45)
-                        .background(Palette.card, in: Circle())
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .accessibilityLabel("Profil hráče")
-                .accessibilityIdentifier("profile.open")
             }
-            Text("Kolik světa\nznáte?").font(.system(.largeTitle, design: .rounded, weight: .bold))
-                .accessibilityAddTraits(.isHeader)
-            Text("Vlajky, hlavní města, slepé mapy a radost z objevování. Vyberte si cestu a vyrazte.")
-                .font(.body).foregroundStyle(.secondary)
-        }.padding(.vertical, 12)
+            .padding(.horizontal, 22)
+            .padding(.bottom, 24)
+            .frame(maxWidth: 630)
+            .frame(maxWidth: .infinity)
+        }
+        .accessibilityIdentifier("mainMenu")
     }
-    private func continentCard(_ continent: Continent?) -> some View {
-        let selected = model.settings.continent == continent
-        let isAmericas = model.settings.mode == .seas && continent == .northAmerica
-        let title = isAmericas ? "Amerika" : continent?.title ?? "Všechny kontinenty"
-        let identifier = isAmericas ? "america" : continent?.rawValue ?? "all"
-        return Button { model.selectContinent(continent) } label: {
-            VStack(alignment: .leading, spacing: 9) {
-                HStack {
-                    Image(systemName: continent == nil ? "globe" : "location.circle")
-                    Spacer()
-                    if selected { Image(systemName: "checkmark.circle.fill") }
-                }.font(.title3).accessibilityHidden(true)
-                Text(title).font(.subheadline.bold()).fixedSize(horizontal: false, vertical: true)
-                Text("\(model.countLabel(for: continent))").font(.caption).opacity(0.75)
-            }.frame(maxWidth: .infinity, minHeight: 93, alignment: .leading).padding(16)
-                .foregroundStyle(selected ? Color.white : Color.primary)
-                .background(selected ? Palette.accent : Palette.card, in: RoundedRectangle(cornerRadius: 20))
-                .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(selected ? Palette.accent : Color.primary.opacity(0.07)))
-        }.buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
-            .accessibilityIdentifier("continent.\(identifier)")
+
+    private var topicPicker: some View {
+        VStack(alignment: .leading, spacing: 7) {
+            Text("Téma").font(.headline).accessibilityAddTraits(.isHeader)
+            let columnCount = typeSize.isAccessibilitySize ? 1 : 2
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: columnCount), spacing: 4) {
+                ForEach(GameMode.allCases.filter { $0 != .aroundWorld }) { mode in
+                    modeButton(mode)
+                }
+            }
+            modeButton(.aroundWorld)
+        }
     }
-    @ViewBuilder private var modeCards: some View {
-        ForEach(GameMode.allCases) { mode in
-            let selected = model.settings.mode == mode
-            Button { model.selectMode(mode) } label: {
-                VStack(alignment: .leading, spacing: 9) {
-                    HStack {
-                        Image(systemName: mode.icon).font(.title).foregroundStyle(Palette.highlight)
-                        Spacer()
-                        if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Palette.highlight) }
-                    }.accessibilityHidden(true)
-                    Text(mode.title).font(.headline)
-                    Text(mode.detail).font(.subheadline).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
-                }.frame(maxWidth: .infinity, alignment: .leading).padding(18)
-                    .background(Palette.card, in: RoundedRectangle(cornerRadius: 20))
-                    .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(selected ? Palette.accent : Color.primary.opacity(0.07), lineWidth: selected ? 2 : 1))
-            }.buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
-                .accessibilityIdentifier("mode.\(mode.rawValue)")
+
+    private func modeButton(_ mode: GameMode) -> some View {
+        let selected = model.settings.mode == mode
+        return Button { model.selectMode(mode) } label: {
+            Text(mode.title).font(.body.weight(.semibold))
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 6)
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                .foregroundStyle(selected ? Palette.highlight : Palette.ink)
+                .background(selected ? Palette.selection : Color.clear, in: RoundedRectangle(cornerRadius: 8))
+                .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(selected ? Palette.selectionBorder : .clear))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+        .accessibilityIdentifier("mode.\(mode.rawValue)")
+    }
+
+    private var regionPicker: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack {
+                Text("Oblast").font(.headline).fixedSize()
+                Spacer(minLength: 16)
+                regionMenu
+            }
+            VStack(alignment: .leading) {
+                Text("Oblast").font(.headline)
+                regionMenu
+            }
+        }
+    }
+
+    private var regionMenu: some View {
+        Menu {
+            regionOption(nil)
+            ForEach(model.settings.mode.continentChoices) { regionOption($0) }
+        } label: {
+            HStack(spacing: 8) {
+                Text(regionTitle(model.settings.continent)).font(.body.weight(.semibold))
+                Image(systemName: "chevron.up.chevron.down").font(.caption)
+            }
+            .frame(minHeight: 44)
+            .foregroundStyle(Palette.highlight)
+            .contentShape(Rectangle())
+        }
+        .accessibilityLabel("Oblast")
+        .accessibilityValue("\(regionTitle(model.settings.continent)) · \(model.countLabel(for: model.settings.continent))")
+        .accessibilityIdentifier("region.picker")
+    }
+
+    private func regionOption(_ continent: Continent?) -> some View {
+        Button {
+            model.selectContinent(continent)
+        } label: {
+            let title = "\(regionTitle(continent)) · \(model.countLabel(for: continent))"
+            if model.settings.continent == continent { Label(title, systemImage: "checkmark") }
+            else { Text(title) }
+        }
+        .accessibilityIdentifier("continent.\(isCombinedAmericas(continent) ? "america" : continent?.rawValue ?? "all")")
+    }
+
+    private func regionTitle(_ continent: Continent?) -> String {
+        isCombinedAmericas(continent) ? "Amerika" : continent?.title ?? "Všechny kontinenty"
+    }
+
+    private func isCombinedAmericas(_ continent: Continent?) -> Bool {
+        model.settings.mode == .seas && continent == .northAmerica
+    }
+
+    private var lengthPicker: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Délka").font(.headline).accessibilityAddTraits(.isHeader)
+            let columns = typeSize.isAccessibilitySize ? 1 : typeSize > .large ? 2 : 4
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: columns), spacing: 4) {
+                ForEach(GameSettings.questionCountChoices, id: \.self) { count in
+                    lengthButton(count)
+                }
+            }
+            .padding(4)
+            .background(Palette.card, in: RoundedRectangle(cornerRadius: 10))
+            if !model.canUseCount(model.settings.questionCount) {
+                Text("V této oblasti není dostatek otázek.")
+                    .font(.footnote).foregroundStyle(Palette.muted)
+            }
+        }
+    }
+
+    private func lengthButton(_ count: Int) -> some View {
+        let selected = model.settings.questionCount == count
+        let all = count == GameSettings.allCountriesQuestionCount
+        let title = GameSettings.questionCountTitle(count, mode: model.settings.mode)
+        return Button { model.settings.questionCount = count } label: {
+            Text(all ? "Všechny" : count == 0 ? "Bez limitu" : title)
+                .font(.subheadline.weight(.semibold)).multilineTextAlignment(.center)
+                .padding(4)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .foregroundStyle(selected ? Palette.highlight : Palette.ink)
+                .background(selected ? Palette.selection : .clear, in: RoundedRectangle(cornerRadius: 7))
+                .overlay(RoundedRectangle(cornerRadius: 7).strokeBorder(selected ? Palette.selectionBorder : .clear))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .disabled(!model.canUseCount(count))
+        .opacity(model.canUseCount(count) ? 1 : 0.45)
+        .accessibilityLabel(title)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+        .accessibilityIdentifier(all ? "count.all" : "count.\(count)")
+    }
+
+    private var mapHints: some View {
+        DisclosureGroup("Nápověda na mapě", isExpanded: $mapHintsExpanded) {
+            VStack(spacing: 0) {
+                AtlasRule()
+                Toggle("Po chybě ukázat správné území", isOn: $model.settings.showMapAnswerAfterMiss)
+                    .frame(minHeight: 44)
+                    .accessibilityIdentifier("settings.showMapAnswerAfterMiss")
+                if model.settings.isAllCountries {
+                    AtlasRule()
+                    Toggle("Ponechat zelená území i v dalších otázkách", isOn: $model.settings.keepCompletedMapAreasHighlighted)
+                        .frame(minHeight: 44)
+                        .accessibilityIdentifier("settings.keepCompletedMapAreasHighlighted")
+                }
+            }
+            .font(.subheadline)
+            .padding(.top, 8)
         }
     }
 }

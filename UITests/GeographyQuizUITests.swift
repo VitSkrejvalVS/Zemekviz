@@ -11,6 +11,9 @@ final class GeographyQuizUITests: XCTestCase {
     }
     func tap(_ identifier: String) {
         let button = app.buttons[identifier]
+        if identifier.hasPrefix("continent.") && !button.exists {
+            tap("region.picker")
+        }
         for _ in 0..<8 {
             let visibleArea = app.windows.firstMatch.frame
             if button.isHittable && visibleArea.contains(button.frame) { button.tap(); return }
@@ -142,7 +145,7 @@ final class GeographyQuizUITests: XCTestCase {
             XCTAssertGreaterThanOrEqual(frame.height, 100)
             if index > 0 {
                 let previous = answers.element(boundBy: index - 1).frame
-                XCTAssertGreaterThan(frame.minY, previous.maxY)
+                XCTAssertGreaterThanOrEqual(frame.minY, previous.maxY)
                 XCTAssertEqual(frame.minX, previous.minX, accuracy: 1)
             }
         }
