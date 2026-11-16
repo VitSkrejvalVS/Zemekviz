@@ -136,6 +136,7 @@ struct GameSettings: Codable, Equatable {
     var questionCount: Int = 0
     var showCountryName: Bool = true
     var showMapAnswerAfterMiss: Bool = true
+    var keepCompletedMapAreasHighlighted: Bool = true
     func save(to defaults: UserDefaults = .standard) {
         if let data = try? JSONEncoder().encode(self) { defaults.set(data, forKey: "gameSettings") }
     }
@@ -153,6 +154,7 @@ extension GameSettings {
         questionCount = try values.decode(Int.self, forKey: .questionCount)
         showCountryName = try values.decode(Bool.self, forKey: .showCountryName)
         showMapAnswerAfterMiss = try values.decodeIfPresent(Bool.self, forKey: .showMapAnswerAfterMiss) ?? true
+        keepCompletedMapAreasHighlighted = try values.decodeIfPresent(Bool.self, forKey: .keepCompletedMapAreasHighlighted) ?? true
     }
 }
 struct AnswerOption: Identifiable, Equatable {

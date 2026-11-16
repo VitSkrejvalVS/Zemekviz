@@ -48,7 +48,8 @@ struct QuizSession {
         } else {
             temporary = nil
         }
-        return MapTapFeedback(completed: completedMapIDs, temporary: temporary)
+        let visibleCompletedIDs = settings.keepCompletedMapAreasHighlighted ? completedMapIDs : []
+        return MapTapFeedback(completed: visibleCompletedIDs, temporary: temporary)
     }
     init(countries: [Country], seas: [Sea] = [], settings: GameSettings,
          seed: UInt64 = .random(in: .min ... .max), mapInteraction: MapAnswerInteraction = .chooseName, now: @escaping () -> ContinuousClock.Instant = { .now }) throws {
