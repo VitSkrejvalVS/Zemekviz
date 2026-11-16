@@ -25,6 +25,35 @@ final class MapTapTests: XCTestCase {
         XCTAssertEqual(GameSettings.restore(from: defaults), settings)
     }
 
+    func testSavedRevealPreferenceSurvivesTheNewCompletedAreaSetting() throws {
+        let saved = #"{"mode":"country","questionCount":-1,"showCountryName":true,"showMapAnswerAfterMiss":false}"#
+        var settings = try JSONDecoder().decode(GameSettings.self, from: Data(saved.utf8))
+        XCTAssertFalse(settings.showMapAnswerAfterMiss)
+        XCTAssertTrue(settings.keepCompletedMapAreasHighlighted)
+        settings.keepCompletedMapAreasHighlighted = false
+        settings.showMapAnswerAfterMiss = true
+        let roundTrip = try JSONDecoder().decode(GameSettings.self, from: JSONEncoder().encode(settings))
+        XCTAssertTrue(roundTrip.showMapAnswerAfterMiss)
+        XCTAssertFalse(roundTrip.keepCompletedMapAreasHighlighted)
+    }
+
+    func testWrongAnswerRevealCanBeOffWhileCompletedAreasStayGreen() throws {
+        let countries = try CountryRepository.load()
+        var session = try QuizSession(countries: countries,
+                                      settings: .init(continent: .europe, mode: .country, questionCount: -1,
+                                                      showMapAnswerAfterMiss: false),
+                                      seed: 42, mapInteraction: .tapMap)
+        let first = try XCTUnwrap(session.question)
+        XCTAssertTrue(session.submit(first.correctID))
+        try session.advance()
+        XCTAssertEqual(session.mapFeedback?.completed, [first.correctID])
+        let next = try XCTUnwrap(session.question)
+        let wrong = try XCTUnwrap(next.options.first { $0.id != next.correctID && $0.id != first.correctID })
+        XCTAssertTrue(session.submit(wrong.id))
+        XCTAssertEqual(session.mapFeedback?.temporary, .incorrect(selected: wrong.id, correct: nil))
+        XCTAssertEqual(session.mapFeedback?.completed, [first.correctID])
+    }
+
     func testTurningOffCompletedHighlightsPreservesCurrentFeedbackAndProgress() throws {
         let countries = try CountryRepository.load()
         let seas = try SeaMapRepository.loadCatalog()
