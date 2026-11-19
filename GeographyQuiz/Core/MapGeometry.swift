@@ -219,6 +219,21 @@ struct MapCamera: Equatable {
         guard factor.isFinite, factor>0 else { return }
         zoom=min(maximum,max(1,zoom*factor)); clamp()
     }
+    mutating func zoom(by factor: Double, around anchor: CGPoint, bounds: MapBounds, size: CGSize,
+                       maximum: Double) {
+        guard factor.isFinite, factor > 0, size.width > 0, size.height > 0 else { return }
+        let before = MapViewport(bounds: bounds, size: size, zoom: zoom, offset: offset)
+        guard let point = before.projectedPoint(anchor) else { return }
+        zoom(by: factor, maximum: maximum)
+        let after = MapViewport(bounds: bounds, size: size, zoom: zoom)
+        offset = MapPoint(x: (anchor.x - after.screenPoint(point).x) / size.width,
+                          y: (anchor.y - after.screenPoint(point).y) / size.height)
+        // Store the fitted, clamped pan so the next gesture starts from the visible map.
+        let fitted = MapViewport(bounds: bounds, size: size, zoom: zoom, offset: offset)
+        offset = MapPoint(x: (fitted.screenPoint(bounds.center).x - size.width / 2) / size.width,
+                          y: (fitted.screenPoint(bounds.center).y - size.height / 2) / size.height)
+    }
+
     mutating func pan(by delta: MapPoint) {
         guard delta.x.isFinite, delta.y.isFinite else { return }
         offset.x += delta.x; offset.y += delta.y; clamp()

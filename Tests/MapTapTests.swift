@@ -85,6 +85,70 @@ final class MapTapTests: XCTestCase {
         }
     }
 
+    func testPinchKeepsItsOffCentreAnchorAtTheSameScreenPosition() throws {
+        let bounds = MapBounds(minX: -1, minY: -1, maxX: 1, maxY: 1)
+        for size in [CGSize(width: 390, height: 500), CGSize(width: 800, height: 550)] {
+            var camera = MapCamera()
+            camera.zoom(by: 2)
+            camera.pan(by: MapPoint(x: 0.15, y: -0.1))
+            let anchor = CGPoint(x: size.width * 0.27, y: size.height * 0.61)
+            let before = MapViewport(bounds: bounds, size: size, zoom: camera.zoom, offset: camera.offset)
+            let point = try XCTUnwrap(before.projectedPoint(anchor))
+            for factor in [1.7, 0.8] {
+                camera.zoom(by: factor, around: anchor, bounds: bounds, size: size, maximum: 96)
+                let after = MapViewport(bounds: bounds, size: size, zoom: camera.zoom, offset: camera.offset)
+                XCTAssertEqual(after.screenPoint(point).x, anchor.x, accuracy: 0.001)
+                XCTAssertEqual(after.screenPoint(point).y, anchor.y, accuracy: 0.001)
+            }
+            camera.zoom(by: 0.001, around: anchor, bounds: bounds, size: size, maximum: 96)
+            XCTAssertEqual(camera.zoom, 1)
+            XCTAssertEqual(camera.offset, .zero)
+        }
+    }
+
+    func testSmallIslandTapToleranceUsesScreenPointsAndPreservesTheOutline() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .europe)
+        let malta = try XCTUnwrap(map.shape(for: "MT"))
+        let originalPath = malta.path
+        let size = CGSize(width: 390, height: 500)
+        for zoom in [1.0, 2.0] {
+            let viewport = MapViewport(bounds: map.bounds, size: size, zoom: zoom)
+            let edge = viewport.screenPoint(MapPoint(x: malta.bounds.maxX, y: malta.bounds.center.y))
+            let near = CGPoint(x: edge.x + 6, y: edge.y)
+            XCTAssertNil(map.hitID(at: try XCTUnwrap(viewport.projectedPoint(near)), isSea: false))
+            XCTAssertEqual(map.hitID(at: near, viewport: viewport, isSea: false), "MT")
+            XCTAssertNotEqual(map.hitID(at: CGPoint(x: edge.x + 24, y: edge.y), viewport: viewport, isSea: false), "MT")
+        }
+        XCTAssertEqual(malta.path, originalPath)
+        let projection = MapProjection(window: Continent.europe.mapWindow)
+        let france = try projection.project(.init(longitude: 2.4, latitude: 46.6))
+        let viewport = MapViewport(bounds: map.bounds, size: size)
+        XCTAssertEqual(map.hitID(at: viewport.screenPoint(france), viewport: viewport, isSea: false), "FR")
+    }
+
+    func testScatteredIslandCountryGetsTapToleranceWithoutFillingTheSea() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        let fiji = try XCTUnwrap(map.shape(for: "FJ"))
+        let viewport = MapViewport(bounds: map.bounds, size: CGSize(width: 390, height: 500))
+        let center = viewport.screenPoint(fiji.largestBounds.center)
+        var assistedPoint: CGPoint?
+        search: for dx in -15...15 {
+            for dy in -15...15 {
+                let point = CGPoint(x: center.x + Double(dx), y: center.y + Double(dy))
+                guard let projected = viewport.projectedPoint(point),
+                      map.hitID(at: projected, isSea: false) == nil else { continue }
+                if map.hitID(at: point, viewport: viewport, isSea: false) == "FJ" {
+                    assistedPoint = point
+                    break search
+                }
+            }
+        }
+        let assisted = try XCTUnwrap(assistedPoint)
+        XCTAssertFalse(fiji.contains(try XCTUnwrap(viewport.projectedPoint(assisted))))
+    }
+
     func testCountryHitTestingUsesGeometryThroughZoomAndPan() throws {
         let countries = try CountryRepository.load()
         let map = try CountryMapRepository.load(countries: countries).region(for: .europe)

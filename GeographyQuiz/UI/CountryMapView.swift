@@ -6,7 +6,7 @@ struct CountryMapView: View {
     @Binding var focused: Bool
     var tapFeedback: MapTapFeedback? = nil
     var onMapTap: ((String) -> Void)? = nil
-    @GestureState private var magnification: CGFloat = 1
+    @GestureState private var magnification: MagnifyGesture.Value?
     @GestureState private var translation: CGSize = .zero
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.colorScheme) private var colorScheme
@@ -31,15 +31,20 @@ struct CountryMapView: View {
                                                 y: $0.translation.height / max(1, geometry.size.height)))
                     }
                 let tap = SpatialTapGesture().onEnded { value in
-                    guard let onMapTap, magnification == 1, let id = map.hitID(at: value.location,
+                    guard let onMapTap, magnification == nil, let id = map.hitID(at: value.location,
                         viewport: viewport(bounds: bounds, size: geometry.size, interactive: true), isSea: isSea) else { return }
                     onMapTap(id)
                 }
                 mapCanvas(map, bounds: bounds, size: geometry.size, interactive: true)
                     .contentShape(RoundedRectangle(cornerRadius: 12))
                     .gesture(drag.exclusively(before: tap))
-                    .simultaneousGesture(MagnificationGesture().updating($magnification) { value, state, _ in state = value }
-                        .onEnded { camera.zoom(by: Double($0), maximum: zoomLimit) })
+                    .simultaneousGesture(MagnifyGesture().updating($magnification) { value, state, _ in state = value }
+                        .onEnded { value in
+                            camera.zoom(by: value.magnification,
+                                        around: CGPoint(x: value.startAnchor.x * geometry.size.width,
+                                                        y: value.startAnchor.y * geometry.size.height),
+                                        bounds: bounds, size: geometry.size, maximum: zoomLimit)
+                        })
                     .accessibilityElement(children: .ignore)
                     .accessibilityDirectTouch(tapFeedback != nil)
                     .accessibilityLabel(tapFeedback == nil
@@ -105,10 +110,15 @@ struct CountryMapView: View {
     }
 
     private func viewport(bounds: MapBounds, size: CGSize, interactive: Bool) -> MapViewport {
-        MapViewport(bounds: bounds, size: size,
-                    zoom: interactive ? min(zoomLimit, max(1, camera.zoom * Double(magnification))) : 1,
-                    offset: interactive ? camera.offset : .zero,
-                    translation: interactive ? translation : .zero)
+        var displayedCamera = interactive ? camera : MapCamera()
+        if interactive, let magnification {
+            displayedCamera.zoom(by: magnification.magnification,
+                                 around: CGPoint(x: magnification.startAnchor.x * size.width,
+                                                 y: magnification.startAnchor.y * size.height),
+                                 bounds: bounds, size: size, maximum: zoomLimit)
+        }
+        return MapViewport(bounds: bounds, size: size, zoom: displayedCamera.zoom,
+                           offset: displayedCamera.offset, translation: interactive ? translation : .zero)
     }
 
     private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, scale: Double) {

@@ -40,7 +40,20 @@ final class CountryMapRegion {
     func shape(for id: String) -> ProjectedMapShape? { countryIDs.contains(id) ? index[id] : nil }
     func hitID(at point: CGPoint, viewport: MapViewport, isSea: Bool) -> String? {
         guard let point = viewport.projectedPoint(point) else { return nil }
-        return hitID(at: point, isSea: isSea)
+        if let exact = hitID(at: point, isSea: isSea) { return exact }
+        guard !isSea, clipPath.contains(point.cgPoint),
+              !shapes.contains(where: { $0.contains(point) }) else { return nil }
+        let smallShapes = selectableShapes.filter {
+            $0.largestBounds.width * viewport.scale < 22 && $0.largestBounds.height * viewport.scale < 22
+        }
+        // Search outward from the tap; ties use the stable area/ID order.
+        for radius in stride(from: 2.0, through: 10.0, by: 2.0) {
+            if let shape = smallShapes.first(where: {
+                $0.path.copy(strokingWithWidth: 2 * radius / viewport.scale,
+                             lineCap: .round, lineJoin: .round, miterLimit: 1).contains(point.cgPoint)
+            }) { return shape.id }
+        }
+        return nil
     }
 
     func hitID(at point: MapPoint, isSea: Bool) -> String? {
