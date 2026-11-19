@@ -114,17 +114,176 @@ final class MapTapTests: XCTestCase {
         let size = CGSize(width: 390, height: 500)
         for zoom in [1.0, 2.0] {
             let viewport = MapViewport(bounds: map.bounds, size: size, zoom: zoom)
-            let edge = viewport.screenPoint(MapPoint(x: malta.bounds.maxX, y: malta.bounds.center.y))
-            let near = CGPoint(x: edge.x + 6, y: edge.y)
+            let edge = viewport.screenPoint(MapPoint(x: malta.bounds.center.x, y: malta.bounds.maxY))
+            let near = CGPoint(x: edge.x, y: edge.y + 6)
             XCTAssertNil(map.hitID(at: try XCTUnwrap(viewport.projectedPoint(near)), isSea: false))
             XCTAssertEqual(map.hitID(at: near, viewport: viewport, isSea: false), "MT")
-            XCTAssertNotEqual(map.hitID(at: CGPoint(x: edge.x + 24, y: edge.y), viewport: viewport, isSea: false), "MT")
+            XCTAssertNotEqual(map.hitID(at: CGPoint(x: edge.x, y: edge.y + 40), viewport: viewport, isSea: false), "MT")
         }
         XCTAssertEqual(malta.path, originalPath)
         let projection = MapProjection(window: Continent.europe.mapWindow)
         let france = try projection.project(.init(longitude: 2.4, latitude: 46.6))
         let viewport = MapViewport(bounds: map.bounds, size: size)
         XCTAssertEqual(map.hitID(at: viewport.screenPoint(france), viewport: viewport, isSea: false), "FR")
+    }
+
+    func testOceaniaIslandTapTargetsAllowFingerSizedNearMisses() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        for size in [CGSize(width: 390, height: 500), CGSize(width: 650, height: 650), CGSize(width: 1000, height: 600)] {
+            let viewport = MapViewport(bounds: map.bounds, size: size)
+            for id in ["FJ", "FM", "KI", "MH", "NR", "PW", "TO", "TV", "VU", "WS"] {
+                let shape = try XCTUnwrap(map.shape(for: id))
+                let westward = id == "NR" || id == "PW"
+                let edge = viewport.screenPoint(MapPoint(x: westward ? shape.largestBounds.minX : shape.largestBounds.maxX,
+                                                        y: shape.largestBounds.center.y))
+                let near = id == "TV"
+                    ? CGPoint(x: viewport.screenPoint(shape.bounds.center).x,
+                              y: viewport.screenPoint(MapPoint(x: shape.bounds.center.x, y: shape.bounds.minY)).y - 16)
+                    : CGPoint(x: edge.x + (westward ? -16 : 16), y: edge.y)
+                XCTAssertEqual(map.hitID(at: near, viewport: viewport, isSea: false), id, "\(id), \(size)")
+            }
+        }
+    }
+
+    func testMicronesiaIncludesWaterBetweenItsIslandsWithoutChangingTheCoastline() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        let micronesia = try XCTUnwrap(map.shape(for: "FM"))
+        let coastline = micronesia.path
+        let projection = MapProjection(window: Continent.oceania.mapWindow)
+        for size in [CGSize(width: 390, height: 500), CGSize(width: 650, height: 650), CGSize(width: 1000, height: 600)] {
+            for zoom in [1.0, 4.0] {
+                for coordinate in [(142.0, 8.0), (146.0, 7.5), (155.0, 7.0), (160.5, 6.0)] {
+                    let point = try projection.project(.init(longitude: coordinate.0, latitude: coordinate.1))
+                    let fitted = MapViewport(bounds: map.bounds, size: size, zoom: zoom)
+                    let center = fitted.screenPoint(point)
+                    let viewport = MapViewport(bounds: map.bounds, size: size, zoom: zoom,
+                                               offset: MapPoint(x: (size.width / 2 - center.x) / size.width,
+                                                                y: (size.height / 2 - center.y) / size.height))
+                    XCTAssertFalse(micronesia.contains(point))
+                    XCTAssertNil(map.hitID(at: point, isSea: false))
+                    XCTAssertEqual(map.hitID(at: viewport.screenPoint(point), viewport: viewport, isSea: false), "FM",
+                                   "\(coordinate), \(size), zoom \(zoom)")
+                }
+            }
+        }
+        XCTAssertEqual(micronesia.path, coastline)
+        let viewport = MapViewport(bounds: map.bounds, size: CGSize(width: 1000, height: 600))
+        let openOcean = try projection.project(.init(longitude: 145, latitude: 20))
+        XCTAssertNil(map.hitID(at: viewport.screenPoint(openOcean), viewport: viewport, isSea: false))
+        let palau = try projection.project(.init(longitude: 134.6, latitude: 7.5))
+        XCTAssertEqual(map.hitID(at: viewport.screenPoint(palau), viewport: viewport, isSea: false), "PW")
+    }
+
+    func testIslandNationsAcrossContinentsIncludeWaterBetweenIslands() throws {
+        let countries = try CountryRepository.load()
+        let repository = try CountryMapRepository.load(countries: countries)
+        let examples: [(String, Double, Double)] = [
+            ("GB", -2, 59.5), ("CV", -24, 16), ("ST", 6.9, 0.9), ("KM", 43.8, -11.9),
+            ("JP", 129, 29), ("ID", 110, -4.5), ("TT", -60.9, 10.95), ("AG", -61.8, 17.35),
+            ("BS", -76, 24), ("NZ", 174, -40), ("KI", 180, -4)
+        ]
+        for (id, longitude, latitude) in examples {
+            let country = try XCTUnwrap(countries.first { $0.id == id })
+            let map = try repository.region(for: country.continent)
+            let shape = try XCTUnwrap(map.shape(for: id))
+            let point = try MapProjection(window: country.continent.mapWindow).project(.init(longitude: longitude, latitude: latitude))
+            XCTAssertFalse(shape.contains(point), id)
+            for size in [CGSize(width: 390, height: 500), CGSize(width: 1000, height: 600)] {
+                let fitted = MapViewport(bounds: map.bounds, size: size, zoom: 8)
+                let center = fitted.screenPoint(point)
+                let viewport = MapViewport(bounds: map.bounds, size: size, zoom: 8,
+                                           offset: MapPoint(x: (size.width / 2 - center.x) / size.width,
+                                                            y: (size.height / 2 - center.y) / size.height))
+                XCTAssertEqual(map.hitID(at: viewport.screenPoint(point), viewport: viewport, isSea: false), id, "\(id), \(size)")
+            }
+            XCTAssertFalse(shape.contains(point), "Tap assistance must not fill the rendered coastline")
+        }
+    }
+
+    func testOverlappingArchipelagoEnvelopesChooseTheNearestCoast() throws {
+        let countries = try CountryRepository.load().filter { ["FM", "KI"].contains($0.id) }
+        func feature(_ id: String, islands: [(Double, Double)], side: Double) -> [String: Any] {
+            let polygons = islands.map { x, y in
+                [[[x, y], [x + side, y], [x + side, y + side], [x, y + side], [x, y]]]
+            }
+            return ["type": "Feature", "properties": ["id": id, "region": "oceania", "playable": true],
+                    "geometry": ["type": "MultiPolygon", "coordinates": polygons]]
+        }
+        let data = try JSONSerialization.data(withJSONObject: ["type": "FeatureCollection", "features": [
+            feature("FM", islands: [(140, 8), (160, 8)], side: 0.2),
+            feature("KI", islands: [(150, 2), (150, 14)], side: 0.4)
+        ]])
+        let map = try CountryMapRepository(data: data, countries: countries).region(for: .oceania)
+        let projection = MapProjection(window: Continent.oceania.mapWindow)
+        let size = CGSize(width: 1000, height: 600)
+        // Both envelopes cover the first point, but KI is nearer despite FM sorting first by area.
+        for (longitude, expected) in [(150.1, "KI"), (140.1, "FM")] {
+            let point = try projection.project(.init(longitude: longitude, latitude: 8.1))
+            let fitted = MapViewport(bounds: map.bounds, size: size, zoom: 8)
+            let center = fitted.screenPoint(point)
+            let viewport = MapViewport(bounds: map.bounds, size: size, zoom: 8,
+                                       offset: MapPoint(x: (size.width / 2 - center.x) / size.width,
+                                                        y: (size.height / 2 - center.y) / size.height))
+            XCTAssertEqual(map.hitID(at: viewport.screenPoint(point), viewport: viewport, isSea: false), expected)
+        }
+    }
+
+    func testSmallIslandToleranceExtendsToThirtyScreenPoints() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        let nauru = try XCTUnwrap(map.shape(for: "NR"))
+        for size in [CGSize(width: 390, height: 500), CGSize(width: 1000, height: 600)] {
+            let fitted = MapViewport(bounds: map.bounds, size: size, zoom: 4)
+            let center = fitted.screenPoint(nauru.bounds.center)
+            let viewport = MapViewport(bounds: map.bounds, size: size, zoom: 4,
+                                       offset: MapPoint(x: (size.width / 2 - center.x) / size.width,
+                                                        y: (size.height / 2 - center.y) / size.height))
+            let edge = viewport.screenPoint(MapPoint(x: nauru.bounds.center.x, y: nauru.bounds.maxY))
+            XCTAssertEqual(map.hitID(at: CGPoint(x: edge.x, y: edge.y + 28), viewport: viewport, isSea: false), "NR")
+            XCTAssertNotEqual(map.hitID(at: CGPoint(x: edge.x, y: edge.y + 40), viewport: viewport, isSea: false), "NR")
+        }
+    }
+
+    func testNearbyIslandTargetsPreferTheCloserCoastAndExactLand() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        let viewport = MapViewport(bounds: map.bounds, size: CGSize(width: 390, height: 500))
+        let projection = MapProjection(window: Continent.oceania.mapWindow)
+        let nauru = viewport.screenPoint(try projection.project(.init(longitude: 166.94, latitude: -0.52)))
+        XCTAssertEqual(map.hitID(at: nauru, viewport: viewport, isSea: false), "NR")
+        // At this scale, moving east puts the tap closer to Kiribati's Banaba island.
+        XCTAssertEqual(map.hitID(at: CGPoint(x: nauru.x + 16, y: nauru.y), viewport: viewport, isSea: false), "KI")
+        let tuvalu = try XCTUnwrap(map.shape(for: "TV"))
+        let westOfTuvalu = viewport.screenPoint(MapPoint(x: tuvalu.bounds.minX, y: tuvalu.bounds.center.y))
+        XCTAssertEqual(map.hitID(at: CGPoint(x: westOfTuvalu.x - 16, y: westOfTuvalu.y), viewport: viewport, isSea: false), "FJ")
+    }
+
+    func testSmallerAustralianIslandsGetAssistanceThroughZoomAndPan() throws {
+        let countries = try CountryRepository.load()
+        let map = try CountryMapRepository.load(countries: countries).region(for: .oceania)
+        let australia = try XCTUnwrap(map.shape(for: "AU"))
+        let originalPath = australia.path
+        let projection = MapProjection(window: Continent.oceania.mapWindow)
+        let kangarooIsland = try projection.project(.init(longitude: 137.4, latitude: -35.8))
+        let island = try XCTUnwrap(australia.tapPolygons.first { $0.path.contains(kangarooIsland.cgPoint) })
+        for size in [CGSize(width: 650, height: 650), CGSize(width: 1000, height: 600)] {
+            for zoom in [1.0, 2.0] {
+                let fitted = MapViewport(bounds: map.bounds, size: size, zoom: zoom)
+                let center = fitted.screenPoint(island.bounds.center)
+                let viewport = MapViewport(bounds: map.bounds, size: size, zoom: zoom,
+                                           offset: MapPoint(x: (size.width / 2 - center.x) / size.width,
+                                                            y: (size.height / 2 - center.y) / size.height))
+                let edge = viewport.screenPoint(MapPoint(x: island.bounds.center.x, y: island.bounds.maxY))
+                let near = CGPoint(x: edge.x, y: edge.y + 16)
+                XCTAssertNil(map.hitID(at: try XCTUnwrap(viewport.projectedPoint(near)), isSea: false))
+                XCTAssertEqual(map.hitID(at: near, viewport: viewport, isSea: false), "AU")
+                let outside = viewport.screenPoint(MapPoint(x: australia.bounds.center.x, y: australia.bounds.maxY))
+                XCTAssertNotEqual(map.hitID(at: CGPoint(x: outside.x, y: outside.y + 45), viewport: viewport, isSea: false), "AU")
+            }
+        }
+        XCTAssertEqual(australia.path, originalPath)
     }
 
     func testScatteredIslandCountryGetsTapToleranceWithoutFillingTheSea() throws {
@@ -243,6 +402,9 @@ final class MapTapTests: XCTestCase {
                 for column in 1..<16 {
                     let x = bounds.minX + bounds.width * Double(column) / 16
                     if map.hitID(at: MapPoint(x: x, y: y), isSea: false) == country.id {
+                        let viewport = MapViewport(bounds: map.bounds, size: CGSize(width: 1000, height: 600))
+                        XCTAssertEqual(map.hitID(at: viewport.screenPoint(MapPoint(x: x, y: y)),
+                                                 viewport: viewport, isSea: false), country.id)
                         found = true
                         break search
                     }

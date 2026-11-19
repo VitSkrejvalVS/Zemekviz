@@ -171,14 +171,44 @@ struct ProjectedMapShape {
     let path: CGPath
     let bounds: MapBounds
     let largestBounds: MapBounds
+    let tapPolygons: [(path: CGPath, bounds: MapBounds)]
     let area: Double
     func contains(_ point: MapPoint) -> Bool {
         guard (bounds.minX...bounds.maxX).contains(point.x), (bounds.minY...bounds.maxY).contains(point.y) else { return false }
         return path.contains(point.cgPoint, using: .evenOdd)
     }
 
+    func squaredCoastDistance(to point: MapPoint, maximumPolygonSize: Double = .infinity) -> Double {
+        var nearest = Double.infinity
+        for polygon in tapPolygons where polygon.bounds.width < maximumPolygonSize && polygon.bounds.height < maximumPolygonSize {
+            var first = MapPoint.zero
+            var previous = MapPoint.zero
+            func measure(_ end: MapPoint) {
+                let dx = end.x - previous.x, dy = end.y - previous.y
+                let length = dx * dx + dy * dy
+                let t = length > 0 ? min(1, max(0, ((point.x - previous.x) * dx + (point.y - previous.y) * dy) / length)) : 0
+                let x = point.x - previous.x - t * dx, y = point.y - previous.y - t * dy
+                nearest = min(nearest, x * x + y * y)
+                previous = end
+            }
+            polygon.path.applyWithBlock { element in
+                switch element.pointee.type {
+                case .moveToPoint:
+                    first = MapPoint(x: element.pointee.points[0].x, y: element.pointee.points[0].y)
+                    previous = first
+                case .addLineToPoint:
+                    measure(MapPoint(x: element.pointee.points[0].x, y: element.pointee.points[0].y))
+                case .closeSubpath: measure(first)
+                default: break // Projected polygon paths contain only straight segments.
+                }
+            }
+        }
+        return nearest
+    }
+
     init?(featureID: String, geometry: MapGeometry, window: MapWindow) throws {
         let projection=MapProjection(window:window)
+        var tapPolygons: [(path: CGPath, bounds: MapBounds)] = []
         let path=CGMutablePath(); var all: [MapPoint]=[]; var largest: (Double,MapBounds)?; var totalArea=0.0
         func ringArea(_ ring: [MapPoint]) -> Double {
             guard ring.count >= 4 else { return 0 }
@@ -194,6 +224,11 @@ struct ProjectedMapShape {
             guard let exterior=rings.first, let box=MapBounds.enclosing(exterior), ringArea(exterior)>1e-15 else { continue }
             let net=max(0,ringArea(exterior)-rings.dropFirst().reduce(0) { $0+ringArea($1) })
             totalArea += net
+            let tapPath = CGMutablePath()
+            for ring in rings where ring.count >= 4 {
+                tapPath.addLines(between: ring.map(\.cgPoint)); tapPath.closeSubpath()
+            }
+            tapPolygons.append((tapPath, box))
             if largest == nil || net > (largest?.0 ?? 0) { largest=(net,box) }
             for ring in rings where ring.count >= 4 {
                 path.addLines(between:ring.map(\.cgPoint)); path.closeSubpath(); all.append(contentsOf:ring)
@@ -208,6 +243,7 @@ struct ProjectedMapShape {
                 original.addLines(between:points.map(\.cgPoint)); original.closeSubpath()
             }
         }
+        self.tapPolygons = tapPolygons
         id=featureID; self.path=original; bounds=box; largestBounds=detail; area=totalArea
     }
 }

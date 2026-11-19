@@ -25,6 +25,13 @@ final class CountryMapRegion {
     let answerIDs: Set<String>
     private let index: [String: ProjectedMapShape]
     let selectableShapes: [ProjectedMapShape]
+    private static let islandNationIDs: Set<String> = [
+        "AG", "AU", "BB", "BH", "BN", "BS", "CU", "CV", "CY", "DM", "DO", "FJ", "FM", "GB", "GD",
+        "HT", "ID", "IE", "IS", "JM", "JP", "KI", "KM", "KN", "LC", "LK", "MG", "MH", "MT", "MU",
+        "MV", "NR", "NZ", "PG", "PH", "PW", "SB", "SC", "SG", "ST", "TL", "TO", "TT", "TV", "TW",
+        "VC", "VU", "WS"
+    ]
+    private static let smallIslandTapTolerance = 30.0
     fileprivate init(region: Continent, countryIDs: Set<String>, shapes: [ProjectedMapShape],
                      targets: [ProjectedMapShape] = [], window: MapWindow? = nil, answerIDs: Set<String>? = nil) {
         self.region=region; self.countryIDs=countryIDs; self.shapes=shapes
@@ -43,17 +50,22 @@ final class CountryMapRegion {
         if let exact = hitID(at: point, isSea: isSea) { return exact }
         guard !isSea, clipPath.contains(point.cgPoint),
               !shapes.contains(where: { $0.contains(point) }) else { return nil }
-        let smallShapes = selectableShapes.filter {
-            $0.largestBounds.width * viewport.scale < 22 && $0.largestBounds.height * viewport.scale < 22
+        let tolerance = Self.smallIslandTapTolerance / viewport.scale
+        var nearest: (id: String, distance: Double)?
+        for shape in selectableShapes {
+            let box = shape.bounds
+            let envelope = CGRect(x: box.minX, y: box.minY, width: box.width, height: box.height)
+                .insetBy(dx: -tolerance, dy: -tolerance)
+            guard envelope.contains(point.cgPoint) else { continue }
+            // Island nations include the water between islands; highlights keep the original coastline.
+            let includesWater = Self.islandNationIDs.contains(shape.id)
+            let distance = shape.squaredCoastDistance(to: point,
+                maximumPolygonSize: includesWater ? .infinity : 44 / viewport.scale)
+            guard distance.isFinite, includesWater || distance <= tolerance * tolerance else { continue }
+            // Resolve overlapping targets by coast distance, with stable area/ID order for exact ties.
+            if distance < (nearest?.distance ?? .infinity) { nearest = (shape.id, distance) }
         }
-        // Search outward from the tap; ties use the stable area/ID order.
-        for radius in stride(from: 2.0, through: 10.0, by: 2.0) {
-            if let shape = smallShapes.first(where: {
-                $0.path.copy(strokingWithWidth: 2 * radius / viewport.scale,
-                             lineCap: .round, lineJoin: .round, miterLimit: 1).contains(point.cgPoint)
-            }) { return shape.id }
-        }
-        return nil
+        return nearest?.id
     }
 
     func hitID(at point: MapPoint, isSea: Bool) -> String? {

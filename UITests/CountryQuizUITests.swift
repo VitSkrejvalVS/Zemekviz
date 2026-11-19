@@ -523,6 +523,52 @@ extension CountryQuizUITests {
         XCTAssertNotEqual(target.label, "Spojené království")
     }
 
+    func testOceaniaIslandNearMissesSelectTheExpectedNation() throws {
+        let orientations: [UIDeviceOrientation] = UIDevice.current.userInterfaceIdiom == .pad
+            ? [.portrait, .landscapeLeft] : [.portrait]
+        for orientation in orientations {
+            XCUIDevice.shared.orientation = orientation
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-country", "--snapshot-region", "oceania", "--snapshot-10"]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+            let map = tapMapElement()
+            for (name, longitude, latitude) in [("Nauru", 166.94, -0.52), ("Tuvalu", 179.2, -8.5), ("Palau", 134.6, 7.5), ("Mikronésie", 150.0, 8.0)] {
+                let projection = MapProjection(window: Continent.oceania.mapWindow)
+                let point = try projection.project(.init(longitude: longitude, latitude: latitude))
+                let local = MapViewport(bounds: projection.defaultBounds, size: map.frame.size).screenPoint(point)
+                let offset = name == "Tuvalu" ? CGVector(dx: local.x, dy: local.y - 8)
+                    : CGVector(dx: local.x - 16, dy: local.y)
+                map.coordinate(withNormalizedOffset: .zero).withOffset(offset).tap()
+                XCTAssertTrue(app.buttons["next"].isEnabled, name)
+                XCTAssertTrue(app.staticTexts["mapTap.feedback"].label.contains(name), "\(name): \(app.staticTexts["mapTap.feedback"].label)")
+                app.buttons["next"].tap()
+                XCTAssertFalse(app.buttons["next"].isEnabled)
+            }
+            capture("Oceania island tap tolerance · \(orientation.rawValue)")
+        }
+    }
+
+    func testIslandGroupWaterTapsAcrossContinents() throws {
+        XCUIDevice.shared.orientation = UIDevice.current.userInterfaceIdiom == .pad ? .landscapeLeft : .portrait
+        let examples: [(String, String, Double, Double)] = [
+            ("europe", "Spojené království", -2, 59.5), ("africa", "Kapverdy", -24, 16),
+            ("asia", "Indonésie", 110, -4.5), ("northAmerica", "Antigua a Barbuda", -61.8, 17.35)
+        ]
+        for (region, name, longitude, latitude) in examples {
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-country", "--snapshot-region", region, "--snapshot-10"]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+            let map = tapMapElement()
+            let continent = try XCTUnwrap(Continent(rawValue: region))
+            let projection = MapProjection(window: continent.mapWindow)
+            let point = try projection.project(.init(longitude: longitude, latitude: latitude))
+            let local = MapViewport(bounds: projection.defaultBounds, size: map.frame.size).screenPoint(point)
+            map.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: local.x, dy: local.y)).tap()
+            XCTAssertTrue(app.buttons["next"].isEnabled, name)
+            XCTAssertTrue(app.staticTexts["mapTap.feedback"].label.contains(name), "\(name): \(app.staticTexts["mapTap.feedback"].label)")
+        }
+    }
+
     func testMapTapSeaIgnoresLandAndShowsWrongWaterAnswer() throws {
         guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
         XCUIDevice.shared.orientation = .portrait
