@@ -150,6 +150,16 @@ def stitch(paths):
         result.reverse()
     return result
 
+def amazon_mainstem(features):
+    """Editorial selection: the two short parallel reaches are not mainstem gaps."""
+    if {str(f['record']['ne_id']) for f in features} != {'1159116629', '1159116655'}:
+        raise ValueError('Amazon source features changed; review editorial selection')
+    river = next(f for f in features if str(f['record']['ne_id']) == '1159116655')
+    paths = [p for p in river['paths'] if len(p) == 675]
+    if len(paths) != 1 or distance(paths[0][0], (-73.48862304687499, -4.444854425005886)) > 1 or distance(paths[0][-1], (-52.71176757812499, -1.5838192687558887)) > 1:
+        raise ValueError('Amazon mainstem changed; review editorial selection')
+    return stitch(paths)
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-dir',type=Path,required=True)
@@ -169,7 +179,7 @@ def main():
                 raise ValueError('missing or ambiguous river identity: '+','.join(sorted(qids)))
             qid=next(iter(qids))
             selected=[f for f in features if f['record'].get('wikidataid')==qid]
-            points=stitch([p for f in selected for p in f['paths']])
+            points=amazon_mainstem(selected) if candidate['id']=='river-amazon' else stitch([p for f in selected for p in f['paths']])
             if any(not (math.isfinite(x) and math.isfinite(y) and -180<=x<=180 and -90<=y<=90) for x,y in points):
                 raise ValueError('invalid coordinate')
             pin,length=midpoint(points)
@@ -187,6 +197,9 @@ def main():
                     manuallyAdjusted=False,overrideReason=None),
                 notes='Complete connected named Natural Earth cartographic chain; mapped headwaters, not surveyed hydrological source. Flow orientation follows length-weighted source reach direction. No simplification.')
             catalog.append(record)
+            if candidate['id']=='river-amazon':
+                record['sourceFeatures']=['1159116655']
+                record['notes']='Editorial mainstem selection: 675-vertex continuous Amazonas path from Natural Earth feature 1159116655. Excludes its 26-vertex parallel reach and feature 1159116629 (16-vertex lake centerline). No gap fillers or simplification. Mapped extent only: omits Andean headwaters and the Atlantic estuary; length and midpoint describe this mapped course, not the full hydrological river.'
             geometries.append(dict(type='Feature',properties=dict(id=candidate['id']),geometry=dict(type='LineString',coordinates=points)))
         except ValueError as error:
             rejected.append(dict(**candidate,reason=str(error)))

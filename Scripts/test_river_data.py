@@ -1,9 +1,20 @@
 """Synthetic geodesic and strict reach-stitching regression tests."""
 import unittest
-from prepare_river_maps import GEOD, midpoint, stitch
+from prepare_river_maps import GEOD, amazon_mainstem, midpoint, stitch
 from validate_river_data import nearest_chainage
 
 class RiverPreparationTests(unittest.TestCase):
+    def test_amazon_editorial_selection_preserves_main_channel_and_rejects_changed_input(self):
+        start=(-73.48862304687499, -4.444854425005886)
+        end=(-52.71176757812499, -1.5838192687558887)
+        channel=[(start[0]+(end[0]-start[0])*i/674, start[1]+(end[1]-start[1])*i/674) for i in range(675)]
+        features=[dict(record=dict(ne_id=1159116629),paths=[[(0,0),(1,0)]]),
+                  dict(record=dict(ne_id=1159116655),paths=[[(2,0),(3,0)],channel])]
+        self.assertEqual(amazon_mainstem(features),channel)
+        with self.assertRaises(ValueError):amazon_mainstem(features[1:])
+        channel[-1]=(0,0)
+        with self.assertRaises(ValueError):amazon_mainstem(features)
+
     def test_distance_not_vertex_midpoint(self):
         point,total=midpoint([(0,0),(1,0),(4,0)])
         self.assertAlmostEqual(point[0],2,places=8)

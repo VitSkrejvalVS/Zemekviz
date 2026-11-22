@@ -52,8 +52,13 @@ final class RiverTests: XCTestCase {
         let repository = try RiverRepository.load(countries: countries)
         // Partial release inventory; the separate full-content validator still requires 380.
         let counts: [Continent: [Int]] = [.europe: [6,16,14], .asia: [4,12,12], .africa: [4,15,7],
-            .northAmerica: [4,10,16], .southAmerica: [6,14,6], .oceania: [5,6,8]]
-        XCTAssertEqual(rivers.count, 165)
+            .northAmerica: [4,10,16], .southAmerica: [7,14,6], .oceania: [5,6,8]]
+        XCTAssertEqual(rivers.count, 166)
+        let amazon = try XCTUnwrap(rivers.first { $0.id == "river-amazon" })
+        XCTAssertEqual(amazon.nameCs, "Amazonka")
+        XCTAssertEqual(amazon.continent, .southAmerica)
+        XCTAssertEqual(amazon.tier, .easy)
+        XCTAssertGreaterThan(amazon.mainstemLengthMeters, 3_000_000)
         for region in Continent.playable {
             for (index,tier) in RiverTier.allCases.enumerated() {
                 XCTAssertEqual(rivers.filter { $0.continent == region && $0.tier == tier }.count, counts[region]![index])

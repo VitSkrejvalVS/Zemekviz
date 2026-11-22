@@ -1,5 +1,5 @@
 {
-  "validatedPlayable": 165,
+  "validatedPlayable": 166,
   "required": 380,
   "fullContentComplete": false,
   "counts": {
@@ -24,7 +24,7 @@
       "hard": 16
     },
     "southAmerica": {
-      "easy": 6,
+      "easy": 7,
       "medium": 14,
       "hard": 6
     },
@@ -37,7 +37,6 @@
   "missingIDs": [
     "river-adige",
     "river-aliakmon",
-    "river-amazon",
     "river-amu-darya",
     "river-amur",
     "river-angara",
@@ -740,7 +739,7 @@
         346,
         220
       ],
-      "overviewCollisions": 151,
+      "overviewCollisions": 170,
       "unexpandable": []
     },
     {
@@ -750,7 +749,7 @@
         390,
         500
       ],
-      "overviewCollisions": 35,
+      "overviewCollisions": 40,
       "unexpandable": []
     },
     {
@@ -760,7 +759,7 @@
         800,
         550
       ],
-      "overviewCollisions": 23,
+      "overviewCollisions": 25,
       "unexpandable": []
     },
     {
@@ -770,7 +769,7 @@
         346,
         220
       ],
-      "overviewCollisions": 10,
+      "overviewCollisions": 15,
       "unexpandable": []
     },
     {
@@ -780,7 +779,7 @@
         390,
         500
       ],
-      "overviewCollisions": 3,
+      "overviewCollisions": 6,
       "unexpandable": []
     },
     {
@@ -790,7 +789,7 @@
         800,
         550
       ],
-      "overviewCollisions": 2,
+      "overviewCollisions": 4,
       "unexpandable": []
     },
     {

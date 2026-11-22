@@ -684,6 +684,26 @@ extension CountryQuizUITests {
         }
     }
 
+    func testAmazonPinCanBeReachedAndSubmitted() {
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-rivers", "--snapshot-region", "southAmerica"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+        for _ in 0..<8 {
+            let pin = app.buttons["river.pin.river-amazon"]
+            if pin.exists && pin.isHittable {
+                pin.tap()
+                XCTAssertTrue(element("mapTap.feedback").waitForExistence(timeout: 3))
+                XCTAssertTrue(app.buttons["next"].isEnabled)
+                capture("Amazonka · playable main channel")
+                return
+            }
+            let cluster = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "river.pin.", "river-amazon")).firstMatch
+            XCTAssertTrue(cluster.waitForExistence(timeout: 3))
+            cluster.tap()
+        }
+        XCTFail("Amazonka pin did not separate from its cluster")
+    }
+
     func testRiversDifficultyMenuAndImmediatePinFeedback() {
         app.launchArguments = ["--ui-testing"]
         app.launch()

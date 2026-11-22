@@ -2,7 +2,11 @@
 
 ## Status
 
-Implemented in the existing app on **dev**, based on commit `4d01f9c`. **This is not the completed 380-river release.** It contains 165 playable, connected Natural Earth cartographic courses and 215 excluded candidates. No geometry or playable counts were fabricated. Main and the installed physical-device build were not updated by this task.
+Implemented in the existing app on **dev**, based on commit `4d01f9c`. **This is not the completed 380-river release.** It now contains 166 playable, connected Natural Earth cartographic courses and 214 excluded candidates. No geometry or playable counts were fabricated. Main and the installed physical-device build were not updated by this task.
+
+## Amazonka follow-up
+
+Amazonka is playable in South America, Easy / All, using the continuous 675-vertex main channel of Natural Earth feature `1159116655`. Two short parallel source reaches previously caused the strict all-reaches importer to reject it. The explicit selection preserves every vertex of the main channel and adds no approximate connections. Its mapped 3,050 km extent omits Andean headwaters and the Atlantic estuary; its pin describes that mapped extent. The source IDs, endpoints and vertex count are guarded in the preparation tool. Dataset version is now 4; saved historical configurations remain readable. Follow-up verification: 87 portable Swift tests and 6 Python tests passed; the independent 166-river data audit reported zero errors; the new Amazonka pin UI test passed on iPhone and iPad simulators; the unsigned iOS Release build passed. All 165 previous catalog records and geometries are unchanged. The resulting app was installed on the paired iPad. The verification table below records the original Rivers implementation. See the [major-river audit](RIVERS-MAJOR-AUDIT.md) for the other 75 excluded Easy-tier candidates.
 
 ## What works
 
@@ -24,17 +28,17 @@ These counts describe exported records that passed identity, connectivity, geode
 | asia | 4 | 12 | 12 | 28 | 90 |
 | africa | 4 | 15 | 7 | 26 | 60 |
 | northAmerica | 4 | 10 | 16 | 30 | 70 |
-| southAmerica | 6 | 14 | 6 | 26 | 50 |
+| southAmerica | 7 | 14 | 6 | 27 | 50 |
 | oceania | 5 | 6 | 8 | 19 | 30 |
-| **Total** | **29** | **73** | **63** | **165** | **380** |
+| **Total** | **30** | **73** | **63** | **166** | **380** |
 
 ## Sources and limits
 
-Natural Earth base/Europe/North America version 5.0.0 and Australia archive version 5.0.0-pre9, public domain; 143 cached Czech entity labels from Wikidata, CC0. The other 22 labels use authored exonyms/local proper names. Exact source URLs, archive versions/hashes, feature identities, aliases and label checksum are versioned. See [data policy](RIVERS-DATA-POLICY.md).
+Natural Earth base/Europe/North America version 5.0.0 and Australia archive version 5.0.0-pre9, public domain; 143 cached Czech entity labels from Wikidata, CC0. The other 23 labels use authored exonyms/local proper names. Exact source URLs, archive versions/hashes, feature identities, aliases and label checksum are versioned. See [data policy](RIVERS-DATA-POLICY.md).
 
-All exported pins use WGS84 geodesic fraction **0.5** of the complete connected named mapped chain, before projection or clipping, with **zero overrides** and no simplification. There are no invented source/mouth coordinates, added gap fillers, or longest-branch substitutions. Natural Earth is generalized cartography and may omit physical headwaters; full hydrological/source-to-mouth and Czech editorial review remains outstanding.
+All exported pins use WGS84 geodesic fraction **0.5** of the complete connected named mapped chain, before projection or clipping, with **zero overrides** and no simplification. There are no invented source/mouth coordinates or added gap fillers. Amazonka uses the explicit main-channel selection described above; automatic matching does not choose longest branches. Natural Earth is generalized cartography and may omit physical headwaters; full hydrological/source-to-mouth and Czech editorial review remains outstanding.
 
-Full content is blocked by source coverage and unresolved editorial identity/topology, not by Swift build failures. The 215 excluded records remain in the original inventory and the rejection manifest. No substitutions were made merely to fill quotas. Per-record causes are in [manifest](RiverSources/manifest.json); all counts, missing IDs and all-region/all-filter collision simulations are in [validation](RIVERS-VALIDATION.md) and [JSON](river-validation.json).
+Full content is blocked by source coverage and unresolved editorial identity/topology, not by Swift build failures. The 214 excluded records remain in the original inventory and the rejection manifest. No substitutions were made merely to fill quotas. Per-record causes are in [manifest](RiverSources/manifest.json); all counts, missing IDs and all-region/all-filter collision simulations are in [validation](RIVERS-VALIDATION.md) and [JSON](river-validation.json).
 
 ## Verification actually run
 

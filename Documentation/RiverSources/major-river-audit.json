@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "river-danube",
+    "name": "Danube",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q1653",
+        "sourceFeatures": [
+          "1159115307",
+          "1159118769"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          2155.103,
+          415.622
+        ],
+        "nearestEndpointGapFromLargestMeters": 825.4
+      }
+    ]
+  },
+  {
+    "id": "river-rhine",
+    "name": "Rhine",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q584",
+        "sourceFeatures": [
+          "1159110393",
+          "1159110403",
+          "1159112359",
+          "1159112519"
+        ],
+        "pathCount": 7,
+        "connectedComponentKilometers": [
+          1031.398,
+          62.084
+        ],
+        "nearestEndpointGapFromLargestMeters": 521.5
+      }
+    ]
+  },
+  {
+    "id": "river-volga",
+    "name": "Volga",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q626",
+        "sourceFeatures": [
+          "1159108195",
+          "1159124855",
+          "1159125617",
+          "1159125629"
+        ],
+        "pathCount": 22,
+        "connectedComponentKilometers": [
+          2389.591,
+          470.318,
+          279.509,
+          179.9,
+          109.193,
+          53.992
+        ],
+        "nearestEndpointGapFromLargestMeters": 72.8
+      }
+    ]
+  },
+  {
+    "id": "river-dnieper",
+    "name": "Dnieper",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q40855",
+        "sourceFeatures": [
+          "1159111985",
+          "1159112001",
+          "1159112073",
+          "1159119695"
+        ],
+        "pathCount": 13,
+        "connectedComponentKilometers": [
+          1113.66,
+          354.818,
+          283.037,
+          98.764,
+          39.89
+        ],
+        "nearestEndpointGapFromLargestMeters": 451.2
+      }
+    ]
+  },
+  {
+    "id": "river-don",
+    "name": "Don",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q1229",
+        "sourceFeatures": [
+          "1159115979",
+          "1159115995"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          1283.659,
+          335.738
+        ],
+        "nearestEndpointGapFromLargestMeters": 752.5
+      }
+    ]
+  },
+  {
+    "id": "river-elbe",
+    "name": "Elbe",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q1644",
+        "sourceFeatures": [
+          "1159112353",
+          "1159112751"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          465.813,
+          434.321,
+          91.876,
+          23.024
+        ],
+        "nearestEndpointGapFromLargestMeters": 475.0
+      }
+    ]
+  },
+  {
+    "id": "river-oder",
+    "name": "Oder",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q552",
+        "sourceFeatures": [
+          "1159110035",
+          "1159112201"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          744.171,
+          96.349
+        ],
+        "nearestEndpointGapFromLargestMeters": 44657.3
+      }
+    ]
+  },
+  {
+    "id": "river-vistula",
+    "name": "Vistula",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q548",
+        "sourceFeatures": [
+          "1159112937",
+          "1159112951"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          915.705,
+          35.364
+        ],
+        "nearestEndpointGapFromLargestMeters": 13.3
+      }
+    ]
+  },
+  {
+    "id": "river-loire",
+    "name": "Loire",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q1469",
+        "sourceFeatures": [
+          "1159129677"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          483.472,
+          333.029
+        ],
+        "nearestEndpointGapFromLargestMeters": 8.0
+      }
+    ]
+  },
+  {
+    "id": "river-rhone",
+    "name": "Rhône",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q602",
+        "sourceFeatures": [
+          "1159115093",
+          "1159115107"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          529.007,
+          154.431,
+          46.475
+        ],
+        "nearestEndpointGapFromLargestMeters": 26.7
+      }
+    ]
+  },
+  {
+    "id": "river-tagus",
+    "name": "Tagus",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q14294",
+        "sourceFeatures": [
+          "1159112911",
+          "1159112927",
+          "1159113655"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          351.896,
+          272.361,
+          135.169
+        ],
+        "nearestEndpointGapFromLargestMeters": 158.3
+      }
+    ]
+  },
+  {
+    "id": "river-douro",
+    "name": "Douro",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q14299",
+        "sourceFeatures": [
+          "1159116751"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          630.371,
+          96.955
+        ],
+        "nearestEndpointGapFromLargestMeters": 1028.3
+      }
+    ]
+  },
+  {
+    "id": "river-ural",
+    "name": "Ural",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q80240",
+        "sourceFeatures": [
+          "1159111455",
+          "1159111461"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          1396.523,
+          350.429
+        ],
+        "nearestEndpointGapFromLargestMeters": 151.9
+      }
+    ]
+  },
+  {
+    "id": "river-tisza",
+    "name": "Tisza",
+    "continent": "europe",
+    "identities": [
+      {
+        "qid": "Q134350",
+        "sourceFeatures": [
+          "1159117275",
+          "1159118059"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          465.574,
+          289.247,
+          125.154
+        ],
+        "nearestEndpointGapFromLargestMeters": 553.6
+      }
+    ]
+  },
+  {
+    "id": "river-yangtze",
+    "name": "Yangtze",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q5413",
+        "sourceFeatures": [
+          "1159113509",
+          "1159113707"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          1356.452,
+          775.782,
+          333.768,
+          3.259
+        ],
+        "nearestEndpointGapFromLargestMeters": 675.4
+      }
+    ]
+  },
+  {
+    "id": "river-yellow-river",
+    "name": "Yellow River",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q7355",
+        "sourceFeatures": [
+          "1159124959",
+          "1159128895"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          4066.562,
+          583.306,
+          90.862,
+          27.282
+        ],
+        "nearestEndpointGapFromLargestMeters": 623.9
+      }
+    ]
+  },
+  {
+    "id": "river-mekong",
+    "name": "Mekong",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q41179",
+        "sourceFeatures": [
+          "1159119517",
+          "1159121023"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          2601.188,
+          618.856,
+          541.726,
+          236.334,
+          232.598
+        ],
+        "nearestEndpointGapFromLargestMeters": 528.5
+      }
+    ]
+  },
+  {
+    "id": "river-ganges",
+    "name": "Ganges",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q5089",
+        "sourceFeatures": [
+          "1159122643"
+        ],
+        "pathCount": 7,
+        "connectedComponentKilometers": [
+          2178.825,
+          402.361,
+          363.247,
+          246.047,
+          159.087,
+          149.165,
+          138.94
+        ],
+        "nearestEndpointGapFromLargestMeters": 45605.0
+      }
+    ]
+  },
+  {
+    "id": "river-brahmaputra",
+    "name": "Brahmaputra",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q45403",
+        "sourceFeatures": [
+          "1159121213",
+          "1159121927"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          1514.619,
+          135.538
+        ],
+        "nearestEndpointGapFromLargestMeters": 26706.3
+      }
+    ]
+  },
+  {
+    "id": "river-indus",
+    "name": "Indus",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q7348",
+        "sourceFeatures": [
+          "1159122813",
+          "1159122839"
+        ],
+        "pathCount": 9,
+        "connectedComponentKilometers": [
+          1630.657,
+          1022.184,
+          51.21,
+          44.169,
+          28.148,
+          15.535,
+          12.276,
+          5.017
+        ],
+        "nearestEndpointGapFromLargestMeters": 10.5
+      }
+    ]
+  },
+  {
+    "id": "river-tigris",
+    "name": "Tigris",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q35591",
+        "sourceFeatures": [
+          "1159112059",
+          "1159112275"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          1270.187,
+          310.985
+        ],
+        "nearestEndpointGapFromLargestMeters": 988.4
+      }
+    ]
+  },
+  {
+    "id": "river-euphrates",
+    "name": "Euphrates",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q34589",
+        "sourceFeatures": [
+          "1159123947",
+          "1159124657",
+          "1159124669",
+          "1159125935",
+          "1159125949"
+        ],
+        "pathCount": 12,
+        "connectedComponentKilometers": [
+          1211.586,
+          658.224,
+          395.731,
+          225.286
+        ],
+        "nearestEndpointGapFromLargestMeters": 130.2
+      }
+    ]
+  },
+  {
+    "id": "river-ob",
+    "name": "Ob",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q973",
+        "sourceFeatures": [
+          "1159111921",
+          "1159111937",
+          "1159114911"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          3330.946,
+          66.15
+        ],
+        "nearestEndpointGapFromLargestMeters": 18478.2
+      }
+    ]
+  },
+  {
+    "id": "river-irtysh",
+    "name": "Irtysh",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q128102",
+        "sourceFeatures": [
+          "1159116591",
+          "1159116609",
+          "1159116855",
+          "1159120669"
+        ],
+        "pathCount": 7,
+        "connectedComponentKilometers": [
+          2053.989,
+          1029.308,
+          531.771
+        ],
+        "nearestEndpointGapFromLargestMeters": 409.3
+      }
+    ]
+  },
+  {
+    "id": "river-yenisei",
+    "name": "Yenisei",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q78707",
+        "sourceFeatures": [
+          "1159111765",
+          "1159112435"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          2205.113,
+          544.138
+        ],
+        "nearestEndpointGapFromLargestMeters": 205132.2
+      }
+    ]
+  },
+  {
+    "id": "river-lena",
+    "name": "Lena",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q46841",
+        "sourceFeatures": [
+          "1159112191"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1995.334,
+          1962.249
+        ],
+        "nearestEndpointGapFromLargestMeters": 467.5
+      }
+    ]
+  },
+  {
+    "id": "river-amur",
+    "name": "Amur",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q6862",
+        "sourceFeatures": [
+          "1159126525",
+          "1159126543",
+          "1159128755"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          2346.48,
+          263.056
+        ],
+        "nearestEndpointGapFromLargestMeters": 8.1
+      }
+    ]
+  },
+  {
+    "id": "river-pearl-river",
+    "name": "Pearl River",
+    "continent": "asia",
+    "identities": []
+  },
+  {
+    "id": "river-irrawaddy",
+    "name": "Irrawaddy",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q26076",
+        "sourceFeatures": [
+          "1159109417",
+          "1159112315"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          1472.172,
+          270.82,
+          210.092,
+          187.444,
+          107.434,
+          93.258
+        ],
+        "nearestEndpointGapFromLargestMeters": 23408.7
+      }
+    ]
+  },
+  {
+    "id": "river-chao-phraya",
+    "name": "Chao Phraya",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q118850",
+        "sourceFeatures": [
+          "1159124051"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          315.775,
+          251.954
+        ],
+        "nearestEndpointGapFromLargestMeters": 36498.5
+      }
+    ]
+  },
+  {
+    "id": "river-jordan",
+    "name": "Jordan",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q40059",
+        "sourceFeatures": [
+          "1159114351",
+          "1159114369"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          290.135,
+          11.114
+        ],
+        "nearestEndpointGapFromLargestMeters": 83.6
+      }
+    ]
+  },
+  {
+    "id": "river-amu-darya",
+    "name": "Amu Darya",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q8493",
+        "sourceFeatures": [
+          "1159113673"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1410.882,
+          146.659
+        ],
+        "nearestEndpointGapFromLargestMeters": 102477.0
+      }
+    ]
+  },
+  {
+    "id": "river-syr-darya",
+    "name": "Syr Darya",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q483159",
+        "sourceFeatures": [
+          "1159113079",
+          "1159113097"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          1591.378,
+          59.321
+        ],
+        "nearestEndpointGapFromLargestMeters": 35.7
+      }
+    ]
+  },
+  {
+    "id": "river-songhua",
+    "name": "Songhua",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q210326",
+        "sourceFeatures": [
+          "1159118095",
+          "1159124255",
+          "1159124271",
+          "1159128931"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          880.443,
+          330.393,
+          220.632,
+          203.838
+        ],
+        "nearestEndpointGapFromLargestMeters": 325.5
+      }
+    ]
+  },
+  {
+    "id": "river-godavari",
+    "name": "Godavari",
+    "continent": "asia",
+    "identities": [
+      {
+        "qid": "Q191314",
+        "sourceFeatures": [
+          "1159113319"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1329.403,
+          80.144
+        ],
+        "nearestEndpointGapFromLargestMeters": 71364.3
+      }
+    ]
+  },
+  {
+    "id": "river-nile",
+    "name": "Nile",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q3392",
+        "sourceFeatures": [
+          "1159121573",
+          "1159121589"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          2738.225,
+          19.698
+        ],
+        "nearestEndpointGapFromLargestMeters": 331124.1
+      }
+    ]
+  },
+  {
+    "id": "river-congo",
+    "name": "Congo",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q3503",
+        "sourceFeatures": [
+          "1159119889",
+          "1159120849"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1870.048,
+          386.924
+        ],
+        "nearestEndpointGapFromLargestMeters": 765234.4
+      }
+    ]
+  },
+  {
+    "id": "river-niger",
+    "name": "Niger",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q3542",
+        "sourceFeatures": [
+          "1159123295",
+          "1159123305"
+        ],
+        "pathCount": 11,
+        "connectedComponentKilometers": [
+          1395.872,
+          1298.267,
+          931.365,
+          421.622,
+          163.977,
+          163.046,
+          137.613,
+          53.815,
+          44.816,
+          9.806
+        ],
+        "nearestEndpointGapFromLargestMeters": 233.0
+      }
+    ]
+  },
+  {
+    "id": "river-zambezi",
+    "name": "Zambezi",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q43106",
+        "sourceFeatures": [
+          "1159126201",
+          "1159126215"
+        ],
+        "pathCount": 7,
+        "connectedComponentKilometers": [
+          1601.365,
+          581.319,
+          505.097,
+          56.349,
+          16.295
+        ],
+        "nearestEndpointGapFromLargestMeters": 31.2
+      }
+    ]
+  },
+  {
+    "id": "river-orange",
+    "name": "Orange",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q181475",
+        "sourceFeatures": [
+          "1159114127",
+          "1159114147",
+          "1159129067"
+        ],
+        "pathCount": 7,
+        "connectedComponentKilometers": [
+          1637.178,
+          322.684
+        ],
+        "nearestEndpointGapFromLargestMeters": 1065.4
+      }
+    ]
+  },
+  {
+    "id": "river-senegal",
+    "name": "Senegal",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q3569",
+        "sourceFeatures": [
+          "1159112231"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          570.37,
+          375.485
+        ],
+        "nearestEndpointGapFromLargestMeters": 1039.1
+      }
+    ]
+  },
+  {
+    "id": "river-gambia",
+    "name": "Gambia",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q160819",
+        "sourceFeatures": [
+          "1159120325"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          527.015,
+          359.855
+        ],
+        "nearestEndpointGapFromLargestMeters": 686.1
+      }
+    ]
+  },
+  {
+    "id": "river-okavango",
+    "name": "Okavango",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q188773",
+        "sourceFeatures": [
+          "1159114093",
+          "1159114105"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          1391.658,
+          337.312,
+          130.456,
+          67.773
+        ],
+        "nearestEndpointGapFromLargestMeters": 352.3
+      }
+    ]
+  },
+  {
+    "id": "river-white-nile",
+    "name": "White Nile",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q4814791",
+        "sourceFeatures": [
+          "1159112505",
+          "1159113063",
+          "1159113335",
+          "1159123321",
+          "1159123335",
+          "1159129205",
+          "1159129211"
+        ],
+        "pathCount": 11,
+        "connectedComponentKilometers": [
+          1968.075,
+          672.174,
+          33.076
+        ],
+        "nearestEndpointGapFromLargestMeters": 36.3
+      }
+    ]
+  },
+  {
+    "id": "river-blue-nile",
+    "name": "Blue Nile",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q882739",
+        "sourceFeatures": [
+          "1159125333",
+          "1159126685",
+          "1159126701",
+          "1159128181"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          1570.533,
+          126.416
+        ],
+        "nearestEndpointGapFromLargestMeters": 38574.7
+      }
+    ]
+  },
+  {
+    "id": "river-kasai",
+    "name": "Kasai",
+    "continent": "africa",
+    "identities": [
+      {
+        "qid": "Q186541",
+        "sourceFeatures": [
+          "1159127863"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1440.073,
+          100.991
+        ],
+        "nearestEndpointGapFromLargestMeters": 722.7
+      }
+    ]
+  },
+  {
+    "id": "river-mississippi",
+    "name": "Mississippi",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q1497",
+        "sourceFeatures": [
+          "1159112609",
+          "1159112621",
+          "1159119147"
+        ],
+        "pathCount": 10,
+        "connectedComponentKilometers": [
+          2237.857,
+          991.278,
+          84.269,
+          22.594,
+          15.304
+        ],
+        "nearestEndpointGapFromLargestMeters": 70.0
+      },
+      {
+        "qid": "Q1503538",
+        "sourceFeatures": [
+          "1159125519",
+          "1159125551"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          166.05
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-missouri",
+    "name": "Missouri",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q5419",
+        "sourceFeatures": [
+          "1159128475",
+          "1159128481"
+        ],
+        "pathCount": 10,
+        "connectedComponentKilometers": [
+          1277.253,
+          464.057,
+          338.094,
+          259.677,
+          243.075,
+          183.17,
+          153.33,
+          144.622,
+          130.724,
+          37.168
+        ],
+        "nearestEndpointGapFromLargestMeters": 691.0
+      }
+    ]
+  },
+  {
+    "id": "river-colorado-river",
+    "name": "Colorado River",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q1265",
+        "sourceFeatures": [
+          "1159112837"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          174.4,
+          154.945,
+          37.279,
+          32.614,
+          4.317
+        ],
+        "nearestEndpointGapFromLargestMeters": 229286.8
+      },
+      {
+        "qid": "Q270627",
+        "sourceFeatures": [
+          "1159112855",
+          "1159113559"
+        ],
+        "pathCount": 10,
+        "connectedComponentKilometers": [
+          793.247,
+          556.223,
+          274.389,
+          256.941,
+          245.29,
+          130.283,
+          115.304,
+          104.689,
+          45.611,
+          26.059
+        ],
+        "nearestEndpointGapFromLargestMeters": 642.6
+      },
+      {
+        "qid": "Q847785",
+        "sourceFeatures": [
+          "1159107035",
+          "1159110709",
+          "1159137535",
+          "1159138207",
+          "1159138383",
+          "1159138475",
+          "1159138619",
+          "1159138693",
+          "1159144057",
+          "1159144075"
+        ],
+        "pathCount": 14,
+        "connectedComponentKilometers": [
+          701.846,
+          508.702,
+          122.583,
+          71.921,
+          39.239
+        ],
+        "nearestEndpointGapFromLargestMeters": 2.7
+      }
+    ]
+  },
+  {
+    "id": "river-rio-grande",
+    "name": "Rio Grande",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q160636",
+        "sourceFeatures": [
+          "1159111297",
+          "1159111317"
+        ],
+        "pathCount": 10,
+        "connectedComponentKilometers": [
+          838.171,
+          679.991,
+          359.716,
+          272.065,
+          176.555,
+          64.652,
+          32.658
+        ],
+        "nearestEndpointGapFromLargestMeters": 6.9
+      }
+    ]
+  },
+  {
+    "id": "river-columbia",
+    "name": "Columbia",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q2251",
+        "sourceFeatures": [
+          "1159124363",
+          "1159124377"
+        ],
+        "pathCount": 13,
+        "connectedComponentKilometers": [
+          563.48,
+          288.493,
+          279.122,
+          183.199,
+          168.132,
+          126.173,
+          114.974
+        ],
+        "nearestEndpointGapFromLargestMeters": 107.0
+      }
+    ]
+  },
+  {
+    "id": "river-yukon",
+    "name": "Yukon",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q104437",
+        "sourceFeatures": [
+          "1159122327"
+        ],
+        "pathCount": 5,
+        "connectedComponentKilometers": [
+          1109.641,
+          727.442,
+          450.913,
+          295.956,
+          188.135
+        ],
+        "nearestEndpointGapFromLargestMeters": 320.5
+      }
+    ]
+  },
+  {
+    "id": "river-mackenzie",
+    "name": "Mackenzie",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q3411",
+        "sourceFeatures": [
+          "1159117649",
+          "1159117661",
+          "1159136191",
+          "1159136303",
+          "1159136733",
+          "1159136747",
+          "1159136751",
+          "1159136763",
+          "1159136771",
+          "1159136777",
+          "1159136785",
+          "1159136817",
+          "1159136825",
+          "1159136831",
+          "1159136859",
+          "1159136869",
+          "1159136873",
+          "1159136887",
+          "1159136899",
+          "1159136911",
+          "1159136925",
+          "1159136943",
+          "1159136951",
+          "1159136957",
+          "1159136983",
+          "1159136987",
+          "1159137007",
+          "1159137025"
+        ],
+        "pathCount": 43,
+        "connectedComponentKilometers": [
+          1809.972,
+          85.552,
+          83.887,
+          83.622,
+          83.086,
+          74.376,
+          68.989,
+          63.481,
+          57.974,
+          57.663,
+          55.838,
+          45.997,
+          42.574,
+          42.376,
+          42.065,
+          39.013,
+          37.269,
+          34.691,
+          34.66,
+          34.341,
+          33.175,
+          30.938,
+          30.729,
+          30.06,
+          29.25,
+          28.846,
+          28.756,
+          27.245,
+          25.339,
+          20.731,
+          20.359,
+          20.164,
+          16.345,
+          15.507,
+          14.648,
+          13.196,
+          12.81,
+          12.726,
+          9.292,
+          9.289
+        ],
+        "nearestEndpointGapFromLargestMeters": 19711.5
+      }
+    ]
+  },
+  {
+    "id": "river-ohio",
+    "name": "Ohio",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q4915",
+        "sourceFeatures": [
+          "1159128673"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          832.395,
+          657.725
+        ],
+        "nearestEndpointGapFromLargestMeters": 8.5
+      }
+    ]
+  },
+  {
+    "id": "river-snake",
+    "name": "Snake",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q272074",
+        "sourceFeatures": [
+          "1159110075",
+          "1159110085"
+        ],
+        "pathCount": 8,
+        "connectedComponentKilometers": [
+          972.185,
+          207.831,
+          129.738,
+          60.488,
+          29.823,
+          19.57
+        ],
+        "nearestEndpointGapFromLargestMeters": 142.7
+      },
+      {
+        "qid": "Q7547066",
+        "sourceFeatures": [
+          "1159123499",
+          "1159135149"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          275.238
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-fraser",
+    "name": "Fraser",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q22507743",
+        "sourceFeatures": [
+          "1159127265"
+        ],
+        "pathCount": 1,
+        "connectedComponentKilometers": [
+          114.46
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q269710",
+        "sourceFeatures": [
+          "1159113463"
+        ],
+        "pathCount": 1,
+        "connectedComponentKilometers": [
+          1156.14
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-sacramento",
+    "name": "Sacramento",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q335575",
+        "sourceFeatures": [
+          "1159112977",
+          "1159112993"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          319.897,
+          84.692,
+          73.874
+        ],
+        "nearestEndpointGapFromLargestMeters": 13.6
+      }
+    ]
+  },
+  {
+    "id": "river-san-joaquin",
+    "name": "San Joaquin",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q751347",
+        "sourceFeatures": [
+          "1159114865",
+          "1159114891"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          204.307,
+          133.046,
+          54.167,
+          11.408
+        ],
+        "nearestEndpointGapFromLargestMeters": 6.5
+      }
+    ]
+  },
+  {
+    "id": "river-nelson",
+    "name": "Nelson",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q3292",
+        "sourceFeatures": [
+          "1159115901",
+          "1159115909"
+        ],
+        "pathCount": 10,
+        "connectedComponentKilometers": [
+          281.691,
+          212.28,
+          150.526
+        ],
+        "nearestEndpointGapFromLargestMeters": 25.0
+      }
+    ]
+  },
+  {
+    "id": "river-saskatchewan",
+    "name": "Saskatchewan",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q3047",
+        "sourceFeatures": [
+          "1159111543",
+          "1159111555"
+        ],
+        "pathCount": 8,
+        "connectedComponentKilometers": [
+          195.311,
+          109.906,
+          108.322,
+          104.506,
+          98.12,
+          40.922,
+          4.566
+        ],
+        "nearestEndpointGapFromLargestMeters": 7.3
+      }
+    ]
+  },
+  {
+    "id": "river-peace",
+    "name": "Peace",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q2220",
+        "sourceFeatures": [
+          "1159117447",
+          "1159117465"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          1409.629
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q3373802",
+        "sourceFeatures": [
+          "1159108501",
+          "1159138083"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          117.747
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-platte",
+    "name": "Platte",
+    "continent": "northAmerica",
+    "identities": [
+      {
+        "qid": "Q655754",
+        "sourceFeatures": [
+          "1159123399"
+        ],
+        "pathCount": 1,
+        "connectedComponentKilometers": [
+          445.457
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q750839",
+        "sourceFeatures": [
+          "1159108249",
+          "1159139815"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          159.894
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-parana",
+    "name": "Paraná",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q127892",
+        "sourceFeatures": [
+          "1159129191",
+          "1159129199"
+        ],
+        "pathCount": 9,
+        "connectedComponentKilometers": [
+          808.981,
+          641.451,
+          224.962,
+          3.849
+        ],
+        "nearestEndpointGapFromLargestMeters": 1441.5
+      },
+      {
+        "qid": "Q21847787",
+        "sourceFeatures": [
+          "1159118169"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          2183.018,
+          991.364,
+          175.03
+        ],
+        "nearestEndpointGapFromLargestMeters": 206.1
+      }
+    ]
+  },
+  {
+    "id": "river-orinoco",
+    "name": "Orinoco",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q131792",
+        "sourceFeatures": [
+          "1159127013"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          1882.213,
+          75.695,
+          69.191,
+          58.378
+        ],
+        "nearestEndpointGapFromLargestMeters": 65282.6
+      }
+    ]
+  },
+  {
+    "id": "river-sao-francisco",
+    "name": "São Francisco",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q142148",
+        "sourceFeatures": [
+          "1159110233",
+          "1159110245"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          2057.911,
+          114.681
+        ],
+        "nearestEndpointGapFromLargestMeters": 127.2
+      }
+    ]
+  },
+  {
+    "id": "river-paraguay",
+    "name": "Paraguay",
+    "continent": "southAmerica",
+    "identities": []
+  },
+  {
+    "id": "river-magdalena",
+    "name": "Magdalena",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q191829",
+        "sourceFeatures": [
+          "1159112139"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          911.2,
+          455.384
+        ],
+        "nearestEndpointGapFromLargestMeters": 753.3
+      }
+    ]
+  },
+  {
+    "id": "river-rio-negro-amazon",
+    "name": "Rio Negro (Amazon)",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q118771",
+        "sourceFeatures": [
+          "1159121959",
+          "1159127465"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          1760.235,
+          876.004,
+          299.633
+        ],
+        "nearestEndpointGapFromLargestMeters": 275650.0
+      },
+      {
+        "qid": "Q817337",
+        "sourceFeatures": [
+          "1159112323"
+        ],
+        "pathCount": 1,
+        "connectedComponentKilometers": [
+          564.143
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q859548",
+        "sourceFeatures": [
+          "1159118735",
+          "1159118751"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          631.628
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-tocantins",
+    "name": "Tocantins",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q156054",
+        "sourceFeatures": [
+          "1159111951",
+          "1159111967",
+          "1159117365"
+        ],
+        "pathCount": 4,
+        "connectedComponentKilometers": [
+          984.097,
+          715.27,
+          344.578
+        ],
+        "nearestEndpointGapFromLargestMeters": 743.0
+      }
+    ]
+  },
+  {
+    "id": "river-xingu",
+    "name": "Xingu",
+    "continent": "southAmerica",
+    "identities": [
+      {
+        "qid": "Q49544",
+        "sourceFeatures": [
+          "1159113639"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          1520.252,
+          0.783
+        ],
+        "nearestEndpointGapFromLargestMeters": 241648.9
+      }
+    ]
+  },
+  {
+    "id": "river-murray",
+    "name": "Murray",
+    "continent": "oceania",
+    "identities": [
+      {
+        "qid": "Q1225655",
+        "sourceFeatures": [
+          "1746286971",
+          "1746287183",
+          "1746287185"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          96.886
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q183078",
+        "sourceFeatures": [
+          "1159122485",
+          "1159128979",
+          "1159128985"
+        ],
+        "pathCount": 6,
+        "connectedComponentKilometers": [
+          1485.106
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  },
+  {
+    "id": "river-waikato",
+    "name": "Waikato",
+    "continent": "oceania",
+    "identities": [
+      {
+        "qid": "Q1048219",
+        "sourceFeatures": [
+          "1159129609",
+          "1159129617"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          275.702,
+          40.423
+        ],
+        "nearestEndpointGapFromLargestMeters": 58.8
+      }
+    ]
+  },
+  {
+    "id": "river-fly",
+    "name": "Fly",
+    "continent": "oceania",
+    "identities": [
+      {
+        "qid": "Q739751",
+        "sourceFeatures": [
+          "1159121335"
+        ],
+        "pathCount": 3,
+        "connectedComponentKilometers": [
+          278.991,
+          242.456,
+          50.699
+        ],
+        "nearestEndpointGapFromLargestMeters": 744.7
+      }
+    ]
+  },
+  {
+    "id": "river-sepik",
+    "name": "Sepik",
+    "continent": "oceania",
+    "identities": [
+      {
+        "qid": "Q848308",
+        "sourceFeatures": [
+          "1159123369"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          874.113,
+          36.817
+        ],
+        "nearestEndpointGapFromLargestMeters": 17175.0
+      }
+    ]
+  },
+  {
+    "id": "river-fitzroy-river-queensland",
+    "name": "Fitzroy River (Queensland)",
+    "continent": "oceania",
+    "identities": [
+      {
+        "qid": "Q1421409",
+        "sourceFeatures": [
+          "1159128907"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          240.556
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      },
+      {
+        "qid": "Q1421418",
+        "sourceFeatures": [
+          "1159117293"
+        ],
+        "pathCount": 2,
+        "connectedComponentKilometers": [
+          525.982
+        ],
+        "nearestEndpointGapFromLargestMeters": null
+      }
+    ]
+  }
+]
