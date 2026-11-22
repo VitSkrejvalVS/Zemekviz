@@ -1,0 +1,3169 @@
+{
+  "europe-alps": {
+    "title": "Alps",
+    "qid": "Q1286",
+    "wikipediaCoordinate": {
+      "lat": 46.58,
+      "lon": 8.62,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Alps",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Alpy",
+    "descriptionEn": "Alps",
+    "wikidataCoordinates": [
+      {
+        "latitude": 46.57805555555556,
+        "longitude": 8.615,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1286"
+  },
+  "europe-dolomites": {
+    "title": "Dolomites",
+    "qid": "Q1283",
+    "wikipediaCoordinate": {
+      "lat": 46.43333333,
+      "lon": 11.85,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Dolomites",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Dolomity",
+    "descriptionEn": "Dolomites",
+    "wikidataCoordinates": [
+      {
+        "latitude": 46.613056,
+        "longitude": 12.163056,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1283"
+  },
+  "europe-pyrenees": {
+    "title": "Pyrenees",
+    "qid": "Q12431",
+    "wikipediaCoordinate": {
+      "lat": 42.7,
+      "lon": 0.6,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Pyrenees",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Pyreneje",
+    "descriptionEn": "Pyrenees",
+    "wikidataCoordinates": [
+      {
+        "latitude": 42.7,
+        "longitude": 0.6,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q12431"
+  },
+  "europe-carpathian-mountains": {
+    "title": "Carpathian Mountains",
+    "qid": "Q1288",
+    "wikipediaCoordinate": {
+      "lat": 47,
+      "lon": 25.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Karpaty",
+    "descriptionEn": "Carpathians",
+    "wikidataCoordinates": [
+      {
+        "latitude": 47,
+        "longitude": 25.5,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1288"
+  },
+  "europe-scandinavian-mountains": {
+    "title": "Scandinavian Mountains",
+    "qid": "Q186547",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Scandinavian_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Skandinávské pohoří",
+    "descriptionEn": "Scandinavian Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 65,
+        "longitude": 14,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q186547"
+  },
+  "europe-apennine-mountains": {
+    "title": "Apennine Mountains",
+    "qid": "Q1285",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Apennine_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Apeniny",
+    "descriptionEn": "Apennines",
+    "wikidataCoordinates": [
+      {
+        "latitude": 42.469166666666666,
+        "longitude": 13.565555555555555,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1285"
+  },
+  "europe-dinaric-alps": {
+    "title": "Dinaric Alps",
+    "qid": "Q189915",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Dinaric_Alps",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Dinárské hory",
+    "descriptionEn": "Dinaric Alps",
+    "wikidataCoordinates": [
+      {
+        "latitude": 44.02866750649194,
+        "longitude": 16.723858769132725,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q189915"
+  },
+  "europe-balkan-mountains": {
+    "title": "Balkan Mountains",
+    "qid": "Q170427",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Balkan_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Stara planina",
+    "descriptionEn": "Balkan Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 42.78421,
+        "longitude": 24.97626,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q170427"
+  },
+  "europe-scottish-highlands": {
+    "title": "Scottish Highlands",
+    "qid": "Q106652",
+    "wikipediaCoordinate": {
+      "lat": 57.12,
+      "lon": -4.71,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Scottish_Highlands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Skotská vysočina",
+    "descriptionEn": "Scottish Highlands",
+    "wikidataCoordinates": [
+      {
+        "latitude": 57.12,
+        "longitude": -4.71,
+        "precision": 0.000277778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q106652"
+  },
+  "europe-icelandic-highlands": {
+    "title": "Highlands of Iceland",
+    "qid": "Q291004",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Highlands_of_Iceland",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Islandská vysočina",
+    "descriptionEn": "Highlands of Iceland",
+    "wikidataCoordinates": [
+      {
+        "latitude": 64.84,
+        "longitude": -18.11,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q291004"
+  },
+  "europe-north-european-plain": {
+    "title": "North European Plain",
+    "qid": "Q560549",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/North_European_Plain",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Středoevropská nížina",
+    "descriptionEn": "North European Plain",
+    "wikidataCoordinates": [
+      {
+        "latitude": 54,
+        "longitude": 14,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q560549"
+  },
+  "europe-pannonian-basin": {
+    "title": "Pannonian Basin",
+    "qid": "Q185032",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Pannonian_Basin",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Panonská pánev",
+    "descriptionEn": "Pannonian Basin",
+    "wikidataCoordinates": [
+      {
+        "latitude": 46.5,
+        "longitude": 20,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q185032"
+  },
+  "europe-ural-mountains": {
+    "title": "Ural Mountains",
+    "qid": "Q35600",
+    "wikipediaCoordinate": {
+      "lat": 60,
+      "lon": 59,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Ural_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ural",
+    "descriptionEn": "Ural Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 60,
+        "longitude": 59,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q35600"
+  },
+  "europe-black-forest": {
+    "title": "Black Forest",
+    "qid": "Q4204",
+    "wikipediaCoordinate": {
+      "lat": 48.25,
+      "lon": 8.05,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Black_Forest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Schwarzwald",
+    "descriptionEn": "Black Forest",
+    "wikidataCoordinates": [
+      {
+        "latitude": 48.3,
+        "longitude": 8.15,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4204"
+  },
+  "europe-biaowieza-forest": {
+    "title": "Białowieża Forest",
+    "qid": "Q192666",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Bělověžský prales",
+    "descriptionEn": "Białowieża Forest",
+    "wikidataCoordinates": [
+      {
+        "latitude": 52.75,
+        "longitude": 23.95,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q192666"
+  },
+  "europe-norwegian-fjords": {
+    "title": "Geirangerfjord",
+    "qid": "Q193989",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Geirangerfjord",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Geirangerfjord",
+    "descriptionEn": "Geirangerfjord",
+    "wikidataCoordinates": [
+      {
+        "latitude": 62.094444444444,
+        "longitude": 7.0805555555556,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q193989"
+  },
+  "europe-lofoten-islands": {
+    "title": "Lofoten",
+    "qid": "Q186822",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Lofoten",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Lofoty",
+    "descriptionEn": "Lofoten",
+    "wikidataCoordinates": [
+      {
+        "latitude": 68.33305555555556,
+        "longitude": 14.66638888888889,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q186822"
+  },
+  "europe-white-cliffs-of-dover": {
+    "title": "White Cliffs of Dover",
+    "qid": "Q754785",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/White_Cliffs_of_Dover",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Bílé útesy v Doveru",
+    "descriptionEn": "White Cliffs of Dover",
+    "wikidataCoordinates": [
+      {
+        "latitude": 51.13472222222222,
+        "longitude": 1.3571111111111112,
+        "precision": 2.777777777777778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q754785"
+  },
+  "europe-cliffs-of-moher": {
+    "title": "Cliffs of Moher",
+    "qid": "Q239477",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Moherské útesy",
+    "descriptionEn": "Cliffs of Moher",
+    "wikidataCoordinates": [
+      {
+        "latitude": 52.936111111111,
+        "longitude": -9.4708333333333,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q239477"
+  },
+  "europe-giant-s-causeway": {
+    "title": "Giant's Causeway",
+    "qid": "Q106187",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Giant's Causeway",
+    "descriptionEn": "Giant's Causeway",
+    "wikidataCoordinates": [
+      {
+        "latitude": 55.240833333333,
+        "longitude": -6.5116666666667,
+        "precision": 2.778e-07
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q106187"
+  },
+  "europe-plitvice-lakes": {
+    "title": "Plitvice Lakes National Park",
+    "qid": "Q189849",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Plitvická jezera",
+    "descriptionEn": "Plitvice Lakes National Park",
+    "wikidataCoordinates": [
+      {
+        "latitude": 44.880445,
+        "longitude": 15.616035,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q189849"
+  },
+  "europe-vatnajokull-glacier": {
+    "title": "Vatnajökull",
+    "qid": "Q179734",
+    "wikipediaCoordinate": {
+      "lat": 64.4,
+      "lon": -16.8,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Vatnajökull",
+    "descriptionEn": "Vatnajökull",
+    "wikidataCoordinates": [
+      {
+        "latitude": 64.4,
+        "longitude": -16.8,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q179734"
+  },
+  "europe-mount-etna": {
+    "title": "Mount Etna",
+    "qid": "Q16990",
+    "wikipediaCoordinate": {
+      "lat": 37.755,
+      "lon": 14.995,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Etna",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Etna",
+    "descriptionEn": "Mount Etna",
+    "wikidataCoordinates": [
+      {
+        "latitude": 37.7508345148182,
+        "longitude": 14.993220288812111,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q16990"
+  },
+  "europe-santorini-caldera": {
+    "title": "Santorini caldera",
+    "qid": "Q2071883",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Santorini_caldera",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Santorin",
+    "descriptionEn": "Santorini caldera",
+    "wikidataCoordinates": [
+      {
+        "latitude": 36.403611,
+        "longitude": 25.396389,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q2071883"
+  },
+  "europe-danube-delta": {
+    "title": "Danube Delta",
+    "qid": "Q184429",
+    "wikipediaCoordinate": {
+      "lat": 45.2,
+      "lon": 29.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Danube_Delta",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Delta Dunaje",
+    "descriptionEn": "Danube Delta",
+    "wikidataCoordinates": [
+      {
+        "latitude": 45.2,
+        "longitude": 29.5,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q184429"
+  },
+  "asia-himalayas": {
+    "title": "Himalayas",
+    "qid": "Q5451",
+    "wikipediaCoordinate": {
+      "lat": 27.98333333,
+      "lon": 86.91666667,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Himalayas",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Himálaj",
+    "descriptionEn": "Himalayas",
+    "wikidataCoordinates": [
+      {
+        "latitude": 29,
+        "longitude": 84,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5451"
+  },
+  "asia-mount-everest": {
+    "title": "Mount Everest",
+    "qid": "Q513",
+    "wikipediaCoordinate": {
+      "lat": 27.98833333,
+      "lon": 86.92527778,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Mount Everest",
+    "descriptionEn": "Mount Everest",
+    "wikidataCoordinates": [
+      {
+        "latitude": 27.988055555555555,
+        "longitude": 86.925,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q513"
+  },
+  "asia-tibetan-plateau": {
+    "title": "Tibetan Plateau",
+    "qid": "Q179842",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Tibetan_Plateau",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Tibetská náhorní plošina",
+    "descriptionEn": "Tibetan Plateau",
+    "wikidataCoordinates": [
+      {
+        "latitude": 33,
+        "longitude": 88,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q179842"
+  },
+  "asia-karakoram-mountains": {
+    "title": "Karakoram",
+    "qid": "Q5469",
+    "wikipediaCoordinate": {
+      "lat": 36,
+      "lon": 76,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Karakoram",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Karákóram",
+    "descriptionEn": "Karakoram",
+    "wikidataCoordinates": [
+      {
+        "latitude": 35.883055555556,
+        "longitude": 76.508888888889,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5469"
+  },
+  "asia-pamir-mountains": {
+    "title": "Pamir Mountains",
+    "qid": "Q161750",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Pamir_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Pamír",
+    "descriptionEn": "Pamir Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 39.00194444444445,
+        "longitude": 71.99975,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q161750"
+  },
+  "asia-tian-shan-mountains": {
+    "title": "Tian Shan",
+    "qid": "Q5474",
+    "wikipediaCoordinate": {
+      "lat": 42,
+      "lon": 80,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Tian_Shan",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ťan-šan",
+    "descriptionEn": "Tianshan Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 42.0375,
+        "longitude": 80.125277777778,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5474"
+  },
+  "asia-altai-mountains": {
+    "title": "Altai Mountains",
+    "qid": "Q5955",
+    "wikipediaCoordinate": {
+      "lat": 49,
+      "lon": 89,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Altai_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Altaj",
+    "descriptionEn": "Altai Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 49,
+        "longitude": 89,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5955"
+  },
+  "asia-gobi-desert": {
+    "title": "Gobi Desert",
+    "qid": "Q42070",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Gobi_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Gobi",
+    "descriptionEn": "Gobi Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 42.5,
+        "longitude": 103,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q42070"
+  },
+  "asia-taklamakan-desert": {
+    "title": "Taklamakan Desert",
+    "qid": "Q132956",
+    "wikipediaCoordinate": {
+      "lat": 38.9,
+      "lon": 82.2,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Taklamakan",
+    "descriptionEn": "Taklamakan",
+    "wikidataCoordinates": [
+      {
+        "latitude": 38.9,
+        "longitude": 82.2,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q132956"
+  },
+  "asia-thar-desert": {
+    "title": "Thar Desert",
+    "qid": "Q172691",
+    "wikipediaCoordinate": {
+      "lat": 27,
+      "lon": 71,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Thar_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Thárská poušť",
+    "descriptionEn": "Thar Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 26.984444444444,
+        "longitude": 71.001666666667,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q172691"
+  },
+  "asia-arabian-desert": {
+    "title": "Arabian Desert",
+    "qid": "Q208299",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Arabian_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Arabská poušť",
+    "descriptionEn": "Arabian Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 18.267222222222,
+        "longitude": 42.368055555556,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q208299"
+  },
+  "asia-deccan-plateau": {
+    "title": "Deccan Plateau",
+    "qid": "Q169966",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Deccan_Plateau",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Dekánská plošina",
+    "descriptionEn": "Deccan Plateau",
+    "wikidataCoordinates": [
+      {
+        "latitude": 15,
+        "longitude": 77,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q169966"
+  },
+  "asia-west-siberian-plain": {
+    "title": "West Siberian Plain",
+    "qid": "Q191566",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/West_Siberian_Plain",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Západosibiřská rovina",
+    "descriptionEn": "West Siberian Plain",
+    "wikidataCoordinates": [
+      {
+        "latitude": 62,
+        "longitude": 76,
+        "precision": 1
+      },
+      {
+        "latitude": 60,
+        "longitude": 75,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q191566"
+  },
+  "asia-siberian-taiga": {
+    "title": "East Siberian taiga",
+    "qid": "Q3081231",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/East_Siberian_taiga",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "East Siberian taiga",
+    "wikidataCoordinates": [
+      {
+        "latitude": 60,
+        "longitude": 100,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q3081231"
+  },
+  "asia-mongolian-steppe": {
+    "title": "Mongolian–Manchurian grassland",
+    "qid": "Q172497",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mongolian%E2%80%93Manchurian_grassland",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Mongolian-Manchurian grassland",
+    "wikidataCoordinates": [
+      {
+        "latitude": 46.663133,
+        "longitude": 118.623101,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q172497"
+  },
+  "asia-lake-baikal": {
+    "title": "Lake Baikal",
+    "qid": "Q5513",
+    "wikipediaCoordinate": {
+      "lat": 53.5,
+      "lon": 108,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Bajkal",
+    "descriptionEn": "Lake Baikal",
+    "wikidataCoordinates": [
+      {
+        "latitude": 53.30277778,
+        "longitude": 108.00472222,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5513"
+  },
+  "asia-dead-sea": {
+    "title": "Dead Sea",
+    "qid": "Q23883",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Mrtvé moře",
+    "descriptionEn": "Dead Sea",
+    "wikidataCoordinates": [
+      {
+        "latitude": 31.5207,
+        "longitude": 35.4845,
+        "precision": 0.000277778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q23883"
+  },
+  "asia-mount-fuji": {
+    "title": "Mount Fuji",
+    "qid": "Q39231",
+    "wikipediaCoordinate": {
+      "lat": 35.36083333,
+      "lon": 138.7275,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Fudži",
+    "descriptionEn": "Mount Fuji",
+    "wikidataCoordinates": [
+      {
+        "latitude": 35.36055555555556,
+        "longitude": 138.7275,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q39231"
+  },
+  "asia-mount-bromo": {
+    "title": "Mount Bromo",
+    "qid": "Q679590",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Bromo",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Bromo",
+    "descriptionEn": "Mount Bromo",
+    "wikidataCoordinates": [
+      {
+        "latitude": -7.9430555555556,
+        "longitude": 112.95388888889,
+        "precision": 0.00027777777777778
+      },
+      {
+        "latitude": -7.943055555,
+        "longitude": 112.953888888,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q679590"
+  },
+  "asia-ha-long-bay": {
+    "title": "Hạ Long Bay",
+    "qid": "Q190128",
+    "wikipediaCoordinate": {
+      "lat": 20.9,
+      "lon": 107.2,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ha Long",
+    "descriptionEn": "Ha Long Bay",
+    "wikidataCoordinates": [
+      {
+        "latitude": 20.9,
+        "longitude": 107.2,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q190128"
+  },
+  "asia-zhangjiajie-sandstone-pillars": {
+    "title": "Wulingyuan",
+    "qid": "Q4187",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Wulingyuan",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Wu-ling-jüan",
+    "descriptionEn": "Wulingyuan",
+    "wikidataCoordinates": [
+      {
+        "latitude": 29.345555555555556,
+        "longitude": 110.46666666666667,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4187"
+  },
+  "asia-borneo-rainforest": {
+    "title": "Borneo lowland rain forests",
+    "qid": "Q2913503",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Borneo_lowland_rain_forests",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Borneo lowland rain forests",
+    "wikidataCoordinates": [
+      {
+        "latitude": -2,
+        "longitude": 114,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q2913503"
+  },
+  "asia-sundarbans-mangrove-forest": {
+    "title": "Sundarbans",
+    "qid": "Q4526",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Sundarbans",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sundarbans",
+    "descriptionEn": "Sundarbans",
+    "wikidataCoordinates": [
+      {
+        "latitude": 21.75,
+        "longitude": 88.75,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4526"
+  },
+  "asia-komodo-islands": {
+    "title": "Komodo National Park",
+    "qid": "Q4520",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Národní park Komodo",
+    "descriptionEn": "Komodo National Park",
+    "wikidataCoordinates": [
+      {
+        "latitude": -8.651625,
+        "longitude": 119.576569,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4520"
+  },
+  "asia-socotra-island": {
+    "title": "Socotra",
+    "qid": "Q82859",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Socotra",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sokotra",
+    "descriptionEn": "Socotra",
+    "wikidataCoordinates": [
+      {
+        "latitude": 12.51,
+        "longitude": 53.92,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q82859"
+  },
+  "africa-sahara-desert": {
+    "title": "Sahara",
+    "qid": "Q6583",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Sahara",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sahara",
+    "descriptionEn": "Sahara",
+    "wikidataCoordinates": [
+      {
+        "latitude": 23.079722222222223,
+        "longitude": 12.612222222222222,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q6583"
+  },
+  "africa-sahel": {
+    "title": "Sahel",
+    "qid": "Q66065",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Sahel",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sahel",
+    "descriptionEn": "Sahel",
+    "wikidataCoordinates": [
+      {
+        "latitude": 14.474672,
+        "longitude": 13.511696,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q66065"
+  },
+  "africa-atlas-mountains": {
+    "title": "Atlas Mountains",
+    "qid": "Q130135",
+    "wikipediaCoordinate": {
+      "lat": 31.05963,
+      "lon": -7.91513,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Atlas_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Atlas",
+    "descriptionEn": "Atlas Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 31.061944444444446,
+        "longitude": -7.916111111111111,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q130135"
+  },
+  "africa-ahaggar-mountains": {
+    "title": "Hoggar Mountains",
+    "qid": "Q26399",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Hoggar_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ahaggar",
+    "descriptionEn": "Hoggar Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 23.288611,
+        "longitude": 5.534167,
+        "precision": 1e-05
+      },
+      {
+        "latitude": 23.16667,
+        "longitude": 5.83333,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q26399"
+  },
+  "africa-ethiopian-highlands": {
+    "title": "Ethiopian Highlands",
+    "qid": "Q319288",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Ethiopian_Highlands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Etiopská vysočina",
+    "descriptionEn": "Ethiopian Highlands",
+    "wikidataCoordinates": [
+      {
+        "latitude": 10,
+        "longitude": 38.166666666667,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q319288"
+  },
+  "africa-simien-mountains": {
+    "title": "Simien Mountains",
+    "qid": "Q1982017",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Simien_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Simienské hory",
+    "descriptionEn": "Semien Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 13.4928,
+        "longitude": 38.4436,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1982017"
+  },
+  "africa-danakil-depression": {
+    "title": "Danakil Depression",
+    "qid": "Q14213070",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Danakil_Depression",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Danakilská proláklina",
+    "descriptionEn": "Danakil Depression",
+    "wikidataCoordinates": [
+      {
+        "latitude": 14.2417,
+        "longitude": 40.3,
+        "precision": 2.77777777778e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q14213070"
+  },
+  "africa-great-rift-valley": {
+    "title": "Great Rift Valley",
+    "qid": "Q81591",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Rift_Valley",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velká příkopová propadlina",
+    "descriptionEn": "Great Rift Valley",
+    "wikidataCoordinates": [
+      {
+        "latitude": -0.1,
+        "longitude": 36.1,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q81591"
+  },
+  "africa-congo-rainforest": {
+    "title": "Congolian rainforests",
+    "qid": "Q3079079",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Congolian_rainforests",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "konžské lesy",
+    "descriptionEn": "Congolian forests",
+    "wikidataCoordinates": [
+      {
+        "latitude": 1.067217,
+        "longitude": 21.107856,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q3079079"
+  },
+  "africa-serengeti-plains": {
+    "title": "Serengeti",
+    "qid": "Q4991540",
+    "wikipediaCoordinate": {
+      "lat": -2.33083333,
+      "lon": 34.83333333,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Serengeti",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Serengeti",
+    "descriptionEn": "Serengeti",
+    "wikidataCoordinates": [
+      {
+        "latitude": -2.3308333333333,
+        "longitude": 34.833333333333,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4991540"
+  },
+  "africa-ngorongoro-crater": {
+    "title": "Ngorongoro Conservation Area",
+    "qid": "Q1217726",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ngorongoro",
+    "descriptionEn": "Ngorongoro Conservation Area",
+    "wikidataCoordinates": [
+      {
+        "latitude": -3.21,
+        "longitude": 35.46,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1217726"
+  },
+  "africa-mount-kilimanjaro": {
+    "title": "Mount Kilimanjaro",
+    "qid": "Q7296",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kilimandžáro",
+    "descriptionEn": "Mount Kilimanjaro",
+    "wikidataCoordinates": [
+      {
+        "latitude": -3.0666666666667,
+        "longitude": 37.359166666667,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q7296"
+  },
+  "africa-mount-kenya": {
+    "title": "Mount Kenya",
+    "qid": "Q172070",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Mount Kenya",
+    "descriptionEn": "Mount Kenya",
+    "wikidataCoordinates": [
+      {
+        "latitude": -0.1,
+        "longitude": 37.2,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q172070"
+  },
+  "africa-virunga-mountains": {
+    "title": "Virunga Mountains",
+    "qid": "Q751607",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Virunga_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Virunga",
+    "descriptionEn": "Virunga Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": -1.4291666666667,
+        "longitude": 29.548333333333,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q751607"
+  },
+  "africa-okavango-delta": {
+    "title": "Okavango Delta",
+    "qid": "Q650872",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "delta Okavanga",
+    "descriptionEn": "Okavango Delta",
+    "wikidataCoordinates": [
+      {
+        "latitude": -19.4,
+        "longitude": 22.9,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q650872"
+  },
+  "africa-kalahari-desert": {
+    "title": "Kalahari Desert",
+    "qid": "Q47700",
+    "wikipediaCoordinate": {
+      "lat": -23,
+      "lon": 22,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kalahari",
+    "descriptionEn": "Kalahari Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": -23,
+        "longitude": 22,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q47700"
+  },
+  "africa-namib-desert": {
+    "title": "Namib",
+    "qid": "Q131377",
+    "wikipediaCoordinate": {
+      "lat": -24.75194444,
+      "lon": 15.27638889,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Namib",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Namibská poušť",
+    "descriptionEn": "Namib",
+    "wikidataCoordinates": [
+      {
+        "latitude": -23,
+        "longitude": 15,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q131377"
+  },
+  "africa-drakensberg-mountains": {
+    "title": "Drakensberg",
+    "qid": "Q183295",
+    "wikipediaCoordinate": {
+      "lat": -29.38333333,
+      "lon": 29.45,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Drakensberg",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Dračí hory",
+    "descriptionEn": "Drakensberg",
+    "wikidataCoordinates": [
+      {
+        "latitude": -29.366666666667,
+        "longitude": 29.533333333333,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q183295"
+  },
+  "africa-victoria-falls": {
+    "title": "Victoria Falls",
+    "qid": "Q43278",
+    "wikipediaCoordinate": {
+      "lat": -17.92444444,
+      "lon": 25.85666667,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Viktoriiny vodopády",
+    "descriptionEn": "Victoria Falls",
+    "wikidataCoordinates": [
+      {
+        "latitude": -17.924777777778,
+        "longitude": 25.858055555556,
+        "precision": 2.7777777777778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q43278"
+  },
+  "africa-lake-victoria": {
+    "title": "Lake Victoria",
+    "qid": "Q5505",
+    "wikipediaCoordinate": {
+      "lat": -1,
+      "lon": 33,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Viktoriino jezero",
+    "descriptionEn": "Lake Victoria",
+    "wikidataCoordinates": [
+      {
+        "latitude": -1,
+        "longitude": 33,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5505"
+  },
+  "africa-lake-tanganyika": {
+    "title": "Lake Tanganyika",
+    "qid": "Q5511",
+    "wikipediaCoordinate": {
+      "lat": -6.1,
+      "lon": 29.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Tanganika",
+    "descriptionEn": "Lake Tanganyika",
+    "wikidataCoordinates": [
+      {
+        "latitude": -6.1,
+        "longitude": 29.5,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5511"
+  },
+  "africa-table-mountain": {
+    "title": "Table Mountain",
+    "qid": "Q213360",
+    "wikipediaCoordinate": {
+      "lat": -33.96218,
+      "lon": 18.409883,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Table_Mountain",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Stolová hora",
+    "descriptionEn": "Table Mountain",
+    "wikidataCoordinates": [
+      {
+        "latitude": -33.96216,
+        "longitude": 18.41352,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q213360"
+  },
+  "africa-cape-of-good-hope": {
+    "title": "Cape of Good Hope",
+    "qid": "Q4092",
+    "wikipediaCoordinate": {
+      "lat": -34.35805556,
+      "lon": 18.47555556,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Cape_of_Good_Hope",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "mys Dobré naděje",
+    "descriptionEn": "Cape of Good Hope",
+    "wikidataCoordinates": [
+      {
+        "latitude": -34.358055555556,
+        "longitude": 18.471944444444,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4092"
+  },
+  "africa-tsingy-de-bemaraha": {
+    "title": "Tsingy de Bemaraha Strict Nature Reserve",
+    "qid": "Q1405154",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Tsingy de Bemaraha",
+    "descriptionEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "wikidataCoordinates": [
+      {
+        "latitude": -18.66667,
+        "longitude": 44.75,
+        "precision": 2.7777777777778e-07
+      },
+      {
+        "latitude": -18.66667,
+        "longitude": 44.75139,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1405154"
+  },
+  "africa-madagascar-eastern-rainforests": {
+    "title": "Madagascar lowland forests",
+    "qid": "Q3079260",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Madagascar_lowland_forests",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Madagascar lowland forests",
+    "wikidataCoordinates": [
+      {
+        "latitude": -19.8,
+        "longitude": 48.5,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q3079260"
+  },
+  "north-america-rocky-mountains": {
+    "title": "Rocky Mountains",
+    "qid": "Q5463",
+    "wikipediaCoordinate": {
+      "lat": 44.15,
+      "lon": -113.8,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Skalnaté hory",
+    "descriptionEn": "Rocky Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 44.15,
+        "longitude": -113.8,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5463"
+  },
+  "north-america-appalachian-mountains": {
+    "title": "Appalachian Mountains",
+    "qid": "Q93332",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Appalachian_Mountains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Appalačské pohoří",
+    "descriptionEn": "Appalachian Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 35.764722222222,
+        "longitude": -82.265277777778,
+        "precision": 0.00027777777777778
+      },
+      {
+        "latitude": 38,
+        "longitude": -79,
+        "precision": 0.11726736743631
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q93332"
+  },
+  "north-america-sierra-nevada-mountains": {
+    "title": "Sierra Nevada",
+    "qid": "Q26777",
+    "wikipediaCoordinate": {
+      "lat": 38,
+      "lon": -119.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Sierra_Nevada",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sierra Nevada",
+    "descriptionEn": "Sierra Nevada",
+    "wikidataCoordinates": [
+      {
+        "latitude": 37.73,
+        "longitude": -119.57,
+        "precision": 0.01
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q26777"
+  },
+  "north-america-cascade-range": {
+    "title": "Cascade Range",
+    "qid": "Q4558",
+    "wikipediaCoordinate": {
+      "lat": 46.8528267,
+      "lon": -121.7604408,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Cascade_Range",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kaskádové pohoří",
+    "descriptionEn": "Cascade Range",
+    "wikidataCoordinates": [
+      {
+        "latitude": 46.8505,
+        "longitude": -121.76,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4558"
+  },
+  "north-america-alaska-range": {
+    "title": "Alaska Range",
+    "qid": "Q156684",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Alaska_Range",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Aljašské hory",
+    "descriptionEn": "Alaska Range",
+    "wikidataCoordinates": [
+      {
+        "latitude": 63.0694,
+        "longitude": -151.007,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q156684"
+  },
+  "north-america-great-plains": {
+    "title": "Great Plains",
+    "qid": "Q12707",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Plains",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velké planiny",
+    "descriptionEn": "Great Plains",
+    "wikidataCoordinates": [
+      {
+        "latitude": 40,
+        "longitude": -100,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q12707"
+  },
+  "north-america-canadian-shield": {
+    "title": "Canadian Shield",
+    "qid": "Q76034",
+    "wikipediaCoordinate": {
+      "lat": 52,
+      "lon": -71,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Canadian_Shield",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kanadský štít",
+    "descriptionEn": "Canadian Shield",
+    "wikidataCoordinates": [
+      {
+        "latitude": 52,
+        "longitude": -71,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q76034"
+  },
+  "north-america-greenland-ice-sheet": {
+    "title": "Greenland ice sheet",
+    "qid": "Q1542432",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Greenland_ice_sheet",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Grónský ledovec",
+    "descriptionEn": "Greenland ice sheet",
+    "wikidataCoordinates": [
+      {
+        "latitude": 76.7,
+        "longitude": -41.2,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1542432"
+  },
+  "north-america-canadian-arctic-archipelago": {
+    "title": "Arctic Archipelago",
+    "qid": "Q85377",
+    "wikipediaCoordinate": {
+      "lat": 75,
+      "lon": -90,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Arctic_Archipelago",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kanadské arktické souostroví",
+    "descriptionEn": "Canadian Arctic Archipelago",
+    "wikidataCoordinates": [
+      {
+        "latitude": 75,
+        "longitude": -90,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q85377"
+  },
+  "north-america-great-lakes": {
+    "title": "Great Lakes",
+    "qid": "Q7347",
+    "wikipediaCoordinate": {
+      "lat": 45,
+      "lon": -84,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Lakes",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velká jezera",
+    "descriptionEn": "Great Lakes",
+    "wikidataCoordinates": [
+      {
+        "latitude": 45.75,
+        "longitude": -84,
+        "precision": 0.1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q7347"
+  },
+  "north-america-grand-canyon": {
+    "title": "Grand Canyon",
+    "qid": "Q118841",
+    "wikipediaCoordinate": {
+      "lat": 36.3,
+      "lon": -112.75,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Grand_Canyon",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Grand Canyon",
+    "descriptionEn": "Grand Canyon",
+    "wikidataCoordinates": [
+      {
+        "latitude": 36.0975,
+        "longitude": -112.09527777777778,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q118841"
+  },
+  "north-america-yellowstone-caldera": {
+    "title": "Yellowstone Caldera",
+    "qid": "Q650836",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Yellowstone_Caldera",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Yellowstonská kaldera",
+    "descriptionEn": "Yellowstone volcano",
+    "wikidataCoordinates": [
+      {
+        "latitude": 44.4,
+        "longitude": -110.7,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q650836"
+  },
+  "north-america-yosemite-valley": {
+    "title": "Yosemite Valley",
+    "qid": "Q1996389",
+    "wikipediaCoordinate": {
+      "lat": 37.72166667,
+      "lon": -119.64638889,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Yosemitské údolí",
+    "descriptionEn": "Yosemite Valley",
+    "wikidataCoordinates": [
+      {
+        "latitude": 37.721694444444445,
+        "longitude": -119.646,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1996389"
+  },
+  "north-america-niagara-falls": {
+    "title": "Niagara Falls",
+    "qid": "Q34221",
+    "wikipediaCoordinate": {
+      "lat": 43.0799,
+      "lon": -79.0747,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Niagara_Falls",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Niagarské vodopády",
+    "descriptionEn": "Niagara Falls",
+    "wikidataCoordinates": [
+      {
+        "latitude": 43.08,
+        "longitude": -79.071,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q34221"
+  },
+  "north-america-death-valley": {
+    "title": "Death Valley",
+    "qid": "Q118388",
+    "wikipediaCoordinate": {
+      "lat": 36.24694444,
+      "lon": -116.81694444,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Death_Valley",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "údolí Smrti",
+    "descriptionEn": "Death Valley",
+    "wikidataCoordinates": [
+      {
+        "latitude": 36.45693888888889,
+        "longitude": -116.86528055555556,
+        "precision": 0.000277778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q118388"
+  },
+  "north-america-sonoran-desert": {
+    "title": "Sonoran Desert",
+    "qid": "Q189429",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Sonoran_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Sonorská poušť",
+    "descriptionEn": "Sonoran Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 32.26,
+        "longitude": -112.92611111111111,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q189429"
+  },
+  "north-america-mojave-desert": {
+    "title": "Mojave Desert",
+    "qid": "Q184355",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mojave_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Mohavská poušť",
+    "descriptionEn": "Mojave Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 35.008333333333,
+        "longitude": -115.475,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q184355"
+  },
+  "north-america-chihuahuan-desert": {
+    "title": "Chihuahuan Desert",
+    "qid": "Q855658",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Chihuahuan_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Čivavská poušť",
+    "descriptionEn": "Chihuahuan Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": 30.540555555556,
+        "longitude": -103.83722222222,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q855658"
+  },
+  "north-america-everglades": {
+    "title": "Everglades",
+    "qid": "Q597281",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Everglades",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Everglades",
+    "descriptionEn": "Everglades",
+    "wikidataCoordinates": [
+      {
+        "latitude": 26,
+        "longitude": -80.7,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q597281"
+  },
+  "north-america-redwood-forests": {
+    "title": "Redwood National and State Parks",
+    "qid": "Q63863168",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Redwood_National_and_State_Parks",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Redwood National and State Parks",
+    "descriptionEn": "Redwood National and State Parks",
+    "wikidataCoordinates": [
+      {
+        "latitude": 41.373888888889,
+        "longitude": -123.99805555556,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q63863168"
+  },
+  "north-america-copper-canyon": {
+    "title": "Copper Canyon",
+    "qid": "Q674485",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Copper_Canyon",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Měděný kaňon",
+    "descriptionEn": "Copper Canyon",
+    "wikidataCoordinates": [
+      {
+        "latitude": 27.516111,
+        "longitude": -107.765833,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q674485"
+  },
+  "north-america-yucatan-peninsula": {
+    "title": "Yucatán Peninsula",
+    "qid": "Q130978",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Yucat%C3%A1n_Peninsula",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Yukatánský poloostrov",
+    "descriptionEn": "Yucatán Peninsula",
+    "wikidataCoordinates": [
+      {
+        "latitude": 19.551111111111112,
+        "longitude": -89.29638888888888,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q130978"
+  },
+  "north-america-great-blue-hole": {
+    "title": "Great Blue Hole",
+    "qid": "Q86486",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Blue_Hole",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velká modrá díra",
+    "descriptionEn": "Great Blue Hole",
+    "wikidataCoordinates": [
+      {
+        "latitude": 17.31556,
+        "longitude": -87.53444,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q86486"
+  },
+  "north-america-monteverde-cloud-forest": {
+    "title": "Monteverde Cloud Forest Reserve",
+    "qid": "Q864538",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Monteverde Cloud Forest Reserve",
+    "wikidataCoordinates": [
+      {
+        "latitude": 10.30345,
+        "longitude": -84.78771,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q864538"
+  },
+  "north-america-pitons-of-saint-lucia": {
+    "title": "Piton (disambiguation)",
+    "qid": "Q2097238",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Piton_%28disambiguation%29",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": true,
+    "nameCs": null,
+    "descriptionEn": "Piton",
+    "wikidataCoordinates": [],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q2097238"
+  },
+  "south-america-andes-mountains": {
+    "title": "Andes",
+    "qid": "Q5456",
+    "wikipediaCoordinate": {
+      "lat": -32,
+      "lon": -70,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Andes",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Andy",
+    "descriptionEn": "Andes",
+    "wikidataCoordinates": [
+      {
+        "latitude": -21.826,
+        "longitude": -66.698,
+        "precision": 1e-08
+      },
+      {
+        "latitude": -16.87815,
+        "longitude": -70.30151,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5456"
+  },
+  "south-america-amazon-rainforest": {
+    "title": "Amazon rainforest",
+    "qid": "Q177567",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Amazonský prales",
+    "descriptionEn": "Amazon rainforest",
+    "wikidataCoordinates": [
+      {
+        "latitude": -3.16,
+        "longitude": -60.03,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q177567"
+  },
+  "south-america-pampas": {
+    "title": "Pampas",
+    "qid": "Q184382",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Pampas",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Pampa",
+    "descriptionEn": "pampa",
+    "wikidataCoordinates": [
+      {
+        "latitude": -35,
+        "longitude": -62,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q184382"
+  },
+  "south-america-brazilian-highlands": {
+    "title": "Brazilian Highlands",
+    "qid": "Q118899",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Brazilian_Highlands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Brazilská vysočina",
+    "descriptionEn": "Brazilian Highlands",
+    "wikidataCoordinates": [
+      {
+        "latitude": -17.673239,
+        "longitude": -49.200004,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q118899"
+  },
+  "south-america-galapagos-islands": {
+    "title": "Galápagos Islands",
+    "qid": "Q38095",
+    "wikipediaCoordinate": {
+      "lat": -0.5,
+      "lon": -90.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Galapágy",
+    "descriptionEn": "Galapagos Islands",
+    "wikidataCoordinates": [
+      {
+        "latitude": -0.66666666666667,
+        "longitude": -90.55,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q38095"
+  },
+  "south-america-atacama-desert": {
+    "title": "Atacama Desert",
+    "qid": "Q47141",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Atacama",
+    "descriptionEn": "Atacama Desert",
+    "wikidataCoordinates": [
+      {
+        "latitude": -24.5,
+        "longitude": -69.25,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q47141"
+  },
+  "south-america-patagonia": {
+    "title": "Patagonia",
+    "qid": "Q1507",
+    "wikipediaCoordinate": {
+      "lat": -41,
+      "lon": -68,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Patagonia",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Patagonie",
+    "descriptionEn": "Patagonia",
+    "wikidataCoordinates": [
+      {
+        "latitude": -41.81015,
+        "longitude": -68.90627,
+        "precision": 2.77777777778e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1507"
+  },
+  "south-america-guiana-highlands": {
+    "title": "Guiana Shield",
+    "qid": "Q9309106",
+    "wikipediaCoordinate": {
+      "lat": 5.14333333,
+      "lon": -60.7625,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Guiana_Shield",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Guiana Shield",
+    "wikidataCoordinates": [
+      {
+        "latitude": 5.1433333333333335,
+        "longitude": -60.7625,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q9309106"
+  },
+  "south-america-gran-chaco": {
+    "title": "Gran Chaco",
+    "qid": "Q208347",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Gran_Chaco",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Gran Chaco",
+    "descriptionEn": "Gran Chaco",
+    "wikidataCoordinates": [
+      {
+        "latitude": -19.1622,
+        "longitude": -61.4702,
+        "precision": 2.77777777778e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q208347"
+  },
+  "south-america-llanos": {
+    "title": "Llanos",
+    "qid": "Q141501",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Llanos",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "llanos",
+    "descriptionEn": "Llanos",
+    "wikidataCoordinates": [
+      {
+        "latitude": 6.823111111111111,
+        "longitude": -67.64927777777778,
+        "precision": 2.777777777777778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q141501"
+  },
+  "south-america-cerrado-savanna": {
+    "title": "Cerrado",
+    "qid": "Q278512",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Cerrado",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Cerrado",
+    "descriptionEn": "Cerrado",
+    "wikidataCoordinates": [
+      {
+        "latitude": -14.005693888888889,
+        "longitude": -47.68461111111111,
+        "precision": 2.77778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q278512"
+  },
+  "south-america-pantanal-wetlands": {
+    "title": "Pantanal",
+    "qid": "Q157603",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Pantanal",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": null,
+    "wikidataCoordinates": [
+      {
+        "latitude": -17.4,
+        "longitude": -57.5,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q157603"
+  },
+  "south-america-caatinga": {
+    "title": "Caatinga",
+    "qid": "Q375816",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Caatinga",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Caatinga",
+    "descriptionEn": "Caatinga",
+    "wikidataCoordinates": [
+      {
+        "latitude": -7.612796,
+        "longitude": -39.433699,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q375816"
+  },
+  "south-america-atlantic-forest": {
+    "title": "Atlantic Forest",
+    "qid": "Q477047",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Atlantic_Forest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Atlantický les",
+    "descriptionEn": "Atlantic Forest",
+    "wikidataCoordinates": [
+      {
+        "latitude": -16.5,
+        "longitude": -39.25,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q477047"
+  },
+  "south-america-altiplano-plateau": {
+    "title": "Altiplano",
+    "qid": "Q118574",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Altiplano",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Altiplano",
+    "descriptionEn": "Altiplano",
+    "wikidataCoordinates": [
+      {
+        "latitude": -19,
+        "longitude": -68,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q118574"
+  },
+  "south-america-lake-titicaca": {
+    "title": "Lake Titicaca",
+    "qid": "Q35342",
+    "wikipediaCoordinate": {
+      "lat": -15.825,
+      "lon": -69.325,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Titicaca",
+    "descriptionEn": "Titicaca",
+    "wikidataCoordinates": [
+      {
+        "latitude": -15.825,
+        "longitude": -69.325,
+        "precision": 0.0166667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q35342"
+  },
+  "south-america-salar-de-uyuni": {
+    "title": "Salar de Uyuni",
+    "qid": "Q76122",
+    "wikipediaCoordinate": {
+      "lat": -20.133775,
+      "lon": -67.48913333,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Salar de Uyuni",
+    "descriptionEn": "Salar de Uyuni",
+    "wikidataCoordinates": [
+      {
+        "latitude": -20.33333,
+        "longitude": -67.7,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q76122"
+  },
+  "south-america-aconcagua": {
+    "title": "Aconcagua",
+    "qid": "Q39739",
+    "wikipediaCoordinate": {
+      "lat": -32.65305556,
+      "lon": -70.01166667,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Aconcagua",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": null,
+    "wikidataCoordinates": [
+      {
+        "latitude": -32.653055555555554,
+        "longitude": -70.01166666666667,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q39739"
+  },
+  "south-america-mount-roraima": {
+    "title": "Mount Roraima",
+    "qid": "Q4777",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Roraima",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Roraima",
+    "descriptionEn": "Mount Roraima",
+    "wikidataCoordinates": [
+      {
+        "latitude": 5.141944444444444,
+        "longitude": -60.76416666666667,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q4777"
+  },
+  "south-america-angel-falls": {
+    "title": "Angel Falls",
+    "qid": "Q80299",
+    "wikipediaCoordinate": {
+      "lat": 5.9675,
+      "lon": -62.53555556,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kerepakupai Merú",
+    "descriptionEn": "Angel Falls",
+    "wikidataCoordinates": [
+      {
+        "latitude": 5.970055555555556,
+        "longitude": -62.53622222222222,
+        "precision": 2.777777777777778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q80299"
+  },
+  "south-america-iguazu-falls": {
+    "title": "Iguazu Falls",
+    "qid": "Q36332",
+    "wikipediaCoordinate": {
+      "lat": -25.68666667,
+      "lon": -54.44472222,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Iguaçu",
+    "descriptionEn": "Iguaçu Falls",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25.695277777778,
+        "longitude": -54.436666666667,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q36332"
+  },
+  "south-america-torres-del-paine": {
+    "title": "Cordillera Paine",
+    "qid": "Q930366",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Cordillera_Paine",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Cordillera del Paine",
+    "wikidataCoordinates": [
+      {
+        "latitude": -51,
+        "longitude": -73,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q930366"
+  },
+  "south-america-perito-moreno-glacier": {
+    "title": "Perito Moreno Glacier",
+    "qid": "Q367943",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Perito Moreno",
+    "descriptionEn": "Perito Moreno Glacier",
+    "wikidataCoordinates": [
+      {
+        "latitude": -50.49321938689202,
+        "longitude": -73.12798244937426,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q367943"
+  },
+  "south-america-tierra-del-fuego": {
+    "title": "Tierra del Fuego",
+    "qid": "Q82601",
+    "wikipediaCoordinate": {
+      "lat": -54,
+      "lon": -70,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Tierra_del_Fuego",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Ohňová země",
+    "descriptionEn": "Tierra del Fuego",
+    "wikidataCoordinates": [
+      {
+        "latitude": -54,
+        "longitude": -70,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q82601"
+  },
+  "south-america-kaieteur-falls": {
+    "title": "Kaieteur Falls",
+    "qid": "Q38120",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kaieteur",
+    "descriptionEn": "Kaieteur Falls",
+    "wikidataCoordinates": [
+      {
+        "latitude": 5.1781111111111,
+        "longitude": -59.482277777778,
+        "precision": 2.7777777777778e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q38120"
+  },
+  "oceania-great-barrier-reef": {
+    "title": "Great Barrier Reef",
+    "qid": "Q7343",
+    "wikipediaCoordinate": {
+      "lat": -16.4,
+      "lon": 145.8,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velký bariérový útes",
+    "descriptionEn": "Great Barrier Reef",
+    "wikidataCoordinates": [
+      {
+        "latitude": -16.4,
+        "longitude": 145.8,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q7343"
+  },
+  "oceania-australian-outback": {
+    "title": "Outback",
+    "qid": "Q569073",
+    "wikipediaCoordinate": {
+      "lat": -25,
+      "lon": 130,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Outback",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Outback",
+    "descriptionEn": "Outback",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25,
+        "longitude": 130,
+        "precision": 0.00991181248764
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q569073"
+  },
+  "oceania-great-dividing-range": {
+    "title": "Great Dividing Range",
+    "qid": "Q192583",
+    "wikipediaCoordinate": {
+      "lat": -25,
+      "lon": 147,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Great_Dividing_Range",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Velké předělové pohoří",
+    "descriptionEn": "Great Dividing Range",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25,
+        "longitude": 147,
+        "precision": 1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q192583"
+  },
+  "oceania-uluru-ayers-rock": {
+    "title": "Uluru",
+    "qid": "Q33910",
+    "wikipediaCoordinate": {
+      "lat": -25.345,
+      "lon": 131.03611111,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Uluru",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Uluru",
+    "descriptionEn": "Uluru",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25.345,
+        "longitude": 131.0361111111111,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q33910"
+  },
+  "oceania-kata-tjuta-the-olgas": {
+    "title": "Kata Tjuta",
+    "qid": "Q279980",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Kata_Tjuta",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kata Tjuta",
+    "descriptionEn": "Kata Tjuta",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25.3,
+        "longitude": 130.7593,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q279980"
+  },
+  "oceania-daintree-rainforest": {
+    "title": "Daintree Rainforest",
+    "qid": "Q5209517",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Daintree_Rainforest",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Daintree Rainforest",
+    "wikidataCoordinates": [
+      {
+        "latitude": -16.2,
+        "longitude": 145.4,
+        "precision": 0.1
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5209517"
+  },
+  "oceania-kakadu-wetlands": {
+    "title": "Kakadu National Park",
+    "qid": "Q189657",
+    "wikipediaCoordinate": {
+      "lat": -13.1,
+      "lon": 132.6,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Kakadu_National_Park",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Národní park Kakadu",
+    "descriptionEn": "Kakadu National Park",
+    "wikidataCoordinates": [
+      {
+        "latitude": -13.005471,
+        "longitude": 132.519512,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q189657"
+  },
+  "oceania-blue-mountains": {
+    "title": "Blue Mountains (New South Wales)",
+    "qid": "Q667529",
+    "wikipediaCoordinate": {
+      "lat": -33.6,
+      "lon": 150.35,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Blue_Mountains_%28New_South_Wales%29",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Modré hory",
+    "descriptionEn": "Blue Mountains",
+    "wikidataCoordinates": [
+      {
+        "latitude": -33.6,
+        "longitude": 150.35,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q667529"
+  },
+  "oceania-twelve-apostles": {
+    "title": "The Twelve Apostles (Victoria)",
+    "qid": "Q475623",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/The_Twelve_Apostles_%28Victoria%29",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Dvanáct apoštolů",
+    "descriptionEn": "The Twelve Apostles",
+    "wikidataCoordinates": [
+      {
+        "latitude": -38.64055556,
+        "longitude": 143.04944444,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q475623"
+  },
+  "oceania-kgari-fraser-island": {
+    "title": "K'gari",
+    "qid": "Q134905",
+    "wikipediaCoordinate": {
+      "lat": -25.24,
+      "lon": 153.15,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/K%27gari",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Fraser",
+    "descriptionEn": "K'gari",
+    "wikidataCoordinates": [
+      {
+        "latitude": -25.24,
+        "longitude": 153.15,
+        "precision": 0.01
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q134905"
+  },
+  "oceania-ningaloo-reef": {
+    "title": "Ningaloo Coast",
+    "qid": "Q1541665",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Ningaloo_Coast",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Pobřeží Ningaloo",
+    "descriptionEn": "Ningaloo Reef",
+    "wikidataCoordinates": [
+      {
+        "latitude": -22.739,
+        "longitude": 113.628,
+        "precision": 0.0001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1541665"
+  },
+  "oceania-southern-alps": {
+    "title": "Southern Alps",
+    "qid": "Q206650",
+    "wikipediaCoordinate": {
+      "lat": -43.5,
+      "lon": 170.5,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Southern_Alps",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Jižní Alpy",
+    "descriptionEn": "Southern Alps / Kā Tiritiri o te Moana",
+    "wikidataCoordinates": [
+      {
+        "latitude": -43.365,
+        "longitude": 170.624,
+        "precision": 0.001
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q206650"
+  },
+  "oceania-milford-sound-piopiotahi": {
+    "title": "Milford Sound",
+    "qid": "Q187197",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Milford_Sound",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Milford Sound",
+    "descriptionEn": "Milford Sound / Piopiotahi",
+    "wikidataCoordinates": [
+      {
+        "latitude": -44.61666666666667,
+        "longitude": 167.86666666666667,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q187197"
+  },
+  "oceania-aoraki-mount-cook": {
+    "title": "Aoraki / Mount Cook",
+    "qid": "Q5059",
+    "wikipediaCoordinate": {
+      "lat": -43.595,
+      "lon": 170.14194444,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Mount Cook",
+    "descriptionEn": "Aoraki / Mount Cook",
+    "wikidataCoordinates": [
+      {
+        "latitude": -43.595,
+        "longitude": 170.14194444444445,
+        "precision": 0.0002777777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5059"
+  },
+  "oceania-tongariro-volcanic-plateau": {
+    "title": "North Island Volcanic Plateau",
+    "qid": "Q190309",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/North_Island_Volcanic_Plateau",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "North Island Volcanic Plateau",
+    "wikidataCoordinates": [
+      {
+        "latitude": -39.040833333333,
+        "longitude": 175.73444444444,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q190309"
+  },
+  "oceania-lake-taupo": {
+    "title": "Lake Taupō",
+    "qid": "Q199903",
+    "wikipediaCoordinate": {
+      "lat": -38.80694444,
+      "lon": 175.90777778,
+      "primary": "",
+      "globe": "earth"
+    },
+    "sourceURL": "https://en.wikipedia.org/wiki/Lake_Taup%C5%8D",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Taupo",
+    "descriptionEn": "Lake Taupō",
+    "wikidataCoordinates": [
+      {
+        "latitude": -38.816666666667,
+        "longitude": 175.91666666667,
+        "precision": null
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q199903"
+  },
+  "oceania-new-guinea-highlands": {
+    "title": "New Guinea Highlands",
+    "qid": "Q2961771",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/New_Guinea_Highlands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Centrální pohoří",
+    "descriptionEn": "New Guinea Highlands",
+    "wikidataCoordinates": [
+      {
+        "latitude": -5,
+        "longitude": 140,
+        "precision": 1e-05
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q2961771"
+  },
+  "oceania-raja-ampat-islands": {
+    "title": "Raja Ampat Islands",
+    "qid": "Q15088317",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Raja_Ampat_Islands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Raja Ampat Islands",
+    "wikidataCoordinates": [
+      {
+        "latitude": -0.23333333,
+        "longitude": 130.51666667,
+        "precision": 0.016666666666667
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q15088317"
+  },
+  "oceania-mount-yasur": {
+    "title": "Mount Yasur",
+    "qid": "Q392766",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Mount_Yasur",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Mount Yasur",
+    "wikidataCoordinates": [
+      {
+        "latitude": -19.533333333333,
+        "longitude": 169.44166666667,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q392766"
+  },
+  "oceania-new-caledonian-lagoons": {
+    "title": "New Caledonian barrier reef",
+    "qid": "Q1330981",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/New_Caledonian_barrier_reef",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Laguny Nové Kaledonie",
+    "descriptionEn": "New Caledonia Barrier Reef",
+    "wikidataCoordinates": [
+      {
+        "latitude": -20.411944444444,
+        "longitude": 164.56638888889,
+        "precision": 0.00027777777777778
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1330981"
+  },
+  "oceania-bora-bora-lagoon": {
+    "title": "Bora Bora",
+    "qid": "Q183113",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Bora_Bora",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Bora-Bora",
+    "descriptionEn": "Bora Bora",
+    "wikidataCoordinates": [
+      {
+        "latitude": -16.498,
+        "longitude": -151.736,
+        "precision": 1e-08
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q183113"
+  },
+  "oceania-rock-islands": {
+    "title": "Rock Islands",
+    "qid": "Q1068224",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Rock_Islands",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Rock Islands",
+    "descriptionEn": "Rock Islands",
+    "wikidataCoordinates": [
+      {
+        "latitude": 7.25,
+        "longitude": 134.35,
+        "precision": 0.016666666666666666
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q1068224"
+  },
+  "oceania-to-sua-ocean-trench": {
+    "title": "To Sua Ocean Trench",
+    "qid": null,
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/To_Sua_Ocean_Trench",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": null,
+    "wikidataCoordinates": []
+  },
+  "oceania-great-sea-reef": {
+    "title": "Cakaulevu Reef",
+    "qid": "Q5018044",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Cakaulevu_Reef",
+    "sourceScope": "named feature",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": null,
+    "descriptionEn": "Cakaulevu Reef",
+    "wikidataCoordinates": [
+      {
+        "latitude": -16.24469722222222,
+        "longitude": 179.38049444444445,
+        "precision": 2.777777777777778e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q5018044"
+  },
+  "oceania-kilauea-volcano": {
+    "title": "Kīlauea",
+    "qid": "Q188698",
+    "wikipediaCoordinate": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/K%C4%ABlauea",
+    "sourceScope": "representative subregion",
+    "retrieved": "2026-11-22",
+    "isDisambiguation": false,
+    "nameCs": "Kilauea",
+    "descriptionEn": "Kīlauea",
+    "wikidataCoordinates": [
+      {
+        "latitude": 19.421097,
+        "longitude": -155.286762,
+        "precision": 1e-06
+      }
+    ],
+    "wikidataURL": "https://www.wikidata.org/wiki/Q188698"
+  }
+}

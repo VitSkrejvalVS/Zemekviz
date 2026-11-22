@@ -134,13 +134,13 @@ struct TimingReferences: Sendable {
     let values: [Key: Int64]
 
     func milliseconds(mode: GameMode, region: Continent) -> Int64? {
-        let interaction: AnswerInteraction = mode == .rivers ? .pinTap : mode.isMapQuiz ? .searchableList : .fourChoices
+        let interaction: AnswerInteraction = mode.isPinQuiz ? .pinTap : mode.isMapQuiz ? .searchableList : .fourChoices
         return values[Key(mode: mode, region: region, interaction: interaction)]
             ?? values[Key(mode: mode, region: nil, interaction: interaction)]
     }
 
     // Provisional defaults in milliseconds. A calibration change needs a new version.
-    static let initial = Self(version: 2, values: [
+    static let initial = Self(version: 3, values: [
         .init(mode: .flags, region: nil, interaction: .fourChoices): 6_000,
         .init(mode: .capitals, region: nil, interaction: .fourChoices): 8_000,
         .init(mode: .country, region: nil, interaction: .searchableList): 18_000,

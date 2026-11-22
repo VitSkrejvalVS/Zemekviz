@@ -569,6 +569,115 @@ extension CountryQuizUITests {
         }
     }
 
+    func testWonderPhotoOverlayToggleAndNextQuestion() {
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-wonders", "--snapshot-region", "europe", "--snapshot-10", "--quiz-seed", "0"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["mapTap.target"].label, "Alpy")
+        let map = element("wonder.map"), toggle = app.buttons["wonder.photoToggle"]
+        XCTAssertTrue(toggle.isHittable)
+        XCTAssertFalse(element("wonder.photo").exists)
+        XCTAssertGreaterThanOrEqual(toggle.frame.minY, map.frame.maxY - 1)
+        if UIDevice.current.userInterfaceIdiom == .pad {
+            XCTAssertLessThan(map.frame.midX, app.staticTexts["mapTap.target"].frame.midX)
+        }
+        let originalFrame = map.frame
+        toggle.tap()
+        XCTAssertTrue(element("wonder.photo").waitForExistence(timeout: 3))
+        let photoFrame = element("wonder.photo").frame
+        XCTAssertEqual(photoFrame.width, originalFrame.width, accuracy: 1)
+        XCTAssertEqual(photoFrame.height, originalFrame.height, accuracy: 1)
+        XCTAssertEqual(toggle.value as? String, "Zobrazená")
+        element("wonder.photo").tap()
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        capture("Natural wonders · optional photo overlay")
+        toggle.tap()
+        XCTAssertFalse(element("wonder.photo").exists)
+        XCTAssertEqual(map.frame, originalFrame)
+        XCTAssertEqual(toggle.value as? String, "Skrytá")
+        let pins = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND NOT identifier CONTAINS %@", "wonder.pin.", ","))
+        for _ in 0..<5 where pins.count == 0 {
+            app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "wonder.pin.", ",")).firstMatch.tap()
+        }
+        XCTAssertTrue(pins.firstMatch.waitForExistence(timeout: 3))
+        pins.firstMatch.tap()
+        let submitted = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: app.buttons["next"])
+        XCTAssertEqual(XCTWaiter.wait(for: [submitted], timeout: 3), .completed)
+        toggle.tap()
+        XCTAssertTrue(element("wonder.photo").exists)
+        app.buttons["next"].tap()
+        XCTAssertFalse(element("wonder.photo").exists)
+        XCTAssertFalse(app.buttons["wonder.photoToggle"].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        capture("Natural wonders · no photo fallback")
+    }
+
+    func testWonderMenuCreditsAndAccessibleText() {
+        app.launchArguments = ["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.naturalWonders")
+        tapMenuChoice("continent.europe")
+        tapMenuChoice("count.10")
+        tapMenuChoice("start")
+        XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+        XCTAssertTrue(element("wonder.map").exists)
+        app.terminate()
+        app.launchArguments = ["--ui-testing"]
+        app.launch()
+        let sources = app.buttons["O datech a zdrojích"]
+        for _ in 0..<8 where !sources.isHittable { app.swipeUp() }
+        XCTAssertTrue(sources.isHittable)
+        sources.tap()
+        let credits = element("wonder.creditsDisclosure")
+        for _ in 0..<8 where !credits.isHittable { app.swipeUp() }
+        XCTAssertTrue(credits.isHittable)
+        credits.tap()
+        let author = app.staticTexts["Autor: Michael Gäbler"]
+        for _ in 0..<5 where !author.isHittable { app.swipeUp() }
+        XCTAssertTrue(author.exists)
+        let license = element("wonder.license.europe-alps")
+        for _ in 0..<4 where !license.isHittable { app.swipeUp() }
+        XCTAssertTrue(license.isHittable)
+        XCTAssertEqual(license.label, "CC BY 3.0")
+        capture("Natural wonders · offline photo credits")
+        app.terminate()
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-wonders", "--snapshot-region", "europe", "--quiz-seed", "0",
+                               "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+        XCTAssertFalse(element("wonder.photo").exists)
+        XCTAssertTrue(element("wonder.map").exists)
+        let toggle = app.buttons["wonder.photoToggle"]
+        for _ in 0..<5 where !toggle.isHittable { app.swipeUp() }
+        XCTAssertTrue(toggle.isHittable)
+        toggle.tap()
+        XCTAssertTrue(element("wonder.photo").exists)
+        capture("Natural wonders · accessibility text photo overlay")
+    }
+
+    func testWonderScreenshotsAllRegionsAndClusters() {
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
+        for (index, region) in Continent.playable.enumerated() {
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-wonders", "--snapshot-region", region.rawValue,
+                                   "-AppleInterfaceStyle", index.isMultiple(of: 2) ? "Light" : "Dark"]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+            let map = element("wonder.map")
+            XCTAssertTrue(map.exists)
+            XCTAssertFalse(app.buttons["next"].isEnabled)
+            capture("Natural wonders · \(region.rawValue) · overview")
+            let clusters = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "wonder.pin.", ","))
+            if clusters.count > 0 {
+                clusters.firstMatch.tap()
+                XCTAssertFalse(app.buttons["next"].isEnabled)
+                let zoomed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label != %@", "100 %"), object: app.staticTexts["country.zoomState"])
+                XCTAssertEqual(XCTWaiter.wait(for: [zoomed], timeout: 3), .completed)
+            }
+            capture("Natural wonders · \(region.rawValue) · expanded")
+        }
+    }
+
     func testRiversDifficultyMenuAndImmediatePinFeedback() {
         app.launchArguments = ["--ui-testing"]
         app.launch()

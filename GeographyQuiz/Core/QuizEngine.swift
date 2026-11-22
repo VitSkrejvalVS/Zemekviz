@@ -39,6 +39,7 @@ struct QuizEngine: QuizQuestionSource {
     private let eligible: [QuizSubject]
     private let seas: [Sea]
     private let rivers: [River]
+    private let wonders: [NaturalWonder]
     private let strategy: any QuestionStrategy
     private var random: QuizRandom
     private var pool: [QuizSubject] = []
@@ -50,13 +51,16 @@ struct QuizEngine: QuizQuestionSource {
 
     var questionLimit: Int { settings.isAllCountries ? eligible.count : settings.questionCount }
 
-    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], settings: GameSettings, seed: UInt64 = .random(in: .min ... .max),
+    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], wonders: [NaturalWonder] = [], settings: GameSettings, seed: UInt64 = .random(in: .min ... .max),
          mergeAmericanSeas: Bool = true) throws {
         guard settings.mode != .aroundWorld, GameSettings.questionCountChoices.contains(settings.questionCount),
               settings.continent?.isPlayable != false else { throw QuizError.invalidSettings }
         let eligible: [QuizSubject]
         let poolError: QuizError
-        if settings.mode == .rivers {
+        if settings.mode == .naturalWonders {
+            eligible = wonders.filter { settings.continent == nil || $0.continent == settings.continent }.map(QuizSubject.wonder)
+            poolError = .insufficientQuestions
+        } else if settings.mode == .rivers {
             eligible = rivers.filter { (settings.continent == nil || $0.continent == settings.continent) && settings.riverDifficulty.includes($0) }.map(QuizSubject.river)
             poolError = .insufficientQuestions
         } else if settings.mode == .seas {
@@ -76,6 +80,7 @@ struct QuizEngine: QuizQuestionSource {
         self.countries = countries
         self.seas = seas
         self.rivers = rivers
+        self.wonders = wonders
         self.eligible = eligible
         self.strategy = settings.mode == .capitals ? CapitalStrategy() : FlagStrategy()
         self.random = QuizRandom(seed: seed)
@@ -89,7 +94,7 @@ struct QuizEngine: QuizQuestionSource {
     }
     mutating func nextQuestion() throws -> QuizQuestion {
         if pool.isEmpty {
-            if (settings.mode == .country || settings.mode == .rivers) && settings.continent == nil && !settings.isAllCountries {
+            if (settings.mode == .country || settings.mode.isPinQuiz) && settings.continent == nil && !settings.isAllCountries {
                 refillBalancedPool()
             } else {
                 pool = eligible.shuffled(using: &random)
@@ -103,6 +108,9 @@ struct QuizEngine: QuizQuestionSource {
             case .country(let country):
                 options = countries.filter { $0.continent == country.continent }.sorted(by: Country.localizedOrder)
                     .map { AnswerOption(id: $0.id, text: $0.nameCs) }
+            case .wonder(let wonder):
+                options = wonders.filter { $0.continent == wonder.continent }
+                    .map { AnswerOption(id: $0.id, text: $0.nameCs) }.sorted { $0.id < $1.id }
             case .river(let river):
                 options = rivers.filter { $0.continent == river.continent && settings.riverDifficulty.includes($0) }
                     .map { AnswerOption(id: $0.id, text: $0.nameCs) }

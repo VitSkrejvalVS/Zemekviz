@@ -1,0 +1,2236 @@
+{
+  "europe-alps": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALPS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104297,
+        "name": "ALPS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q1286"
+  },
+  "europe-dolomites": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1283",
+        "https://en.wikipedia.org/wiki/Dolomites"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 29.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1283"
+  },
+  "europe-pyrenees": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PYRENEES); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103941,
+        "name": "PYRENEES",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q12431"
+  },
+  "europe-carpathian-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CARPATHIAN MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103937,
+        "name": "CARPATHIAN MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q1288"
+  },
+  "europe-scandinavian-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KJØLEN MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103935,
+        "name": "KJØLEN MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q186547"
+  },
+  "europe-apennine-mountains": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1285",
+        "https://en.wikipedia.org/wiki/Apennine_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 46.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1285"
+  },
+  "europe-dinaric-alps": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Dinaric Alps); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1730072751,
+        "name": "Dinaric Alps",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q189915"
+  },
+  "europe-balkan-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Balkan Mts.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103605,
+        "name": "Balkan Mts.",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q170427"
+  },
+  "europe-scottish-highlands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q106652",
+        "https://en.wikipedia.org/wiki/Scottish_Highlands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 8.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q106652"
+  },
+  "europe-icelandic-highlands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q291004",
+        "https://en.wikipedia.org/wiki/Highlands_of_Iceland"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 28.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q291004"
+  },
+  "europe-north-european-plain": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NORTHERN EUROPEAN PLAIN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104317,
+        "name": "NORTHERN EUROPEAN PLAIN",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q560549"
+  },
+  "europe-pannonian-basin": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q185032",
+        "https://en.wikipedia.org/wiki/Pannonian_Basin"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 63.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q185032"
+  },
+  "europe-ural-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (URAL MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104301,
+        "name": "URAL MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q35600"
+  },
+  "europe-black-forest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4204",
+        "https://en.wikipedia.org/wiki/Black_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 7.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q4204"
+  },
+  "europe-biaowieza-forest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q192666",
+        "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 8.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q192666"
+  },
+  "europe-norwegian-fjords": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q193989",
+        "https://en.wikipedia.org/wiki/Geirangerfjord"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q193989"
+  },
+  "europe-lofoten-islands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Lofoten); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159102797,
+        "name": "Lofoten",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q186822"
+  },
+  "europe-white-cliffs-of-dover": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q754785",
+        "https://en.wikipedia.org/wiki/White_Cliffs_of_Dover"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.722 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q754785"
+  },
+  "europe-cliffs-of-moher": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q239477",
+        "https://en.wikipedia.org/wiki/Cliffs_of_Moher"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 4.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q239477"
+  },
+  "europe-giant-s-causeway": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q106187",
+        "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.141 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q106187"
+  },
+  "europe-plitvice-lakes": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q189849",
+        "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.316 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q189849"
+  },
+  "europe-vatnajokull-glacier": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Vatnajökull); ne_10m_glaciated_areas. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103109,
+        "name": "Vatnajökull",
+        "contains": true
+      },
+      {
+        "source": "ne_10m_glaciated_areas",
+        "ne_id": null,
+        "name": "Vatnajökull",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q179734"
+  },
+  "europe-mount-etna": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q16990",
+        "https://en.wikipedia.org/wiki/Mount_Etna"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.298 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q16990"
+  },
+  "europe-santorini-caldera": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2071883",
+        "https://en.wikipedia.org/wiki/Santorini_caldera"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.515 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q2071883"
+  },
+  "europe-danube-delta": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Danube Delta); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103983,
+        "name": "Danube Delta",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q184429"
+  },
+  "asia-himalayas": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (HIMALAYAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104307,
+        "name": "HIMALAYAS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5451"
+  },
+  "asia-mount-everest": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q513",
+        "https://en.wikipedia.org/wiki/Mount_Everest"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.005 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q513"
+  },
+  "asia-tibetan-plateau": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PLATEAU OF TIBET); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104345,
+        "name": "PLATEAU OF TIBET",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q179842"
+  },
+  "asia-karakoram-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KARAKORAM RA.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104185,
+        "name": "KARAKORAM RA.",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5469"
+  },
+  "asia-pamir-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PAMIRS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104181,
+        "name": "PAMIRS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q161750"
+  },
+  "asia-tian-shan-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TIAN SHAN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104299,
+        "name": "TIAN SHAN",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5474"
+  },
+  "asia-altai-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALTAY MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104169,
+        "name": "ALTAY MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5955"
+  },
+  "asia-gobi-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GOBI DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104335,
+        "name": "GOBI DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q42070"
+  },
+  "asia-taklamakan-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TAKLIMAKAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103651,
+        "name": "TAKLIMAKAN DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q132956"
+  },
+  "asia-thar-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (THAR DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104073,
+        "name": "THAR DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q172691"
+  },
+  "asia-arabian-desert": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q208299",
+        "https://en.wikipedia.org/wiki/Arabian_Desert"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 637.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q208299"
+  },
+  "asia-deccan-plateau": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DECCAN PLATEAU); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104233,
+        "name": "DECCAN PLATEAU",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q169966"
+  },
+  "asia-west-siberian-plain": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (WESTERN SIBERIAN PLAIN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104107,
+        "name": "WESTERN SIBERIAN PLAIN",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q191566"
+  },
+  "asia-siberian-taiga": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3081231",
+        "https://en.wikipedia.org/wiki/East_Siberian_taiga"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 349.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q3081231"
+  },
+  "asia-mongolian-steppe": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q172497",
+        "https://en.wikipedia.org/wiki/Mongolian%E2%80%93Manchurian_grassland"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 960.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q172497"
+  },
+  "asia-lake-baikal": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5513",
+        "https://en.wikipedia.org/wiki/Lake_Baikal"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 21.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q5513"
+  },
+  "asia-dead-sea": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q23883",
+        "https://en.wikipedia.org/wiki/Dead_Sea"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q23883"
+  },
+  "asia-mount-fuji": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.438 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159105623,
+        "name": "Fuji",
+        "distanceKm": 0.4379714048988194
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q39231"
+  },
+  "asia-mount-bromo": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q679590",
+        "https://en.wikipedia.org/wiki/Mount_Bromo"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.116 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q679590"
+  },
+  "asia-ha-long-bay": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q190128",
+        "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q190128"
+  },
+  "asia-zhangjiajie-sandstone-pillars": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4187",
+        "https://en.wikipedia.org/wiki/Wulingyuan"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q4187"
+  },
+  "asia-borneo-rainforest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2913503",
+        "https://en.wikipedia.org/wiki/Borneo_lowland_rain_forests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 338.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q2913503"
+  },
+  "asia-sundarbans-mangrove-forest": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Sundarbans); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1730072209,
+        "name": "Sundarbans",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q4526"
+  },
+  "asia-komodo-islands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4520",
+        "https://en.wikipedia.org/wiki/Komodo_National_Park"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 13.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q4520"
+  },
+  "asia-socotra-island": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Socotra); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159102849,
+        "name": "Socotra",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q82859"
+  },
+  "africa-sahara-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SAHARA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104337,
+        "name": "SAHARA",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q6583"
+  },
+  "africa-sahel": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SAHEL); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104207,
+        "name": "SAHEL",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q66065"
+  },
+  "africa-atlas-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ATLAS MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104189,
+        "name": "ATLAS MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q130135"
+  },
+  "africa-ahaggar-mountains": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q26399",
+        "https://en.wikipedia.org/wiki/Hoggar_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 32.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q26399"
+  },
+  "africa-ethiopian-highlands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ETHIOPIAN HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104165,
+        "name": "ETHIOPIAN HIGHLANDS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q319288"
+  },
+  "africa-simien-mountains": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1982017",
+        "https://en.wikipedia.org/wiki/Simien_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 45.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1982017"
+  },
+  "africa-danakil-depression": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q14213070",
+        "https://en.wikipedia.org/wiki/Danakil_Depression"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 29.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q14213070"
+  },
+  "africa-great-rift-valley": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q81591",
+        "https://en.wikipedia.org/wiki/Great_Rift_Valley"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 40.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q81591"
+  },
+  "africa-congo-rainforest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3079079",
+        "https://en.wikipedia.org/wiki/Congolian_rainforests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 138.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q3079079"
+  },
+  "africa-serengeti-plains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Serengeti Plains); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103293,
+        "name": "Serengeti Plains",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q4991540"
+  },
+  "africa-ngorongoro-crater": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1217726",
+        "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1217726"
+  },
+  "africa-mount-kilimanjaro": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.961 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159105301,
+        "name": "Mount Kilimanjaro",
+        "distanceKm": 0.960623349526904
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q7296"
+  },
+  "africa-mount-kenya": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.968 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159105297,
+        "name": "Mount Kenya",
+        "distanceKm": 0.9679225890989241
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q172070"
+  },
+  "africa-virunga-mountains": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q751607",
+        "https://en.wikipedia.org/wiki/Virunga_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q751607"
+  },
+  "africa-okavango-delta": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q650872",
+        "https://en.wikipedia.org/wiki/Okavango_Delta"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 11.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q650872"
+  },
+  "africa-kalahari-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KALAHARI DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104253,
+        "name": "KALAHARI DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q47700"
+  },
+  "africa-namib-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NAMIB DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104059,
+        "name": "NAMIB DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q131377"
+  },
+  "africa-drakensberg-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DRAKENSBERG); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103881,
+        "name": "DRAKENSBERG",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q183295"
+  },
+  "africa-victoria-falls": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.624 km; ne_10m_geography_regions_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_points",
+        "ne_id": 1159104887,
+        "name": "Victoria Falls",
+        "distanceKm": 0.6241941319323926
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q43278"
+  },
+  "africa-lake-victoria": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5505",
+        "https://en.wikipedia.org/wiki/Lake_Victoria"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 0.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q5505"
+  },
+  "africa-lake-tanganyika": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5511",
+        "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 31.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q5511"
+  },
+  "africa-table-mountain": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q213360",
+        "https://en.wikipedia.org/wiki/Table_Mountain"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.954 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q213360"
+  },
+  "africa-cape-of-good-hope": {
+    "review": {
+      "status": "corrected_source_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4092",
+        "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point"
+      ],
+      "notes": "Corrected Cape Point / Cape of Good Hope conflation to the Cape of Good Hope headland coordinate; public coordinate precision is not a survey claim."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q4092"
+  },
+  "africa-tsingy-de-bemaraha": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1405154",
+        "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1405154"
+  },
+  "africa-madagascar-eastern-rainforests": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3079260",
+        "https://en.wikipedia.org/wiki/Madagascar_lowland_forests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 153.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q3079260"
+  },
+  "north-america-rocky-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ROCKY MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104311,
+        "name": "ROCKY MOUNTAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5463"
+  },
+  "north-america-appalachian-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (APPALACHIAN MTS.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104191,
+        "name": "APPALACHIAN MTS.",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q93332"
+  },
+  "north-america-sierra-nevada-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SIERRA NEVADA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103951,
+        "name": "SIERRA NEVADA",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q26777"
+  },
+  "north-america-cascade-range": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CASCADE RANGE); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104199,
+        "name": "CASCADE RANGE",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q4558"
+  },
+  "north-america-alaska-range": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALASKA RANGE); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104201,
+        "name": "ALASKA RANGE",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q156684"
+  },
+  "north-america-great-plains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GREAT PLAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104319,
+        "name": "GREAT PLAINS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q12707"
+  },
+  "north-america-canadian-shield": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CANADIAN SHIELD); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104271,
+        "name": "CANADIAN SHIELD",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q76034"
+  },
+  "north-america-greenland-ice-sheet": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Greenland Ice Sheet); ne_10m_glaciated_areas. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_glaciated_areas",
+        "ne_id": null,
+        "name": "Greenland Ice Sheet",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q1542432"
+  },
+  "north-america-canadian-arctic-archipelago": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ARCTIC ARCHIPELAGO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104293,
+        "name": "ARCTIC ARCHIPELAGO",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q85377"
+  },
+  "north-america-great-lakes": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7347",
+        "https://en.wikipedia.org/wiki/Great_Lakes"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 39.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q7347"
+  },
+  "north-america-grand-canyon": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Grand Canyon); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103741,
+        "name": "Grand Canyon",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q118841"
+  },
+  "north-america-yellowstone-caldera": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q650836",
+        "https://en.wikipedia.org/wiki/Yellowstone_Caldera"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 4.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q650836"
+  },
+  "north-america-yosemite-valley": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1996389",
+        "https://en.wikipedia.org/wiki/Yosemite_Valley"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.683 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1996389"
+  },
+  "north-america-niagara-falls": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q34221",
+        "https://en.wikipedia.org/wiki/Niagara_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.301 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q34221"
+  },
+  "north-america-death-valley": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q118388",
+        "https://en.wikipedia.org/wiki/Death_Valley"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 23.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q118388"
+  },
+  "north-america-sonoran-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SONORAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103643,
+        "name": "SONORAN DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q189429"
+  },
+  "north-america-mojave-desert": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q184355",
+        "https://en.wikipedia.org/wiki/Mojave_Desert"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 47.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q184355"
+  },
+  "north-america-chihuahuan-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CHIHUAHUAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103641,
+        "name": "CHIHUAHUAN DESERT",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q855658"
+  },
+  "north-america-everglades": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q597281",
+        "https://en.wikipedia.org/wiki/Everglades"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 44.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q597281"
+  },
+  "north-america-redwood-forests": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q63863168",
+        "https://en.wikipedia.org/wiki/Redwood_National_and_State_Parks"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 19.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q63863168"
+  },
+  "north-america-copper-canyon": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q674485",
+        "https://en.wikipedia.org/wiki/Copper_Canyon"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q674485"
+  },
+  "north-america-yucatan-peninsula": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PEN. DE YUCATÁN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104007,
+        "name": "PEN. DE YUCATÁN",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q130978"
+  },
+  "north-america-great-blue-hole": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q86486",
+        "https://en.wikipedia.org/wiki/Great_Blue_Hole"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.086 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q86486"
+  },
+  "north-america-monteverde-cloud-forest": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q864538",
+        "https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.398 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q864538"
+  },
+  "north-america-pitons-of-saint-lucia": {
+    "review": {
+      "status": "pending",
+      "sources": [],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q2097238"
+  },
+  "south-america-andes-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ANDES); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104309,
+        "name": "ANDES",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5456"
+  },
+  "south-america-amazon-rainforest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q177567",
+        "https://en.wikipedia.org/wiki/Amazon_rainforest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 218.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q177567"
+  },
+  "south-america-pampas": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PAMPAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104221,
+        "name": "PAMPAS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q184382"
+  },
+  "south-america-brazilian-highlands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (BRAZILIAN HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104225,
+        "name": "BRAZILIAN HIGHLANDS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q118899"
+  },
+  "south-america-galapagos-islands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ARCHIPIÉLAGO DE COLÓN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159102909,
+        "name": "ARCHIPIÉLAGO DE COLÓN",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q38095"
+  },
+  "south-america-atacama-desert": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DESIERTO DE ATACAMA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104081,
+        "name": "DESIERTO DE ATACAMA",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q47141"
+  },
+  "south-america-patagonia": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PATAGONIA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104261,
+        "name": "PATAGONIA",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q1507"
+  },
+  "south-america-guiana-highlands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GUIANA SHIELD); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1730072595,
+        "name": "GUIANA HIGHLANDS",
+        "contains": true
+      },
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104047,
+        "name": "GUIANA SHIELD",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q9309106"
+  },
+  "south-america-gran-chaco": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GRAN CHACO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104217,
+        "name": "GRAN CHACO",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q208347"
+  },
+  "south-america-llanos": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (LLANOS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104219,
+        "name": "LLANOS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q141501"
+  },
+  "south-america-cerrado-savanna": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q278512",
+        "https://en.wikipedia.org/wiki/Cerrado"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 115.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q278512"
+  },
+  "south-america-pantanal-wetlands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PANTANAL); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104101,
+        "name": "PANTANAL",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q157603"
+  },
+  "south-america-caatinga": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CAATINGAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104251,
+        "name": "CAATINGAS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q375816"
+  },
+  "south-america-atlantic-forest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q477047",
+        "https://en.wikipedia.org/wiki/Atlantic_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 1108.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q477047"
+  },
+  "south-america-altiplano-plateau": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALTIPLANO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104045,
+        "name": "ALTIPLANO",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q118574"
+  },
+  "south-america-lake-titicaca": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q35342",
+        "https://en.wikipedia.org/wiki/Lake_Titicaca"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 15.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q35342"
+  },
+  "south-america-salar-de-uyuni": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Salar de Uyuni); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103253,
+        "name": "Salar de Uyuni",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q76122"
+  },
+  "south-america-aconcagua": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.535 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159108719,
+        "name": "Cerro Aconcagua",
+        "distanceKm": 0.5352425828135084
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q39739"
+  },
+  "south-america-mount-roraima": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.470 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159106519,
+        "name": "Mount Roraima",
+        "distanceKm": 0.46969133717098277
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q4777"
+  },
+  "south-america-angel-falls": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q80299",
+        "https://en.wikipedia.org/wiki/Angel_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.418 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q80299"
+  },
+  "south-america-iguazu-falls": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q36332",
+        "https://en.wikipedia.org/wiki/Iguazu_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.622 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q36332"
+  },
+  "south-america-torres-del-paine": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q930366",
+        "https://en.wikipedia.org/wiki/Cordillera_Paine"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 28.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q930366"
+  },
+  "south-america-perito-moreno-glacier": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q367943",
+        "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.136 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q367943"
+  },
+  "south-america-tierra-del-fuego": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TIERRA DEL FUEGO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103767,
+        "name": "TIERRA DEL FUEGO",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q82601"
+  },
+  "south-america-kaieteur-falls": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q38120",
+        "https://en.wikipedia.org/wiki/Kaieteur_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.937 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q38120"
+  },
+  "oceania-great-barrier-reef": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7343",
+        "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 271.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q7343"
+  },
+  "oceania-australian-outback": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q569073",
+        "https://en.wikipedia.org/wiki/Outback"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 419.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q569073"
+  },
+  "oceania-great-dividing-range": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q192583",
+        "https://en.wikipedia.org/wiki/Great_Dividing_Range"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 447.6 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q192583"
+  },
+  "oceania-uluru-ayers-rock": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.114 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159106673,
+        "name": "Uluru (Ayers Rock)",
+        "distanceKm": 0.11372261592541522
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q33910"
+  },
+  "oceania-kata-tjuta-the-olgas": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q279980",
+        "https://en.wikipedia.org/wiki/Kata_Tjuta"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q279980"
+  },
+  "oceania-daintree-rainforest": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5209517",
+        "https://en.wikipedia.org/wiki/Daintree_Rainforest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 0.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q5209517"
+  },
+  "oceania-kakadu-wetlands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q189657",
+        "https://en.wikipedia.org/wiki/Kakadu_National_Park"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 38.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q189657"
+  },
+  "oceania-blue-mountains": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Blue Mts.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159103017,
+        "name": "Blue Mts.",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q667529"
+  },
+  "oceania-twelve-apostles": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q475623",
+        "https://en.wikipedia.org/wiki/The_Twelve_Apostles_%28Victoria%29"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 5.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q475623"
+  },
+  "oceania-kgari-fraser-island": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Fraser I.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159102735,
+        "name": "Fraser I.",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q134905"
+  },
+  "oceania-ningaloo-reef": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1541665",
+        "https://en.wikipedia.org/wiki/Ningaloo_Coast"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 56.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1541665"
+  },
+  "oceania-southern-alps": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q206650",
+        "https://en.wikipedia.org/wiki/Southern_Alps"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 100.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q206650"
+  },
+  "oceania-milford-sound-piopiotahi": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q187197",
+        "https://en.wikipedia.org/wiki/Milford_Sound"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 7.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q187197"
+  },
+  "oceania-aoraki-mount-cook": {
+    "review": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.074 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_elevation_points",
+        "ne_id": 1159107729,
+        "name": "Aoraki (Mount Cook)",
+        "distanceKm": 0.07373186435012935
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q5059"
+  },
+  "oceania-tongariro-volcanic-plateau": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (N.I. Volcanic Plateau); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1159104635,
+        "name": "N.I. Volcanic Plateau",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q190309"
+  },
+  "oceania-lake-taupo": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q199903",
+        "https://en.wikipedia.org/wiki/Lake_Taup%C5%8D"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q199903"
+  },
+  "oceania-new-guinea-highlands": {
+    "review": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NEW GUINEA HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    },
+    "naturalEarth": [
+      {
+        "source": "ne_10m_geography_regions_polys",
+        "ne_id": 1730072617,
+        "name": "NEW GUINEA HIGHLANDS",
+        "contains": true
+      }
+    ],
+    "reference": "https://www.wikidata.org/wiki/Q2961771"
+  },
+  "oceania-raja-ampat-islands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q15088317",
+        "https://en.wikipedia.org/wiki/Raja_Ampat_Islands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 25.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q15088317"
+  },
+  "oceania-mount-yasur": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q392766",
+        "https://en.wikipedia.org/wiki/Mount_Yasur"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.949 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q392766"
+  },
+  "oceania-new-caledonian-lagoons": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1330981",
+        "https://en.wikipedia.org/wiki/New_Caledonian_barrier_reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 305.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1330981"
+  },
+  "oceania-bora-bora-lagoon": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q183113",
+        "https://en.wikipedia.org/wiki/Bora_Bora"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q183113"
+  },
+  "oceania-rock-islands": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1068224",
+        "https://en.wikipedia.org/wiki/Rock_Islands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 5.6 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q1068224"
+  },
+  "oceania-to-sua-ocean-trench": {
+    "review": {
+      "status": "corrected_official_map_checked",
+      "sources": [
+        "https://www.samoa.travel/plan-book/activities/to-sua-ocean-trench/"
+      ],
+      "notes": "Samoa Tourism Authority listing embeds its location map at -14.04392, -171.56229, beside Lotofaga on the south coast of Upolu. Supplied inland/eastern anchor corrected; map coordinate is not a survey claim."
+    },
+    "naturalEarth": [],
+    "reference": null
+  },
+  "oceania-great-sea-reef": {
+    "review": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5018044",
+        "https://en.wikipedia.org/wiki/Cakaulevu_Reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 43.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q5018044"
+  },
+  "oceania-kilauea-volcano": {
+    "review": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q188698",
+        "https://en.wikipedia.org/wiki/K%C4%ABlauea"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.027 km. These references may share data; an independent authoritative point audit remains outstanding."
+    },
+    "naturalEarth": [],
+    "reference": "https://www.wikidata.org/wiki/Q188698"
+  }
+}

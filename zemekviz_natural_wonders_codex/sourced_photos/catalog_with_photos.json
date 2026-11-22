@@ -1,0 +1,2121 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_catalog_requires_geo_and_media_review",
+  "continentLimits": {
+    "europe": 25,
+    "asia": 25,
+    "africa": 25,
+    "north-america": 25,
+    "south-america": 25,
+    "oceania": 25
+  },
+  "entries": [
+    {
+      "id": "europe-alps",
+      "continent": "europe",
+      "name": "Alps",
+      "featureType": "mountain_range",
+      "locationLabel": "Central Europe",
+      "anchor": {
+        "latitude": 46.75,
+        "longitude": 10.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Alps Central Europe landscape photograph",
+      "photo": {
+        "localAsset": "images/europe-alps.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Julian_Alps_with_Prisojnik_and_Razor.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Michael Gäbler",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
+    },
+    {
+      "id": "europe-dolomites",
+      "continent": "europe",
+      "name": "Dolomites",
+      "featureType": "mountain_range",
+      "locationLabel": "Italy",
+      "anchor": {
+        "latitude": 46.48,
+        "longitude": 11.83,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Dolomites Italy landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-pyrenees",
+      "continent": "europe",
+      "name": "Pyrenees",
+      "featureType": "mountain_range",
+      "locationLabel": "Spain, France, Andorra",
+      "anchor": {
+        "latitude": 42.65,
+        "longitude": 0.45,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Pyrenees Spain landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-carpathian-mountains",
+      "continent": "europe",
+      "name": "Carpathian Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Central and Eastern Europe",
+      "anchor": {
+        "latitude": 47.7,
+        "longitude": 24.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Carpathian Mountains Central and Eastern Europe landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-scandinavian-mountains",
+      "continent": "europe",
+      "name": "Scandinavian Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Norway, Sweden",
+      "anchor": {
+        "latitude": 64.8,
+        "longitude": 13.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Scandinavian Mountains Norway landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-apennine-mountains",
+      "continent": "europe",
+      "name": "Apennine Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Italy",
+      "anchor": {
+        "latitude": 42.3,
+        "longitude": 13.05,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Apennine Mountains Italy landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-dinaric-alps",
+      "continent": "europe",
+      "name": "Dinaric Alps",
+      "featureType": "mountain_range",
+      "locationLabel": "Western Balkans",
+      "anchor": {
+        "latitude": 43.5,
+        "longitude": 17.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Dinaric Alps Western Balkans landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-balkan-mountains",
+      "continent": "europe",
+      "name": "Balkan Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Bulgaria, Serbia",
+      "anchor": {
+        "latitude": 42.78,
+        "longitude": 24.65,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Balkan Mountains Bulgaria landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-scottish-highlands",
+      "continent": "europe",
+      "name": "Scottish Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Scotland, UK",
+      "anchor": {
+        "latitude": 57.05,
+        "longitude": -4.75,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Scottish Highlands Scotland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-icelandic-highlands",
+      "continent": "europe",
+      "name": "Icelandic Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Iceland",
+      "anchor": {
+        "latitude": 64.65,
+        "longitude": -18.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Icelandic Highlands Iceland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-north-european-plain",
+      "continent": "europe",
+      "name": "North European Plain",
+      "featureType": "plain",
+      "locationLabel": "Northern and Eastern Europe",
+      "anchor": {
+        "latitude": 52.8,
+        "longitude": 17.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "North European Plain Northern and Eastern Europe landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-pannonian-basin",
+      "continent": "europe",
+      "name": "Pannonian Basin",
+      "featureType": "basin",
+      "locationLabel": "Hungary and neighboring countries",
+      "anchor": {
+        "latitude": 46.9,
+        "longitude": 19.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Pannonian Basin Hungary and neighboring countries landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-ural-mountains",
+      "continent": "europe",
+      "name": "Ural Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Russia, Europe–Asia boundary",
+      "anchor": {
+        "latitude": 59.0,
+        "longitude": 59.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Ural Mountains Russia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-black-forest",
+      "continent": "europe",
+      "name": "Black Forest",
+      "featureType": "forest",
+      "locationLabel": "Germany",
+      "anchor": {
+        "latitude": 48.3,
+        "longitude": 8.25,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Black Forest Germany landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-biaowieza-forest",
+      "continent": "europe",
+      "name": "Białowieża Forest",
+      "featureType": "forest",
+      "locationLabel": "Poland, Belarus",
+      "anchor": {
+        "latitude": 52.7,
+        "longitude": 23.86,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Białowieża Forest Poland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-norwegian-fjords",
+      "continent": "europe",
+      "name": "Norwegian Fjords",
+      "featureType": "fjord_region",
+      "locationLabel": "Western Norway",
+      "anchor": {
+        "latitude": 62.15,
+        "longitude": 7.12,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Norwegian Fjords Western Norway landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-lofoten-islands",
+      "continent": "europe",
+      "name": "Lofoten Islands",
+      "featureType": "island_group",
+      "locationLabel": "Norway",
+      "anchor": {
+        "latitude": 68.2,
+        "longitude": 13.75,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lofoten Islands Norway landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-white-cliffs-of-dover",
+      "continent": "europe",
+      "name": "White Cliffs of Dover",
+      "featureType": "coastal_formation",
+      "locationLabel": "England, UK",
+      "anchor": {
+        "latitude": 51.13,
+        "longitude": 1.35,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "White Cliffs of Dover England landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-cliffs-of-moher",
+      "continent": "europe",
+      "name": "Cliffs of Moher",
+      "featureType": "coastal_formation",
+      "locationLabel": "Ireland",
+      "anchor": {
+        "latitude": 52.97,
+        "longitude": -9.43,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Cliffs of Moher Ireland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-giant-s-causeway",
+      "continent": "europe",
+      "name": "Giant's Causeway",
+      "featureType": "geological_formation",
+      "locationLabel": "Northern Ireland, UK",
+      "anchor": {
+        "latitude": 55.24,
+        "longitude": -6.51,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Giant's Causeway Northern Ireland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-plitvice-lakes",
+      "continent": "europe",
+      "name": "Plitvice Lakes",
+      "featureType": "lake_system",
+      "locationLabel": "Croatia",
+      "anchor": {
+        "latitude": 44.88,
+        "longitude": 15.62,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Plitvice Lakes Croatia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-vatnajokull-glacier",
+      "continent": "europe",
+      "name": "Vatnajökull Glacier",
+      "featureType": "glacier",
+      "locationLabel": "Iceland",
+      "anchor": {
+        "latitude": 64.4,
+        "longitude": -16.8,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Vatnajökull Glacier Iceland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-mount-etna",
+      "continent": "europe",
+      "name": "Mount Etna",
+      "featureType": "volcano",
+      "locationLabel": "Sicily, Italy",
+      "anchor": {
+        "latitude": 37.75,
+        "longitude": 14.99,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Etna Sicily landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-santorini-caldera",
+      "continent": "europe",
+      "name": "Santorini Caldera",
+      "featureType": "caldera",
+      "locationLabel": "Greece",
+      "anchor": {
+        "latitude": 36.4,
+        "longitude": 25.4,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Santorini Caldera Greece landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "europe-danube-delta",
+      "continent": "europe",
+      "name": "Danube Delta",
+      "featureType": "delta",
+      "locationLabel": "Romania, Ukraine",
+      "anchor": {
+        "latitude": 45.16,
+        "longitude": 29.35,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Danube Delta Romania landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-himalayas",
+      "continent": "asia",
+      "name": "Himalayas",
+      "featureType": "mountain_range",
+      "locationLabel": "South Asia",
+      "anchor": {
+        "latitude": 28.05,
+        "longitude": 84.85,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Himalayas South Asia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-mount-everest",
+      "continent": "asia",
+      "name": "Mount Everest",
+      "featureType": "mountain",
+      "locationLabel": "Nepal, China",
+      "anchor": {
+        "latitude": 27.9881,
+        "longitude": 86.925,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Everest Nepal landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-tibetan-plateau",
+      "continent": "asia",
+      "name": "Tibetan Plateau",
+      "featureType": "plateau",
+      "locationLabel": "China and surrounding regions",
+      "anchor": {
+        "latitude": 33.3,
+        "longitude": 88.1,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Tibetan Plateau China and surrounding regions landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-karakoram-mountains",
+      "continent": "asia",
+      "name": "Karakoram Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Pakistan, China, India",
+      "anchor": {
+        "latitude": 35.85,
+        "longitude": 76.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Karakoram Mountains Pakistan landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-pamir-mountains",
+      "continent": "asia",
+      "name": "Pamir Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Central Asia",
+      "anchor": {
+        "latitude": 38.55,
+        "longitude": 73.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Pamir Mountains Central Asia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-tian-shan-mountains",
+      "continent": "asia",
+      "name": "Tian Shan Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Kyrgyzstan, Kazakhstan, China",
+      "anchor": {
+        "latitude": 42.25,
+        "longitude": 79.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Tian Shan Mountains Kyrgyzstan landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-altai-mountains",
+      "continent": "asia",
+      "name": "Altai Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Russia, Mongolia, China, Kazakhstan",
+      "anchor": {
+        "latitude": 49.5,
+        "longitude": 88.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Altai Mountains Russia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-gobi-desert",
+      "continent": "asia",
+      "name": "Gobi Desert",
+      "featureType": "desert",
+      "locationLabel": "Mongolia, China",
+      "anchor": {
+        "latitude": 42.6,
+        "longitude": 105.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Gobi Desert Mongolia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-taklamakan-desert",
+      "continent": "asia",
+      "name": "Taklamakan Desert",
+      "featureType": "desert",
+      "locationLabel": "China",
+      "anchor": {
+        "latitude": 38.9,
+        "longitude": 83.3,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Taklamakan Desert China landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-thar-desert",
+      "continent": "asia",
+      "name": "Thar Desert",
+      "featureType": "desert",
+      "locationLabel": "India, Pakistan",
+      "anchor": {
+        "latitude": 27.5,
+        "longitude": 71.1,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Thar Desert India landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-arabian-desert",
+      "continent": "asia",
+      "name": "Arabian Desert",
+      "featureType": "desert",
+      "locationLabel": "Arabian Peninsula",
+      "anchor": {
+        "latitude": 22.5,
+        "longitude": 46.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Arabian Desert Arabian Peninsula landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-deccan-plateau",
+      "continent": "asia",
+      "name": "Deccan Plateau",
+      "featureType": "plateau",
+      "locationLabel": "India",
+      "anchor": {
+        "latitude": 16.5,
+        "longitude": 76.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Deccan Plateau India landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-west-siberian-plain",
+      "continent": "asia",
+      "name": "West Siberian Plain",
+      "featureType": "plain",
+      "locationLabel": "Russia",
+      "anchor": {
+        "latitude": 60.0,
+        "longitude": 72.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "West Siberian Plain Russia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-siberian-taiga",
+      "continent": "asia",
+      "name": "Siberian Taiga",
+      "featureType": "forest_region",
+      "locationLabel": "Russia",
+      "anchor": {
+        "latitude": 62.0,
+        "longitude": 105.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Siberian Taiga Russia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-mongolian-steppe",
+      "continent": "asia",
+      "name": "Mongolian Steppe",
+      "featureType": "grassland",
+      "locationLabel": "Mongolia",
+      "anchor": {
+        "latitude": 47.0,
+        "longitude": 106.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Mongolian Steppe Mongolia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-lake-baikal",
+      "continent": "asia",
+      "name": "Lake Baikal",
+      "featureType": "lake",
+      "locationLabel": "Russia",
+      "anchor": {
+        "latitude": 53.5,
+        "longitude": 108.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lake Baikal Russia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-dead-sea",
+      "continent": "asia",
+      "name": "Dead Sea",
+      "featureType": "lake",
+      "locationLabel": "Jordan, Israel, West Bank",
+      "anchor": {
+        "latitude": 31.5,
+        "longitude": 35.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Dead Sea Jordan landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-mount-fuji",
+      "continent": "asia",
+      "name": "Mount Fuji",
+      "featureType": "volcano",
+      "locationLabel": "Japan",
+      "anchor": {
+        "latitude": 35.3606,
+        "longitude": 138.7274,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Fuji Japan landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-mount-bromo",
+      "continent": "asia",
+      "name": "Mount Bromo",
+      "featureType": "volcano",
+      "locationLabel": "Indonesia",
+      "anchor": {
+        "latitude": -7.9425,
+        "longitude": 112.953,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Bromo Indonesia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-ha-long-bay",
+      "continent": "asia",
+      "name": "Ha Long Bay",
+      "featureType": "bay",
+      "locationLabel": "Vietnam",
+      "anchor": {
+        "latitude": 20.91,
+        "longitude": 107.18,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Ha Long Bay Vietnam landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-zhangjiajie-sandstone-pillars",
+      "continent": "asia",
+      "name": "Zhangjiajie Sandstone Pillars",
+      "featureType": "geological_formation",
+      "locationLabel": "China",
+      "anchor": {
+        "latitude": 29.33,
+        "longitude": 110.48,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Zhangjiajie Sandstone Pillars China landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-borneo-rainforest",
+      "continent": "asia",
+      "name": "Borneo Rainforest",
+      "featureType": "forest_region",
+      "locationLabel": "Indonesia, Malaysia, Brunei",
+      "anchor": {
+        "latitude": 1.0,
+        "longitude": 114.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Borneo Rainforest Indonesia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-sundarbans-mangrove-forest",
+      "continent": "asia",
+      "name": "Sundarbans Mangrove Forest",
+      "featureType": "forest",
+      "locationLabel": "Bangladesh, India",
+      "anchor": {
+        "latitude": 21.96,
+        "longitude": 89.15,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Sundarbans Mangrove Forest Bangladesh landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-komodo-islands",
+      "continent": "asia",
+      "name": "Komodo Islands",
+      "featureType": "island_group",
+      "locationLabel": "Indonesia",
+      "anchor": {
+        "latitude": -8.58,
+        "longitude": 119.48,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Komodo Islands Indonesia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "asia-socotra-island",
+      "continent": "asia",
+      "name": "Socotra Island",
+      "featureType": "island",
+      "locationLabel": "Yemen",
+      "anchor": {
+        "latitude": 12.5,
+        "longitude": 53.9,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Socotra Island Yemen landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-sahara-desert",
+      "continent": "africa",
+      "name": "Sahara Desert",
+      "featureType": "desert",
+      "locationLabel": "North Africa",
+      "anchor": {
+        "latitude": 24.1,
+        "longitude": 11.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Sahara Desert North Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-sahel",
+      "continent": "africa",
+      "name": "Sahel",
+      "featureType": "grassland",
+      "locationLabel": "Belt south of the Sahara",
+      "anchor": {
+        "latitude": 14.4,
+        "longitude": 2.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Sahel Belt south of the Sahara landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-atlas-mountains",
+      "continent": "africa",
+      "name": "Atlas Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Morocco, Algeria, Tunisia",
+      "anchor": {
+        "latitude": 31.4,
+        "longitude": -6.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Atlas Mountains Morocco landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-ahaggar-mountains",
+      "continent": "africa",
+      "name": "Ahaggar Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Algeria",
+      "anchor": {
+        "latitude": 23.0,
+        "longitude": 5.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Ahaggar Mountains Algeria landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-ethiopian-highlands",
+      "continent": "africa",
+      "name": "Ethiopian Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Ethiopia",
+      "anchor": {
+        "latitude": 10.0,
+        "longitude": 38.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Ethiopian Highlands Ethiopia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-simien-mountains",
+      "continent": "africa",
+      "name": "Simien Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Ethiopia",
+      "anchor": {
+        "latitude": 13.25,
+        "longitude": 38.1,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Simien Mountains Ethiopia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-danakil-depression",
+      "continent": "africa",
+      "name": "Danakil Depression",
+      "featureType": "depression",
+      "locationLabel": "Ethiopia, Eritrea, Djibouti",
+      "anchor": {
+        "latitude": 14.0,
+        "longitude": 40.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Danakil Depression Ethiopia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-great-rift-valley",
+      "continent": "africa",
+      "name": "Great Rift Valley",
+      "featureType": "rift_valley",
+      "locationLabel": "Eastern Africa",
+      "anchor": {
+        "latitude": 0.2,
+        "longitude": 36.3,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Rift Valley Eastern Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-congo-rainforest",
+      "continent": "africa",
+      "name": "Congo Rainforest",
+      "featureType": "forest_region",
+      "locationLabel": "Central Africa",
+      "anchor": {
+        "latitude": 0.2,
+        "longitude": 22.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Congo Rainforest Central Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-serengeti-plains",
+      "continent": "africa",
+      "name": "Serengeti Plains",
+      "featureType": "plain",
+      "locationLabel": "Tanzania, Kenya",
+      "anchor": {
+        "latitude": -2.3,
+        "longitude": 34.8,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Serengeti Plains Tanzania landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-ngorongoro-crater",
+      "continent": "africa",
+      "name": "Ngorongoro Crater",
+      "featureType": "caldera",
+      "locationLabel": "Tanzania",
+      "anchor": {
+        "latitude": -3.21,
+        "longitude": 35.49,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Ngorongoro Crater Tanzania landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-mount-kilimanjaro",
+      "continent": "africa",
+      "name": "Mount Kilimanjaro",
+      "featureType": "mountain",
+      "locationLabel": "Tanzania",
+      "anchor": {
+        "latitude": -3.0674,
+        "longitude": 37.3556,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Kilimanjaro Tanzania landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-mount-kenya",
+      "continent": "africa",
+      "name": "Mount Kenya",
+      "featureType": "mountain",
+      "locationLabel": "Kenya",
+      "anchor": {
+        "latitude": -0.1521,
+        "longitude": 37.3084,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Kenya Kenya landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-virunga-mountains",
+      "continent": "africa",
+      "name": "Virunga Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "DR Congo, Rwanda, Uganda",
+      "anchor": {
+        "latitude": -1.4,
+        "longitude": 29.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Virunga Mountains DR Congo landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-okavango-delta",
+      "continent": "africa",
+      "name": "Okavango Delta",
+      "featureType": "delta",
+      "locationLabel": "Botswana",
+      "anchor": {
+        "latitude": -19.35,
+        "longitude": 22.8,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Okavango Delta Botswana landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-kalahari-desert",
+      "continent": "africa",
+      "name": "Kalahari Desert",
+      "featureType": "desert",
+      "locationLabel": "Southern Africa",
+      "anchor": {
+        "latitude": -23.0,
+        "longitude": 23.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Kalahari Desert Southern Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-namib-desert",
+      "continent": "africa",
+      "name": "Namib Desert",
+      "featureType": "desert",
+      "locationLabel": "Namibia",
+      "anchor": {
+        "latitude": -24.5,
+        "longitude": 15.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Namib Desert Namibia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-drakensberg-mountains",
+      "continent": "africa",
+      "name": "Drakensberg Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "South Africa, Lesotho",
+      "anchor": {
+        "latitude": -29.3,
+        "longitude": 29.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Drakensberg Mountains South Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-victoria-falls",
+      "continent": "africa",
+      "name": "Victoria Falls",
+      "featureType": "waterfall",
+      "locationLabel": "Zambia, Zimbabwe",
+      "anchor": {
+        "latitude": -17.9243,
+        "longitude": 25.8572,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Victoria Falls Zambia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-lake-victoria",
+      "continent": "africa",
+      "name": "Lake Victoria",
+      "featureType": "lake",
+      "locationLabel": "Uganda, Kenya, Tanzania",
+      "anchor": {
+        "latitude": -1.0,
+        "longitude": 33.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lake Victoria Uganda landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-lake-tanganyika",
+      "continent": "africa",
+      "name": "Lake Tanganyika",
+      "featureType": "lake",
+      "locationLabel": "East Africa",
+      "anchor": {
+        "latitude": -6.3,
+        "longitude": 29.7,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lake Tanganyika East Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-table-mountain",
+      "continent": "africa",
+      "name": "Table Mountain",
+      "featureType": "mountain",
+      "locationLabel": "South Africa",
+      "anchor": {
+        "latitude": -33.9628,
+        "longitude": 18.4032,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Table Mountain South Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-cape-of-good-hope",
+      "continent": "africa",
+      "name": "Cape of Good Hope",
+      "featureType": "cape",
+      "locationLabel": "South Africa",
+      "anchor": {
+        "latitude": -34.357,
+        "longitude": 18.497,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Cape of Good Hope South Africa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-tsingy-de-bemaraha",
+      "continent": "africa",
+      "name": "Tsingy de Bemaraha",
+      "featureType": "geological_formation",
+      "locationLabel": "Madagascar",
+      "anchor": {
+        "latitude": -18.65,
+        "longitude": 44.72,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Tsingy de Bemaraha Madagascar landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "africa-madagascar-eastern-rainforests",
+      "continent": "africa",
+      "name": "Madagascar Eastern Rainforests",
+      "featureType": "forest_region",
+      "locationLabel": "Madagascar",
+      "anchor": {
+        "latitude": -18.5,
+        "longitude": 49.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Madagascar Eastern Rainforests Madagascar landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-rocky-mountains",
+      "continent": "north-america",
+      "name": "Rocky Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Canada, USA",
+      "anchor": {
+        "latitude": 42.0,
+        "longitude": -110.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Rocky Mountains Canada landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-appalachian-mountains",
+      "continent": "north-america",
+      "name": "Appalachian Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "USA, Canada",
+      "anchor": {
+        "latitude": 38.5,
+        "longitude": -80.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Appalachian Mountains USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-sierra-nevada-mountains",
+      "continent": "north-america",
+      "name": "Sierra Nevada Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "USA",
+      "anchor": {
+        "latitude": 37.5,
+        "longitude": -119.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Sierra Nevada Mountains USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-cascade-range",
+      "continent": "north-america",
+      "name": "Cascade Range",
+      "featureType": "mountain_range",
+      "locationLabel": "USA, Canada",
+      "anchor": {
+        "latitude": 45.5,
+        "longitude": -121.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Cascade Range USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-alaska-range",
+      "continent": "north-america",
+      "name": "Alaska Range",
+      "featureType": "mountain_range",
+      "locationLabel": "Alaska, USA",
+      "anchor": {
+        "latitude": 63.1,
+        "longitude": -151.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Alaska Range Alaska landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-great-plains",
+      "continent": "north-america",
+      "name": "Great Plains",
+      "featureType": "plain",
+      "locationLabel": "USA, Canada",
+      "anchor": {
+        "latitude": 41.0,
+        "longitude": -101.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Plains USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-canadian-shield",
+      "continent": "north-america",
+      "name": "Canadian Shield",
+      "featureType": "geological_region",
+      "locationLabel": "Canada",
+      "anchor": {
+        "latitude": 52.0,
+        "longitude": -76.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Canadian Shield Canada landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-greenland-ice-sheet",
+      "continent": "north-america",
+      "name": "Greenland Ice Sheet",
+      "featureType": "ice_sheet",
+      "locationLabel": "Greenland",
+      "anchor": {
+        "latitude": 72.0,
+        "longitude": -42.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Greenland Ice Sheet Greenland landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-canadian-arctic-archipelago",
+      "continent": "north-america",
+      "name": "Canadian Arctic Archipelago",
+      "featureType": "island_group",
+      "locationLabel": "Northern Canada",
+      "anchor": {
+        "latitude": 75.0,
+        "longitude": -97.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Canadian Arctic Archipelago Northern Canada landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-great-lakes",
+      "continent": "north-america",
+      "name": "Great Lakes",
+      "featureType": "lake_system",
+      "locationLabel": "USA, Canada",
+      "anchor": {
+        "latitude": 45.8,
+        "longitude": -84.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Lakes USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-grand-canyon",
+      "continent": "north-america",
+      "name": "Grand Canyon",
+      "featureType": "canyon",
+      "locationLabel": "Arizona, USA",
+      "anchor": {
+        "latitude": 36.1,
+        "longitude": -112.1,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Grand Canyon Arizona landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-yellowstone-caldera",
+      "continent": "north-america",
+      "name": "Yellowstone Caldera",
+      "featureType": "caldera",
+      "locationLabel": "Wyoming and neighboring states, USA",
+      "anchor": {
+        "latitude": 44.43,
+        "longitude": -110.67,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Yellowstone Caldera Wyoming and neighboring states landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-yosemite-valley",
+      "continent": "north-america",
+      "name": "Yosemite Valley",
+      "featureType": "valley",
+      "locationLabel": "California, USA",
+      "anchor": {
+        "latitude": 37.73,
+        "longitude": -119.63,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Yosemite Valley California landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-niagara-falls",
+      "continent": "north-america",
+      "name": "Niagara Falls",
+      "featureType": "waterfall",
+      "locationLabel": "USA, Canada",
+      "anchor": {
+        "latitude": 43.0799,
+        "longitude": -79.0747,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Niagara Falls USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-death-valley",
+      "continent": "north-america",
+      "name": "Death Valley",
+      "featureType": "valley",
+      "locationLabel": "California, USA",
+      "anchor": {
+        "latitude": 36.25,
+        "longitude": -116.83,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Death Valley California landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-sonoran-desert",
+      "continent": "north-america",
+      "name": "Sonoran Desert",
+      "featureType": "desert",
+      "locationLabel": "USA, Mexico",
+      "anchor": {
+        "latitude": 32.0,
+        "longitude": -112.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Sonoran Desert USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-mojave-desert",
+      "continent": "north-america",
+      "name": "Mojave Desert",
+      "featureType": "desert",
+      "locationLabel": "USA",
+      "anchor": {
+        "latitude": 35.0,
+        "longitude": -116.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Mojave Desert USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-chihuahuan-desert",
+      "continent": "north-america",
+      "name": "Chihuahuan Desert",
+      "featureType": "desert",
+      "locationLabel": "USA, Mexico",
+      "anchor": {
+        "latitude": 29.0,
+        "longitude": -105.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Chihuahuan Desert USA landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-everglades",
+      "continent": "north-america",
+      "name": "Everglades",
+      "featureType": "wetland",
+      "locationLabel": "Florida, USA",
+      "anchor": {
+        "latitude": 25.6,
+        "longitude": -80.7,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Everglades Florida landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-redwood-forests",
+      "continent": "north-america",
+      "name": "Redwood Forests",
+      "featureType": "forest",
+      "locationLabel": "California, USA",
+      "anchor": {
+        "latitude": 41.2,
+        "longitude": -124.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Redwood Forests California landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-copper-canyon",
+      "continent": "north-america",
+      "name": "Copper Canyon",
+      "featureType": "canyon",
+      "locationLabel": "Mexico",
+      "anchor": {
+        "latitude": 27.5,
+        "longitude": -107.7,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Copper Canyon Mexico landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-yucatan-peninsula",
+      "continent": "north-america",
+      "name": "Yucatán Peninsula",
+      "featureType": "peninsula",
+      "locationLabel": "Mexico, Belize, Guatemala",
+      "anchor": {
+        "latitude": 20.2,
+        "longitude": -89.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Yucatán Peninsula Mexico landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-great-blue-hole",
+      "continent": "north-america",
+      "name": "Great Blue Hole",
+      "featureType": "marine_formation",
+      "locationLabel": "Belize",
+      "anchor": {
+        "latitude": 17.315,
+        "longitude": -87.535,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Great Blue Hole Belize landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-monteverde-cloud-forest",
+      "continent": "north-america",
+      "name": "Monteverde Cloud Forest",
+      "featureType": "forest",
+      "locationLabel": "Costa Rica",
+      "anchor": {
+        "latitude": 10.3,
+        "longitude": -84.8,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Monteverde Cloud Forest Costa Rica landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "north-america-pitons-of-saint-lucia",
+      "continent": "north-america",
+      "name": "Pitons of Saint Lucia",
+      "featureType": "mountain",
+      "locationLabel": "Saint Lucia",
+      "anchor": {
+        "latitude": 13.81,
+        "longitude": -61.06,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Pitons of Saint Lucia Saint Lucia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-andes-mountains",
+      "continent": "south-america",
+      "name": "Andes Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Western South America",
+      "anchor": {
+        "latitude": -8.6,
+        "longitude": -76.3,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Andes Mountains Western South America landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-amazon-rainforest",
+      "continent": "south-america",
+      "name": "Amazon Rainforest",
+      "featureType": "forest_region",
+      "locationLabel": "Northern South America",
+      "anchor": {
+        "latitude": -3.1,
+        "longitude": -62.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Amazon Rainforest Northern South America landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-pampas",
+      "continent": "south-america",
+      "name": "Pampas",
+      "featureType": "grassland",
+      "locationLabel": "Argentina, Uruguay, Brazil",
+      "anchor": {
+        "latitude": -35.0,
+        "longitude": -61.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Pampas Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-brazilian-highlands",
+      "continent": "south-america",
+      "name": "Brazilian Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Brazil",
+      "anchor": {
+        "latitude": -18.0,
+        "longitude": -46.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Brazilian Highlands Brazil landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-galapagos-islands",
+      "continent": "south-america",
+      "name": "Galápagos Islands",
+      "featureType": "island_group",
+      "locationLabel": "Ecuador",
+      "anchor": {
+        "latitude": -0.7,
+        "longitude": -90.3,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Galápagos Islands Ecuador landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-atacama-desert",
+      "continent": "south-america",
+      "name": "Atacama Desert",
+      "featureType": "desert",
+      "locationLabel": "Chile, Peru",
+      "anchor": {
+        "latitude": -23.4,
+        "longitude": -68.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Atacama Desert Chile landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-patagonia",
+      "continent": "south-america",
+      "name": "Patagonia",
+      "featureType": "geographic_region",
+      "locationLabel": "Argentina, Chile",
+      "anchor": {
+        "latitude": -46.0,
+        "longitude": -70.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Patagonia Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-guiana-highlands",
+      "continent": "south-america",
+      "name": "Guiana Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Venezuela, Guyana, Brazil and neighbors",
+      "anchor": {
+        "latitude": 5.0,
+        "longitude": -61.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Guiana Highlands Venezuela landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-gran-chaco",
+      "continent": "south-america",
+      "name": "Gran Chaco",
+      "featureType": "plain",
+      "locationLabel": "Paraguay, Bolivia, Argentina, Brazil",
+      "anchor": {
+        "latitude": -22.0,
+        "longitude": -61.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Gran Chaco Paraguay landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-llanos",
+      "continent": "south-america",
+      "name": "Llanos",
+      "featureType": "grassland",
+      "locationLabel": "Venezuela, Colombia",
+      "anchor": {
+        "latitude": 7.0,
+        "longitude": -68.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Llanos Venezuela landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-cerrado-savanna",
+      "continent": "south-america",
+      "name": "Cerrado Savanna",
+      "featureType": "savanna",
+      "locationLabel": "Brazil and neighboring countries",
+      "anchor": {
+        "latitude": -15.0,
+        "longitude": -48.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Cerrado Savanna Brazil and neighboring countries landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-pantanal-wetlands",
+      "continent": "south-america",
+      "name": "Pantanal Wetlands",
+      "featureType": "wetland",
+      "locationLabel": "Brazil, Bolivia, Paraguay",
+      "anchor": {
+        "latitude": -17.7,
+        "longitude": -56.9,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Pantanal Wetlands Brazil landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-caatinga",
+      "continent": "south-america",
+      "name": "Caatinga",
+      "featureType": "dry_forest",
+      "locationLabel": "Northeastern Brazil",
+      "anchor": {
+        "latitude": -9.0,
+        "longitude": -40.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Caatinga Northeastern Brazil landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-atlantic-forest",
+      "continent": "south-america",
+      "name": "Atlantic Forest",
+      "featureType": "forest_region",
+      "locationLabel": "Eastern Brazil and neighbors",
+      "anchor": {
+        "latitude": -23.7,
+        "longitude": -46.6,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Atlantic Forest Eastern Brazil and neighbors landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-altiplano-plateau",
+      "continent": "south-america",
+      "name": "Altiplano Plateau",
+      "featureType": "plateau",
+      "locationLabel": "Bolivia, Peru, Chile, Argentina",
+      "anchor": {
+        "latitude": -17.5,
+        "longitude": -67.5,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Altiplano Plateau Bolivia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-lake-titicaca",
+      "continent": "south-america",
+      "name": "Lake Titicaca",
+      "featureType": "lake",
+      "locationLabel": "Peru, Bolivia",
+      "anchor": {
+        "latitude": -15.9,
+        "longitude": -69.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lake Titicaca Peru landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-salar-de-uyuni",
+      "continent": "south-america",
+      "name": "Salar de Uyuni",
+      "featureType": "salt_flat",
+      "locationLabel": "Bolivia",
+      "anchor": {
+        "latitude": -20.13,
+        "longitude": -67.49,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Salar de Uyuni Bolivia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-aconcagua",
+      "continent": "south-america",
+      "name": "Aconcagua",
+      "featureType": "mountain",
+      "locationLabel": "Argentina",
+      "anchor": {
+        "latitude": -32.6532,
+        "longitude": -70.0109,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Aconcagua Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-mount-roraima",
+      "continent": "south-america",
+      "name": "Mount Roraima",
+      "featureType": "mountain",
+      "locationLabel": "Venezuela, Brazil, Guyana",
+      "anchor": {
+        "latitude": 5.14,
+        "longitude": -60.76,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Roraima Venezuela landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-angel-falls",
+      "continent": "south-america",
+      "name": "Angel Falls",
+      "featureType": "waterfall",
+      "locationLabel": "Venezuela",
+      "anchor": {
+        "latitude": 5.97,
+        "longitude": -62.54,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Angel Falls Venezuela landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-iguazu-falls",
+      "continent": "south-america",
+      "name": "Iguazú Falls",
+      "featureType": "waterfall",
+      "locationLabel": "Argentina, Brazil",
+      "anchor": {
+        "latitude": -25.7,
+        "longitude": -54.44,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Iguazú Falls Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-torres-del-paine",
+      "continent": "south-america",
+      "name": "Torres del Paine",
+      "featureType": "mountain_massif",
+      "locationLabel": "Chile",
+      "anchor": {
+        "latitude": -50.94,
+        "longitude": -73.4,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Torres del Paine Chile landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-perito-moreno-glacier",
+      "continent": "south-america",
+      "name": "Perito Moreno Glacier",
+      "featureType": "glacier",
+      "locationLabel": "Argentina",
+      "anchor": {
+        "latitude": -50.5,
+        "longitude": -73.14,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Perito Moreno Glacier Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-tierra-del-fuego",
+      "continent": "south-america",
+      "name": "Tierra del Fuego",
+      "featureType": "island_region",
+      "locationLabel": "Argentina, Chile",
+      "anchor": {
+        "latitude": -54.6,
+        "longitude": -68.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Tierra del Fuego Argentina landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "south-america-kaieteur-falls",
+      "continent": "south-america",
+      "name": "Kaieteur Falls",
+      "featureType": "waterfall",
+      "locationLabel": "Guyana",
+      "anchor": {
+        "latitude": 5.17,
+        "longitude": -59.48,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Kaieteur Falls Guyana landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-great-barrier-reef",
+      "continent": "oceania",
+      "name": "Great Barrier Reef",
+      "featureType": "reef",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -18.3,
+        "longitude": 147.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Barrier Reef Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-australian-outback",
+      "continent": "oceania",
+      "name": "Australian Outback",
+      "featureType": "geographic_region",
+      "locationLabel": "Interior Australia",
+      "anchor": {
+        "latitude": -24.0,
+        "longitude": 134.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Australian Outback Interior Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-great-dividing-range",
+      "continent": "oceania",
+      "name": "Great Dividing Range",
+      "featureType": "mountain_range",
+      "locationLabel": "Eastern Australia",
+      "anchor": {
+        "latitude": -28.0,
+        "longitude": 150.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Dividing Range Eastern Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-uluru-ayers-rock",
+      "continent": "oceania",
+      "name": "Uluru (Ayers Rock)",
+      "featureType": "rock_formation",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -25.3444,
+        "longitude": 131.0369,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Uluru (Ayers Rock) Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-kata-tjuta-the-olgas",
+      "continent": "oceania",
+      "name": "Kata Tjuta (The Olgas)",
+      "featureType": "rock_formation",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -25.3,
+        "longitude": 130.73,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Kata Tjuta (The Olgas) Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-daintree-rainforest",
+      "continent": "oceania",
+      "name": "Daintree Rainforest",
+      "featureType": "forest",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -16.2,
+        "longitude": 145.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Daintree Rainforest Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-kakadu-wetlands",
+      "continent": "oceania",
+      "name": "Kakadu Wetlands",
+      "featureType": "wetland",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -12.8,
+        "longitude": 132.8,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Kakadu Wetlands Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-blue-mountains",
+      "continent": "oceania",
+      "name": "Blue Mountains",
+      "featureType": "mountain_range",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -33.7,
+        "longitude": 150.3,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Blue Mountains Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-twelve-apostles",
+      "continent": "oceania",
+      "name": "Twelve Apostles",
+      "featureType": "coastal_formation",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -38.665,
+        "longitude": 143.104,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Twelve Apostles Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-kgari-fraser-island",
+      "continent": "oceania",
+      "name": "K’gari (Fraser Island)",
+      "featureType": "island",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -25.2,
+        "longitude": 153.18,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "K’gari (Fraser Island) Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-ningaloo-reef",
+      "continent": "oceania",
+      "name": "Ningaloo Reef",
+      "featureType": "reef",
+      "locationLabel": "Australia",
+      "anchor": {
+        "latitude": -22.3,
+        "longitude": 113.9,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Ningaloo Reef Australia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-southern-alps",
+      "continent": "oceania",
+      "name": "Southern Alps",
+      "featureType": "mountain_range",
+      "locationLabel": "New Zealand",
+      "anchor": {
+        "latitude": -42.5,
+        "longitude": 171.0,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Southern Alps New Zealand landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-milford-sound-piopiotahi",
+      "continent": "oceania",
+      "name": "Milford Sound / Piopiotahi",
+      "featureType": "fjord",
+      "locationLabel": "New Zealand",
+      "anchor": {
+        "latitude": -44.67,
+        "longitude": 167.93,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Milford Sound / Piopiotahi New Zealand landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-aoraki-mount-cook",
+      "continent": "oceania",
+      "name": "Aoraki / Mount Cook",
+      "featureType": "mountain",
+      "locationLabel": "New Zealand",
+      "anchor": {
+        "latitude": -43.595,
+        "longitude": 170.141,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Aoraki / Mount Cook New Zealand landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-tongariro-volcanic-plateau",
+      "continent": "oceania",
+      "name": "Tongariro Volcanic Plateau",
+      "featureType": "plateau",
+      "locationLabel": "New Zealand",
+      "anchor": {
+        "latitude": -39.13,
+        "longitude": 175.65,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Tongariro Volcanic Plateau New Zealand landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-lake-taupo",
+      "continent": "oceania",
+      "name": "Lake Taupō",
+      "featureType": "lake",
+      "locationLabel": "New Zealand",
+      "anchor": {
+        "latitude": -38.8,
+        "longitude": 175.9,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Lake Taupō New Zealand landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-new-guinea-highlands",
+      "continent": "oceania",
+      "name": "New Guinea Highlands",
+      "featureType": "highland_region",
+      "locationLabel": "Papua New Guinea, Indonesia",
+      "anchor": {
+        "latitude": -5.0,
+        "longitude": 141.4,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "New Guinea Highlands Papua New Guinea landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-raja-ampat-islands",
+      "continent": "oceania",
+      "name": "Raja Ampat Islands",
+      "featureType": "island_group",
+      "locationLabel": "Indonesian Papua",
+      "anchor": {
+        "latitude": -0.45,
+        "longitude": 130.6,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Raja Ampat Islands Indonesian Papua landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-mount-yasur",
+      "continent": "oceania",
+      "name": "Mount Yasur",
+      "featureType": "volcano",
+      "locationLabel": "Vanuatu",
+      "anchor": {
+        "latitude": -19.53,
+        "longitude": 169.45,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Mount Yasur Vanuatu landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-new-caledonian-lagoons",
+      "continent": "oceania",
+      "name": "New Caledonian Lagoons",
+      "featureType": "reef",
+      "locationLabel": "New Caledonia",
+      "anchor": {
+        "latitude": -22.4,
+        "longitude": 166.6,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "New Caledonian Lagoons New Caledonia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-bora-bora-lagoon",
+      "continent": "oceania",
+      "name": "Bora Bora Lagoon",
+      "featureType": "lagoon",
+      "locationLabel": "French Polynesia",
+      "anchor": {
+        "latitude": -16.5,
+        "longitude": -151.7,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Bora Bora Lagoon French Polynesia landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-rock-islands",
+      "continent": "oceania",
+      "name": "Rock Islands",
+      "featureType": "island_group",
+      "locationLabel": "Palau",
+      "anchor": {
+        "latitude": 7.2,
+        "longitude": 134.35,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Rock Islands Palau landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-to-sua-ocean-trench",
+      "continent": "oceania",
+      "name": "To-Sua Ocean Trench",
+      "featureType": "geological_formation",
+      "locationLabel": "Samoa",
+      "anchor": {
+        "latitude": -14.0,
+        "longitude": -171.43,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "To-Sua Ocean Trench Samoa landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-great-sea-reef",
+      "continent": "oceania",
+      "name": "Great Sea Reef",
+      "featureType": "reef",
+      "locationLabel": "Fiji",
+      "anchor": {
+        "latitude": -16.6,
+        "longitude": 179.2,
+        "kind": "representative"
+      },
+      "photoSearchQuery": "Great Sea Reef Fiji landscape photograph",
+      "photo": null
+    },
+    {
+      "id": "oceania-kilauea-volcano",
+      "continent": "oceania",
+      "name": "Kīlauea Volcano",
+      "featureType": "volcano",
+      "locationLabel": "Hawai‘i, USA",
+      "anchor": {
+        "latitude": 19.421,
+        "longitude": -155.287,
+        "kind": "specific"
+      },
+      "photoSearchQuery": "Kīlauea Volcano Hawai‘i landscape photograph",
+      "photo": null
+    }
+  ]
+}

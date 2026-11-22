@@ -1,0 +1,12 @@
+{
+  "oceania-to-sua-ocean-trench": {
+    "reviewed": "2026-11-22",
+    "source": "https://www.samoa.travel/plan-book/activities/to-sua-ocean-trench/",
+    "publisher": "Samoa Tourism Authority",
+    "evidence": "The listing identifies Lotofaga, Upolu's south coast, and embeds a map with the following query coordinate.",
+    "embeddedMapURL": "https://maps.google.com/maps?height=600&hl=en&ie=UTF8&iwloc=B&output=embed&q=-14.04392%2C+-171.56229&t=&width=100%25&z=14",
+    "latitude": -14.04392,
+    "longitude": -171.56229,
+    "limitation": "Tourism listing/map position, not a surveyed coordinate."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "reviewDate": "2026-11-22",
+  "approved": [
+    "europe-alps"
+  ],
+  "rejectedCandidates": [
+    {
+      "entryId": "europe-carpathian-mountains",
+      "fileTitle": "File:Dawn in the Carpathian Mountains.jpg",
+      "reason": "License CC BY 4.0 is clear, but visual review shows a window frame dominating a small, unrecognizable landscape. Not suitable as a feature cue."
+    }
+  ],
+  "remaining": "All other discovery results are unapproved research candidates, not distributable assets."
+}

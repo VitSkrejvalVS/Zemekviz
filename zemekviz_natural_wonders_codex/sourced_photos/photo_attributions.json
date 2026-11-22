@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "photos": {
+    "europe-alps": {
+      "entryId": "europe-alps",
+      "localAsset": "images/europe-alps.jpg",
+      "fileTitle": "File:Julian Alps with Prisojnik and Razor.jpg",
+      "workTitle": "Julian Alps with Prisojnik and Razor",
+      "author": "Michael Gäbler",
+      "credit": "Own work",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Julian_Alps_with_Prisojnik_and_Razor.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader",
+      "additionalChanges": "none; displayed with aspect-fit, no crop",
+      "sha256": "95461842473e21d1802292c2d76dd88667fd1fb69642f2a06c5d97550f79c1ba",
+      "downloadedAtUtc": "2026-11-22T17:56:47.744329+00:00",
+      "reviewedBy": "Codex — visual preview and original Commons file/CC BY 3.0 page reviewed 2026-11-22"
+    }
+  }
+}

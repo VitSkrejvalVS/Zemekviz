@@ -31,7 +31,7 @@ final class QuizTests: XCTestCase {
         for mode in GameMode.allCases {
             for length in [10, 20, GameSettings.allCountriesQuestionCount] {
                 var now = ContinuousClock.now
-                var session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(),
+                var session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), wonders: try NaturalWonderRepository.loadCatalog(),
                                               settings: GameSettings(continent: .europe, mode: mode, questionCount: length),
                                               seed: 42, now: { now })
                 for index in 1...session.questionLimit {
@@ -49,7 +49,7 @@ final class QuizTests: XCTestCase {
                 }
                 XCTAssertTrue(session.isFinished)
                 XCTAssertEqual(session.result.elapsedTime, .seconds(session.questionLimit))
-                let replay = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), settings: session.settings, seed: 42, now: { now })
+                let replay = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), wonders: try NaturalWonderRepository.loadCatalog(), settings: session.settings, seed: 42, now: { now })
                 XCTAssertNil(replay.result.elapsedTime)
             }
         }
@@ -98,7 +98,7 @@ final class QuizTests: XCTestCase {
         let seas = try SeaMapRepository.loadCatalog()
         let expected = countries.count * 3 + seas.count
         for length in [-1, 0, 20] {
-            var session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(),
+            var session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), wonders: try NaturalWonderRepository.loadCatalog(),
                                           settings: GameSettings(mode: .aroundWorld, questionCount: length), seed: 17)
             XCTAssertEqual(session.questionLimit, length == -1 ? expected : length)
             var seen = Set<String>()

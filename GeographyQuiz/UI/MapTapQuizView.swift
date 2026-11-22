@@ -6,11 +6,12 @@ struct MapTapQuizView: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var camera = MapCamera()
     @State private var confirmHome = false
+    @State private var showsPhoto = false
 
     var body: some View {
         GeometryReader { geometry in
             if let session = model.session, let question = session.question, let feedback = session.mapFeedback,
-               model.countryQuestion != nil || model.riverQuestion != nil {
+               model.countryQuestion != nil || model.riverQuestion != nil || model.wonderQuestion != nil {
                 VStack(spacing: 8) {
                     QuizHeaderView(session: session, availableWidth: geometry.size.width) { confirmHome = true }
                     if sizeClass == .regular && geometry.size.width > geometry.size.height {
@@ -44,6 +45,7 @@ struct MapTapQuizView: View {
                 .padding(.horizontal, 22)
                 .padding(.vertical, 8)
                 .onChange(of: question.subject.continent) { _, _ in camera.reset() }
+                .onChange(of: question.id) { _, _ in showsPhoto = false }
             } else {
                 VStack(spacing: 20) {
                     Text("Mapu se nepodařilo připravit.").font(.headline)
@@ -75,7 +77,7 @@ struct MapTapQuizView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("mapTap.target")
-            Text(question.mode == .rivers ? "Klepněte na řeku na mapě." : question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
+            Text(question.mode == .naturalWonders ? "Klepněte na přírodní div na mapě." : question.mode == .rivers ? "Klepněte na řeku na mapě." : question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
                 .font(.subheadline).foregroundStyle(Palette.muted)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -84,8 +86,52 @@ struct MapTapQuizView: View {
 
     @ViewBuilder
     private func map(_ question: QuizQuestion, feedback: MapTapFeedback) -> some View {
-        if let context = model.riverQuestion {
-            RiverMapView(context: context, feedback: feedback, camera: $camera) { id in
+        let image = photo(for: question)
+        VStack(spacing: 8) {
+            mapContent(question, feedback: feedback)
+                .allowsHitTesting(!showsPhoto)
+                .accessibilityHidden(showsPhoto)
+                .overlay {
+                    if showsPhoto, let image {
+                        GeometryReader { geometry in
+                            ZStack {
+                                Color.black.opacity(0.88)
+                                Image(uiImage: image).resizable().scaledToFit()
+                                    .frame(width: geometry.size.width, height: geometry.size.height)
+                                    .accessibilityLabel("Fotografie přírodního divu")
+                                    .accessibilityIdentifier("wonder.photo")
+                            }
+                            .contentShape(Rectangle())
+                            .onTapGesture { }
+                        }
+                    }
+                }
+            if image != nil {
+                Button {
+                    showsPhoto.toggle()
+                } label: {
+                    Label(showsPhoto ? "Skrýt fotografii" : "Zobrazit fotografii", systemImage: showsPhoto ? "eye.slash" : "photo")
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                }
+                .accessibilityValue(showsPhoto ? "Zobrazená" : "Skrytá")
+                .accessibilityIdentifier("wonder.photoToggle")
+            }
+        }
+    }
+
+    private func photo(for question: QuizQuestion) -> UIImage? {
+        guard case .wonder(let wonder) = question.subject, let photo = wonder.photo else { return nil }
+        return UIImage(named: photo.localAsset)
+    }
+
+    @ViewBuilder
+    private func mapContent(_ question: QuizQuestion, feedback: MapTapFeedback) -> some View {
+        if let context = model.wonderQuestion {
+            PinMapView(land: context.map.land, rivers: [], pins: context.map.pins, eligibleIDs: context.eligibleIDs, mode: .naturalWonders, feedback: feedback, camera: $camera) { id in
+                model.submitMapTap(id, questionID: question.id)
+            }
+        } else if let context = model.riverQuestion {
+            PinMapView(land: context.map.land, rivers: context.map.rivers, pins: context.map.pins, eligibleIDs: context.eligibleIDs, mode: .rivers, feedback: feedback, camera: $camera) { id in
                 model.submitMapTap(id, questionID: question.id)
             }
         } else if let context = model.countryQuestion {
@@ -102,7 +148,7 @@ struct MapTapQuizView: View {
                     Text("Dokončeno \(session.completedMapIDs.count) z \(session.questionLimit) · Chyby: \(session.result.incorrect)")
                         .font(.footnote)
                 }
-                .accessibilityLabel(session.settings.mode == .rivers ? "Dokončené řeky" : "Dokončená území")
+                .accessibilityLabel(session.settings.mode == .naturalWonders ? "Nalezené přírodní divy" : session.settings.mode == .rivers ? "Dokončené řeky" : "Dokončená území")
                 .accessibilityValue("\(session.completedMapIDs.count) z \(session.questionLimit)")
                 .accessibilityIdentifier("mapTap.completed")
             }

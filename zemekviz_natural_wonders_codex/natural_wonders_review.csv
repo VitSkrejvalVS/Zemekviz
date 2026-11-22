@@ -1,0 +1,151 @@
+﻿id,continent,name,featureType,locationLabel,latitude,longitude,anchorKind,photoSearchQuery,photoStatus
+europe-alps,europe,Alps,mountain_range,Central Europe,46.75,10.5,representative,Alps Central Europe landscape photograph,pending
+europe-dolomites,europe,Dolomites,mountain_range,Italy,46.48,11.83,representative,Dolomites Italy landscape photograph,pending
+europe-pyrenees,europe,Pyrenees,mountain_range,"Spain, France, Andorra",42.65,0.45,representative,Pyrenees Spain landscape photograph,pending
+europe-carpathian-mountains,europe,Carpathian Mountains,mountain_range,Central and Eastern Europe,47.7,24.5,representative,Carpathian Mountains Central and Eastern Europe landscape photograph,pending
+europe-scandinavian-mountains,europe,Scandinavian Mountains,mountain_range,"Norway, Sweden",64.8,13.0,representative,Scandinavian Mountains Norway landscape photograph,pending
+europe-apennine-mountains,europe,Apennine Mountains,mountain_range,Italy,42.3,13.05,representative,Apennine Mountains Italy landscape photograph,pending
+europe-dinaric-alps,europe,Dinaric Alps,mountain_range,Western Balkans,43.5,17.2,representative,Dinaric Alps Western Balkans landscape photograph,pending
+europe-balkan-mountains,europe,Balkan Mountains,mountain_range,"Bulgaria, Serbia",42.78,24.65,representative,Balkan Mountains Bulgaria landscape photograph,pending
+europe-scottish-highlands,europe,Scottish Highlands,highland_region,"Scotland, UK",57.05,-4.75,representative,Scottish Highlands Scotland landscape photograph,pending
+europe-icelandic-highlands,europe,Icelandic Highlands,highland_region,Iceland,64.65,-18.5,representative,Icelandic Highlands Iceland landscape photograph,pending
+europe-north-european-plain,europe,North European Plain,plain,Northern and Eastern Europe,52.8,17.5,representative,North European Plain Northern and Eastern Europe landscape photograph,pending
+europe-pannonian-basin,europe,Pannonian Basin,basin,Hungary and neighboring countries,46.9,19.4,representative,Pannonian Basin Hungary and neighboring countries landscape photograph,pending
+europe-ural-mountains,europe,Ural Mountains,mountain_range,"Russia, Europe–Asia boundary",59.0,59.5,representative,Ural Mountains Russia landscape photograph,pending
+europe-black-forest,europe,Black Forest,forest,Germany,48.3,8.25,representative,Black Forest Germany landscape photograph,pending
+europe-biaowieza-forest,europe,Białowieża Forest,forest,"Poland, Belarus",52.7,23.86,representative,Białowieża Forest Poland landscape photograph,pending
+europe-norwegian-fjords,europe,Norwegian Fjords,fjord_region,Western Norway,62.15,7.12,representative,Norwegian Fjords Western Norway landscape photograph,pending
+europe-lofoten-islands,europe,Lofoten Islands,island_group,Norway,68.2,13.75,representative,Lofoten Islands Norway landscape photograph,pending
+europe-white-cliffs-of-dover,europe,White Cliffs of Dover,coastal_formation,"England, UK",51.13,1.35,specific,White Cliffs of Dover England landscape photograph,pending
+europe-cliffs-of-moher,europe,Cliffs of Moher,coastal_formation,Ireland,52.97,-9.43,specific,Cliffs of Moher Ireland landscape photograph,pending
+europe-giant-s-causeway,europe,Giant's Causeway,geological_formation,"Northern Ireland, UK",55.24,-6.51,specific,Giant's Causeway Northern Ireland landscape photograph,pending
+europe-plitvice-lakes,europe,Plitvice Lakes,lake_system,Croatia,44.88,15.62,specific,Plitvice Lakes Croatia landscape photograph,pending
+europe-vatnajokull-glacier,europe,Vatnajökull Glacier,glacier,Iceland,64.4,-16.8,representative,Vatnajökull Glacier Iceland landscape photograph,pending
+europe-mount-etna,europe,Mount Etna,volcano,"Sicily, Italy",37.75,14.99,specific,Mount Etna Sicily landscape photograph,pending
+europe-santorini-caldera,europe,Santorini Caldera,caldera,Greece,36.4,25.4,specific,Santorini Caldera Greece landscape photograph,pending
+europe-danube-delta,europe,Danube Delta,delta,"Romania, Ukraine",45.16,29.35,representative,Danube Delta Romania landscape photograph,pending
+asia-himalayas,asia,Himalayas,mountain_range,South Asia,28.05,84.85,representative,Himalayas South Asia landscape photograph,pending
+asia-mount-everest,asia,Mount Everest,mountain,"Nepal, China",27.9881,86.925,specific,Mount Everest Nepal landscape photograph,pending
+asia-tibetan-plateau,asia,Tibetan Plateau,plateau,China and surrounding regions,33.3,88.1,representative,Tibetan Plateau China and surrounding regions landscape photograph,pending
+asia-karakoram-mountains,asia,Karakoram Mountains,mountain_range,"Pakistan, China, India",35.85,76.5,representative,Karakoram Mountains Pakistan landscape photograph,pending
+asia-pamir-mountains,asia,Pamir Mountains,mountain_range,Central Asia,38.55,73.5,representative,Pamir Mountains Central Asia landscape photograph,pending
+asia-tian-shan-mountains,asia,Tian Shan Mountains,mountain_range,"Kyrgyzstan, Kazakhstan, China",42.25,79.0,representative,Tian Shan Mountains Kyrgyzstan landscape photograph,pending
+asia-altai-mountains,asia,Altai Mountains,mountain_range,"Russia, Mongolia, China, Kazakhstan",49.5,88.0,representative,Altai Mountains Russia landscape photograph,pending
+asia-gobi-desert,asia,Gobi Desert,desert,"Mongolia, China",42.6,105.0,representative,Gobi Desert Mongolia landscape photograph,pending
+asia-taklamakan-desert,asia,Taklamakan Desert,desert,China,38.9,83.3,representative,Taklamakan Desert China landscape photograph,pending
+asia-thar-desert,asia,Thar Desert,desert,"India, Pakistan",27.5,71.1,representative,Thar Desert India landscape photograph,pending
+asia-arabian-desert,asia,Arabian Desert,desert,Arabian Peninsula,22.5,46.5,representative,Arabian Desert Arabian Peninsula landscape photograph,pending
+asia-deccan-plateau,asia,Deccan Plateau,plateau,India,16.5,76.0,representative,Deccan Plateau India landscape photograph,pending
+asia-west-siberian-plain,asia,West Siberian Plain,plain,Russia,60.0,72.0,representative,West Siberian Plain Russia landscape photograph,pending
+asia-siberian-taiga,asia,Siberian Taiga,forest_region,Russia,62.0,105.0,representative,Siberian Taiga Russia landscape photograph,pending
+asia-mongolian-steppe,asia,Mongolian Steppe,grassland,Mongolia,47.0,106.0,representative,Mongolian Steppe Mongolia landscape photograph,pending
+asia-lake-baikal,asia,Lake Baikal,lake,Russia,53.5,108.0,representative,Lake Baikal Russia landscape photograph,pending
+asia-dead-sea,asia,Dead Sea,lake,"Jordan, Israel, West Bank",31.5,35.5,representative,Dead Sea Jordan landscape photograph,pending
+asia-mount-fuji,asia,Mount Fuji,volcano,Japan,35.3606,138.7274,specific,Mount Fuji Japan landscape photograph,pending
+asia-mount-bromo,asia,Mount Bromo,volcano,Indonesia,-7.9425,112.953,specific,Mount Bromo Indonesia landscape photograph,pending
+asia-ha-long-bay,asia,Ha Long Bay,bay,Vietnam,20.91,107.18,representative,Ha Long Bay Vietnam landscape photograph,pending
+asia-zhangjiajie-sandstone-pillars,asia,Zhangjiajie Sandstone Pillars,geological_formation,China,29.33,110.48,specific,Zhangjiajie Sandstone Pillars China landscape photograph,pending
+asia-borneo-rainforest,asia,Borneo Rainforest,forest_region,"Indonesia, Malaysia, Brunei",1.0,114.5,representative,Borneo Rainforest Indonesia landscape photograph,pending
+asia-sundarbans-mangrove-forest,asia,Sundarbans Mangrove Forest,forest,"Bangladesh, India",21.96,89.15,representative,Sundarbans Mangrove Forest Bangladesh landscape photograph,pending
+asia-komodo-islands,asia,Komodo Islands,island_group,Indonesia,-8.58,119.48,representative,Komodo Islands Indonesia landscape photograph,pending
+asia-socotra-island,asia,Socotra Island,island,Yemen,12.5,53.9,representative,Socotra Island Yemen landscape photograph,pending
+africa-sahara-desert,africa,Sahara Desert,desert,North Africa,24.1,11.5,representative,Sahara Desert North Africa landscape photograph,pending
+africa-sahel,africa,Sahel,grassland,Belt south of the Sahara,14.4,2.4,representative,Sahel Belt south of the Sahara landscape photograph,pending
+africa-atlas-mountains,africa,Atlas Mountains,mountain_range,"Morocco, Algeria, Tunisia",31.4,-6.4,representative,Atlas Mountains Morocco landscape photograph,pending
+africa-ahaggar-mountains,africa,Ahaggar Mountains,mountain_range,Algeria,23.0,5.5,representative,Ahaggar Mountains Algeria landscape photograph,pending
+africa-ethiopian-highlands,africa,Ethiopian Highlands,highland_region,Ethiopia,10.0,38.0,representative,Ethiopian Highlands Ethiopia landscape photograph,pending
+africa-simien-mountains,africa,Simien Mountains,mountain_range,Ethiopia,13.25,38.1,representative,Simien Mountains Ethiopia landscape photograph,pending
+africa-danakil-depression,africa,Danakil Depression,depression,"Ethiopia, Eritrea, Djibouti",14.0,40.2,representative,Danakil Depression Ethiopia landscape photograph,pending
+africa-great-rift-valley,africa,Great Rift Valley,rift_valley,Eastern Africa,0.2,36.3,representative,Great Rift Valley Eastern Africa landscape photograph,pending
+africa-congo-rainforest,africa,Congo Rainforest,forest_region,Central Africa,0.2,22.0,representative,Congo Rainforest Central Africa landscape photograph,pending
+africa-serengeti-plains,africa,Serengeti Plains,plain,"Tanzania, Kenya",-2.3,34.8,representative,Serengeti Plains Tanzania landscape photograph,pending
+africa-ngorongoro-crater,africa,Ngorongoro Crater,caldera,Tanzania,-3.21,35.49,specific,Ngorongoro Crater Tanzania landscape photograph,pending
+africa-mount-kilimanjaro,africa,Mount Kilimanjaro,mountain,Tanzania,-3.0674,37.3556,specific,Mount Kilimanjaro Tanzania landscape photograph,pending
+africa-mount-kenya,africa,Mount Kenya,mountain,Kenya,-0.1521,37.3084,specific,Mount Kenya Kenya landscape photograph,pending
+africa-virunga-mountains,africa,Virunga Mountains,mountain_range,"DR Congo, Rwanda, Uganda",-1.4,29.5,representative,Virunga Mountains DR Congo landscape photograph,pending
+africa-okavango-delta,africa,Okavango Delta,delta,Botswana,-19.35,22.8,representative,Okavango Delta Botswana landscape photograph,pending
+africa-kalahari-desert,africa,Kalahari Desert,desert,Southern Africa,-23.0,23.2,representative,Kalahari Desert Southern Africa landscape photograph,pending
+africa-namib-desert,africa,Namib Desert,desert,Namibia,-24.5,15.0,representative,Namib Desert Namibia landscape photograph,pending
+africa-drakensberg-mountains,africa,Drakensberg Mountains,mountain_range,"South Africa, Lesotho",-29.3,29.2,representative,Drakensberg Mountains South Africa landscape photograph,pending
+africa-victoria-falls,africa,Victoria Falls,waterfall,"Zambia, Zimbabwe",-17.9243,25.8572,specific,Victoria Falls Zambia landscape photograph,pending
+africa-lake-victoria,africa,Lake Victoria,lake,"Uganda, Kenya, Tanzania",-1.0,33.0,representative,Lake Victoria Uganda landscape photograph,pending
+africa-lake-tanganyika,africa,Lake Tanganyika,lake,East Africa,-6.3,29.7,representative,Lake Tanganyika East Africa landscape photograph,pending
+africa-table-mountain,africa,Table Mountain,mountain,South Africa,-33.9628,18.4032,specific,Table Mountain South Africa landscape photograph,pending
+africa-cape-of-good-hope,africa,Cape of Good Hope,cape,South Africa,-34.357,18.497,specific,Cape of Good Hope South Africa landscape photograph,pending
+africa-tsingy-de-bemaraha,africa,Tsingy de Bemaraha,geological_formation,Madagascar,-18.65,44.72,representative,Tsingy de Bemaraha Madagascar landscape photograph,pending
+africa-madagascar-eastern-rainforests,africa,Madagascar Eastern Rainforests,forest_region,Madagascar,-18.5,49.0,representative,Madagascar Eastern Rainforests Madagascar landscape photograph,pending
+north-america-rocky-mountains,north-america,Rocky Mountains,mountain_range,"Canada, USA",42.0,-110.5,representative,Rocky Mountains Canada landscape photograph,pending
+north-america-appalachian-mountains,north-america,Appalachian Mountains,mountain_range,"USA, Canada",38.5,-80.4,representative,Appalachian Mountains USA landscape photograph,pending
+north-america-sierra-nevada-mountains,north-america,Sierra Nevada Mountains,mountain_range,USA,37.5,-119.4,representative,Sierra Nevada Mountains USA landscape photograph,pending
+north-america-cascade-range,north-america,Cascade Range,mountain_range,"USA, Canada",45.5,-121.5,representative,Cascade Range USA landscape photograph,pending
+north-america-alaska-range,north-america,Alaska Range,mountain_range,"Alaska, USA",63.1,-151.0,representative,Alaska Range Alaska landscape photograph,pending
+north-america-great-plains,north-america,Great Plains,plain,"USA, Canada",41.0,-101.0,representative,Great Plains USA landscape photograph,pending
+north-america-canadian-shield,north-america,Canadian Shield,geological_region,Canada,52.0,-76.0,representative,Canadian Shield Canada landscape photograph,pending
+north-america-greenland-ice-sheet,north-america,Greenland Ice Sheet,ice_sheet,Greenland,72.0,-42.0,representative,Greenland Ice Sheet Greenland landscape photograph,pending
+north-america-canadian-arctic-archipelago,north-america,Canadian Arctic Archipelago,island_group,Northern Canada,75.0,-97.0,representative,Canadian Arctic Archipelago Northern Canada landscape photograph,pending
+north-america-great-lakes,north-america,Great Lakes,lake_system,"USA, Canada",45.8,-84.5,representative,Great Lakes USA landscape photograph,pending
+north-america-grand-canyon,north-america,Grand Canyon,canyon,"Arizona, USA",36.1,-112.1,specific,Grand Canyon Arizona landscape photograph,pending
+north-america-yellowstone-caldera,north-america,Yellowstone Caldera,caldera,"Wyoming and neighboring states, USA",44.43,-110.67,specific,Yellowstone Caldera Wyoming and neighboring states landscape photograph,pending
+north-america-yosemite-valley,north-america,Yosemite Valley,valley,"California, USA",37.73,-119.63,specific,Yosemite Valley California landscape photograph,pending
+north-america-niagara-falls,north-america,Niagara Falls,waterfall,"USA, Canada",43.0799,-79.0747,specific,Niagara Falls USA landscape photograph,pending
+north-america-death-valley,north-america,Death Valley,valley,"California, USA",36.25,-116.83,representative,Death Valley California landscape photograph,pending
+north-america-sonoran-desert,north-america,Sonoran Desert,desert,"USA, Mexico",32.0,-112.0,representative,Sonoran Desert USA landscape photograph,pending
+north-america-mojave-desert,north-america,Mojave Desert,desert,USA,35.0,-116.0,representative,Mojave Desert USA landscape photograph,pending
+north-america-chihuahuan-desert,north-america,Chihuahuan Desert,desert,"USA, Mexico",29.0,-105.0,representative,Chihuahuan Desert USA landscape photograph,pending
+north-america-everglades,north-america,Everglades,wetland,"Florida, USA",25.6,-80.7,representative,Everglades Florida landscape photograph,pending
+north-america-redwood-forests,north-america,Redwood Forests,forest,"California, USA",41.2,-124.0,representative,Redwood Forests California landscape photograph,pending
+north-america-copper-canyon,north-america,Copper Canyon,canyon,Mexico,27.5,-107.7,specific,Copper Canyon Mexico landscape photograph,pending
+north-america-yucatan-peninsula,north-america,Yucatán Peninsula,peninsula,"Mexico, Belize, Guatemala",20.2,-89.0,representative,Yucatán Peninsula Mexico landscape photograph,pending
+north-america-great-blue-hole,north-america,Great Blue Hole,marine_formation,Belize,17.315,-87.535,specific,Great Blue Hole Belize landscape photograph,pending
+north-america-monteverde-cloud-forest,north-america,Monteverde Cloud Forest,forest,Costa Rica,10.3,-84.8,specific,Monteverde Cloud Forest Costa Rica landscape photograph,pending
+north-america-pitons-of-saint-lucia,north-america,Pitons of Saint Lucia,mountain,Saint Lucia,13.81,-61.06,specific,Pitons of Saint Lucia Saint Lucia landscape photograph,pending
+south-america-andes-mountains,south-america,Andes Mountains,mountain_range,Western South America,-8.6,-76.3,representative,Andes Mountains Western South America landscape photograph,pending
+south-america-amazon-rainforest,south-america,Amazon Rainforest,forest_region,Northern South America,-3.1,-62.0,representative,Amazon Rainforest Northern South America landscape photograph,pending
+south-america-pampas,south-america,Pampas,grassland,"Argentina, Uruguay, Brazil",-35.0,-61.0,representative,Pampas Argentina landscape photograph,pending
+south-america-brazilian-highlands,south-america,Brazilian Highlands,highland_region,Brazil,-18.0,-46.0,representative,Brazilian Highlands Brazil landscape photograph,pending
+south-america-galapagos-islands,south-america,Galápagos Islands,island_group,Ecuador,-0.7,-90.3,representative,Galápagos Islands Ecuador landscape photograph,pending
+south-america-atacama-desert,south-america,Atacama Desert,desert,"Chile, Peru",-23.4,-68.0,representative,Atacama Desert Chile landscape photograph,pending
+south-america-patagonia,south-america,Patagonia,geographic_region,"Argentina, Chile",-46.0,-70.0,representative,Patagonia Argentina landscape photograph,pending
+south-america-guiana-highlands,south-america,Guiana Highlands,highland_region,"Venezuela, Guyana, Brazil and neighbors",5.0,-61.0,representative,Guiana Highlands Venezuela landscape photograph,pending
+south-america-gran-chaco,south-america,Gran Chaco,plain,"Paraguay, Bolivia, Argentina, Brazil",-22.0,-61.0,representative,Gran Chaco Paraguay landscape photograph,pending
+south-america-llanos,south-america,Llanos,grassland,"Venezuela, Colombia",7.0,-68.0,representative,Llanos Venezuela landscape photograph,pending
+south-america-cerrado-savanna,south-america,Cerrado Savanna,savanna,Brazil and neighboring countries,-15.0,-48.0,representative,Cerrado Savanna Brazil and neighboring countries landscape photograph,pending
+south-america-pantanal-wetlands,south-america,Pantanal Wetlands,wetland,"Brazil, Bolivia, Paraguay",-17.7,-56.9,representative,Pantanal Wetlands Brazil landscape photograph,pending
+south-america-caatinga,south-america,Caatinga,dry_forest,Northeastern Brazil,-9.0,-40.0,representative,Caatinga Northeastern Brazil landscape photograph,pending
+south-america-atlantic-forest,south-america,Atlantic Forest,forest_region,Eastern Brazil and neighbors,-23.7,-46.6,representative,Atlantic Forest Eastern Brazil and neighbors landscape photograph,pending
+south-america-altiplano-plateau,south-america,Altiplano Plateau,plateau,"Bolivia, Peru, Chile, Argentina",-17.5,-67.5,representative,Altiplano Plateau Bolivia landscape photograph,pending
+south-america-lake-titicaca,south-america,Lake Titicaca,lake,"Peru, Bolivia",-15.9,-69.2,representative,Lake Titicaca Peru landscape photograph,pending
+south-america-salar-de-uyuni,south-america,Salar de Uyuni,salt_flat,Bolivia,-20.13,-67.49,specific,Salar de Uyuni Bolivia landscape photograph,pending
+south-america-aconcagua,south-america,Aconcagua,mountain,Argentina,-32.6532,-70.0109,specific,Aconcagua Argentina landscape photograph,pending
+south-america-mount-roraima,south-america,Mount Roraima,mountain,"Venezuela, Brazil, Guyana",5.14,-60.76,specific,Mount Roraima Venezuela landscape photograph,pending
+south-america-angel-falls,south-america,Angel Falls,waterfall,Venezuela,5.97,-62.54,specific,Angel Falls Venezuela landscape photograph,pending
+south-america-iguazu-falls,south-america,Iguazú Falls,waterfall,"Argentina, Brazil",-25.7,-54.44,specific,Iguazú Falls Argentina landscape photograph,pending
+south-america-torres-del-paine,south-america,Torres del Paine,mountain_massif,Chile,-50.94,-73.4,specific,Torres del Paine Chile landscape photograph,pending
+south-america-perito-moreno-glacier,south-america,Perito Moreno Glacier,glacier,Argentina,-50.5,-73.14,specific,Perito Moreno Glacier Argentina landscape photograph,pending
+south-america-tierra-del-fuego,south-america,Tierra del Fuego,island_region,"Argentina, Chile",-54.6,-68.0,representative,Tierra del Fuego Argentina landscape photograph,pending
+south-america-kaieteur-falls,south-america,Kaieteur Falls,waterfall,Guyana,5.17,-59.48,specific,Kaieteur Falls Guyana landscape photograph,pending
+oceania-great-barrier-reef,oceania,Great Barrier Reef,reef,Australia,-18.3,147.4,representative,Great Barrier Reef Australia landscape photograph,pending
+oceania-australian-outback,oceania,Australian Outback,geographic_region,Interior Australia,-24.0,134.0,representative,Australian Outback Interior Australia landscape photograph,pending
+oceania-great-dividing-range,oceania,Great Dividing Range,mountain_range,Eastern Australia,-28.0,150.0,representative,Great Dividing Range Eastern Australia landscape photograph,pending
+oceania-uluru-ayers-rock,oceania,Uluru (Ayers Rock),rock_formation,Australia,-25.3444,131.0369,specific,Uluru (Ayers Rock) Australia landscape photograph,pending
+oceania-kata-tjuta-the-olgas,oceania,Kata Tjuta (The Olgas),rock_formation,Australia,-25.3,130.73,specific,Kata Tjuta (The Olgas) Australia landscape photograph,pending
+oceania-daintree-rainforest,oceania,Daintree Rainforest,forest,Australia,-16.2,145.4,representative,Daintree Rainforest Australia landscape photograph,pending
+oceania-kakadu-wetlands,oceania,Kakadu Wetlands,wetland,Australia,-12.8,132.8,representative,Kakadu Wetlands Australia landscape photograph,pending
+oceania-blue-mountains,oceania,Blue Mountains,mountain_range,Australia,-33.7,150.3,representative,Blue Mountains Australia landscape photograph,pending
+oceania-twelve-apostles,oceania,Twelve Apostles,coastal_formation,Australia,-38.665,143.104,specific,Twelve Apostles Australia landscape photograph,pending
+oceania-kgari-fraser-island,oceania,K’gari (Fraser Island),island,Australia,-25.2,153.18,representative,K’gari (Fraser Island) Australia landscape photograph,pending
+oceania-ningaloo-reef,oceania,Ningaloo Reef,reef,Australia,-22.3,113.9,representative,Ningaloo Reef Australia landscape photograph,pending
+oceania-southern-alps,oceania,Southern Alps,mountain_range,New Zealand,-42.5,171.0,representative,Southern Alps New Zealand landscape photograph,pending
+oceania-milford-sound-piopiotahi,oceania,Milford Sound / Piopiotahi,fjord,New Zealand,-44.67,167.93,specific,Milford Sound / Piopiotahi New Zealand landscape photograph,pending
+oceania-aoraki-mount-cook,oceania,Aoraki / Mount Cook,mountain,New Zealand,-43.595,170.141,specific,Aoraki / Mount Cook New Zealand landscape photograph,pending
+oceania-tongariro-volcanic-plateau,oceania,Tongariro Volcanic Plateau,plateau,New Zealand,-39.13,175.65,representative,Tongariro Volcanic Plateau New Zealand landscape photograph,pending
+oceania-lake-taupo,oceania,Lake Taupō,lake,New Zealand,-38.8,175.9,representative,Lake Taupō New Zealand landscape photograph,pending
+oceania-new-guinea-highlands,oceania,New Guinea Highlands,highland_region,"Papua New Guinea, Indonesia",-5.0,141.4,representative,New Guinea Highlands Papua New Guinea landscape photograph,pending
+oceania-raja-ampat-islands,oceania,Raja Ampat Islands,island_group,Indonesian Papua,-0.45,130.6,representative,Raja Ampat Islands Indonesian Papua landscape photograph,pending
+oceania-mount-yasur,oceania,Mount Yasur,volcano,Vanuatu,-19.53,169.45,specific,Mount Yasur Vanuatu landscape photograph,pending
+oceania-new-caledonian-lagoons,oceania,New Caledonian Lagoons,reef,New Caledonia,-22.4,166.6,representative,New Caledonian Lagoons New Caledonia landscape photograph,pending
+oceania-bora-bora-lagoon,oceania,Bora Bora Lagoon,lagoon,French Polynesia,-16.5,-151.7,representative,Bora Bora Lagoon French Polynesia landscape photograph,pending
+oceania-rock-islands,oceania,Rock Islands,island_group,Palau,7.2,134.35,representative,Rock Islands Palau landscape photograph,pending
+oceania-to-sua-ocean-trench,oceania,To-Sua Ocean Trench,geological_formation,Samoa,-14.0,-171.43,specific,To-Sua Ocean Trench Samoa landscape photograph,pending
+oceania-great-sea-reef,oceania,Great Sea Reef,reef,Fiji,-16.6,179.2,representative,Great Sea Reef Fiji landscape photograph,pending
+oceania-kilauea-volcano,oceania,Kīlauea Volcano,volcano,"Hawai‘i, USA",19.421,-155.287,specific,Kīlauea Volcano Hawai‘i landscape photograph,pending

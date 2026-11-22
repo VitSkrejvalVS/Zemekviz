@@ -49,6 +49,10 @@ struct MainMenuView: View {
                         Link("Licence CC BY 4.0", destination: URL(string: "https://creativecommons.org/licenses/by/4.0/")!)
                         Text("Řeky: Natural Earth 1:10m, veřejná doména. České názvy: Wikidata, CC0. Zatím jen ověřené souvislé mapové toky; úplný soubor 380 řek není dokončen.")
                         Link("Zdroj řek a licence", destination: URL(string: "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/")!)
+                        Text("Přírodní divy: 150 míst, 25 v každé oblasti. Body rozsáhlých útvarů jsou reprezentativní; část souřadnic ještě vyžaduje geografickou revizi. Fotografie jsou volitelné a uložené v aplikaci.")
+                        DisclosureGroup("Fotografické zdroje") {
+                            WonderPhotoCreditsView(wonders: model.wonders).padding(.top, 8)
+                        }.accessibilityIdentifier("wonder.creditsDisclosure")
                         Link("Zdroj vlajek", destination: URL(string: "https://github.com/hampusborgos/country-flags")!)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.top, 12)
                 }.font(.subheadline).quizCard()

@@ -32,6 +32,14 @@ The canvas and hit tests use the same fitted projection, camera, and viewport cl
 
 Run `swift test --filter MapTapTests` for geometry and session rules. The shared Xcode test scheme also includes map-tap UI tests for iPhone and iPad. The checkout uses the local `dev` branch of the existing repository.
 
+## Natural Wonders on dev
+
+**Přírodní divy** adds 150 offline name-to-pin questions: 25 each in Europe, Asia, Africa, North America, South America and Australia/Oceania. Choose 10, 20, All or Unlimited. Existing pin clusters, zoom/pan/reset, transient feedback, All-mode retries and durable XP are shared with Rivers. All Continents focuses on the current question's region. Kolem světa keeps its existing modules.
+
+Photos stay hidden by default on both iPhone and iPad. **Zobrazit fotografii** below the map toggles an aspect-fit photo overlay without changing the map size; tap again to hide it. Map input is blocked while the photo is shown, and the next question hides it. Questions without approved photos have no button or empty space. One Alps photo (228,944 bytes, Michael Gäbler, CC BY 3.0) is bundled; credits are available offline under **O datech a zdrojích → Fotografické zdroje**. The remaining 149 photos await review.
+
+Source checks cover 91 anchors at varying evidence levels; 59 remain provisional. All are playable, with pending status retained in the review log. See [implementation and validation report](Documentation/NaturalWonders/IMPLEMENTATION.md), [anchor review](zemekviz_natural_wonders_codex/geo_anchor_review.csv), and [corrections](Documentation/NaturalWonders/anchor-corrections.json). The original pack ZIP and unpacked inputs are retained in the repository. Run `python3 Scripts/validate_natural_wonders_integration.py` and `swift test --filter NaturalWonderTests` to validate.
+
 ## Rivers on dev — partial catalog
 
 **Řeky** adds offline blue river centerlines and tappable midpoint pins on the existing continent maps. Choose Vše / Lehké / Střední / Těžké; counts and available lengths use only validated bundled records. Tap a neutral individual pin to answer, or a numbered cluster to zoom. Country/sea controls, immediate feedback, All-mode retries, XP and saved history are retained. Rivers always use pin taps, including when legacy map-answer testing is enabled. Rivers are not included in Kolem světa.

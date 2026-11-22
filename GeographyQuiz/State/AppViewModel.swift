@@ -28,6 +28,13 @@ final class AppViewModel: ObservableObject {
     private var mapRepository: CountryMapRepository?
     private var seaMapRepository: SeaMapRepository?
     private var riverRepository: RiverRepository?
+    private var wonderRepository: NaturalWonderRepository?
+    @Published private(set) var wonders: [NaturalWonder] = []
+    var wonderQuestion: NaturalWonderQuestionContext? {
+        guard let question = session?.question, question.mode == .naturalWonders,
+              let map = try? wonderRepository?.region(for: question.subject.continent) else { return nil }
+        return try? NaturalWonderQuestionContext(question: question, map: map)
+    }
     @Published private(set) var rivers: [River] = []
     var riverQuestion: RiverQuestionContext? {
         guard let question = session?.question, question.mode == .rivers,
@@ -36,7 +43,7 @@ final class AppViewModel: ObservableObject {
     }
     @Published private(set) var seas: [Sea] = []
     var countryQuestion: CountryQuestionContext? {
-        guard let question = session?.question, question.mode.isMapQuiz, question.mode != .rivers else { return nil }
+        guard let question = session?.question, question.mode.isMapQuiz, !question.mode.isPinQuiz else { return nil }
         let region = question.subject.continent
         let map = question.mode == .seas ? try? seaMapRepository?.region(for: region) : try? mapRepository?.region(for: region)
         guard let map else { return nil }
@@ -58,7 +65,9 @@ final class AppViewModel: ObservableObject {
     func submitMapTap(_ id: String, questionID: Int) {
         guard let session, session.mapInteraction == .tapMap, let question = session.question,
               question.id == questionID, question.options.contains(where: { $0.id == id }) else { return }
-        if question.mode == .rivers {
+        if question.mode == .naturalWonders {
+            guard wonderQuestion?.eligibleIDs.contains(id) == true else { return }
+        } else if question.mode == .rivers {
             guard riverQuestion?.eligibleIDs.contains(id) == true else { return }
         } else {
             guard countryQuestion?.map.countryIDs.contains(id) == true else { return }
@@ -90,9 +99,10 @@ final class AppViewModel: ObservableObject {
         prepareSnapshotIfRequested()
         #endif
     }
-    var showsMapTapSettings: Bool { settings.mode == .rivers || (settings.mode.isMapQuiz && preferredMapInteraction == .tapMap) }
+    var showsMapTapSettings: Bool { settings.mode.isPinQuiz || (settings.mode.isMapQuiz && preferredMapInteraction == .tapMap) }
     var poolCount: Int { count(for: settings.continent) }
     func count(for continent: Continent?) -> Int {
+        if settings.mode == .naturalWonders { return wonders.filter { continent == nil || $0.continent == continent }.count }
         if settings.mode == .rivers {
             return rivers.filter { (continent == nil || $0.continent == continent) && settings.riverDifficulty.includes($0) }.count
         }
@@ -108,6 +118,7 @@ final class AppViewModel: ObservableObject {
     func countLabel(for continent: Continent?) -> String {
         let count = count(for: continent)
         if settings.mode == .aroundWorld { return "\(count) otázek" }
+        if settings.mode == .naturalWonders { return "\(count) \(count == 1 ? "přírodní div" : (2...4).contains(count) ? "přírodní divy" : "přírodních divů")" }
         if settings.mode == .rivers { return "\(count) \(count == 1 ? "řeka" : (2...4).contains(count) ? "řeky" : "řek")" }
         if settings.mode == .seas { return "\(count) \((1...4).contains(count) ? "moře" : "moří")" }
         return "\(count) států"
@@ -145,6 +156,7 @@ final class AppViewModel: ObservableObject {
             countries = try CountryRepository.load()
             seas = try SeaMapRepository.loadCatalog()
             rivers = try RiverRepository.loadCatalog()
+            wonders = try NaturalWonderRepository.loadCatalog()
             error = nil
         } catch { self.error = error.localizedDescription }
     }
@@ -193,8 +205,12 @@ final class AppViewModel: ObservableObject {
                 if riverRepository == nil { riverRepository = try RiverRepository.load(countries: countries) }
                 try riverRepository?.validate(eligible: rivers.filter { (settings.continent == nil || $0.continent == settings.continent) && settings.riverDifficulty.includes($0) })
             }
+            if settings.mode == .naturalWonders {
+                if wonderRepository == nil { wonderRepository = try NaturalWonderRepository.load(countries: countries) }
+                try wonderRepository?.validate(selection: settings.continent)
+            }
             let seed = sessionSeed
-            let next = try QuizSession(countries: countries, seas: seas, rivers: rivers, settings: settings, seed: seed,
+            let next = try QuizSession(countries: countries, seas: seas, rivers: rivers, wonders: wonders, settings: settings, seed: seed,
                                        mapInteraction: preferredMapInteraction)
             try progression?.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
             countrySelection = nil
@@ -259,7 +275,7 @@ final class AppViewModel: ObservableObject {
         let regionIndex=args.firstIndex(of:"--snapshot-region")
         let region=regionIndex.flatMap { args.indices.contains($0+1) ? Continent(rawValue:args[$0+1]):nil }
         settings = GameSettings(continent: region ?? (args.contains("--snapshot-oceania") ? .oceania : nil),
-                                mode: args.contains("--snapshot-rivers") ? .rivers : args.contains("--snapshot-seas") ? .seas : args.contains("--snapshot-country") ? .country : args.contains("--snapshot-flags") ? .flags : .capitals,
+                                mode: args.contains("--snapshot-wonders") ? .naturalWonders : args.contains("--snapshot-rivers") ? .rivers : args.contains("--snapshot-seas") ? .seas : args.contains("--snapshot-country") ? .country : args.contains("--snapshot-flags") ? .flags : .capitals,
                                 questionCount: args.contains("--snapshot-all") ? -1 : args.contains("--snapshot-20") ? 20
                                     : args.contains("--snapshot-results") || args.contains("--snapshot-10") ? 10 : 0)
         start()

@@ -1,0 +1,3236 @@
+[
+  {
+    "id": "europe-alps",
+    "continent": "europe",
+    "name": "Alps",
+    "featureType": "mountain_range",
+    "locationLabel": "Central Europe",
+    "anchor": {
+      "latitude": 46.75,
+      "longitude": 10.5,
+      "kind": "representative"
+    },
+    "photo": {
+      "localAsset": "wonder-photo-europe-alps",
+      "workTitle": "Julian Alps with Prisojnik and Razor",
+      "author": "Michael Gäbler",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Julian_Alps_with_Prisojnik_and_Razor.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "95461842473e21d1802292c2d76dd88667fd1fb69642f2a06c5d97550f79c1ba"
+    },
+    "nameCs": "Alpy",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALPS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-dolomites",
+    "continent": "europe",
+    "name": "Dolomites",
+    "featureType": "mountain_range",
+    "locationLabel": "Italy",
+    "anchor": {
+      "latitude": 46.48,
+      "longitude": 11.83,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Dolomity",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1283",
+        "https://en.wikipedia.org/wiki/Dolomites"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 29.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-pyrenees",
+    "continent": "europe",
+    "name": "Pyrenees",
+    "featureType": "mountain_range",
+    "locationLabel": "Spain, France, Andorra",
+    "anchor": {
+      "latitude": 42.65,
+      "longitude": 0.45,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Pyreneje",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PYRENEES); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-carpathian-mountains",
+    "continent": "europe",
+    "name": "Carpathian Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Central and Eastern Europe",
+    "anchor": {
+      "latitude": 47.7,
+      "longitude": 24.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Karpaty",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CARPATHIAN MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-scandinavian-mountains",
+    "continent": "europe",
+    "name": "Scandinavian Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Norway, Sweden",
+    "anchor": {
+      "latitude": 64.8,
+      "longitude": 13.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Skandinávské pohoří",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KJØLEN MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-apennine-mountains",
+    "continent": "europe",
+    "name": "Apennine Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Italy",
+    "anchor": {
+      "latitude": 42.3,
+      "longitude": 13.05,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Apeniny",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1285",
+        "https://en.wikipedia.org/wiki/Apennine_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 46.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-dinaric-alps",
+    "continent": "europe",
+    "name": "Dinaric Alps",
+    "featureType": "mountain_range",
+    "locationLabel": "Western Balkans",
+    "anchor": {
+      "latitude": 43.5,
+      "longitude": 17.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Dinárské hory",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Dinaric Alps); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-balkan-mountains",
+    "continent": "europe",
+    "name": "Balkan Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Bulgaria, Serbia",
+    "anchor": {
+      "latitude": 42.78,
+      "longitude": 24.65,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Stará planina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Balkan Mts.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-scottish-highlands",
+    "continent": "europe",
+    "name": "Scottish Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Scotland, UK",
+    "anchor": {
+      "latitude": 57.05,
+      "longitude": -4.75,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Skotská vysočina",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q106652",
+        "https://en.wikipedia.org/wiki/Scottish_Highlands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 8.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-icelandic-highlands",
+    "continent": "europe",
+    "name": "Icelandic Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Iceland",
+    "anchor": {
+      "latitude": 64.65,
+      "longitude": -18.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Islandská vysočina",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q291004",
+        "https://en.wikipedia.org/wiki/Highlands_of_Iceland"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 28.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-north-european-plain",
+    "continent": "europe",
+    "name": "North European Plain",
+    "featureType": "plain",
+    "locationLabel": "Northern and Eastern Europe",
+    "anchor": {
+      "latitude": 52.8,
+      "longitude": 17.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Severoevropská nížina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NORTHERN EUROPEAN PLAIN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-pannonian-basin",
+    "continent": "europe",
+    "name": "Pannonian Basin",
+    "featureType": "basin",
+    "locationLabel": "Hungary and neighboring countries",
+    "anchor": {
+      "latitude": 46.9,
+      "longitude": 19.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Panonská pánev",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q185032",
+        "https://en.wikipedia.org/wiki/Pannonian_Basin"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 63.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-ural-mountains",
+    "continent": "europe",
+    "name": "Ural Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Russia, Europe–Asia boundary",
+    "anchor": {
+      "latitude": 59.0,
+      "longitude": 59.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Ural",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (URAL MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-black-forest",
+    "continent": "europe",
+    "name": "Black Forest",
+    "featureType": "forest",
+    "locationLabel": "Germany",
+    "anchor": {
+      "latitude": 48.3,
+      "longitude": 8.25,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Černý les",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4204",
+        "https://en.wikipedia.org/wiki/Black_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 7.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-biaowieza-forest",
+    "continent": "europe",
+    "name": "Białowieża Forest",
+    "featureType": "forest",
+    "locationLabel": "Poland, Belarus",
+    "anchor": {
+      "latitude": 52.7,
+      "longitude": 23.86,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Bělověžský prales",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q192666",
+        "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 8.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-norwegian-fjords",
+    "continent": "europe",
+    "name": "Norwegian Fjords",
+    "featureType": "fjord_region",
+    "locationLabel": "Western Norway",
+    "anchor": {
+      "latitude": 62.15,
+      "longitude": 7.12,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Norské fjordy",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q193989",
+        "https://en.wikipedia.org/wiki/Geirangerfjord"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-lofoten-islands",
+    "continent": "europe",
+    "name": "Lofoten Islands",
+    "featureType": "island_group",
+    "locationLabel": "Norway",
+    "anchor": {
+      "latitude": 68.2,
+      "longitude": 13.75,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Lofoty",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Lofoten); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-white-cliffs-of-dover",
+    "continent": "europe",
+    "name": "White Cliffs of Dover",
+    "featureType": "coastal_formation",
+    "locationLabel": "England, UK",
+    "anchor": {
+      "latitude": 51.13,
+      "longitude": 1.35,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Bílé útesy u Doveru",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q754785",
+        "https://en.wikipedia.org/wiki/White_Cliffs_of_Dover"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.722 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "europe-cliffs-of-moher",
+    "continent": "europe",
+    "name": "Cliffs of Moher",
+    "featureType": "coastal_formation",
+    "locationLabel": "Ireland",
+    "anchor": {
+      "latitude": 52.97,
+      "longitude": -9.43,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Moherské útesy",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q239477",
+        "https://en.wikipedia.org/wiki/Cliffs_of_Moher"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 4.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "europe-giant-s-causeway",
+    "continent": "europe",
+    "name": "Giant's Causeway",
+    "featureType": "geological_formation",
+    "locationLabel": "Northern Ireland, UK",
+    "anchor": {
+      "latitude": 55.24,
+      "longitude": -6.51,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Obrův chodník",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q106187",
+        "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.141 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "europe-plitvice-lakes",
+    "continent": "europe",
+    "name": "Plitvice Lakes",
+    "featureType": "lake_system",
+    "locationLabel": "Croatia",
+    "anchor": {
+      "latitude": 44.88,
+      "longitude": 15.62,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Plitvická jezera",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q189849",
+        "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.316 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "europe-vatnajokull-glacier",
+    "continent": "europe",
+    "name": "Vatnajökull Glacier",
+    "featureType": "glacier",
+    "locationLabel": "Iceland",
+    "anchor": {
+      "latitude": 64.4,
+      "longitude": -16.8,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Ledovec Vatnajökull",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Vatnajökull); ne_10m_glaciated_areas. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "europe-mount-etna",
+    "continent": "europe",
+    "name": "Mount Etna",
+    "featureType": "volcano",
+    "locationLabel": "Sicily, Italy",
+    "anchor": {
+      "latitude": 37.75,
+      "longitude": 14.99,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Etna",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q16990",
+        "https://en.wikipedia.org/wiki/Mount_Etna"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.298 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "europe-santorini-caldera",
+    "continent": "europe",
+    "name": "Santorini Caldera",
+    "featureType": "caldera",
+    "locationLabel": "Greece",
+    "anchor": {
+      "latitude": 36.4,
+      "longitude": 25.4,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Kaldera Santorini",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2071883",
+        "https://en.wikipedia.org/wiki/Santorini_caldera"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.515 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "europe-danube-delta",
+    "continent": "europe",
+    "name": "Danube Delta",
+    "featureType": "delta",
+    "locationLabel": "Romania, Ukraine",
+    "anchor": {
+      "latitude": 45.16,
+      "longitude": 29.35,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Dunajská delta",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Danube Delta); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-himalayas",
+    "continent": "asia",
+    "name": "Himalayas",
+    "featureType": "mountain_range",
+    "locationLabel": "South Asia",
+    "anchor": {
+      "latitude": 28.05,
+      "longitude": 84.85,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Himálaj",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (HIMALAYAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-mount-everest",
+    "continent": "asia",
+    "name": "Mount Everest",
+    "featureType": "mountain",
+    "locationLabel": "Nepal, China",
+    "anchor": {
+      "latitude": 27.9881,
+      "longitude": 86.925,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Mount Everest",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q513",
+        "https://en.wikipedia.org/wiki/Mount_Everest"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.005 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "asia-tibetan-plateau",
+    "continent": "asia",
+    "name": "Tibetan Plateau",
+    "featureType": "plateau",
+    "locationLabel": "China and surrounding regions",
+    "anchor": {
+      "latitude": 33.3,
+      "longitude": 88.1,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Tibetská náhorní plošina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PLATEAU OF TIBET); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-karakoram-mountains",
+    "continent": "asia",
+    "name": "Karakoram Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Pakistan, China, India",
+    "anchor": {
+      "latitude": 35.85,
+      "longitude": 76.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Karákóram",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KARAKORAM RA.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-pamir-mountains",
+    "continent": "asia",
+    "name": "Pamir Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Central Asia",
+    "anchor": {
+      "latitude": 38.55,
+      "longitude": 73.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Pamír",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PAMIRS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-tian-shan-mountains",
+    "continent": "asia",
+    "name": "Tian Shan Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Kyrgyzstan, Kazakhstan, China",
+    "anchor": {
+      "latitude": 42.25,
+      "longitude": 79.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Ťan-šan",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TIAN SHAN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-altai-mountains",
+    "continent": "asia",
+    "name": "Altai Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Russia, Mongolia, China, Kazakhstan",
+    "anchor": {
+      "latitude": 49.5,
+      "longitude": 88.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Altaj",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALTAY MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-gobi-desert",
+    "continent": "asia",
+    "name": "Gobi Desert",
+    "featureType": "desert",
+    "locationLabel": "Mongolia, China",
+    "anchor": {
+      "latitude": 42.6,
+      "longitude": 105.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Gobi",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GOBI DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-taklamakan-desert",
+    "continent": "asia",
+    "name": "Taklamakan Desert",
+    "featureType": "desert",
+    "locationLabel": "China",
+    "anchor": {
+      "latitude": 38.9,
+      "longitude": 83.3,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Taklamakan",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TAKLIMAKAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-thar-desert",
+    "continent": "asia",
+    "name": "Thar Desert",
+    "featureType": "desert",
+    "locationLabel": "India, Pakistan",
+    "anchor": {
+      "latitude": 27.5,
+      "longitude": 71.1,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Thár",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (THAR DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-arabian-desert",
+    "continent": "asia",
+    "name": "Arabian Desert",
+    "featureType": "desert",
+    "locationLabel": "Arabian Peninsula",
+    "anchor": {
+      "latitude": 22.5,
+      "longitude": 46.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Arabská poušť",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q208299",
+        "https://en.wikipedia.org/wiki/Arabian_Desert"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 637.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-deccan-plateau",
+    "continent": "asia",
+    "name": "Deccan Plateau",
+    "featureType": "plateau",
+    "locationLabel": "India",
+    "anchor": {
+      "latitude": 16.5,
+      "longitude": 76.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Dekkánská plošina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DECCAN PLATEAU); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-west-siberian-plain",
+    "continent": "asia",
+    "name": "West Siberian Plain",
+    "featureType": "plain",
+    "locationLabel": "Russia",
+    "anchor": {
+      "latitude": 60.0,
+      "longitude": 72.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Západosibiřská nížina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (WESTERN SIBERIAN PLAIN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-siberian-taiga",
+    "continent": "asia",
+    "name": "Siberian Taiga",
+    "featureType": "forest_region",
+    "locationLabel": "Russia",
+    "anchor": {
+      "latitude": 62.0,
+      "longitude": 105.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sibiřská tajga",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3081231",
+        "https://en.wikipedia.org/wiki/East_Siberian_taiga"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 349.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-mongolian-steppe",
+    "continent": "asia",
+    "name": "Mongolian Steppe",
+    "featureType": "grassland",
+    "locationLabel": "Mongolia",
+    "anchor": {
+      "latitude": 47.0,
+      "longitude": 106.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mongolská step",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q172497",
+        "https://en.wikipedia.org/wiki/Mongolian%E2%80%93Manchurian_grassland"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 960.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-lake-baikal",
+    "continent": "asia",
+    "name": "Lake Baikal",
+    "featureType": "lake",
+    "locationLabel": "Russia",
+    "anchor": {
+      "latitude": 53.5,
+      "longitude": 108.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Jezero Bajkal",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5513",
+        "https://en.wikipedia.org/wiki/Lake_Baikal"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 21.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-dead-sea",
+    "continent": "asia",
+    "name": "Dead Sea",
+    "featureType": "lake",
+    "locationLabel": "Jordan, Israel, West Bank",
+    "anchor": {
+      "latitude": 31.5,
+      "longitude": 35.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mrtvé moře",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q23883",
+        "https://en.wikipedia.org/wiki/Dead_Sea"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-mount-fuji",
+    "continent": "asia",
+    "name": "Mount Fuji",
+    "featureType": "volcano",
+    "locationLabel": "Japan",
+    "anchor": {
+      "latitude": 35.3606,
+      "longitude": 138.7274,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Fudži",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.438 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "asia-mount-bromo",
+    "continent": "asia",
+    "name": "Mount Bromo",
+    "featureType": "volcano",
+    "locationLabel": "Indonesia",
+    "anchor": {
+      "latitude": -7.9425,
+      "longitude": 112.953,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Bromo",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q679590",
+        "https://en.wikipedia.org/wiki/Mount_Bromo"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.116 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "asia-ha-long-bay",
+    "continent": "asia",
+    "name": "Ha Long Bay",
+    "featureType": "bay",
+    "locationLabel": "Vietnam",
+    "anchor": {
+      "latitude": 20.91,
+      "longitude": 107.18,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Zátoka Ha Long",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q190128",
+        "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-zhangjiajie-sandstone-pillars",
+    "continent": "asia",
+    "name": "Zhangjiajie Sandstone Pillars",
+    "featureType": "geological_formation",
+    "locationLabel": "China",
+    "anchor": {
+      "latitude": 29.33,
+      "longitude": 110.48,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Pískovcové věže Čang-ťia-ťie",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4187",
+        "https://en.wikipedia.org/wiki/Wulingyuan"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-borneo-rainforest",
+    "continent": "asia",
+    "name": "Borneo Rainforest",
+    "featureType": "forest_region",
+    "locationLabel": "Indonesia, Malaysia, Brunei",
+    "anchor": {
+      "latitude": 1.0,
+      "longitude": 114.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Deštný les na Borneu",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2913503",
+        "https://en.wikipedia.org/wiki/Borneo_lowland_rain_forests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 338.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-sundarbans-mangrove-forest",
+    "continent": "asia",
+    "name": "Sundarbans Mangrove Forest",
+    "featureType": "forest",
+    "locationLabel": "Bangladesh, India",
+    "anchor": {
+      "latitude": 21.96,
+      "longitude": 89.15,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mangrovový les Sundarbans",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Sundarbans); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "asia-komodo-islands",
+    "continent": "asia",
+    "name": "Komodo Islands",
+    "featureType": "island_group",
+    "locationLabel": "Indonesia",
+    "anchor": {
+      "latitude": -8.58,
+      "longitude": 119.48,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Komodské ostrovy",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4520",
+        "https://en.wikipedia.org/wiki/Komodo_National_Park"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 13.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "asia-socotra-island",
+    "continent": "asia",
+    "name": "Socotra Island",
+    "featureType": "island",
+    "locationLabel": "Yemen",
+    "anchor": {
+      "latitude": 12.5,
+      "longitude": 53.9,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sokotra",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Socotra); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-sahara-desert",
+    "continent": "africa",
+    "name": "Sahara Desert",
+    "featureType": "desert",
+    "locationLabel": "North Africa",
+    "anchor": {
+      "latitude": 24.1,
+      "longitude": 11.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sahara",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SAHARA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-sahel",
+    "continent": "africa",
+    "name": "Sahel",
+    "featureType": "grassland",
+    "locationLabel": "Belt south of the Sahara",
+    "anchor": {
+      "latitude": 14.4,
+      "longitude": 2.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sahel",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SAHEL); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-atlas-mountains",
+    "continent": "africa",
+    "name": "Atlas Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Morocco, Algeria, Tunisia",
+    "anchor": {
+      "latitude": 31.4,
+      "longitude": -6.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Atlas",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ATLAS MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-ahaggar-mountains",
+    "continent": "africa",
+    "name": "Ahaggar Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Algeria",
+    "anchor": {
+      "latitude": 23.0,
+      "longitude": 5.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Ahaggar",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q26399",
+        "https://en.wikipedia.org/wiki/Hoggar_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 32.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-ethiopian-highlands",
+    "continent": "africa",
+    "name": "Ethiopian Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Ethiopia",
+    "anchor": {
+      "latitude": 10.0,
+      "longitude": 38.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Etiopská vysočina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ETHIOPIAN HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-simien-mountains",
+    "continent": "africa",
+    "name": "Simien Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Ethiopia",
+    "anchor": {
+      "latitude": 13.25,
+      "longitude": 38.1,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Pohoří Simien",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1982017",
+        "https://en.wikipedia.org/wiki/Simien_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 45.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-danakil-depression",
+    "continent": "africa",
+    "name": "Danakil Depression",
+    "featureType": "depression",
+    "locationLabel": "Ethiopia, Eritrea, Djibouti",
+    "anchor": {
+      "latitude": 14.0,
+      "longitude": 40.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Danakilská proláklina",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q14213070",
+        "https://en.wikipedia.org/wiki/Danakil_Depression"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 29.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-great-rift-valley",
+    "continent": "africa",
+    "name": "Great Rift Valley",
+    "featureType": "rift_valley",
+    "locationLabel": "Eastern Africa",
+    "anchor": {
+      "latitude": 0.2,
+      "longitude": 36.3,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velká příkopová propadlina",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q81591",
+        "https://en.wikipedia.org/wiki/Great_Rift_Valley"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 40.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-congo-rainforest",
+    "continent": "africa",
+    "name": "Congo Rainforest",
+    "featureType": "forest_region",
+    "locationLabel": "Central Africa",
+    "anchor": {
+      "latitude": 0.2,
+      "longitude": 22.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Konžský deštný les",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3079079",
+        "https://en.wikipedia.org/wiki/Congolian_rainforests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 138.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-serengeti-plains",
+    "continent": "africa",
+    "name": "Serengeti Plains",
+    "featureType": "plain",
+    "locationLabel": "Tanzania, Kenya",
+    "anchor": {
+      "latitude": -2.3,
+      "longitude": 34.8,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Serengetské pláně",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Serengeti Plains); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-ngorongoro-crater",
+    "continent": "africa",
+    "name": "Ngorongoro Crater",
+    "featureType": "caldera",
+    "locationLabel": "Tanzania",
+    "anchor": {
+      "latitude": -3.21,
+      "longitude": 35.49,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Kráter Ngorongoro",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1217726",
+        "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-mount-kilimanjaro",
+    "continent": "africa",
+    "name": "Mount Kilimanjaro",
+    "featureType": "mountain",
+    "locationLabel": "Tanzania",
+    "anchor": {
+      "latitude": -3.0674,
+      "longitude": 37.3556,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Kilimandžáro",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.961 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "africa-mount-kenya",
+    "continent": "africa",
+    "name": "Mount Kenya",
+    "featureType": "mountain",
+    "locationLabel": "Kenya",
+    "anchor": {
+      "latitude": -0.1521,
+      "longitude": 37.3084,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Hora Keňa",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.968 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "africa-virunga-mountains",
+    "continent": "africa",
+    "name": "Virunga Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "DR Congo, Rwanda, Uganda",
+    "anchor": {
+      "latitude": -1.4,
+      "longitude": 29.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Pohoří Virunga",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q751607",
+        "https://en.wikipedia.org/wiki/Virunga_Mountains"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-okavango-delta",
+    "continent": "africa",
+    "name": "Okavango Delta",
+    "featureType": "delta",
+    "locationLabel": "Botswana",
+    "anchor": {
+      "latitude": -19.35,
+      "longitude": 22.8,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Delta Okavanga",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q650872",
+        "https://en.wikipedia.org/wiki/Okavango_Delta"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 11.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-kalahari-desert",
+    "continent": "africa",
+    "name": "Kalahari Desert",
+    "featureType": "desert",
+    "locationLabel": "Southern Africa",
+    "anchor": {
+      "latitude": -23.0,
+      "longitude": 23.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Kalahari",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (KALAHARI DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-namib-desert",
+    "continent": "africa",
+    "name": "Namib Desert",
+    "featureType": "desert",
+    "locationLabel": "Namibia",
+    "anchor": {
+      "latitude": -24.5,
+      "longitude": 15.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Namib",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NAMIB DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-drakensberg-mountains",
+    "continent": "africa",
+    "name": "Drakensberg Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "South Africa, Lesotho",
+    "anchor": {
+      "latitude": -29.3,
+      "longitude": 29.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Dračí hory",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DRAKENSBERG); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "africa-victoria-falls",
+    "continent": "africa",
+    "name": "Victoria Falls",
+    "featureType": "waterfall",
+    "locationLabel": "Zambia, Zimbabwe",
+    "anchor": {
+      "latitude": -17.9243,
+      "longitude": 25.8572,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Viktoriiny vodopády",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.624 km; ne_10m_geography_regions_points. Seed retained."
+    }
+  },
+  {
+    "id": "africa-lake-victoria",
+    "continent": "africa",
+    "name": "Lake Victoria",
+    "featureType": "lake",
+    "locationLabel": "Uganda, Kenya, Tanzania",
+    "anchor": {
+      "latitude": -1.0,
+      "longitude": 33.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Viktoriino jezero",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5505",
+        "https://en.wikipedia.org/wiki/Lake_Victoria"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 0.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-lake-tanganyika",
+    "continent": "africa",
+    "name": "Lake Tanganyika",
+    "featureType": "lake",
+    "locationLabel": "East Africa",
+    "anchor": {
+      "latitude": -6.3,
+      "longitude": 29.7,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Jezero Tanganika",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5511",
+        "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 31.4 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-table-mountain",
+    "continent": "africa",
+    "name": "Table Mountain",
+    "featureType": "mountain",
+    "locationLabel": "South Africa",
+    "anchor": {
+      "latitude": -33.9628,
+      "longitude": 18.4032,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Stolová hora",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q213360",
+        "https://en.wikipedia.org/wiki/Table_Mountain"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.954 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "africa-cape-of-good-hope",
+    "continent": "africa",
+    "name": "Cape of Good Hope",
+    "featureType": "cape",
+    "locationLabel": "South Africa",
+    "anchor": {
+      "latitude": -34.358055555556,
+      "longitude": 18.471944444444,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Mys Dobré naděje",
+    "geoReview": {
+      "status": "corrected_source_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4092",
+        "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point"
+      ],
+      "notes": "Corrected Cape Point / Cape of Good Hope conflation to the Cape of Good Hope headland coordinate; public coordinate precision is not a survey claim."
+    }
+  },
+  {
+    "id": "africa-tsingy-de-bemaraha",
+    "continent": "africa",
+    "name": "Tsingy de Bemaraha",
+    "featureType": "geological_formation",
+    "locationLabel": "Madagascar",
+    "anchor": {
+      "latitude": -18.65,
+      "longitude": 44.72,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Tsingy de Bemaraha",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1405154",
+        "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "africa-madagascar-eastern-rainforests",
+    "continent": "africa",
+    "name": "Madagascar Eastern Rainforests",
+    "featureType": "forest_region",
+    "locationLabel": "Madagascar",
+    "anchor": {
+      "latitude": -18.5,
+      "longitude": 49.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Deštné lesy východního Madagaskaru",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q3079260",
+        "https://en.wikipedia.org/wiki/Madagascar_lowland_forests"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 153.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-rocky-mountains",
+    "continent": "northAmerica",
+    "name": "Rocky Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Canada, USA",
+    "anchor": {
+      "latitude": 42.0,
+      "longitude": -110.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Skalnaté hory",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ROCKY MOUNTAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-appalachian-mountains",
+    "continent": "northAmerica",
+    "name": "Appalachian Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "USA, Canada",
+    "anchor": {
+      "latitude": 38.5,
+      "longitude": -80.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Appalačské pohoří",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (APPALACHIAN MTS.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-sierra-nevada-mountains",
+    "continent": "northAmerica",
+    "name": "Sierra Nevada Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "USA",
+    "anchor": {
+      "latitude": 37.5,
+      "longitude": -119.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sierra Nevada",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SIERRA NEVADA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-cascade-range",
+    "continent": "northAmerica",
+    "name": "Cascade Range",
+    "featureType": "mountain_range",
+    "locationLabel": "USA, Canada",
+    "anchor": {
+      "latitude": 45.5,
+      "longitude": -121.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Kaskádové pohoří",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CASCADE RANGE); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-alaska-range",
+    "continent": "northAmerica",
+    "name": "Alaska Range",
+    "featureType": "mountain_range",
+    "locationLabel": "Alaska, USA",
+    "anchor": {
+      "latitude": 63.1,
+      "longitude": -151.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Aljašské hory",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALASKA RANGE); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-great-plains",
+    "continent": "northAmerica",
+    "name": "Great Plains",
+    "featureType": "plain",
+    "locationLabel": "USA, Canada",
+    "anchor": {
+      "latitude": 41.0,
+      "longitude": -101.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velké planiny",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GREAT PLAINS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-canadian-shield",
+    "continent": "northAmerica",
+    "name": "Canadian Shield",
+    "featureType": "geological_region",
+    "locationLabel": "Canada",
+    "anchor": {
+      "latitude": 52.0,
+      "longitude": -76.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Kanadský štít",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CANADIAN SHIELD); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-greenland-ice-sheet",
+    "continent": "northAmerica",
+    "name": "Greenland Ice Sheet",
+    "featureType": "ice_sheet",
+    "locationLabel": "Greenland",
+    "anchor": {
+      "latitude": 72.0,
+      "longitude": -46.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Grónský ledový štít",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Greenland Ice Sheet); ne_10m_glaciated_areas. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-canadian-arctic-archipelago",
+    "continent": "northAmerica",
+    "name": "Canadian Arctic Archipelago",
+    "featureType": "island_group",
+    "locationLabel": "Northern Canada",
+    "anchor": {
+      "latitude": 75.0,
+      "longitude": -97.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Kanadské Arktické souostroví",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ARCTIC ARCHIPELAGO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-great-lakes",
+    "continent": "northAmerica",
+    "name": "Great Lakes",
+    "featureType": "lake_system",
+    "locationLabel": "USA, Canada",
+    "anchor": {
+      "latitude": 45.8,
+      "longitude": -84.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velká jezera",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7347",
+        "https://en.wikipedia.org/wiki/Great_Lakes"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 39.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-grand-canyon",
+    "continent": "northAmerica",
+    "name": "Grand Canyon",
+    "featureType": "canyon",
+    "locationLabel": "Arizona, USA",
+    "anchor": {
+      "latitude": 36.1,
+      "longitude": -112.1,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Grand Canyon",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Grand Canyon); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-yellowstone-caldera",
+    "continent": "northAmerica",
+    "name": "Yellowstone Caldera",
+    "featureType": "caldera",
+    "locationLabel": "Wyoming and neighboring states, USA",
+    "anchor": {
+      "latitude": 44.43,
+      "longitude": -110.67,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Yellowstonská kaldera",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q650836",
+        "https://en.wikipedia.org/wiki/Yellowstone_Caldera"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 4.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-yosemite-valley",
+    "continent": "northAmerica",
+    "name": "Yosemite Valley",
+    "featureType": "valley",
+    "locationLabel": "California, USA",
+    "anchor": {
+      "latitude": 37.73,
+      "longitude": -119.63,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Yosemitské údolí",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1996389",
+        "https://en.wikipedia.org/wiki/Yosemite_Valley"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.683 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "north-america-niagara-falls",
+    "continent": "northAmerica",
+    "name": "Niagara Falls",
+    "featureType": "waterfall",
+    "locationLabel": "USA, Canada",
+    "anchor": {
+      "latitude": 43.0799,
+      "longitude": -79.0747,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Niagarské vodopády",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q34221",
+        "https://en.wikipedia.org/wiki/Niagara_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.301 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "north-america-death-valley",
+    "continent": "northAmerica",
+    "name": "Death Valley",
+    "featureType": "valley",
+    "locationLabel": "California, USA",
+    "anchor": {
+      "latitude": 36.25,
+      "longitude": -116.83,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Údolí smrti",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q118388",
+        "https://en.wikipedia.org/wiki/Death_Valley"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 23.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-sonoran-desert",
+    "continent": "northAmerica",
+    "name": "Sonoran Desert",
+    "featureType": "desert",
+    "locationLabel": "USA, Mexico",
+    "anchor": {
+      "latitude": 32.0,
+      "longitude": -112.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sonorská poušť",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (SONORAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-mojave-desert",
+    "continent": "northAmerica",
+    "name": "Mojave Desert",
+    "featureType": "desert",
+    "locationLabel": "USA",
+    "anchor": {
+      "latitude": 35.0,
+      "longitude": -116.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mohavská poušť",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q184355",
+        "https://en.wikipedia.org/wiki/Mojave_Desert"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 47.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-chihuahuan-desert",
+    "continent": "northAmerica",
+    "name": "Chihuahuan Desert",
+    "featureType": "desert",
+    "locationLabel": "USA, Mexico",
+    "anchor": {
+      "latitude": 29.0,
+      "longitude": -105.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Čivavská poušť",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CHIHUAHUAN DESERT); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-everglades",
+    "continent": "northAmerica",
+    "name": "Everglades",
+    "featureType": "wetland",
+    "locationLabel": "Florida, USA",
+    "anchor": {
+      "latitude": 25.6,
+      "longitude": -80.7,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mokřady Everglades",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q597281",
+        "https://en.wikipedia.org/wiki/Everglades"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 44.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-redwood-forests",
+    "continent": "northAmerica",
+    "name": "Redwood Forests",
+    "featureType": "forest",
+    "locationLabel": "California, USA",
+    "anchor": {
+      "latitude": 41.2,
+      "longitude": -124.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sekvojové lesy",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q63863168",
+        "https://en.wikipedia.org/wiki/Redwood_National_and_State_Parks"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 19.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-copper-canyon",
+    "continent": "northAmerica",
+    "name": "Copper Canyon",
+    "featureType": "canyon",
+    "locationLabel": "Mexico",
+    "anchor": {
+      "latitude": 27.5,
+      "longitude": -107.7,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Měděný kaňon",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q674485",
+        "https://en.wikipedia.org/wiki/Copper_Canyon"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 6.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "north-america-yucatan-peninsula",
+    "continent": "northAmerica",
+    "name": "Yucatán Peninsula",
+    "featureType": "peninsula",
+    "locationLabel": "Mexico, Belize, Guatemala",
+    "anchor": {
+      "latitude": 20.2,
+      "longitude": -89.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Yucatánský poloostrov",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PEN. DE YUCATÁN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "north-america-great-blue-hole",
+    "continent": "northAmerica",
+    "name": "Great Blue Hole",
+    "featureType": "marine_formation",
+    "locationLabel": "Belize",
+    "anchor": {
+      "latitude": 17.315,
+      "longitude": -87.535,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Velká modrá díra",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q86486",
+        "https://en.wikipedia.org/wiki/Great_Blue_Hole"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.086 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "north-america-monteverde-cloud-forest",
+    "continent": "northAmerica",
+    "name": "Monteverde Cloud Forest",
+    "featureType": "forest",
+    "locationLabel": "Costa Rica",
+    "anchor": {
+      "latitude": 10.3,
+      "longitude": -84.8,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Mlžný les Monteverde",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q864538",
+        "https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.398 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "north-america-pitons-of-saint-lucia",
+    "continent": "northAmerica",
+    "name": "Pitons of Saint Lucia",
+    "featureType": "mountain",
+    "locationLabel": "Saint Lucia",
+    "anchor": {
+      "latitude": 13.81,
+      "longitude": -61.06,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Pitony na Svaté Lucii",
+    "geoReview": {
+      "status": "pending",
+      "sources": [],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending."
+    }
+  },
+  {
+    "id": "south-america-andes-mountains",
+    "continent": "southAmerica",
+    "name": "Andes Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Western South America",
+    "anchor": {
+      "latitude": -8.6,
+      "longitude": -76.3,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Andy",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ANDES); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-amazon-rainforest",
+    "continent": "southAmerica",
+    "name": "Amazon Rainforest",
+    "featureType": "forest_region",
+    "locationLabel": "Northern South America",
+    "anchor": {
+      "latitude": -3.1,
+      "longitude": -62.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Amazonský deštný les",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q177567",
+        "https://en.wikipedia.org/wiki/Amazon_rainforest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 218.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "south-america-pampas",
+    "continent": "southAmerica",
+    "name": "Pampas",
+    "featureType": "grassland",
+    "locationLabel": "Argentina, Uruguay, Brazil",
+    "anchor": {
+      "latitude": -35.0,
+      "longitude": -61.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Pampy",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PAMPAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-brazilian-highlands",
+    "continent": "southAmerica",
+    "name": "Brazilian Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Brazil",
+    "anchor": {
+      "latitude": -18.0,
+      "longitude": -46.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Brazilská vysočina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (BRAZILIAN HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-galapagos-islands",
+    "continent": "southAmerica",
+    "name": "Galápagos Islands",
+    "featureType": "island_group",
+    "locationLabel": "Ecuador",
+    "anchor": {
+      "latitude": -0.7,
+      "longitude": -90.3,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Galapágy",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ARCHIPIÉLAGO DE COLÓN); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-atacama-desert",
+    "continent": "southAmerica",
+    "name": "Atacama Desert",
+    "featureType": "desert",
+    "locationLabel": "Chile, Peru",
+    "anchor": {
+      "latitude": -23.4,
+      "longitude": -68.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Poušť Atacama",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (DESIERTO DE ATACAMA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-patagonia",
+    "continent": "southAmerica",
+    "name": "Patagonia",
+    "featureType": "geographic_region",
+    "locationLabel": "Argentina, Chile",
+    "anchor": {
+      "latitude": -46.0,
+      "longitude": -70.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Patagonie",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PATAGONIA); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-guiana-highlands",
+    "continent": "southAmerica",
+    "name": "Guiana Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Venezuela, Guyana, Brazil and neighbors",
+    "anchor": {
+      "latitude": 5.0,
+      "longitude": -61.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Guyanská vysočina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GUIANA SHIELD); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-gran-chaco",
+    "continent": "southAmerica",
+    "name": "Gran Chaco",
+    "featureType": "plain",
+    "locationLabel": "Paraguay, Bolivia, Argentina, Brazil",
+    "anchor": {
+      "latitude": -22.0,
+      "longitude": -61.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Gran Chaco",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (GRAN CHACO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-llanos",
+    "continent": "southAmerica",
+    "name": "Llanos",
+    "featureType": "grassland",
+    "locationLabel": "Venezuela, Colombia",
+    "anchor": {
+      "latitude": 7.0,
+      "longitude": -68.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Llanos",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (LLANOS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-cerrado-savanna",
+    "continent": "southAmerica",
+    "name": "Cerrado Savanna",
+    "featureType": "savanna",
+    "locationLabel": "Brazil and neighboring countries",
+    "anchor": {
+      "latitude": -15.0,
+      "longitude": -48.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Savana Cerrado",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q278512",
+        "https://en.wikipedia.org/wiki/Cerrado"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 115.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "south-america-pantanal-wetlands",
+    "continent": "southAmerica",
+    "name": "Pantanal Wetlands",
+    "featureType": "wetland",
+    "locationLabel": "Brazil, Bolivia, Paraguay",
+    "anchor": {
+      "latitude": -17.7,
+      "longitude": -56.9,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mokřady Pantanal",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (PANTANAL); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-caatinga",
+    "continent": "southAmerica",
+    "name": "Caatinga",
+    "featureType": "dry_forest",
+    "locationLabel": "Northeastern Brazil",
+    "anchor": {
+      "latitude": -9.0,
+      "longitude": -40.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Caatinga",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (CAATINGAS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-atlantic-forest",
+    "continent": "southAmerica",
+    "name": "Atlantic Forest",
+    "featureType": "forest_region",
+    "locationLabel": "Eastern Brazil and neighbors",
+    "anchor": {
+      "latitude": -23.7,
+      "longitude": -46.6,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Atlantský les",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q477047",
+        "https://en.wikipedia.org/wiki/Atlantic_Forest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 1108.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "south-america-altiplano-plateau",
+    "continent": "southAmerica",
+    "name": "Altiplano Plateau",
+    "featureType": "plateau",
+    "locationLabel": "Bolivia, Peru, Chile, Argentina",
+    "anchor": {
+      "latitude": -17.5,
+      "longitude": -67.5,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Náhorní plošina Altiplano",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (ALTIPLANO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-lake-titicaca",
+    "continent": "southAmerica",
+    "name": "Lake Titicaca",
+    "featureType": "lake",
+    "locationLabel": "Peru, Bolivia",
+    "anchor": {
+      "latitude": -15.9,
+      "longitude": -69.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Jezero Titicaca",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q35342",
+        "https://en.wikipedia.org/wiki/Lake_Titicaca"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 15.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "south-america-salar-de-uyuni",
+    "continent": "southAmerica",
+    "name": "Salar de Uyuni",
+    "featureType": "salt_flat",
+    "locationLabel": "Bolivia",
+    "anchor": {
+      "latitude": -20.13,
+      "longitude": -67.49,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Solná pláň Uyuni",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Salar de Uyuni); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-aconcagua",
+    "continent": "southAmerica",
+    "name": "Aconcagua",
+    "featureType": "mountain",
+    "locationLabel": "Argentina",
+    "anchor": {
+      "latitude": -32.6532,
+      "longitude": -70.0109,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Aconcagua",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.535 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "south-america-mount-roraima",
+    "continent": "southAmerica",
+    "name": "Mount Roraima",
+    "featureType": "mountain",
+    "locationLabel": "Venezuela, Brazil, Guyana",
+    "anchor": {
+      "latitude": 5.14,
+      "longitude": -60.76,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Hora Roraima",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.470 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "south-america-angel-falls",
+    "continent": "southAmerica",
+    "name": "Angel Falls",
+    "featureType": "waterfall",
+    "locationLabel": "Venezuela",
+    "anchor": {
+      "latitude": 5.97,
+      "longitude": -62.54,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Salto Ángel",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q80299",
+        "https://en.wikipedia.org/wiki/Angel_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.418 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "south-america-iguazu-falls",
+    "continent": "southAmerica",
+    "name": "Iguazú Falls",
+    "featureType": "waterfall",
+    "locationLabel": "Argentina, Brazil",
+    "anchor": {
+      "latitude": -25.7,
+      "longitude": -54.44,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Vodopády Iguazú",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q36332",
+        "https://en.wikipedia.org/wiki/Iguazu_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.622 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "south-america-torres-del-paine",
+    "continent": "southAmerica",
+    "name": "Torres del Paine",
+    "featureType": "mountain_massif",
+    "locationLabel": "Chile",
+    "anchor": {
+      "latitude": -50.94,
+      "longitude": -73.4,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Torres del Paine",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q930366",
+        "https://en.wikipedia.org/wiki/Cordillera_Paine"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 28.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "south-america-perito-moreno-glacier",
+    "continent": "southAmerica",
+    "name": "Perito Moreno Glacier",
+    "featureType": "glacier",
+    "locationLabel": "Argentina",
+    "anchor": {
+      "latitude": -50.5,
+      "longitude": -73.14,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Ledovec Perito Moreno",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q367943",
+        "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier"
+      ],
+      "notes": "Named Wikimedia coordinates within 1.136 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "south-america-tierra-del-fuego",
+    "continent": "southAmerica",
+    "name": "Tierra del Fuego",
+    "featureType": "island_region",
+    "locationLabel": "Argentina, Chile",
+    "anchor": {
+      "latitude": -54.6,
+      "longitude": -68.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Ohňová země",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (TIERRA DEL FUEGO); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "south-america-kaieteur-falls",
+    "continent": "southAmerica",
+    "name": "Kaieteur Falls",
+    "featureType": "waterfall",
+    "locationLabel": "Guyana",
+    "anchor": {
+      "latitude": 5.17,
+      "longitude": -59.48,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Kaieteurovy vodopády",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q38120",
+        "https://en.wikipedia.org/wiki/Kaieteur_Falls"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.937 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "oceania-great-barrier-reef",
+    "continent": "oceania",
+    "name": "Great Barrier Reef",
+    "featureType": "reef",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -18.3,
+      "longitude": 147.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velký bariérový útes",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7343",
+        "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 271.1 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-australian-outback",
+    "continent": "oceania",
+    "name": "Australian Outback",
+    "featureType": "geographic_region",
+    "locationLabel": "Interior Australia",
+    "anchor": {
+      "latitude": -24.0,
+      "longitude": 134.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Australské vnitrozemí",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q569073",
+        "https://en.wikipedia.org/wiki/Outback"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 419.7 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-great-dividing-range",
+    "continent": "oceania",
+    "name": "Great Dividing Range",
+    "featureType": "mountain_range",
+    "locationLabel": "Eastern Australia",
+    "anchor": {
+      "latitude": -28.0,
+      "longitude": 150.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velké předělové pohoří",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q192583",
+        "https://en.wikipedia.org/wiki/Great_Dividing_Range"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 447.6 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-uluru-ayers-rock",
+    "continent": "oceania",
+    "name": "Uluru (Ayers Rock)",
+    "featureType": "rock_formation",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -25.3444,
+      "longitude": 131.0369,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Uluru",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.114 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "oceania-kata-tjuta-the-olgas",
+    "continent": "oceania",
+    "name": "Kata Tjuta (The Olgas)",
+    "featureType": "rock_formation",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -25.3,
+      "longitude": 130.73,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Kata Tjuta",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q279980",
+        "https://en.wikipedia.org/wiki/Kata_Tjuta"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-daintree-rainforest",
+    "continent": "oceania",
+    "name": "Daintree Rainforest",
+    "featureType": "forest",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -16.2,
+      "longitude": 145.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Deštný les Daintree",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5209517",
+        "https://en.wikipedia.org/wiki/Daintree_Rainforest"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 0.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-kakadu-wetlands",
+    "continent": "oceania",
+    "name": "Kakadu Wetlands",
+    "featureType": "wetland",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -12.8,
+      "longitude": 132.8,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Mokřady Kakadu",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q189657",
+        "https://en.wikipedia.org/wiki/Kakadu_National_Park"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 38.0 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-blue-mountains",
+    "continent": "oceania",
+    "name": "Blue Mountains",
+    "featureType": "mountain_range",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -33.7,
+      "longitude": 150.3,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Modré hory",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Blue Mts.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "oceania-twelve-apostles",
+    "continent": "oceania",
+    "name": "Twelve Apostles",
+    "featureType": "coastal_formation",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -38.665,
+      "longitude": 143.104,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Dvanáct apoštolů",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q475623",
+        "https://en.wikipedia.org/wiki/The_Twelve_Apostles_%28Victoria%29"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 5.5 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-kgari-fraser-island",
+    "continent": "oceania",
+    "name": "K’gari (Fraser Island)",
+    "featureType": "island",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -25.2,
+      "longitude": 153.18,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "K’gari (Fraserův ostrov)",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (Fraser I.); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "oceania-ningaloo-reef",
+    "continent": "oceania",
+    "name": "Ningaloo Reef",
+    "featureType": "reef",
+    "locationLabel": "Australia",
+    "anchor": {
+      "latitude": -22.3,
+      "longitude": 113.9,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Útes Ningaloo",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1541665",
+        "https://en.wikipedia.org/wiki/Ningaloo_Coast"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 56.2 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-southern-alps",
+    "continent": "oceania",
+    "name": "Southern Alps",
+    "featureType": "mountain_range",
+    "locationLabel": "New Zealand",
+    "anchor": {
+      "latitude": -42.5,
+      "longitude": 171.0,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Jižní Alpy",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q206650",
+        "https://en.wikipedia.org/wiki/Southern_Alps"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 100.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-milford-sound-piopiotahi",
+    "continent": "oceania",
+    "name": "Milford Sound / Piopiotahi",
+    "featureType": "fjord",
+    "locationLabel": "New Zealand",
+    "anchor": {
+      "latitude": -44.67,
+      "longitude": 167.93,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Fjord Milford / Piopiotahi",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q187197",
+        "https://en.wikipedia.org/wiki/Milford_Sound"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 7.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-aoraki-mount-cook",
+    "continent": "oceania",
+    "name": "Aoraki / Mount Cook",
+    "featureType": "mountain",
+    "locationLabel": "New Zealand",
+    "anchor": {
+      "latitude": -43.595,
+      "longitude": 170.141,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Aoraki / Mount Cook",
+    "geoReview": {
+      "status": "natural_earth_point_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Named Natural Earth landmark/elevation point within 0.074 km; ne_10m_geography_regions_elevation_points. Seed retained."
+    }
+  },
+  {
+    "id": "oceania-tongariro-volcanic-plateau",
+    "continent": "oceania",
+    "name": "Tongariro Volcanic Plateau",
+    "featureType": "plateau",
+    "locationLabel": "New Zealand",
+    "anchor": {
+      "latitude": -39.13,
+      "longitude": 175.65,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Sopečná plošina Tongariro",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (N.I. Volcanic Plateau); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "oceania-lake-taupo",
+    "continent": "oceania",
+    "name": "Lake Taupō",
+    "featureType": "lake",
+    "locationLabel": "New Zealand",
+    "anchor": {
+      "latitude": -38.8,
+      "longitude": 175.9,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Jezero Taupō",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q199903",
+        "https://en.wikipedia.org/wiki/Lake_Taup%C5%8D"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 2.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-new-guinea-highlands",
+    "continent": "oceania",
+    "name": "New Guinea Highlands",
+    "featureType": "highland_region",
+    "locationLabel": "Papua New Guinea, Indonesia",
+    "anchor": {
+      "latitude": -5.0,
+      "longitude": 141.4,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Novoguinejská vysočina",
+    "geoReview": {
+      "status": "natural_earth_area_checked",
+      "sources": [
+        "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/"
+      ],
+      "notes": "Anchor inside named cartographic feature (NEW GUINEA HIGHLANDS); ne_10m_geography_regions_polys. Natural Earth boundaries are generalized, not authoritative surveyed boundaries."
+    }
+  },
+  {
+    "id": "oceania-raja-ampat-islands",
+    "continent": "oceania",
+    "name": "Raja Ampat Islands",
+    "featureType": "island_group",
+    "locationLabel": "Indonesian Papua",
+    "anchor": {
+      "latitude": -0.45,
+      "longitude": 130.6,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Souostroví Raja Ampat",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q15088317",
+        "https://en.wikipedia.org/wiki/Raja_Ampat_Islands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 25.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-mount-yasur",
+    "continent": "oceania",
+    "name": "Mount Yasur",
+    "featureType": "volcano",
+    "locationLabel": "Vanuatu",
+    "anchor": {
+      "latitude": -19.53,
+      "longitude": 169.45,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Sopka Yasur",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q392766",
+        "https://en.wikipedia.org/wiki/Mount_Yasur"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.949 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  },
+  {
+    "id": "oceania-new-caledonian-lagoons",
+    "continent": "oceania",
+    "name": "New Caledonian Lagoons",
+    "featureType": "reef",
+    "locationLabel": "New Caledonia",
+    "anchor": {
+      "latitude": -22.4,
+      "longitude": 166.6,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Laguny Nové Kaledonie",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1330981",
+        "https://en.wikipedia.org/wiki/New_Caledonian_barrier_reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 305.3 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-bora-bora-lagoon",
+    "continent": "oceania",
+    "name": "Bora Bora Lagoon",
+    "featureType": "lagoon",
+    "locationLabel": "French Polynesia",
+    "anchor": {
+      "latitude": -16.5,
+      "longitude": -151.7,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Laguna Bora Bora",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q183113",
+        "https://en.wikipedia.org/wiki/Bora_Bora"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 3.8 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-rock-islands",
+    "continent": "oceania",
+    "name": "Rock Islands",
+    "featureType": "island_group",
+    "locationLabel": "Palau",
+    "anchor": {
+      "latitude": 7.2,
+      "longitude": 134.35,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Skalnaté ostrovy Palau",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1068224",
+        "https://en.wikipedia.org/wiki/Rock_Islands"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 5.6 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-to-sua-ocean-trench",
+    "continent": "oceania",
+    "name": "To-Sua Ocean Trench",
+    "featureType": "geological_formation",
+    "locationLabel": "Samoa",
+    "anchor": {
+      "latitude": -14.04392,
+      "longitude": -171.56229,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Přírodní bazén To Sua",
+    "geoReview": {
+      "status": "corrected_official_map_checked",
+      "sources": [
+        "https://www.samoa.travel/plan-book/activities/to-sua-ocean-trench/"
+      ],
+      "notes": "Samoa Tourism Authority listing embeds its location map at -14.04392, -171.56229, beside Lotofaga on the south coast of Upolu. Supplied inland/eastern anchor corrected; map coordinate is not a survey claim."
+    }
+  },
+  {
+    "id": "oceania-great-sea-reef",
+    "continent": "oceania",
+    "name": "Great Sea Reef",
+    "featureType": "reef",
+    "locationLabel": "Fiji",
+    "anchor": {
+      "latitude": -16.6,
+      "longitude": 179.2,
+      "kind": "representative"
+    },
+    "photo": null,
+    "nameCs": "Velký mořský útes na Fidži",
+    "geoReview": {
+      "status": "pending",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5018044",
+        "https://en.wikipedia.org/wiki/Cakaulevu_Reef"
+      ],
+      "notes": "Supplied provisional anchor retained; independent feature extent/coordinate review still pending. Named reference point differs by 43.9 km; a region reference point is not proof that a representative anchor lies within its boundary."
+    }
+  },
+  {
+    "id": "oceania-kilauea-volcano",
+    "continent": "oceania",
+    "name": "Kīlauea Volcano",
+    "featureType": "volcano",
+    "locationLabel": "Hawai‘i, USA",
+    "anchor": {
+      "latitude": 19.421,
+      "longitude": -155.287,
+      "kind": "specific"
+    },
+    "photo": null,
+    "nameCs": "Sopka Kīlauea",
+    "geoReview": {
+      "status": "wikimedia_coordinate_cross_checked",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q188698",
+        "https://en.wikipedia.org/wiki/K%C4%ABlauea"
+      ],
+      "notes": "Named Wikimedia coordinates within 0.027 km. These references may share data; an independent authoritative point audit remains outstanding."
+    }
+  }
+]

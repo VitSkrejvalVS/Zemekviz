@@ -1,0 +1,52 @@
+[
+  {
+    "id": "africa-cape-of-good-hope",
+    "original": {
+      "latitude": -34.357,
+      "longitude": 18.497,
+      "kind": "specific"
+    },
+    "corrected": {
+      "latitude": -34.358055555556,
+      "longitude": 18.471944444444,
+      "kind": "specific"
+    },
+    "reason": "Corrected Cape Point / Cape of Good Hope conflation to the Cape of Good Hope headland coordinate; public coordinate precision is not a survey claim.",
+    "source": [
+      "https://www.wikidata.org/wiki/Q4092",
+      "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point"
+    ]
+  },
+  {
+    "id": "north-america-greenland-ice-sheet",
+    "original": {
+      "latitude": 72.0,
+      "longitude": -42.0,
+      "kind": "representative"
+    },
+    "corrected": {
+      "latitude": 72.0,
+      "longitude": -46.0,
+      "kind": "representative"
+    },
+    "reason": "Representative point moved west inside the same ice sheet and existing North America map window; not a centroid.",
+    "source": "ne_10m_glaciated_areas"
+  },
+  {
+    "id": "oceania-to-sua-ocean-trench",
+    "original": {
+      "latitude": -14.0,
+      "longitude": -171.43,
+      "kind": "specific"
+    },
+    "corrected": {
+      "latitude": -14.04392,
+      "longitude": -171.56229,
+      "kind": "specific"
+    },
+    "reason": "Samoa Tourism Authority listing embeds its location map at -14.04392, -171.56229, beside Lotofaga on the south coast of Upolu. Supplied inland/eastern anchor corrected; map coordinate is not a survey claim.",
+    "source": [
+      "https://www.samoa.travel/plan-book/activities/to-sua-ocean-trench/"
+    ]
+  }
+]

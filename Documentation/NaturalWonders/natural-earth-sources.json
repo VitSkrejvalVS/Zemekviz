@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ne_10m_geography_regions_elevation_points",
+    "version": "5.0.0",
+    "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+    "license": "Public domain"
+  },
+  {
+    "id": "ne_10m_geography_regions_points",
+    "version": "5.0.0",
+    "sha256": "2cf54b21fc684f0f7023886379c7ae9c5c716d8bd4c3ead19050f3a7f53e4f7d",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_points.zip",
+    "license": "Public domain"
+  },
+  {
+    "id": "ne_10m_geography_regions_polys",
+    "version": "5.0.0",
+    "sha256": "cb7b9db200284ed1551f20eacc7f3333e9b5f311c19f7cb2670694529f688682",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_polys.zip",
+    "license": "Public domain"
+  },
+  {
+    "id": "ne_10m_glaciated_areas",
+    "version": "4.1.0",
+    "sha256": "de6ff396ab7eee8cbe2146030cc29278ef67c468e5675c748b1372e241ecbbff",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_glaciated_areas.zip",
+    "license": "Public domain"
+  }
+]
