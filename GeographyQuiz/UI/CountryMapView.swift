@@ -121,8 +121,22 @@ struct CountryMapView: View {
                            offset: displayedCamera.offset, translation: interactive ? translation : .zero)
     }
 
-    private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, scale: Double) {
+    static func seaStripes(in viewport: MapViewport) -> Path {
+        var stripes = Path()
+        for x in stride(from: -viewport.size.height, through: viewport.size.width, by: 10) {
+            stripes.move(to: CGPoint(x: x, y: 0))
+            stripes.addLine(to: CGPoint(x: x + viewport.size.height, y: viewport.size.height))
+        }
+        // Keep stripe spacing in screen points, even while zooming and panning.
+        return stripes.applying(CGAffineTransform(a: 1 / viewport.scale, b: 0, c: 0, d: 1 / viewport.scale,
+                                                 tx: -viewport.origin.x / viewport.scale,
+                                                 ty: -viewport.origin.y / viewport.scale))
+    }
+
+    private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, viewport: MapViewport) {
+        let scale = viewport.scale
         let border = colorScheme == .light ? 1.2 : 0.7
+        let stripes = isSea ? Self.seaStripes(in: viewport) : Path()
         if !isSea { drawLand(map, in: graphics, scale: scale, border: border) }
         // Paint the same smaller-area priority used for taps. A pending sea
         // remains neutral even where it overlaps a filled, larger sea.
@@ -142,7 +156,10 @@ struct CountryMapView: View {
                 graphics.fill(Path(shape.path), with: .color(fill), style: FillStyle(eoFill: true))
             }
             if isSea {
-                graphics.stroke(Path(shape.path), with: .color(Palette.mapBorder), lineWidth: border / scale)
+                var striped = graphics
+                striped.clip(to: Path(shape.path), style: FillStyle(eoFill: true))
+                striped.stroke(stripes, with: .color(Palette.mapBorder.opacity(0.5)), lineWidth: 1 / scale)
+                graphics.stroke(Path(shape.path), with: .color(Palette.mapBorder), lineWidth: 2 / scale)
             }
         }
         if !isSea {
@@ -182,7 +199,7 @@ struct CountryMapView: View {
             graphics.scaleBy(x: scale, y: scale)
             graphics.clip(to: Path(map.clipPath))
             if let tapFeedback {
-                drawTapMap(map, feedback: tapFeedback, in: graphics, scale: scale)
+                drawTapMap(map, feedback: tapFeedback, in: graphics, viewport: viewport)
                 return
             }
             let target = map.shape(for: context.countryID)

@@ -1,5 +1,8 @@
 import CoreGraphics
 import XCTest
+#if !SWIFT_PACKAGE
+import SwiftUI
+#endif
 #if SWIFT_PACKAGE
 @testable import GeographyQuizCore
 #else
@@ -7,6 +10,35 @@ import XCTest
 #endif
 
 final class MapTapTests: XCTestCase {
+#if !SWIFT_PACKAGE
+    func testSeaStripeSpacingStaysConstantThroughZoomAndPan() {
+        for size in [CGSize(width: 390, height: 500), CGSize(width: 1000, height: 600)] {
+            for zoom in [1.0, 4.0, 96.0] {
+                let viewport = MapViewport(bounds: MapBounds(minX: -1, minY: -1, maxX: 1, maxY: 1),
+                                           size: size, zoom: zoom, offset: MapPoint(x: 0.2, y: -0.1))
+                let stripes = CountryMapView.seaStripes(in: viewport).applying(
+                    CGAffineTransform(a: viewport.scale, b: 0, c: 0, d: viewport.scale,
+                                      tx: viewport.origin.x, ty: viewport.origin.y))
+                var starts: [CGPoint] = []
+                stripes.forEach { element in
+                    if case .move(to: let point) = element { starts.append(point) }
+                    if case .line(to: let point) = element {
+                        XCTAssertEqual(point.y, size.height, accuracy: 0.001)
+                        XCTAssertEqual(point.x - starts.last!.x, size.height, accuracy: 0.001)
+                    }
+                }
+                XCTAssertGreaterThan(starts.count, 1)
+                XCTAssertEqual(starts.first!.x, -size.height, accuracy: 0.001)
+                XCTAssertGreaterThanOrEqual(starts.last!.x, size.width - 10.001)
+                for (previous, next) in zip(starts, starts.dropFirst()) {
+                    XCTAssertEqual(next.x - previous.x, 10, accuracy: 0.001)
+                    XCTAssertEqual(next.y, 0, accuracy: 0.001)
+                }
+            }
+        }
+    }
+#endif
+
     func testCompletedAreaHighlightPreferenceRestoresFromOlderSavedSettingsAndPersistsOff() throws {
         let name = "MapCompletedHighlightTests.\(UUID().uuidString)"
         let defaults = try XCTUnwrap(UserDefaults(suiteName: name))
