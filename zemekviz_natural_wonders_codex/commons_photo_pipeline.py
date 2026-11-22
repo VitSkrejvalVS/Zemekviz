@@ -21,9 +21,11 @@ import urllib.request
 
 API = 'https://commons.wikimedia.org/w/api.php'
 LICENSES = {
+    'https://creativecommons.org/licenses/by/1.0': ('CC BY 1.0', 'preferred'),
     'https://creativecommons.org/publicdomain/zero/1.0': ('CC0 1.0', 'preferred'),
     'https://creativecommons.org/licenses/by/4.0': ('CC BY 4.0', 'preferred'),
     'https://creativecommons.org/licenses/by/3.0': ('CC BY 3.0', 'preferred'),
+    'https://creativecommons.org/licenses/by/2.5': ('CC BY 2.5', 'preferred'),
     'https://creativecommons.org/licenses/by/2.0': ('CC BY 2.0', 'preferred'),
     'https://creativecommons.org/licenses/by-sa/4.0': ('CC BY-SA 4.0', 'review-conditions'),
     'https://creativecommons.org/licenses/by-sa/3.0': ('CC BY-SA 3.0', 'review-conditions'),
@@ -68,10 +70,19 @@ def api_request(params):
     url=f'{API}?{urllib.parse.urlencode(params)}'
     return json.loads(get_bytes(url).decode('utf-8'))
 
+def canonical_license_url(value):
+    raw = clean(value).rstrip('/')
+    parsed = urllib.parse.urlsplit(raw)
+    if parsed.hostname == 'creativecommons.org' and parsed.scheme in ('http', 'https'):
+        path = parsed.path.rstrip('/')
+        for url in LICENSES:
+            base = urllib.parse.urlsplit(url).path
+            if path == base or path.startswith(base + '/deed.') or path in (base + '/legalcode', base + '/legalcode.en'):
+                return url
+    return raw
+
 def license_type(meta):
-    raw = clean(meta.get('LicenseUrl')).rstrip('/')
-    if raw.startswith('http://creativecommons.org/'):
-        raw = 'https://' + raw.removeprefix('http://')
+    raw = canonical_license_url(meta.get('LicenseUrl'))
     if raw in LICENSES: return LICENSES[raw]
     name = clean(meta.get('LicenseShortName')).lower()
     if name in ('public domain','pd','public domain mark','pdm'):
@@ -91,7 +102,8 @@ def parse_page(page):
         'thumbnailUrl':ii.get('thumburl') or ii.get('url'),
         'mime':ii.get('thumbmime') or ii.get('mime'),
         'licenseName':lic,
-        'licenseUrl':clean(m.get('LicenseUrl')),
+        'licenseUrl':canonical_license_url(m.get('LicenseUrl')),
+        'attribution':clean(m.get('Attribution')),
         'licenseCategory':status,
         'artist':clean(m.get('Artist')),
         'credit':clean(m.get('Credit')),
@@ -169,6 +181,7 @@ def download(args):
                     if not evidence.startswith('https://'):
                         raise ValueError('A public-domain image without a license URL requires a verified HTTPS rightsEvidenceUrl')
                     data['licenseUrl']=evidence
+                data['licenseName']=chosen.get('publicDomainLabel','Public domain')
             if not data['filePage'] or not data['licenseName'] or not data['thumbnailUrl']:
                 raise ValueError('Missing image license or file URL')
             if not (data['artist'] or data['credit'] or chosen.get('authorVerified')):
@@ -183,19 +196,23 @@ def download(args):
             imagebytes=get_bytes(data['thumbnailUrl'])
             if len(imagebytes)>7_000_000:
                 raise ValueError('Image too large for asset pipeline')
+            digest=hashlib.sha256(imagebytes).hexdigest()
+            if chosen.get('reviewedSha256') and digest != chosen['reviewedSha256']:
+                raise ValueError('Thumbnail changed since visual review; review the new bytes before approval')
             filename=f'{ident}{ext}'
             path=image_dir/filename
             path.write_bytes(imagebytes)
             record={
                 'entryId':ident,'localAsset':f'images/{filename}',
                 'fileTitle':data['fileTitle'],'workTitle':data['workTitle'],
-                'author':data['artist'] or data['credit'] or chosen.get('authorVerified'),
+                'author':data['artist'] or chosen.get('authorVerified') or data['credit'],
+                'attribution':' · '.join(filter(None,[data['attribution'],chosen.get('additionalCredit','')])),
                 'credit':data['credit'],'sourcePage':data['filePage'],
                 'licenseName':data['licenseName'],
                 'licenseUrl':data['licenseUrl'],
                 'changes':'Thumbnail resized by Wikimedia; no additional modifications by downloader',
                 'additionalChanges':chosen.get('additionalChanges','none'),
-                'sha256':hashlib.sha256(imagebytes).hexdigest(),
+                'sha256':digest,
                 'downloadedAtUtc':dt.datetime.now(dt.timezone.utc).isoformat(),
                 'reviewedBy':chosen.get('reviewedBy','not recorded'),
             }

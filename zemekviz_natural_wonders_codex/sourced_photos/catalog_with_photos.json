@@ -43,7 +43,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Dolomites Italy landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-dolomites.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Sella_group_panorama.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Dmitry A. Mottl",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-pyrenees",
@@ -57,7 +64,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Pyrenees Spain landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-pyrenees.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2019_-_Parc_national_des_Pyrenees_-_Gavarnie.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Moahim",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-carpathian-mountains",
@@ -71,7 +85,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Carpathian Mountains Central and Eastern Europe landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-carpathian-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Morskie_oko_o_swicie.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Brainw0rker",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-scandinavian-mountains",
@@ -85,7 +106,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Scandinavian Mountains Norway landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-scandinavian-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ljungdalen_April_2014.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Arild Vågen",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-apennine-mountains",
@@ -99,7 +127,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Apennine Mountains Italy landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-apennine-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Due_corni_teramano.JPG",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Stefano Rosone",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-dinaric-alps",
@@ -113,7 +148,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Dinaric Alps Western Balkans landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-dinaric-alps.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Balkan_mountains_near_the_city_Fo%C4%8Da._Dinaric_Alps_02.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "JukoFF",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-balkan-mountains",
@@ -127,7 +169,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Balkan Mountains Bulgaria landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-balkan-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Stara_planina_06.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "PANJAVISION",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-scottish-highlands",
@@ -141,7 +190,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Scottish Highlands Scotland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-scottish-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beinn_an_Dothaidh_in_morning_sun%2C_Scotland.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Michal Klajban",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-icelandic-highlands",
@@ -155,7 +211,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Icelandic Highlands Iceland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-icelandic-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Iceland_Landscape_4568.JPG",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Manfred Morgner (ka-em-zwei-ein)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-north-european-plain",
@@ -169,7 +232,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "North European Plain Northern and Eastern Europe landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-north-european-plain.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburger_Heide_banner_Zwischen_Schneverdingen_und_Camp_Reinsehlen.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "AxelHH",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-pannonian-basin",
@@ -183,7 +253,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Pannonian Basin Hungary and neighboring countries landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-pannonian-basin.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy_National_Park_kz11.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Krzysztof Ziarnek, Kenraiz",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-ural-mountains",
@@ -197,7 +274,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Ural Mountains Russia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-ural-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%97%D1%8E%D1%80%D0%B0%D1%82%D0%BA%D1%83%D0%BB%D1%8C.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Anastasia",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-black-forest",
@@ -211,7 +295,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Black Forest Germany landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-black-forest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Abondand_track_in_the_Black_Forest_at_north_of_Obertal_Baiersbronn_2020-03-11_03.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Leonhard Lenz",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-biaowieza-forest",
@@ -225,7 +316,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Białowieża Forest Poland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-biaowieza-forest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:7242_June_2021_in_Bia%C5%82owie%C5%BCa_Forest.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Rakoon",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-norwegian-fjords",
@@ -239,7 +337,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Norwegian Fjords Western Norway landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-norwegian-fjords.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_desde_Flydalsjuvet%2C_Noruega%2C_2019-09-07%2C_DD_59.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Diego Delso",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-lofoten-islands",
@@ -253,7 +358,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lofoten Islands Norway landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-lofoten-islands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamn%C3%B8y%2C_Moskenes%C3%B8ya_-_Lofoten_Islands%2C_Norway.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Stch2022",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-white-cliffs-of-dover",
@@ -267,7 +379,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "White Cliffs of Dover England landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-white-cliffs-of-dover.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_02.JPG",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Immanuel Giel",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-cliffs-of-moher",
@@ -281,7 +400,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Cliffs of Moher Ireland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-cliffs-of-moher.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ireland_cliffs_of_moher3_Pumbaa80.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Photograph Tobias Helfrich, March 27th, 2004. Modified by Pumbaa, 09:09, 7 April 2006 (UTC)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-giant-s-causeway",
@@ -295,7 +421,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Giant's Causeway Northern Ireland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-giant-s-causeway.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Panoramic.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Jriley17",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-plitvice-lakes",
@@ -309,7 +442,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Plitvice Lakes Croatia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-plitvice-lakes.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Plitvice_Lakes1.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tesla Delacroix",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-vatnajokull-glacier",
@@ -323,7 +463,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Vatnajökull Glacier Iceland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-vatnajokull-glacier.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_glacier.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "DCheretovich",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-mount-etna",
@@ -337,7 +484,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Etna Sicily landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-mount-etna.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Etna_2024_21.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Cayambe",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-santorini-caldera",
@@ -351,7 +505,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Santorini Caldera Greece landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-santorini-caldera.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Santorini_panoramic_from_the_crater_rim_above_Athinios_port_-_02.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Norbert Nagel",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "europe-danube-delta",
@@ -365,7 +526,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Danube Delta Romania landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/europe-danube-delta.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Danube_Delta_Distributary.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Iryna Bondar",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-himalayas",
@@ -379,7 +547,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Himalayas South Asia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-himalayas.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Himalayas%2C_Nepal.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-mount-everest",
@@ -393,7 +568,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Everest Nepal landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-mount-everest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Everest%2C_Himalayas.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-tibetan-plateau",
@@ -407,7 +589,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Tibetan Plateau China and surrounding regions landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-tibetan-plateau.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_of_the_Tibetan_Plateau.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jan Kranendonk (https://www.jankranendonk.nl)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-karakoram-mountains",
@@ -421,7 +610,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Karakoram Mountains Pakistan landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-karakoram-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hunza_Valley%2C_view_from_Eagle%27s_Nest.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Alllexxxis",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-pamir-mountains",
@@ -435,7 +631,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Pamir Mountains Central Asia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-pamir-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamir_Mountains_panorama.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "AmanovDmitry",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-tian-shan-mountains",
@@ -449,7 +652,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Tian Shan Mountains Kyrgyzstan landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-tian-shan-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tian_Shan_in_Kyrgyzstan_02.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Bgag",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-altai-mountains",
@@ -463,7 +673,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Altai Mountains Russia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-altai-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Akkul%2C_Altai_Republic%2C_Russia.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Alexandr frolov",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-gobi-desert",
@@ -477,7 +694,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Gobi Desert Mongolia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-gobi-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Gobi%2C_krajobraz_pustyni_(25).jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Marcin Konsek",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-taklamakan-desert",
@@ -491,7 +715,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Taklamakan Desert China landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-taklamakan-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Taklamakan_desert.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Pravit",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-thar-desert",
@@ -505,7 +736,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Thar Desert India landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-thar-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dunes%2C_D%C3%A9sert_du_Thar.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Clément Bardot",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-arabian-desert",
@@ -519,7 +757,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Arabian Desert Arabian Peninsula landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-arabian-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Arabian_Desert_-_panoramio.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Aidas U.",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-deccan-plateau",
@@ -533,7 +778,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Deccan Plateau India landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-deccan-plateau.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Gandikota_Canyon%2C_Cudappah_district%2C_Andhra_Pradesh%2C_India.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Shahid Nawaz Landge",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-west-siberian-plain",
@@ -547,7 +799,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "West Siberian Plain Russia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-west-siberian-plain.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Vasyugan.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Vadim tLS Andrianov / Вадим tLS Андрианов",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-siberian-taiga",
@@ -561,7 +820,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Siberian Taiga Russia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-siberian-taiga.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest%2C_Siberian_taiga%2C_Krasnoyarsk_Sea%2C_Russia.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-mongolian-steppe",
@@ -575,7 +841,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Mongolian Steppe Mongolia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-mongolian-steppe.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mongolian_steppe.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Jyper at English Wikipedia",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-lake-baikal",
@@ -589,7 +862,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lake Baikal Russia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-lake-baikal.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-dead-sea",
@@ -603,7 +883,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Dead Sea Jordan landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-dead-sea.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_from_Jordan.JPG",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Faris El-Gwely",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-mount-fuji",
@@ -617,7 +904,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Fuji Japan landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-mount-fuji.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset%2C_March_2025.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Romain Guy from San Francisco, USA",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-mount-bromo",
@@ -631,7 +925,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Bromo Indonesia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-mount-bromo.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Thomas Hirsch (= user Ravn)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-ha-long-bay",
@@ -645,7 +946,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Ha Long Bay Vietnam landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-ha-long-bay.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island%2C_Ha_Long_Bay%2C_Vietnam%2C_20240128_1337_3732.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Jakub Hałun",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-zhangjiajie-sandstone-pillars",
@@ -659,7 +967,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Zhangjiajie Sandstone Pillars China landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-zhangjiajie-sandstone-pillars.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Sandstone_spire_forest_Zhangjiajie_Hunan.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Lianguanlun",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-borneo-rainforest",
@@ -673,7 +988,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Borneo Rainforest Indonesia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-borneo-rainforest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Borneo_rainforest.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dukeabruzzi",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-sundarbans-mangrove-forest",
@@ -687,7 +1009,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Sundarbans Mangrove Forest Bangladesh landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-sundarbans-mangrove-forest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dense_Mangrove_Forest_of_the_Sundarban_Tiger_Reserve_during_High_Tide%2C_West_Bengal%2C_India_02.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Kingshuk Mondal",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-komodo-islands",
@@ -701,7 +1030,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Komodo Islands Indonesia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-komodo-islands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Padar_Island.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Pambudiyoga",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "asia-socotra-island",
@@ -715,7 +1051,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Socotra Island Yemen landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/asia-socotra-island.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dragon%E2%80%99s_blood_trees%2C_Diksam_plateau%2C_Socotra_Island.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "2socotra",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-sahara-desert",
@@ -729,7 +1072,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Sahara Desert North Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-sahara-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis%2C_Sahara_Desert%2C_Libyan_Desert%2C_Egypt.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-sahel",
@@ -743,7 +1093,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Sahel Belt south of the Sahara landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-sahel.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Sahel_Scene_-_Dori_-_Sahel_Region_-_Burkina_Faso.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Adam Jones, Ph.D.",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-atlas-mountains",
@@ -757,7 +1114,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Atlas Mountains Morocco landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-atlas-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlas_mountains.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Michel Gagnon",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-ahaggar-mountains",
@@ -771,7 +1135,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Ahaggar Mountains Algeria landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-ahaggar-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hoggar5.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Bertrand Devouard (contact: Anthere)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-ethiopian-highlands",
@@ -785,7 +1156,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Ethiopian Highlands Ethiopia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-ethiopian-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ethiopian_Highlands_01.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Justin “Giustino” Clements",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-simien-mountains",
@@ -799,7 +1177,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Simien Mountains Ethiopia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-simien-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Simien_Mountains%2C_Ethiopia.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Barrowbob",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-danakil-depression",
@@ -813,7 +1198,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Danakil Depression Ethiopia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-danakil-depression.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dallol%2C_Danakil_Depression.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Barrowbob",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-great-rift-valley",
@@ -827,7 +1219,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Rift Valley Eastern Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-great-rift-valley.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Rift_Valley_in_Kenya_by_Renvoy_(2).jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Renvoy",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-congo-rainforest",
@@ -841,7 +1240,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Congo Rainforest Central Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-congo-rainforest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "MONUSCO Photos",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-serengeti-plains",
@@ -855,7 +1261,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Serengeti Plains Tanzania landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-serengeti-plains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Eastern_Serengeti_2012_05_31_2828_(7522638524).jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Harvey Barrison from Massapequa, NY, USA",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-ngorongoro-crater",
@@ -869,7 +1282,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Ngorongoro Crater Tanzania landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-ngorongoro-crater.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Paisaje_en_la_zona_de_conservaci%C3%B3n_de_Ngorongoro%2C_Tanzania%2C_2024-05-27%2C_DD_57.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Diego Delso",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-mount-kilimanjaro",
@@ -883,7 +1303,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Kilimanjaro Tanzania landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-mount-kilimanjaro.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt._Kilimanjaro_12.2006.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Chris 73 / Wikimedia Commons",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-mount-kenya",
@@ -897,7 +1324,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Kenya Kenya landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-mount-kenya.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:MOUNT_KENYA_IN_THE_MORNING_01.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "John Mynaar",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-virunga-mountains",
@@ -911,7 +1345,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Virunga Mountains DR Congo landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-virunga-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Mikeno_(DR_Congo)_and_Mount_Karisimbi_(Rwanda)%2C_two_extinct_volcanoes_in_the_Virunga_mountain_range._(19556231290).jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "MONUSCO Photos",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-okavango-delta",
@@ -925,7 +1366,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Okavango Delta Botswana landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-okavango-delta.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Okavango-delta-sunrise-april-2025.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Richardk85",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-kalahari-desert",
@@ -939,7 +1387,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Kalahari Desert Southern Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-kalahari-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Kalahari_landscape%2C_Kalahari%2C_Northern_Cape%2C_South_Africa_(20531201262).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "South African Tourism from South Africa",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-namib-desert",
@@ -953,7 +1408,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Namib Desert Namibia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-namib-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Namib-Naukluft_Sand_Dunes_(2011).jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Yathin S Krishnappa",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-drakensberg-mountains",
@@ -967,7 +1429,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Drakensberg Mountains South Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-drakensberg-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Amphitheatre_Drakensberg_View.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "PhilippN",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-victoria-falls",
@@ -981,7 +1450,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Victoria Falls Zambia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-victoria-falls.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_05.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Diego Delso",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-lake-victoria",
@@ -995,7 +1471,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lake Victoria Uganda landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-lake-victoria.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Shores_of_Lake_Victoria_at_Ssese_Islands.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jiame Josh",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-lake-tanganyika",
@@ -1009,7 +1492,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lake Tanganyika East Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-lake-tanganyika.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Orrling",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-table-mountain",
@@ -1023,7 +1513,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Table Mountain South Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-table-mountain.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak%2C_Table_Mountain_and_Lion%27s_Head_panorama_from_Signal_Hill.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Daniel Case",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-cape-of-good-hope",
@@ -1037,7 +1534,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Cape of Good Hope South Africa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-cape-of-good-hope.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA)%2C_Cape_Peninsula_National_Park%2C_Cape_of_Good_Hope%2C_S%C3%BCdspitze_--_2024_--_3359.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dietmar Rabich",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-tsingy-de-bemaraha",
@@ -1051,7 +1555,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Tsingy de Bemaraha Madagascar landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-tsingy-de-bemaraha.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha%2C_Madagascar.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Cactus0625",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "africa-madagascar-eastern-rainforests",
@@ -1065,7 +1576,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Madagascar Eastern Rainforests Madagascar landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/africa-madagascar-eastern-rainforests.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ranomafana_National_Park_2013_4.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Smiley.toerist",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-rocky-mountains",
@@ -1079,7 +1597,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Rocky Mountains Canada landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-rocky-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Athabasca_Glacier_from_the_valley_floor%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Ethan Sahagun",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-appalachian-mountains",
@@ -1093,7 +1618,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Appalachian Mountains USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-appalachian-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Appalachian_Mountains_in_North_Carolina.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Villaida",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-sierra-nevada-mountains",
@@ -1107,7 +1639,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Sierra Nevada Mountains USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-sierra-nevada-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Alabama_Hills_at_Sierra_Nevada_in_CA_4.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jeffhollett",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-cascade-range",
@@ -1121,7 +1660,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Cascade Range USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-cascade-range.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Flight_over_the_Cascade_Range_June_2025_2.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "4300streetcar",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-alaska-range",
@@ -1135,7 +1681,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Alaska Range Alaska landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-alaska-range.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Peaks_of_the_Alaska_Range_(1).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Frank K. from Anchorage, Alaska, USA",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-great-plains",
@@ -1149,7 +1702,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Plains USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-great-plains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Plains%2C_Nebraska%2C_U.S._1.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Blamfoto",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-canadian-shield",
@@ -1163,7 +1723,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Canadian Shield Canada landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-canadian-shield.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Canadian_Shield_landscape_in_Yellowknife_NT.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "awmcphee",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-greenland-ice-sheet",
@@ -1177,7 +1744,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Greenland Ice Sheet Greenland landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-greenland-ice-sheet.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ice_sheet_near_Kangerlussuaq_(Greenland)%2C_Panorama.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Capricorn4049",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-canadian-arctic-archipelago",
@@ -1191,7 +1765,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Canadian Arctic Archipelago Northern Canada landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-canadian-arctic-archipelago.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Baffin_Island_and_fjord%2C_March_2023.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jsayre64",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-great-lakes",
@@ -1205,7 +1786,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Lakes USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-great-lakes.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Superior_at_Neys_Provincial_Park_Ontario.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Kevstan",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-grand-canyon",
@@ -1219,7 +1807,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Grand Canyon Arizona landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-grand-canyon.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_at_Sunset.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Mgimelfarb",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-yellowstone-caldera",
@@ -1233,7 +1828,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Yellowstone Caldera Wyoming and neighboring states landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-yellowstone-caldera.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY%2C_USA)%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dietmar Rabich",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-yosemite-valley",
@@ -1247,7 +1849,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Yosemite Valley California landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-yosemite-valley.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Diliff",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-niagara-falls",
@@ -1261,7 +1870,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Niagara Falls USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-niagara-falls.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Niagara_watervallen_canada.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Quistnix",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-death-valley",
@@ -1275,7 +1891,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Death Valley California landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-death-valley.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Devil%27s_Golf_Course_in_Death_Valley_NP.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Brocken Inaglory",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-sonoran-desert",
@@ -1289,7 +1912,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Sonoran Desert USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-sonoran-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2010_Sonoran_Desert_03.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Nicholas Hartmann",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-mojave-desert",
@@ -1303,7 +1933,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Mojave Desert USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-mojave-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mojave_Desert_morning_CA_2005.JPG",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Mbotke",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-chihuahuan-desert",
@@ -1317,7 +1954,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Chihuahuan Desert USA landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-chihuahuan-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Chihuahuan_Desert_01.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Ricraider",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-everglades",
@@ -1331,7 +1975,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Everglades Florida landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-everglades.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Everglades_Sawgrass_Prairie_Moni3.JPG",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Moni3",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-redwood-forests",
@@ -1345,7 +1996,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Redwood Forests California landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-redwood-forests.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Redwood_National_Park%2C_fog_in_the_forest.jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Michael Schweppe",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-copper-canyon",
@@ -1359,7 +2017,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Copper Canyon Mexico landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-copper-canyon.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Piedra_bolada_-_panoramio.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Jesus Alejandro Guer…",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-yucatan-peninsula",
@@ -1373,7 +2038,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Yucatán Peninsula Mexico landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-yucatan-peninsula.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cenote_Zaci%2C_Valladolid%2C_Yucatan%2C_Mexico_30_Marzo_2021.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Sharon Hahn Darlin",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-great-blue-hole",
@@ -1387,7 +2059,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Great Blue Hole Belize landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-great-blue-hole.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole%2C_Belize.png",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "SentinelHub",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-monteverde-cloud-forest",
@@ -1401,7 +2080,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Monteverde Cloud Forest Costa Rica landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-monteverde-cloud-forest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Monteverde_Cloud_Forest_01.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Cephas",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "north-america-pitons-of-saint-lucia",
@@ -1415,7 +2101,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Pitons of Saint Lucia Saint Lucia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/north-america-pitons-of-saint-lucia.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "DavidMPyle",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-andes-mountains",
@@ -1429,7 +2122,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Andes Mountains Western South America landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-andes-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:AndesEarlyAMArgentinoLake.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Calyponte",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-amazon-rainforest",
@@ -1443,7 +2143,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Amazon Rainforest Northern South America landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-amazon-rainforest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "CIAT",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-pampas",
@@ -1457,7 +2164,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Pampas Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-pampas.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Argentine_Pampas.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Luis Argerich from Buenos Aires, Argentina",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-brazilian-highlands",
@@ -1471,7 +2185,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Brazilian Highlands Brazil landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-brazilian-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Vale_do_maytrea.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "João Antonio Gomes Tavares",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-galapagos-islands",
@@ -1485,7 +2206,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Galápagos Islands Ecuador landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-galapagos-islands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bartolome_Island%2C_Galapagos_-_panoramio.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "David Broad",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-atacama-desert",
@@ -1499,7 +2227,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Atacama Desert Chile landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-atacama-desert.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedrales_de_Tara%2C_Chile%2C_2016-02-07%2C_DD_57-60_PAN.JPG",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Diego Delso",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-patagonia",
@@ -1513,7 +2248,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Patagonia Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-patagonia.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_of_patagonia.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Wolf Schram",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-guiana-highlands",
@@ -1527,7 +2269,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Guiana Highlands Venezuela landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-guiana-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Kukenan_Tepuy_at_Sunset.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Paolo Costa Baldi",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-gran-chaco",
@@ -1541,7 +2290,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Gran Chaco Paraguay landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-gran-chaco.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Chaco_Boreal_Paraguay.jpg",
+        "licenseName": "CC BY 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+        "author": "Ilosuna",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-llanos",
@@ -1555,7 +2311,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Llanos Venezuela landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-llanos.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Dawn_in_Llanos%2C_Colombia.jpg",
+        "licenseName": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Neil Palmer (CIAT)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-cerrado-savanna",
@@ -1569,7 +2332,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Cerrado Savanna Brazil and neighboring countries landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-cerrado-savanna.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cerrado_sul-mato-grossense_(5801201223).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Leandro Neumann Ciuffo",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-pantanal-wetlands",
@@ -1583,7 +2353,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Pantanal Wetlands Brazil landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-pantanal-wetlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Southern_Pantanal_wetlands.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Stoni111121",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-caatinga",
@@ -1597,7 +2374,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Caatinga Northeastern Brazil landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-caatinga.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Caatinga_-_S%C3%ADtio_Gravat%C3%A1_dos_Velez%2C_Queimadas_-_PB_.2.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Trigueiro martins",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-atlantic-forest",
@@ -1611,7 +2395,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Atlantic Forest Eastern Brazil and neighbors landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-atlantic-forest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlantic_forest.JPG",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Leonardo Brito Uniemelk 23:05, 27 January 2008 (UTC)",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-altiplano-plateau",
@@ -1625,7 +2416,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Altiplano Plateau Bolivia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-altiplano-plateau.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:RN4_Bolivia_Altiplano_03_2019_Cahuasi-Caracollo.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Eshko Timiou",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-lake-titicaca",
@@ -1639,7 +2437,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lake Titicaca Peru landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-lake-titicaca.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Titicaca_near_Capachica%2C_Peru.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Miro Denck",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-salar-de-uyuni",
@@ -1653,7 +2458,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Salar de Uyuni Bolivia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-salar-de-uyuni.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni%2C_bolivia.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Christopher Crouzet",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-aconcagua",
@@ -1667,7 +2479,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Aconcagua Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-aconcagua.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Aconcagua_13.JPG",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Mariordo Mario Roberto Duran Ortiz",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-mount-roraima",
@@ -1681,7 +2500,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Roraima Venezuela landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-mount-roraima.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Roraima_vistaBase.JPG",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Csar13",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-angel-falls",
@@ -1695,7 +2521,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Angel Falls Venezuela landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-angel-falls.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela03.JPG",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Diego Delso",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-iguazu-falls",
@@ -1709,7 +2542,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Iguazú Falls Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-iguazu-falls.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "W. Bulach",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-torres-del-paine",
@@ -1723,7 +2563,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Torres del Paine Chile landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-torres-del-paine.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:A_view_towards_Torres_Del_Paine.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Winky from Oxford, UK",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-perito-moreno-glacier",
@@ -1737,7 +2584,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Perito Moreno Glacier Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-perito-moreno-glacier.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:PeritoMoreno005.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Christof Berger",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-tierra-del-fuego",
@@ -1751,7 +2605,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Tierra del Fuego Argentina landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-tierra-del-fuego.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ARG-2016-Aerial-Tierra_del_Fuego_(Ushuaia)%E2%80%93Valle_Carbajal_01.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Godot13",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "south-america-kaieteur-falls",
@@ -1765,7 +2626,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Kaieteur Falls Guyana landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/south-america-kaieteur-falls.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Aerial_01.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Amanda",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-great-barrier-reef",
@@ -1779,7 +2647,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Barrier Reef Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-great-barrier-reef.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Heart_Reef_and_Lagoon_Great_Barrier_Reef.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Alphasauce",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-australian-outback",
@@ -1793,7 +2668,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Australian Outback Interior Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-australian-outback.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lascar_Australian_outback_(4563128400).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Jorge Láscar from Australia",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-great-dividing-range",
@@ -1807,7 +2689,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Dividing Range Eastern Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-great-dividing-range.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Dividing_Range_seen_from_Gladfield%2C_Queensland%2C_2023.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Chris Olszewski",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-uluru-ayers-rock",
@@ -1821,7 +2710,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Uluru (Ayers Rock) Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-uluru-ayers-rock.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Uluru_Panorama.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Stuart Edwards",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-kata-tjuta-the-olgas",
@@ -1835,7 +2731,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Kata Tjuta (The Olgas) Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-kata-tjuta-the-olgas.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:MC_Olgas_pano.jpg",
+        "licenseName": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "author": "Christian Mehlführer, User:Chmehl",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-daintree-rainforest",
@@ -1849,7 +2752,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Daintree Rainforest Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-daintree-rainforest.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Daintree_Rainforest_2.jpg",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "author": "Killerscene",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-kakadu-wetlands",
@@ -1863,7 +2773,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Kakadu Wetlands Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-kakadu-wetlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellow_Water_wetlands_in_Kakadu_National_Park_at_dawn.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Justine Oh",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-blue-mountains",
@@ -1877,7 +2794,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Blue Mountains Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-blue-mountains.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Jamison_Valley%2C_Blue_Mountains%2C_Australia_-_Nov_2008.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Diliff",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-twelve-apostles",
@@ -1891,7 +2815,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Twelve Apostles Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-twelve-apostles.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Princetown_(AU)%2C_Port_Campbell_National_Park%2C_Twelve_Apostles_--_2019_--_0930.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dietmar Rabich",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-kgari-fraser-island",
@@ -1905,7 +2836,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "K’gari (Fraser Island) Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-kgari-fraser-island.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Fraser_Island_Creek.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "UrbanDruid",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-ningaloo-reef",
@@ -1919,7 +2857,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Ningaloo Reef Australia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-ningaloo-reef.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:00_1860._Ningaloo_Reef_-_Westaustralien.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "W. Bulach",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-southern-alps",
@@ -1933,7 +2878,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Southern Alps New Zealand landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-southern-alps.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:009_NZ_Southern_Alps_mountain_landscape_in_New_Zealand_seen_from_Gillespies_Beach%2C_West_Coast_-_sunset_light.jpg",
+        "licenseName": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-milford-sound-piopiotahi",
@@ -1947,7 +2899,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Milford Sound / Piopiotahi New Zealand landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-milford-sound-piopiotahi.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Milford_Sound_in_Fiordland_National_Park_01.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Krzysztof Golik",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-aoraki-mount-cook",
@@ -1961,7 +2920,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Aoraki / Mount Cook New Zealand landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-aoraki-mount-cook.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Aoraki-Mount_Cook_from_Tasman_Lake_outlet.jpg",
+        "licenseName": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Avenue",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-tongariro-volcanic-plateau",
@@ -1975,7 +2941,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Tongariro Volcanic Plateau New Zealand landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-tongariro-volcanic-plateau.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tongariro_And_Ngauruhoe_Panorama_-_Flickr_-_Geoff_J_Mckay.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Geoff McKay from Palmerston North, New Zealand",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-lake-taupo",
@@ -1989,7 +2962,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Lake Taupō New Zealand landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-lake-taupo.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Taupo_06.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Krzysztof Golik",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-new-guinea-highlands",
@@ -2003,7 +2983,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "New Guinea Highlands Papua New Guinea landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-new-guinea-highlands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:PNG_Highlands_(5986725581)_(2).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "eGuide Travel",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-raja-ampat-islands",
@@ -2017,7 +3004,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Raja Ampat Islands Indonesian Papua landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-raja-ampat-islands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Piaynemo_Island%2C_Raja_Ampat%2C_West_Papua%2C_Indonesia.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Irma Ade",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-mount-yasur",
@@ -2031,7 +3025,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Mount Yasur Vanuatu landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-mount-yasur.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt_Yasur_eruption_(420615528).jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Charmaine Tham from Melbourne, Australia",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-new-caledonian-lagoons",
@@ -2045,7 +3046,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "New Caledonian Lagoons New Caledonia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-new-caledonian-lagoons.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Arrecife_de_Numea1.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Breebooks",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-bora-bora-lagoon",
@@ -2059,7 +3067,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Bora Bora Lagoon French Polynesia landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-bora-bora-lagoon.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bora-Bora_Lagoon_-_French_Polynesia.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "jdolenga",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-rock-islands",
@@ -2073,7 +3088,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Rock Islands Palau landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-rock-islands.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock-Islands-Palau-2-2016-aerial-view-Luka-Peternel.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Luka Peternel",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-to-sua-ocean-trench",
@@ -2087,7 +3109,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "To-Sua Ocean Trench Samoa landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-to-sua-ocean-trench.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench_-_Lotofaga_village_-_Samoa.jpg",
+        "licenseName": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Neil",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-great-sea-reef",
@@ -2101,7 +3130,14 @@
         "kind": "representative"
       },
       "photoSearchQuery": "Great Sea Reef Fiji landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-great-sea-reef.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cakaulevu_Reef%2C_Fiji.jpg",
+        "licenseName": "Public domain (US, NASA)",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "author": "Norman Kuring",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     },
     {
       "id": "oceania-kilauea-volcano",
@@ -2115,7 +3151,14 @@
         "kind": "specific"
       },
       "photoSearchQuery": "Kīlauea Volcano Hawai‘i landscape photograph",
-      "photo": null
+      "photo": {
+        "localAsset": "images/oceania-kilauea-volcano.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_-_Volcano_eruption.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Domino721",
+        "changes": "Thumbnail resized by Wikimedia; no additional modifications by downloader"
+      }
     }
   ]
 }

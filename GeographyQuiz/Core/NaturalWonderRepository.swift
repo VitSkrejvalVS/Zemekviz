@@ -47,7 +47,7 @@ final class NaturalWonderRepository {
                 throw NaturalWonderError.invalidCatalog
             }
             if let photo = wonder.photo {
-                let licenses = ["https://creativecommons.org/licenses/by/3.0/", "https://creativecommons.org/licenses/by/4.0/", "https://creativecommons.org/publicdomain/zero/1.0/"]
+                let licenses = ["https://creativecommons.org/licenses/by/1.0/", "https://creativecommons.org/licenses/by/2.0/", "https://creativecommons.org/licenses/by/2.5/", "https://creativecommons.org/licenses/by/3.0/", "https://creativecommons.org/licenses/by/4.0/", "https://creativecommons.org/licenses/by-sa/2.0/", "https://creativecommons.org/licenses/by-sa/3.0/", "https://creativecommons.org/licenses/by-sa/4.0/", "https://creativecommons.org/publicdomain/zero/1.0/", "https://www.nasa.gov/nasa-brand-center/images-and-media/"]
                 guard photo.localAsset == "wonder-photo-" + wonder.id,
                       URL(string: photo.sourcePage)?.host == "commons.wikimedia.org",
                       URL(string: photo.sourcePage)?.scheme == "https", licenses.contains(photo.licenseUrl),

@@ -113,7 +113,7 @@ def main():
             image_set=ROOT/'GeographyQuiz/Resources/Assets.xcassets'/(asset+'.imageset');image_set.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(source,image_set/filename)
             (image_set/'Contents.json').write_text(json.dumps(dict(images=[dict(filename=filename,idiom='universal')],info=dict(author='xcode',version=1)),indent=2)+'\n')
-            e['photo']=dict(localAsset=asset,workTitle=photo['workTitle'] or photo['fileTitle'].removeprefix('File:'),author=photo['author'],sourcePage=photo['sourcePage'],licenseName=photo['licenseName'],licenseUrl=photo['licenseUrl'].rstrip('/')+'/',changes='Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.',sha256=photo['sha256'])
+            e['photo']=dict(localAsset=asset,workTitle=photo['workTitle'] or photo['fileTitle'].removeprefix('File:'),author=photo['author'],attribution=photo.get('attribution'),sourcePage=photo['sourcePage'],licenseName=photo['licenseName'],licenseUrl=photo['licenseUrl'].rstrip('/')+'/',changes='Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.',sha256=photo['sha256'])
         else:e['photo']=None
         results.append(e)
     (ROOT/'GeographyQuiz/Resources/natural-wonders.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n')
@@ -126,6 +126,10 @@ def main():
         review=e['geoReview'];row.update(verificationStatus=review['status'],verifiedLatitude=e['anchor']['latitude'] if review['status']!='pending' else '',verifiedLongitude=e['anchor']['longitude'] if review['status']!='pending' else '',sourceURL=' | '.join(review['sources']),reviewNotes='Reviewed 2026-11-22 by Codex. '+review['notes'])
     with (PACK/'geo_anchor_review.csv').open('w',newline='') as file:
         writer=csv.DictWriter(file,fieldnames=list(rows[0]),lineterminator='\n');writer.writeheader();writer.writerows(rows)
+    with (PACK/'natural_wonders_review.csv').open(encoding='utf-8-sig') as file:photo_rows=list(csv.DictReader(file))
+    for row in photo_rows:row['photoStatus']='approved' if row['id'] in photos else 'pending'
+    with (PACK/'natural_wonders_review.csv').open('w',newline='') as file:
+        writer=csv.DictWriter(file,fieldnames=list(photo_rows[0]),lineterminator='\n');writer.writeheader();writer.writerows(photo_rows)
     print('Prepared',len(results),'entries,',sum(e['photo'] is not None for e in results),'approved photos')
     from collections import Counter
     print(Counter(e['geoReview']['status'] for e in results))

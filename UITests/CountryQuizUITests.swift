@@ -608,9 +608,10 @@ extension CountryQuizUITests {
         XCTAssertTrue(element("wonder.photo").exists)
         app.buttons["next"].tap()
         XCTAssertFalse(element("wonder.photo").exists)
-        XCTAssertFalse(app.buttons["wonder.photoToggle"].exists)
+        XCTAssertTrue(app.buttons["wonder.photoToggle"].exists)
+        XCTAssertEqual(app.buttons["wonder.photoToggle"].value as? String, "Skrytá")
         XCTAssertFalse(app.buttons["next"].isEnabled)
-        capture("Natural wonders · no photo fallback")
+        capture("Natural wonders · next photo starts hidden")
     }
 
     func testWonderMenuCreditsAndAccessibleText() {
@@ -666,6 +667,11 @@ extension CountryQuizUITests {
             let map = element("wonder.map")
             XCTAssertTrue(map.exists)
             XCTAssertFalse(app.buttons["next"].isEnabled)
+            XCTAssertTrue(app.buttons["wonder.photoToggle"].isHittable)
+            app.buttons["wonder.photoToggle"].tap()
+            XCTAssertTrue(element("wonder.photo").waitForExistence(timeout: 3))
+            capture("Natural wonders · \(region.rawValue) · photo")
+            app.buttons["wonder.photoToggle"].tap()
             capture("Natural wonders · \(region.rawValue) · overview")
             let clusters = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "wonder.pin.", ","))
             if clusters.count > 0 {

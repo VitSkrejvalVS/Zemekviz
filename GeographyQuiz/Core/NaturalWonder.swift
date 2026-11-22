@@ -14,6 +14,7 @@ struct NaturalWonder: Codable, Identifiable, Equatable {
     struct Photo: Codable, Equatable {
         let localAsset: String
         let workTitle: String
+        let attribution: String?
         let author: String
         let sourcePage: String
         let licenseName: String

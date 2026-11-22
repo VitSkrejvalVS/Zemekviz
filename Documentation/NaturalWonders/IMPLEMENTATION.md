@@ -52,17 +52,19 @@ Natural Earth archive versions, URLs and SHA-256 hashes are in `natural-earth-so
 
 The Commons discovery helper was run with a descriptive project User-Agent/contact and throttling across all 150 features. Machine candidates are research only; discovery is not approval.
 
-**Bundled: 1 / pending: 149 / rejected candidates: 1.** The rejected candidate belongs to a pending feature, so these are not three disjoint feature counts. The Carpathian candidate's window frame obscured an otherwise licensed landscape; it was not bundled. The remaining candidates have not had individual subject/license review and must not be treated as approved.
+**Updated photo coverage: 150 / 150 approved and bundled, 0 pending feature images.** This replaces the initial one-photo implementation. There are **148 landscape photographs and two unlabelled satellite images**, for the Great Blue Hole and Fiji’s Great Sea Reef. Satellite imagery is recorded explicitly in the evidence and credits; it is not represented as a ground photograph or an annotated diagram. The original names, anchors and gameplay remain unchanged.
 
-Approved Alps photograph:
+Every selected file's original Commons description/licensing section and actual local image were reviewed by Codex. This is AI visual/source review, not a claim of a human legal sign-off. Fifteen explicitly reviewed candidates were rejected, including maps, a visitor sign, a motel sign, intrusive watermarks, weak landscape cues, a wrong-country reef, and ambiguous author/date/license fields. Other unselected discovery results are unapproved research candidates. The rejected list and accepted IDs are in [photo-review.json](photo-review.json).
 
-- Work: **Julian Alps with Prisojnik and Razor**; author **Michael Gäbler**.
-- [Original Commons file](https://commons.wikimedia.org/wiki/File:Julian_Alps_with_Prisojnik_and_Razor.jpg), [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/).
-- Visually reviewed, recognizable Julian Alps near Kranjska Gora/Lake Jasna, Slovenia; a representative Alps landscape.
-- 960 × 508 JPEG; exact contribution **228,944 bytes**. Wikimedia thumbnail resize; no crop or additional image modification. Aspect-fit in app.
-- SHA-256 `95461842473e21d1802292c2d76dd88667fd1fb69642f2a06c5d97550f79c1ba`.
-- Trace: `approved_photos.json` → `sourced_photos/photo_attributions.json` → `natural-wonders.json` → `wonder-photo-europe-alps.imageset`. The validator checks approval flags, file identity, author/title/license, byte equality, hash and absence of unapproved wonder assets.
-- Offline credits include the work, author, resize/no-crop notice, named license/version and source/license links. No generic Wikimedia attribution replaces the author's credit.
+[PhotoSources/review-evidence.json](PhotoSources/review-evidence.json) records the source page/revision/timestamp, review method, subject basis, original description checksum and reviewed image checksum for each of the 150 entries. The approved download workflow rechecks current metadata and refuses image bytes that differ from the visually reviewed SHA-256. The independent validator checks approval flags, source, author/title/license/custom attribution, byte equality and hashes, and refuses missing approved images or extra unapproved assets.
+
+Licenses are retained per image: CC0; CC BY 1.0, 2.0, 2.5, 3.0 and 4.0; CC BY-SA 2.0, 3.0 and 4.0; and the single NASA public-domain image with explicit reviewed rights evidence. Earlier Commons HTTP/deed URLs are normalized to the same canonical license, without accepting NC/ND or arbitrary hosts. For ShareAlike images, the distributed thumbnails retain their exact stated license. No crop, recolor, text overlay or other image adaptation was made by this project; images render aspect-fit. Plain reusable image copies and attribution are also retained in the repository, without additional restrictions on their reuse. A collection does not claim to relicense the individual photographs as application code.
+
+Custom attribution fields (including photographer websites, copyright notices, named photographers behind institutional accounts, and the Copernicus data notice) are carried into the offline credit view. Every record includes a source link and exact license/version link. No generic Wikimedia credit replaces the photographer's credit. NASA's Great Sea Reef image is credited to Norman Kuring / NASA Ocean Color Team, with the original NASA article and media-use guidance recorded as evidence. The Blue Hole image credits Monja Šebela / Sentinel Hub and retains its modified Copernicus Sentinel data notice.
+
+Credits remain under **O datech a zdrojích → Fotografické zdroje**. All images are optional in the model, and a dedicated test strips the photos to verify that missing media still permits gameplay. The released catalog has an image for every question. The show/hide button remains below the map on both iPhone and iPad; images start hidden and never shrink the map when toggled.
+
+**Exact bundled image bytes: 30,965,719** (about 29.53 MiB), under the 35 MB target. Each of the six regions has all 25 image cues. License counts: 12 CC0; 1 CC BY 1.0, 17 CC BY 2.0, 1 CC BY 2.5, 14 CC BY 3.0, 15 CC BY 4.0; 6 CC BY-SA 2.0, 30 CC BY-SA 3.0, 53 CC BY-SA 4.0; 1 reviewed NASA public-domain image. No image bytes were altered after visual review. Final validation results follow below.
 
 ## Reproduction and validation
 
@@ -91,8 +93,20 @@ Validated with `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`:
 
 Logs/results remain in `/tmp/zemekviz-wonders-*.log` and the `Logs/Test` directories of `/tmp/zemekviz-wonders-ios` and `/tmp/zemekviz-wonders-ipad`. Final native focused/country regression: `/tmp/zemekviz-wonders-last-check.log`. These are local build artifacts, not part of the application bundle.
 
+## Complete-photo update validation
+
+- `python3 Scripts/test_natural_wonder_photo_pipeline.py`: **3 tests passed**, including rejection of NC/ND/false-host URLs, canonicalization of legitimate older/deed URLs, preservation of custom attribution and refusal of changed thumbnail bytes.
+- `python3 Scripts/prepare_natural_wonders.py` and `python3 Scripts/validate_natural_wonders_integration.py`: **150 approved / 0 pending, 30,965,719 exact bundled bytes**, matching source approval, file-page evidence, attribution, hash, asset catalog and review-CSV records.
+- `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer swift test --scratch-path /tmp/zemekviz-wonders-core`: **87 tests passed**, including missing-photo model/gameplay fallback.
+- Native iPhone 18 Pro / iOS 27.2: **91 unit tests passed**, including loading **every one of the 150 images** through `UIImage(named:)` from the built app asset catalog; all **3 Natural Wonders UI journeys passed**.
+- Native iPad Pro 11-inch M5 / iPadOS 26.5: all **7 focused Natural Wonders unit tests** and the same **3 UI journeys passed**. These check the below-map toggle, unchanged map frame, blocked map taps while the image is open, hidden state on the next question, offline author/license credits, accessibility XXXL and image display in all six regions. Landscape retains the map-left layout.
+- Final unsigned Release iOS build: **BUILD SUCCEEDED** with the complete image catalog.
+- Logs: `/tmp/nw-photos-core.log`, `/tmp/nw-photos-iphone.log`, `/tmp/nw-photos-ipad.log`, `/tmp/nw-photos-release.log`. Screenshots are attached to the Xcode test result bundles in the corresponding derived-data directories.
+
 ## Remaining limits
 
-59 anchors require feature-level geographic review; 19 other points have coordinate cross-checks rather than independent authoritative verification. Some Natural Earth feature boundaries are deliberately generalized. All 150 remain playable as requested, with the evidence status retained rather than claiming complete validation. 149 features have no approved photo. Additional sourcing requires individual visual and rights review.
+59 anchors require feature-level geographic review; 19 other points have coordinate cross-checks rather than independent authoritative verification. Some Natural Earth feature boundaries are deliberately generalized. All 150 remain playable as requested, with the evidence status retained rather than claiming complete validation. All 150 entries now have approved image cues; the two satellite images are contextual views rather than close landscape photographs. Future image replacements still require individual visual and rights review.
 
-Physical-device installation and hardware timing calibration were not part of this update. Simulator checks do not establish real-device touch performance or minimum-iOS-version behavior. No production signing/App Store distribution was performed.
+The complete-photo Release build was signed with the existing matching development identity/profile and installed over the existing app on the connected **iPad Pro 12.9-inch (4th generation)**. Device installation succeeded and the signed bundle contains all 150 image records. Remote launch was blocked by iOS because the iPad was locked; the user must unlock it and open the installed app. No uninstall or profile-data reset was performed, and repository signing settings were not changed. Automatic Xcode signing lacked an account/profile; the already valid embedded provisioning profile was reused instead.
+
+That existing development profile expires **2026-11-24 at 18:50 CET (17:50 UTC)**; the installed development app needs re-signing/renewal after expiry. Hardware touch/timing calibration and hands-on physical-device UI inspection were not performed. The UI/photo behavior was verified on iPhone and iPad simulators; minimum-iOS-version behavior and App Store distribution were not checked.

@@ -1,4 +1,7 @@
 import CoreGraphics
+#if canImport(UIKit)
+import UIKit
+#endif
 import XCTest
 #if SWIFT_PACKAGE
 @testable import GeographyQuizCore
@@ -92,7 +95,15 @@ final class NaturalWonderTests: XCTestCase {
             }
             XCTAssertThrowsError(try NaturalWonderRepository.decode(JSONSerialization.data(withJSONObject: rows)))
         }
-        XCTAssertEqual(try NaturalWonderRepository.decode(data).filter { $0.photo == nil }.count, 149)
+        XCTAssertEqual(try NaturalWonderRepository.decode(data).filter { $0.photo != nil }.count, 150)
+        var withoutPhotos = original
+        for index in withoutPhotos.indices { withoutPhotos[index]["photo"] = NSNull() }
+        let missing = try NaturalWonderRepository.decode(JSONSerialization.data(withJSONObject: withoutPhotos))
+        XCTAssertTrue(missing.allSatisfy { $0.photo == nil })
+        var engine = try QuizEngine(countries: CountryRepository.load(), wonders: missing,
+            settings: GameSettings(continent: .europe, mode: .naturalWonders, questionCount: 10), seed: 0)
+        guard case .wonder(let wonder) = try engine.nextQuestion().subject else { return XCTFail("Wrong subject") }
+        XCTAssertNil(wonder.photo)
     }
 
     @MainActor
@@ -142,6 +153,15 @@ final class NaturalWonderTests: XCTestCase {
             XCTAssertEqual(a.y, b.y, accuracy: 0.000000001)
         }
     }
+
+    #if canImport(UIKit)
+    func testEveryWonderPhotoLoadsFromTheAppAssetCatalog() throws {
+        for wonder in try NaturalWonderRepository.loadCatalog() {
+            let photo = try XCTUnwrap(wonder.photo, wonder.id)
+            XCTAssertNotNil(UIImage(named: photo.localAsset), wonder.id)
+        }
+    }
+    #endif
 
     func testOptionalPhotoFixture() throws {
         var engine = try QuizEngine(countries: CountryRepository.load(), wonders: NaturalWonderRepository.loadCatalog(),

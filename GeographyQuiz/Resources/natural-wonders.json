@@ -14,6 +14,7 @@
       "localAsset": "wonder-photo-europe-alps",
       "workTitle": "Julian Alps with Prisojnik and Razor",
       "author": "Michael Gäbler",
+      "attribution": "Michael Gäbler",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Julian_Alps_with_Prisojnik_and_Razor.jpg",
       "licenseName": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -40,7 +41,17 @@
       "longitude": 11.83,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-dolomites",
+      "workTitle": "Sella group panorama",
+      "author": "Dmitry A. Mottl",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sella_group_panorama.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c96a21cf988866385a36ad9c3b1d80c0b33c63ecfe407371c9f35823330fb68e"
+    },
     "nameCs": "Dolomity",
     "geoReview": {
       "status": "pending",
@@ -62,7 +73,17 @@
       "longitude": 0.45,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-pyrenees",
+      "workTitle": "2019 - Parc national des Pyrenees - Gavarnie",
+      "author": "Moahim",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2019_-_Parc_national_des_Pyrenees_-_Gavarnie.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "cf9d0e2f140d1aae2f621d56d857e6ef84dc9bc72c8d339073692b6f1cacb851"
+    },
     "nameCs": "Pyreneje",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -83,7 +104,17 @@
       "longitude": 24.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-carpathian-mountains",
+      "workTitle": "Morskie oko o swicie",
+      "author": "Brainw0rker",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Morskie_oko_o_swicie.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "614fb2c997cd3b3e8a1f96dc7ff09816597ca755cd0167b05420df01f354eea0"
+    },
     "nameCs": "Karpaty",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -104,7 +135,17 @@
       "longitude": 13.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-scandinavian-mountains",
+      "workTitle": "Ljungdalen April 2014",
+      "author": "Arild Vågen",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ljungdalen_April_2014.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bd53df2bea372d7f4758b53b7df7c696209ae3fa7f00e673a46404d05a33805b"
+    },
     "nameCs": "Skandinávské pohoří",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -125,7 +166,17 @@
       "longitude": 13.05,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-apennine-mountains",
+      "workTitle": "Due corni teramano",
+      "author": "Stefano Rosone",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Due_corni_teramano.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bda5acdb519c4b7de86a5c0f32336c66d9671b7c1fbf1396d3a9bd38baff559a"
+    },
     "nameCs": "Apeniny",
     "geoReview": {
       "status": "pending",
@@ -147,7 +198,17 @@
       "longitude": 17.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-dinaric-alps",
+      "workTitle": "Balkan mountains near the city Foča. Dinaric Alps 02",
+      "author": "JukoFF",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Balkan_mountains_near_the_city_Fo%C4%8Da._Dinaric_Alps_02.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "3b43393e5349043518aeebcbc36a30edee5c7d915632d92107f121218afca614"
+    },
     "nameCs": "Dinárské hory",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -168,7 +229,17 @@
       "longitude": 24.65,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-balkan-mountains",
+      "workTitle": "Stara planina 06",
+      "author": "PANJAVISION",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Stara_planina_06.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "0419b586869851f6e83db4ed264fd202e7bfe08fe3042af0dcdad46c0cad9621"
+    },
     "nameCs": "Stará planina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -189,7 +260,17 @@
       "longitude": -4.75,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-scottish-highlands",
+      "workTitle": "Beinn an Dothaidh in morning sun, Scotland",
+      "author": "Michal Klajban",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Beinn_an_Dothaidh_in_morning_sun%2C_Scotland.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b2870a9a9396755703fd9f346fa6ffb7022d6b11d005cfdea65635256bac34b8"
+    },
     "nameCs": "Skotská vysočina",
     "geoReview": {
       "status": "pending",
@@ -211,7 +292,17 @@
       "longitude": -18.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-icelandic-highlands",
+      "workTitle": "Iceland Landscape 4568",
+      "author": "Manfred Morgner (ka-em-zwei-ein)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Iceland_Landscape_4568.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "dedba0729fe8f4c79c2fbc7988f891a4c9db4268694aabedce8e6199e2a3ba3a"
+    },
     "nameCs": "Islandská vysočina",
     "geoReview": {
       "status": "pending",
@@ -233,7 +324,17 @@
       "longitude": 17.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-north-european-plain",
+      "workTitle": "Lüneburger Heide banner Zwischen Schneverdingen und Camp Reinsehlen",
+      "author": "AxelHH",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburger_Heide_banner_Zwischen_Schneverdingen_und_Camp_Reinsehlen.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "cc3930c5f888379b4fadb39088fd83ce14f06407bf4965ca8192607595bccea6"
+    },
     "nameCs": "Severoevropská nížina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -254,7 +355,17 @@
       "longitude": 19.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-pannonian-basin",
+      "workTitle": "Hortobágy National Park kz11",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy_National_Park_kz11.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c852b79411a6610558de797471f8876a1f2e228ca0147b6e2d569b281b4a9ce8"
+    },
     "nameCs": "Panonská pánev",
     "geoReview": {
       "status": "pending",
@@ -276,7 +387,17 @@
       "longitude": 59.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-ural-mountains",
+      "workTitle": "Зимний Зюраткуль",
+      "author": "Anastasia",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%97%D1%8E%D1%80%D0%B0%D1%82%D0%BA%D1%83%D0%BB%D1%8C.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f2f1f220c4170b00a0ead419023424ddc3f58ba0bd07a637886feae1d26a727f"
+    },
     "nameCs": "Ural",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -297,7 +418,17 @@
       "longitude": 8.25,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-black-forest",
+      "workTitle": "Abondand track in the Black Forest at north of Obertal Baiersbronn 2020-03-11 03",
+      "author": "Leonhard Lenz",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Abondand_track_in_the_Black_Forest_at_north_of_Obertal_Baiersbronn_2020-03-11_03.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d9b68dd86c4b436a82255c41696836cd49e2e82751ab1d260a29b806590293c6"
+    },
     "nameCs": "Černý les",
     "geoReview": {
       "status": "pending",
@@ -319,7 +450,17 @@
       "longitude": 23.86,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-biaowieza-forest",
+      "workTitle": "7242 June 2021 in Białowieża Forest",
+      "author": "Rakoon",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:7242_June_2021_in_Bia%C5%82owie%C5%BCa_Forest.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "9eda6b214f680bfebdad6b0fd7bf56e79517eaad7079b6b3d845274376eeeeac"
+    },
     "nameCs": "Bělověžský prales",
     "geoReview": {
       "status": "pending",
@@ -341,7 +482,17 @@
       "longitude": 7.12,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-norwegian-fjords",
+      "workTitle": "Fiordo de Geiranger desde Flydalsjuvet, Noruega, 2019-09-07, DD 59",
+      "author": "Diego Delso",
+      "attribution": "Diego Delso, delso.photo, License CC-BY-SA",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_desde_Flydalsjuvet%2C_Noruega%2C_2019-09-07%2C_DD_59.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2ee5975c9bb5bec25528205b9dee0729ce51c28a2fe99a65cf8f6fe16305ce2a"
+    },
     "nameCs": "Norské fjordy",
     "geoReview": {
       "status": "pending",
@@ -363,7 +514,17 @@
       "longitude": 13.75,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-lofoten-islands",
+      "workTitle": "Hamnøy, Moskenesøya - Lofoten Islands, Norway",
+      "author": "Stch2022",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamn%C3%B8y%2C_Moskenes%C3%B8ya_-_Lofoten_Islands%2C_Norway.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d66567a0ea61e4d5549754921446339f2a50e2de1a99974e161e5775fce56106"
+    },
     "nameCs": "Lofoty",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -384,7 +545,17 @@
       "longitude": 1.35,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-white-cliffs-of-dover",
+      "workTitle": "White Cliffs of Dover 02",
+      "author": "Immanuel Giel",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_02.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "eb750290d71e060416cd4d53f30b5c1db389f72d57c67f45d6a2f395b69da234"
+    },
     "nameCs": "Bílé útesy u Doveru",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -406,7 +577,17 @@
       "longitude": -9.43,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-cliffs-of-moher",
+      "workTitle": "Ireland cliffs of moher3 Pumbaa80",
+      "author": "Photograph Tobias Helfrich, March 27th, 2004. Modified by Pumbaa, 09:09, 7 April 2006 (UTC)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ireland_cliffs_of_moher3_Pumbaa80.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d8b23f82088b453b50fbbdcd00c7f355ebbb31c1eea569455fddecf076e7b198"
+    },
     "nameCs": "Moherské útesy",
     "geoReview": {
       "status": "pending",
@@ -428,7 +609,17 @@
       "longitude": -6.51,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-giant-s-causeway",
+      "workTitle": "Giant's Causeway Panoramic",
+      "author": "Jriley17",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Panoramic.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "55b2baf6c5051c7fa482c6c68bd8b642dc70cbbac985788d0f62c99518276cba"
+    },
     "nameCs": "Obrův chodník",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -450,7 +641,17 @@
       "longitude": 15.62,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-plitvice-lakes",
+      "workTitle": "Plitvice Lakes1",
+      "author": "Tesla Delacroix",
+      "attribution": "Tesla Delacroix",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Plitvice_Lakes1.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "e7f9e4dd0d6231092e25e686a6662c25ebb5f1539657d23905f7f2f3941508d2"
+    },
     "nameCs": "Plitvická jezera",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -472,7 +673,17 @@
       "longitude": -16.8,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-vatnajokull-glacier",
+      "workTitle": "Vatnajökull glacier",
+      "author": "DCheretovich",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_glacier.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "50b5ad705a1892c6fa4f5b598707c008ec0ef63925a42851aa03c9077f7961e9"
+    },
     "nameCs": "Ledovec Vatnajökull",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -493,7 +704,17 @@
       "longitude": 14.99,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-mount-etna",
+      "workTitle": "Mount Etna 2024 21",
+      "author": "Cayambe",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Etna_2024_21.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b64553be6a7b0483f73fe8bbffc88c1231f88a8303122e3b5c0f747ed8fa6a4d"
+    },
     "nameCs": "Etna",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -515,7 +736,17 @@
       "longitude": 25.4,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-santorini-caldera",
+      "workTitle": "Santorini panoramic from the crater rim above Athinios port - 02",
+      "author": "Norbert Nagel",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Santorini_panoramic_from_the_crater_rim_above_Athinios_port_-_02.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "37fd6e801d13db2a5c61cfa2538599ee625eb4dcefbf2969a85de5019e9a3925"
+    },
     "nameCs": "Kaldera Santorini",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -537,7 +768,17 @@
       "longitude": 29.35,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-europe-danube-delta",
+      "workTitle": "Danube Delta Distributary",
+      "author": "Iryna Bondar",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Danube_Delta_Distributary.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "330bf05f30471f12174ea25f69b4eb5990ccc63b224712d69c2050a301d5c7dc"
+    },
     "nameCs": "Dunajská delta",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -558,7 +799,17 @@
       "longitude": 84.85,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-himalayas",
+      "workTitle": "Himalayas, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "attribution": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Himalayas%2C_Nepal.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "51c08676fd75471bf9b639bf682821e044f443dbcc316e6849f28c9a909ab9fd"
+    },
     "nameCs": "Himálaj",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -579,7 +830,17 @@
       "longitude": 86.925,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-mount-everest",
+      "workTitle": "Everest, Himalayas",
+      "author": "Vyacheslav Argenberg",
+      "attribution": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Everest%2C_Himalayas.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a190b2a813e529d608e5a179b293c626b86ef012279b75f283f11a018119d30f"
+    },
     "nameCs": "Mount Everest",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -601,7 +862,17 @@
       "longitude": 88.1,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-tibetan-plateau",
+      "workTitle": "Landscape of the Tibetan Plateau",
+      "author": "Jan Kranendonk (https://www.jankranendonk.nl)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_of_the_Tibetan_Plateau.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "23a40927abe50c96c7c825d69ddc2cc1c741e0929c16db4767eb25e8e80fe7f1"
+    },
     "nameCs": "Tibetská náhorní plošina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -622,7 +893,17 @@
       "longitude": 76.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-karakoram-mountains",
+      "workTitle": "Hunza Valley, view from Eagle's Nest",
+      "author": "Alllexxxis",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hunza_Valley%2C_view_from_Eagle%27s_Nest.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b2e109d0ec18d0507616e7d5f58d92f5aa18c9ada449d15293b4e2d8aef18d5e"
+    },
     "nameCs": "Karákóram",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -643,7 +924,17 @@
       "longitude": 73.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-pamir-mountains",
+      "workTitle": "Pamir Mountains panorama",
+      "author": "AmanovDmitry",
+      "attribution": "AmanovDmitry",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamir_Mountains_panorama.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "e43667b0dbc49b2f38d483abeccbb1c2dfee7b37753e7c91af32933efcc94e3d"
+    },
     "nameCs": "Pamír",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -664,7 +955,17 @@
       "longitude": 79.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-tian-shan-mountains",
+      "workTitle": "Tian Shan in Kyrgyzstan 02",
+      "author": "Bgag",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tian_Shan_in_Kyrgyzstan_02.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "fc0e77fc23a15b1ea1fc0fc3f331762ef9ddaf55bdd4b2ef7f8983b0ddfa3a28"
+    },
     "nameCs": "Ťan-šan",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -685,7 +986,17 @@
       "longitude": 88.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-altai-mountains",
+      "workTitle": "Lake Akkul, Altai Republic, Russia",
+      "author": "Alexandr frolov",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Akkul%2C_Altai_Republic%2C_Russia.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "3a9e790c6cb3c5c72e04a3d8c6029f73a211e1f79c9f7461d33d76c821e15578"
+    },
     "nameCs": "Altaj",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -706,7 +1017,17 @@
       "longitude": 105.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-gobi-desert",
+      "workTitle": "Gobi, krajobraz pustyni (25)",
+      "author": "Marcin Konsek",
+      "attribution": "Photo: Marcin Konsek / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gobi%2C_krajobraz_pustyni_(25).jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "382006833f47bceb4cfdca8c55fcd210e26a66f63bb013eabb66c29eceae4c67"
+    },
     "nameCs": "Poušť Gobi",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -727,7 +1048,17 @@
       "longitude": 83.3,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-taklamakan-desert",
+      "workTitle": "Taklamakan desert",
+      "author": "Pravit",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taklamakan_desert.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bf52eae34a50b2300184df121d21c47bef4dc391c1b3b3ec586f46cd5433a980"
+    },
     "nameCs": "Poušť Taklamakan",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -748,7 +1079,17 @@
       "longitude": 71.1,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-thar-desert",
+      "workTitle": "Dunes, Désert du Thar",
+      "author": "Clément Bardot",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dunes%2C_D%C3%A9sert_du_Thar.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "43396d303c5a8c7c6caff1df71e0b06194cbcd5a9520de58a4a1b056e6360c69"
+    },
     "nameCs": "Poušť Thár",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -769,7 +1110,17 @@
       "longitude": 46.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-arabian-desert",
+      "workTitle": "Arabian Desert - panoramio",
+      "author": "Aidas U.",
+      "attribution": "Aidas U.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Arabian_Desert_-_panoramio.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2caa5d909b4439245deec13554d38cae791d634c86d382ad412a9e9b51696593"
+    },
     "nameCs": "Arabská poušť",
     "geoReview": {
       "status": "pending",
@@ -791,7 +1142,17 @@
       "longitude": 76.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-deccan-plateau",
+      "workTitle": "Gandikota Canyon, Cudappah district, Andhra Pradesh, India",
+      "author": "Shahid Nawaz Landge",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gandikota_Canyon%2C_Cudappah_district%2C_Andhra_Pradesh%2C_India.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "001ddb191bc054e2a7d1d2d19d35858836a9f9ace0bf6ce0325ca749b8e7724f"
+    },
     "nameCs": "Dekkánská plošina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -812,7 +1173,17 @@
       "longitude": 72.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-west-siberian-plain",
+      "workTitle": "Vasyugan",
+      "author": "Vadim tLS Andrianov / Вадим tLS Андрианов",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vasyugan.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "25b7550e2f2524fb28d0db31e8feb7f8c1f8321e38ab3ccbb2ed4a31c9f7e756"
+    },
     "nameCs": "Západosibiřská nížina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -833,7 +1204,17 @@
       "longitude": 105.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-siberian-taiga",
+      "workTitle": "Forest, Siberian taiga, Krasnoyarsk Sea, Russia",
+      "author": "Vyacheslav Argenberg",
+      "attribution": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest%2C_Siberian_taiga%2C_Krasnoyarsk_Sea%2C_Russia.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f6d9b12f87b3f669b741a9e3e4d213fe4def3689016390b72ad462174d53e59e"
+    },
     "nameCs": "Sibiřská tajga",
     "geoReview": {
       "status": "pending",
@@ -855,7 +1236,17 @@
       "longitude": 106.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-mongolian-steppe",
+      "workTitle": "Mongolian steppe",
+      "author": "Jyper at English Wikipedia",
+      "attribution": "Jyper at English Wikipedia",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mongolian_steppe.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "181934e78ce9f12b104045ec9ca95a019a91f2543c2cca3f6d3a71a6bb9a0770"
+    },
     "nameCs": "Mongolská step",
     "geoReview": {
       "status": "pending",
@@ -877,7 +1268,17 @@
       "longitude": 108.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-lake-baikal",
+      "workTitle": "Baikal, Cape Burhan, Olkhon Island, Lake Baikal, Russia",
+      "author": "Vyacheslav Argenberg",
+      "attribution": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "24f9407f7ba4a3d3eafd88dc93bf3758f68e7c3fa81cb5bf7bbee4e115780da3"
+    },
     "nameCs": "Jezero Bajkal",
     "geoReview": {
       "status": "pending",
@@ -899,7 +1300,17 @@
       "longitude": 35.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-dead-sea",
+      "workTitle": "Dead Sea from Jordan",
+      "author": "Faris El-Gwely",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_from_Jordan.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bb897878cd84a97ec249422fb2dfbabc15c58ef46dc14d429e97c45f08feb613"
+    },
     "nameCs": "Mrtvé moře",
     "geoReview": {
       "status": "pending",
@@ -921,7 +1332,17 @@
       "longitude": 138.7274,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-mount-fuji",
+      "workTitle": "Mount Fuji at sunset, March 2025",
+      "author": "Romain Guy from San Francisco, USA",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset%2C_March_2025.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2d3640e62360878b79dc62f11db6a226b7ba73e81b6e5868311e80573ac78cb0"
+    },
     "nameCs": "Fudži",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -942,7 +1363,17 @@
       "longitude": 112.953,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-mount-bromo",
+      "workTitle": "Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background)",
+      "author": "Thomas Hirsch (= user Ravn)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "40b658848cd701491b5a7b6a56a7185b48c816fd9a6f4af6267b87c17246cae1"
+    },
     "nameCs": "Bromo",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -964,7 +1395,17 @@
       "longitude": 107.18,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-ha-long-bay",
+      "workTitle": "View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732",
+      "author": "Jakub Hałun",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island%2C_Ha_Long_Bay%2C_Vietnam%2C_20240128_1337_3732.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b598bfb0d862f09d6e303b9c01c3c8cd289ab7daa8ae957bb394e7bfab4baa51"
+    },
     "nameCs": "Zátoka Ha Long",
     "geoReview": {
       "status": "pending",
@@ -986,7 +1427,17 @@
       "longitude": 110.48,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-zhangjiajie-sandstone-pillars",
+      "workTitle": "Sandstone spire forest Zhangjiajie Hunan",
+      "author": "Lianguanlun",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sandstone_spire_forest_Zhangjiajie_Hunan.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b8e20173b6ef5c9c28f00850be6be66e9e1789514bd71db6f9ce3b54e2fd3615"
+    },
     "nameCs": "Pískovcové věže Čang-ťia-ťie",
     "geoReview": {
       "status": "pending",
@@ -1008,7 +1459,17 @@
       "longitude": 114.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-borneo-rainforest",
+      "workTitle": "Borneo rainforest",
+      "author": "Dukeabruzzi",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Borneo_rainforest.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "61df0dd1d6c38be8dc9e8e15210cf62dd579ac68b7b32c66ce18d39d78b8d42c"
+    },
     "nameCs": "Deštný les na Borneu",
     "geoReview": {
       "status": "pending",
@@ -1030,7 +1491,17 @@
       "longitude": 89.15,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-sundarbans-mangrove-forest",
+      "workTitle": "Dense Mangrove Forest of the Sundarban Tiger Reserve during High Tide, West Bengal, India 02",
+      "author": "Kingshuk Mondal",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dense_Mangrove_Forest_of_the_Sundarban_Tiger_Reserve_during_High_Tide%2C_West_Bengal%2C_India_02.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "0b0763449702bcd4b0278f4d163b423496cc944c73bb808efd5b62539277c8a3"
+    },
     "nameCs": "Mangrovový les Sundarbans",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1051,7 +1522,17 @@
       "longitude": 119.48,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-komodo-islands",
+      "workTitle": "Panorama of Padar Island",
+      "author": "Pambudiyoga",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Padar_Island.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "db9cd04803a8db989811c8f041a66ccd434022ac3119f930aff0be05a97b5ff3"
+    },
     "nameCs": "Komodské ostrovy",
     "geoReview": {
       "status": "pending",
@@ -1073,7 +1554,17 @@
       "longitude": 53.9,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-asia-socotra-island",
+      "workTitle": "Dragon’s blood trees, Diksam plateau, Socotra Island",
+      "author": "2socotra",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dragon%E2%80%99s_blood_trees%2C_Diksam_plateau%2C_Socotra_Island.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b74f2e0cfc43fdada7f75c45912107dafcdb766711ef663e07ac5b2a3b9fa10a"
+    },
     "nameCs": "Sokotra",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1094,7 +1585,17 @@
       "longitude": 11.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-sahara-desert",
+      "workTitle": "Siwa Oasis, Sahara Desert, Libyan Desert, Egypt",
+      "author": "Vyacheslav Argenberg",
+      "attribution": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis%2C_Sahara_Desert%2C_Libyan_Desert%2C_Egypt.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c8dce6d57d5d84a2802dcf399d76e24240da29c6b3762d9ecfb8d782717f8645"
+    },
     "nameCs": "Sahara",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1115,7 +1616,17 @@
       "longitude": 2.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-sahel",
+      "workTitle": "Sahel Scene - Dori - Sahel Region - Burkina Faso",
+      "author": "Adam Jones, Ph.D.",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sahel_Scene_-_Dori_-_Sahel_Region_-_Burkina_Faso.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "453bfd65bac4bbe74217d41f1e2d0f597181e607d360e86f79cec1a8d28b4d4f"
+    },
     "nameCs": "Sahel",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1136,7 +1647,17 @@
       "longitude": -6.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-atlas-mountains",
+      "workTitle": "Atlas mountains",
+      "author": "Michel Gagnon",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlas_mountains.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "13ea914872630911e506a8454f5a164f272443dc63a5b6941ed2fdd428acee0d"
+    },
     "nameCs": "Atlas",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1157,7 +1678,17 @@
       "longitude": 5.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-ahaggar-mountains",
+      "workTitle": "Hoggar5",
+      "author": "Bertrand Devouard (contact: Anthere)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hoggar5.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "4445c5d898f354eeb77e2b5c779e9bb8dd5d82300ac3cf3d6947bf2e76e7b574"
+    },
     "nameCs": "Ahaggar",
     "geoReview": {
       "status": "pending",
@@ -1179,7 +1710,17 @@
       "longitude": 38.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-ethiopian-highlands",
+      "workTitle": "Ethiopian Highlands 01",
+      "author": "Justin “Giustino” Clements",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ethiopian_Highlands_01.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "ed76be6c661625ebeef8a871586de72b958e2899628c1ed4e496f6346fb930d7"
+    },
     "nameCs": "Etiopská vysočina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1200,7 +1741,17 @@
       "longitude": 38.1,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-simien-mountains",
+      "workTitle": "The Simien Mountains, Ethiopia",
+      "author": "Barrowbob",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Simien_Mountains%2C_Ethiopia.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "38fc6e0df4732c21fd48408b1572dd2f9ccfcff81125b0ed060de8d73ad8981e"
+    },
     "nameCs": "Pohoří Simien",
     "geoReview": {
       "status": "pending",
@@ -1222,7 +1773,17 @@
       "longitude": 40.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-danakil-depression",
+      "workTitle": "Dallol, Danakil Depression",
+      "author": "Barrowbob",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dallol%2C_Danakil_Depression.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "3f97aea676bac5ad59922ce85ec9ff8e9c371967b734f7881d3bbd6f30755243"
+    },
     "nameCs": "Danakilská proláklina",
     "geoReview": {
       "status": "pending",
@@ -1244,7 +1805,17 @@
       "longitude": 36.3,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-great-rift-valley",
+      "workTitle": "Great Rift Valley in Kenya by Renvoy (2)",
+      "author": "Renvoy",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Rift_Valley_in_Kenya_by_Renvoy_(2).jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f542efd8247d2a07f14f0be427b78816442353877fb6770cf9bf69f5de5cd531"
+    },
     "nameCs": "Velká příkopová propadlina",
     "geoReview": {
       "status": "pending",
@@ -1266,7 +1837,17 @@
       "longitude": 22.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-congo-rainforest",
+      "workTitle": "Rainforest - Ituri (20874628148)",
+      "author": "MONUSCO Photos",
+      "attribution": "Photo: Abel Kavanagh / MONUSCO.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f3db51cfe2d01b1ae4f52723b35544bd499f195bd86d5dac7aab127d31357935"
+    },
     "nameCs": "Konžský deštný les",
     "geoReview": {
       "status": "pending",
@@ -1288,7 +1869,17 @@
       "longitude": 34.8,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-serengeti-plains",
+      "workTitle": "Eastern Serengeti 2012 05 31 2828 (7522638524)",
+      "author": "Harvey Barrison from Massapequa, NY, USA",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Eastern_Serengeti_2012_05_31_2828_(7522638524).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "05ca506978ce5b9c92473a7efd70287f186801909611399188df128aa39b0fa9"
+    },
     "nameCs": "Serengetské pláně",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1309,7 +1900,17 @@
       "longitude": 35.49,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-ngorongoro-crater",
+      "workTitle": "Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 57",
+      "author": "Diego Delso",
+      "attribution": "Diego Delso",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Paisaje_en_la_zona_de_conservaci%C3%B3n_de_Ngorongoro%2C_Tanzania%2C_2024-05-27%2C_DD_57.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1c82158af39f87b7f8f3c89f6376caf320d71cea85901ede6cf6c872c193e87a"
+    },
     "nameCs": "Kráter Ngorongoro",
     "geoReview": {
       "status": "pending",
@@ -1331,7 +1932,17 @@
       "longitude": 37.3556,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-mount-kilimanjaro",
+      "workTitle": "Mt. Kilimanjaro 12.2006",
+      "author": "Chris 73 / Wikimedia Commons",
+      "attribution": "Chris 73 / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt._Kilimanjaro_12.2006.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1fcfe57ed941eb003af4f80ff349868cc1e8104bdfcaa49c8660e15baf6e3335"
+    },
     "nameCs": "Kilimandžáro",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -1352,7 +1963,17 @@
       "longitude": 37.3084,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-mount-kenya",
+      "workTitle": "MOUNT KENYA IN THE MORNING 01",
+      "author": "John Mynaar",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:MOUNT_KENYA_IN_THE_MORNING_01.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "4d331947117adab9e0c62be37e8b9112a05a8b2df1dc805f7a4f2f2e85cf873b"
+    },
     "nameCs": "Hora Keňa",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -1373,7 +1994,17 @@
       "longitude": 29.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-virunga-mountains",
+      "workTitle": "Mount Mikeno (DR Congo) and Mount Karisimbi (Rwanda), two extinct volcanoes in the Virunga mountain range. (19556231290)",
+      "author": "MONUSCO Photos",
+      "attribution": "Photo: Abel Kavanagh / MONUSCO.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Mikeno_(DR_Congo)_and_Mount_Karisimbi_(Rwanda)%2C_two_extinct_volcanoes_in_the_Virunga_mountain_range._(19556231290).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "15d630abba60ad6955648ffb2c0e0001c989140eb0c07617d752a346169ef8df"
+    },
     "nameCs": "Pohoří Virunga",
     "geoReview": {
       "status": "pending",
@@ -1395,7 +2026,17 @@
       "longitude": 22.8,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-okavango-delta",
+      "workTitle": "Okavango-delta-sunrise-april-2025",
+      "author": "Richardk85",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Okavango-delta-sunrise-april-2025.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1120354e2c0b9368a1df42e8f254607a6c2da89edf86145f877d29586984dfe4"
+    },
     "nameCs": "Delta Okavanga",
     "geoReview": {
       "status": "pending",
@@ -1417,7 +2058,17 @@
       "longitude": 23.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-kalahari-desert",
+      "workTitle": "Kalahari landscape, Kalahari, Northern Cape, South Africa (20531201262)",
+      "author": "South African Tourism from South Africa",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kalahari_landscape%2C_Kalahari%2C_Northern_Cape%2C_South_Africa_(20531201262).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c4e98938fc57a8d5cbc294acd1f9a255490cbb33768a7d34b3186991d76cca55"
+    },
     "nameCs": "Poušť Kalahari",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1438,7 +2089,17 @@
       "longitude": 15.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-namib-desert",
+      "workTitle": "Namib-Naukluft Sand Dunes (2011)",
+      "author": "Yathin S Krishnappa",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Namib-Naukluft_Sand_Dunes_(2011).jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c324c05ee471f2b7140ba043b9c8516b6aa9807729110c5c3dc87bb587ddbf03"
+    },
     "nameCs": "Poušť Namib",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1459,7 +2120,17 @@
       "longitude": 29.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-drakensberg-mountains",
+      "workTitle": "Amphitheatre Drakensberg View",
+      "author": "PhilippN",
+      "attribution": "I, PhilippN",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Amphitheatre_Drakensberg_View.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "01824bdf88e5eda69ef10fc108a81c61d5be542e689be6a0c8fe651d580979b3"
+    },
     "nameCs": "Dračí hory",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1480,7 +2151,17 @@
       "longitude": 25.8572,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-victoria-falls",
+      "workTitle": "Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 05",
+      "author": "Diego Delso",
+      "attribution": "Diego Delso",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_05.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "eea8e1557c8a095983ae41c7dfc9c51c176eab866656cc29b35383ab267f3b3a"
+    },
     "nameCs": "Viktoriiny vodopády",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -1501,7 +2182,17 @@
       "longitude": 33.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-lake-victoria",
+      "workTitle": "Shores of Lake Victoria at Ssese Islands",
+      "author": "Jiame Josh",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Shores_of_Lake_Victoria_at_Ssese_Islands.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a40f8fbb807b66995431b5e591bc3636f5fa9c58b43bf241feff484fc8667317"
+    },
     "nameCs": "Viktoriino jezero",
     "geoReview": {
       "status": "pending",
@@ -1523,7 +2214,17 @@
       "longitude": 29.7,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-lake-tanganyika",
+      "workTitle": "Lake Tanganyika",
+      "author": "Orrling",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bf59c55da7d91ee20276114f1df257ea192248cc9ce1cfb1b5d5b700484799d6"
+    },
     "nameCs": "Jezero Tanganika",
     "geoReview": {
       "status": "pending",
@@ -1545,7 +2246,17 @@
       "longitude": 18.4032,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-table-mountain",
+      "workTitle": "Devil's Peak, Table Mountain and Lion's Head panorama from Signal Hill",
+      "author": "Daniel Case",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak%2C_Table_Mountain_and_Lion%27s_Head_panorama_from_Signal_Hill.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2998305ad98395679037c6e9fae5452187e3ddd801935968fde5ae313c099c31"
+    },
     "nameCs": "Stolová hora",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -1567,7 +2278,17 @@
       "longitude": 18.471944444444,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-cape-of-good-hope",
+      "workTitle": "Cape Town (ZA), Cape Peninsula National Park, Cape of Good Hope, Südspitze -- 2024 -- 3359",
+      "author": "Dietmar Rabich",
+      "attribution": "Dietmar Rabich",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA)%2C_Cape_Peninsula_National_Park%2C_Cape_of_Good_Hope%2C_S%C3%BCdspitze_--_2024_--_3359.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "8bc1fe91d1220091c8e75d2070caab815fe59f7c4cc3a4bccfe08ff1c919ae6a"
+    },
     "nameCs": "Mys Dobré naděje",
     "geoReview": {
       "status": "corrected_source_cross_checked",
@@ -1589,7 +2310,17 @@
       "longitude": 44.72,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-tsingy-de-bemaraha",
+      "workTitle": "Tsingy de Bemaraha, Madagascar",
+      "author": "Cactus0625",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha%2C_Madagascar.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d9d0e13e0e6205e0ed137e090437c8b20095a8de5741ab4b6a50c32b8cc23b8b"
+    },
     "nameCs": "Tsingy de Bemaraha",
     "geoReview": {
       "status": "pending",
@@ -1611,7 +2342,17 @@
       "longitude": 49.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-africa-madagascar-eastern-rainforests",
+      "workTitle": "Ranomafana National Park 2013 4",
+      "author": "Smiley.toerist",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ranomafana_National_Park_2013_4.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "824d8974163245d37c170cf1c0ec61fbb5f0867af4db0bb52483a1f847482bcd"
+    },
     "nameCs": "Deštné lesy východního Madagaskaru",
     "geoReview": {
       "status": "pending",
@@ -1633,7 +2374,17 @@
       "longitude": -110.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-rocky-mountains",
+      "workTitle": "Athabasca Glacier from the valley floor, Jasper National Park, Alberta, Canada",
+      "author": "Ethan Sahagun",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Athabasca_Glacier_from_the_valley_floor%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "4eff6740536a2921d992d406627afa26442c9382746bcd49ceb7ec1970bd8d6c"
+    },
     "nameCs": "Skalnaté hory",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1654,7 +2405,17 @@
       "longitude": -80.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-appalachian-mountains",
+      "workTitle": "Appalachian Mountains in North Carolina",
+      "author": "Villaida",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Appalachian_Mountains_in_North_Carolina.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "360702ebe6b7500ae94e3f1b4ee3cd7ff740e926f3c373e6aa0e07644b2dc8c6"
+    },
     "nameCs": "Appalačské pohoří",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1675,7 +2436,17 @@
       "longitude": -119.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-sierra-nevada-mountains",
+      "workTitle": "Alabama Hills at Sierra Nevada in CA 4",
+      "author": "Jeffhollett",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alabama_Hills_at_Sierra_Nevada_in_CA_4.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "7331cf1a7e64ba547b0526221ef1c43e445e849f7c1dc64f7a562a65d582a58f"
+    },
     "nameCs": "Sierra Nevada",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1696,7 +2467,17 @@
       "longitude": -121.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-cascade-range",
+      "workTitle": "Flight over the Cascade Range June 2025 2",
+      "author": "4300streetcar",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Flight_over_the_Cascade_Range_June_2025_2.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "34d257ed1b8a29917c68b226b798bb9ce43101b497415b709aed4c2cfdb82451"
+    },
     "nameCs": "Kaskádové pohoří",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1717,7 +2498,17 @@
       "longitude": -151.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-alaska-range",
+      "workTitle": "Peaks of the Alaska Range (1)",
+      "author": "Frank K. from Anchorage, Alaska, USA",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Peaks_of_the_Alaska_Range_(1).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a55f738cb2c84da904d1faba49ceb6f838d15224d9415f8942a7befee2f8451a"
+    },
     "nameCs": "Aljašské hory",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1738,7 +2529,17 @@
       "longitude": -101.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-great-plains",
+      "workTitle": "Great Plains, Nebraska, U.S. 1",
+      "author": "Blamfoto",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Plains%2C_Nebraska%2C_U.S._1.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "00bf266973059691715086c8b12ab8efb1e7a909cb4e5f9946885e6cd94b7271"
+    },
     "nameCs": "Velké planiny",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1759,7 +2560,17 @@
       "longitude": -76.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-canadian-shield",
+      "workTitle": "Canadian Shield landscape in Yellowknife NT",
+      "author": "awmcphee",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Canadian_Shield_landscape_in_Yellowknife_NT.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "70bb65f44d85cafbba9c060e817a942418d37d1276bcbb88baa2ad03e38d3ab5"
+    },
     "nameCs": "Kanadský štít",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1780,7 +2591,17 @@
       "longitude": -46.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-greenland-ice-sheet",
+      "workTitle": "Ice sheet near Kangerlussuaq (Greenland), Panorama",
+      "author": "Capricorn4049",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ice_sheet_near_Kangerlussuaq_(Greenland)%2C_Panorama.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "9eccd33527866de63090b0f009ff1df5f80f5e319365143ecedd91e034458c37"
+    },
     "nameCs": "Grónský ledový štít",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1801,7 +2622,17 @@
       "longitude": -97.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-canadian-arctic-archipelago",
+      "workTitle": "Aerial view of Baffin Island and fjord, March 2023",
+      "author": "Jsayre64",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Baffin_Island_and_fjord%2C_March_2023.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "fc4ef68eef234436d2c1135bd88ad56434e97cb310854f3cfb932f805a32df91"
+    },
     "nameCs": "Kanadské Arktické souostroví",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1822,7 +2653,17 @@
       "longitude": -84.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-great-lakes",
+      "workTitle": "Lake Superior at Neys Provincial Park Ontario",
+      "author": "Kevstan",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Superior_at_Neys_Provincial_Park_Ontario.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "fe867e5c771e77e4ab8a1b8ca2b94194b3fc430b3f6aa2e98e702cc3eeb50784"
+    },
     "nameCs": "Velká jezera",
     "geoReview": {
       "status": "pending",
@@ -1844,7 +2685,17 @@
       "longitude": -112.1,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-grand-canyon",
+      "workTitle": "Grand Canyon South Rim at Sunset",
+      "author": "Mgimelfarb",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_at_Sunset.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "61be395f76116bdb4e0969a4a812e374313928d13ac782f4401e652af202405a"
+    },
     "nameCs": "Grand Canyon",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1865,7 +2716,17 @@
       "longitude": -110.67,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-yellowstone-caldera",
+      "workTitle": "Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2514",
+      "author": "Dietmar Rabich",
+      "attribution": "Dietmar Rabich",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY%2C_USA)%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1154227fb9d8a24b75ee989d2bb2c8d55a4c5eafbfc4d073238cb54f54fce460"
+    },
     "nameCs": "Yellowstonská kaldera",
     "geoReview": {
       "status": "pending",
@@ -1887,7 +2748,17 @@
       "longitude": -119.63,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-yosemite-valley",
+      "workTitle": "Tunnel View, Yosemite Valley, Yosemite NP - Diliff",
+      "author": "Diliff",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "bc8a39a9591d998aac727be5570d5e78369ce875bda6a08968b28a606769208a"
+    },
     "nameCs": "Yosemitské údolí",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -1909,7 +2780,17 @@
       "longitude": -79.0747,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-niagara-falls",
+      "workTitle": "Niagara watervallen canada",
+      "author": "Quistnix",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Niagara_watervallen_canada.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d010ac4487384f80d7f0f9879cec33028b7e5c8a4f846d7413cc1825006cacfc"
+    },
     "nameCs": "Niagarské vodopády",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -1931,7 +2812,17 @@
       "longitude": -116.83,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-death-valley",
+      "workTitle": "Devil's Golf Course in Death Valley NP",
+      "author": "Brocken Inaglory",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Devil%27s_Golf_Course_in_Death_Valley_NP.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "0a5c77a42a791054ff4b2fb3d1b15021e8a0f4c3aa43c8aab08f152463aa777a"
+    },
     "nameCs": "Údolí smrti",
     "geoReview": {
       "status": "pending",
@@ -1953,7 +2844,17 @@
       "longitude": -112.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-sonoran-desert",
+      "workTitle": "2010 Sonoran Desert 03",
+      "author": "Nicholas Hartmann",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2010_Sonoran_Desert_03.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "56e81c5b0695b6de730357a6482799588fa82d3ac82de18bea465dd9fbaa982a"
+    },
     "nameCs": "Sonorská poušť",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -1974,7 +2875,17 @@
       "longitude": -116.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-mojave-desert",
+      "workTitle": "Mojave Desert morning CA 2005",
+      "author": "Mbotke",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mojave_Desert_morning_CA_2005.JPG",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "ef0a1b74fc6a6cb5ddfee9d81e75c1ac3aaae2bcfab112fe65cea2120f37412e"
+    },
     "nameCs": "Mohavská poušť",
     "geoReview": {
       "status": "pending",
@@ -1996,7 +2907,17 @@
       "longitude": -105.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-chihuahuan-desert",
+      "workTitle": "Chihuahuan Desert 01",
+      "author": "Ricraider",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Chihuahuan_Desert_01.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a5ef965a2db51c14efb4b02cdb58280fdfed93a501fffee598491037edde3b11"
+    },
     "nameCs": "Čivavská poušť",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2017,7 +2938,17 @@
       "longitude": -80.7,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-everglades",
+      "workTitle": "Everglades Sawgrass Prairie Moni3",
+      "author": "Moni3",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Everglades_Sawgrass_Prairie_Moni3.JPG",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2b745d966a8af23198629ff0d9f05e6da6680eec8b2f3f0edc3885d11316f37a"
+    },
     "nameCs": "Mokřady Everglades",
     "geoReview": {
       "status": "pending",
@@ -2039,7 +2970,17 @@
       "longitude": -124.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-redwood-forests",
+      "workTitle": "Redwood National Park, fog in the forest",
+      "author": "Michael Schweppe",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Redwood_National_Park%2C_fog_in_the_forest.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "28de403331fa6331c9fe862cda2741343c06f617c528795e2826331530f453b6"
+    },
     "nameCs": "Sekvojové lesy",
     "geoReview": {
       "status": "pending",
@@ -2061,7 +3002,17 @@
       "longitude": -107.7,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-copper-canyon",
+      "workTitle": "Piedra bolada - panoramio",
+      "author": "Jesus Alejandro Guer…",
+      "attribution": "Jesus Alejandro Guer…",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Piedra_bolada_-_panoramio.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "02207c5ca74fb10614b967198189b7a1c27b7db77aeb7d0f7e936c648d8963c6"
+    },
     "nameCs": "Měděný kaňon",
     "geoReview": {
       "status": "pending",
@@ -2083,7 +3034,17 @@
       "longitude": -89.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-yucatan-peninsula",
+      "workTitle": "Cenote Zaci, Valladolid, Yucatan, Mexico 30 Marzo 2021",
+      "author": "Sharon Hahn Darlin",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cenote_Zaci%2C_Valladolid%2C_Yucatan%2C_Mexico_30_Marzo_2021.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "12484699c92d9e983918cd5951b1f6dd50b898cfc9bf6f2b5b3835be4d1c26a8"
+    },
     "nameCs": "Yucatánský poloostrov",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2104,7 +3065,17 @@
       "longitude": -87.535,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-great-blue-hole",
+      "workTitle": "The Great Blue Hole, Belize",
+      "author": "SentinelHub",
+      "attribution": "Monja Šebela / Sentinel Hub. Contains modified Copernicus Sentinel data [2019], processed by Sentinel Hub.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole%2C_Belize.png",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f76181f33c2cafa16408ddbdfd351790b6f208fe1fe95109742055fa53d67b08"
+    },
     "nameCs": "Velká modrá díra",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2126,7 +3097,17 @@
       "longitude": -84.8,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-monteverde-cloud-forest",
+      "workTitle": "Monteverde Cloud Forest 01",
+      "author": "Cephas",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Monteverde_Cloud_Forest_01.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "55b270497997a8f98d0133405d197d4ccee12234eb7f1ffb5dc33f81f2efd512"
+    },
     "nameCs": "Mlžný les Monteverde",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2148,7 +3129,17 @@
       "longitude": -61.06,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-north-america-pitons-of-saint-lucia",
+      "workTitle": "The Pitons, Soufriere district, Saint Lucia",
+      "author": "DavidMPyle",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a4c49b3e0e4bce599a18731754c5502bd5f025d0ea1fc0428bc44b017157246c"
+    },
     "nameCs": "Pitony na Svaté Lucii",
     "geoReview": {
       "status": "pending",
@@ -2167,7 +3158,17 @@
       "longitude": -76.3,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-andes-mountains",
+      "workTitle": "AndesEarlyAMArgentinoLake",
+      "author": "Calyponte",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:AndesEarlyAMArgentinoLake.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f475b1a2ee1c49ced32740c7c601a41de528a62a66c1b0c98a2c65e1fafb24f9"
+    },
     "nameCs": "Andy",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2188,7 +3189,17 @@
       "longitude": -62.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-amazon-rainforest",
+      "workTitle": "Amazon17 (5641020319)",
+      "author": "CIAT",
+      "attribution": "Photo: Neil Palmer / CIAT.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "00333d0b6a69862892b2dea7a70163744862deac4c9f9835fee3a9560ddb822f"
+    },
     "nameCs": "Amazonský deštný les",
     "geoReview": {
       "status": "pending",
@@ -2210,7 +3221,17 @@
       "longitude": -61.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-pampas",
+      "workTitle": "Argentine Pampas",
+      "author": "Luis Argerich from Buenos Aires, Argentina",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Argentine_Pampas.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b37c129b1ebd26726f31bbc9250a4105a66eed2cd4109580b227a48bb78805a8"
+    },
     "nameCs": "Pampy",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2231,7 +3252,17 @@
       "longitude": -46.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-brazilian-highlands",
+      "workTitle": "Vale do maytrea",
+      "author": "João Antonio Gomes Tavares",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vale_do_maytrea.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "045a1b3c110afba68893d9a9304f36b2e4696c3b3e2d88ec6d8cd9ccc72d0dbc"
+    },
     "nameCs": "Brazilská vysočina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2252,7 +3283,17 @@
       "longitude": -90.3,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-galapagos-islands",
+      "workTitle": "Bartolome Island, Galapagos - panoramio",
+      "author": "David Broad",
+      "attribution": "David Broad",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bartolome_Island%2C_Galapagos_-_panoramio.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "17b0a54bc48697df68d74bbb8baeba372beaffcab475eb5c1ce96167797bfbeb"
+    },
     "nameCs": "Galapágy",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2273,7 +3314,17 @@
       "longitude": -68.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-atacama-desert",
+      "workTitle": "Catedrales de Tara, Chile, 2016-02-07, DD 57-60 PAN",
+      "author": "Diego Delso",
+      "attribution": "Diego Delso",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedrales_de_Tara%2C_Chile%2C_2016-02-07%2C_DD_57-60_PAN.JPG",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1c2ebe1c00965d204781d06f381e9a3d5b0bb29b34ae99840d32c2f996a8573b"
+    },
     "nameCs": "Poušť Atacama",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2294,7 +3345,17 @@
       "longitude": -70.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-patagonia",
+      "workTitle": "Landscape of patagonia",
+      "author": "Wolf Schram",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_of_patagonia.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "fe4682530d5eea0eda01743da56eeec57ce775c2bd187160476355bbe5d5b256"
+    },
     "nameCs": "Patagonie",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2315,7 +3376,17 @@
       "longitude": -61.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-guiana-highlands",
+      "workTitle": "Kukenan Tepuy at Sunset",
+      "author": "Paolo Costa Baldi",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kukenan_Tepuy_at_Sunset.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "4e38231c63e0dabb19b01ad4d4706a4d26cd89eadeedf044f3a4e36eb2ea5111"
+    },
     "nameCs": "Guyanská vysočina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2336,7 +3407,17 @@
       "longitude": -61.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-gran-chaco",
+      "workTitle": "Chaco Boreal Paraguay",
+      "author": "Ilosuna",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Chaco_Boreal_Paraguay.jpg",
+      "licenseName": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "3062c562933472ae85aac70a651e46a328a16fbfc2ee342b93da89041a72c59b"
+    },
     "nameCs": "Gran Chaco",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2357,7 +3438,17 @@
       "longitude": -68.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-llanos",
+      "workTitle": "Dawn in Llanos, Colombia",
+      "author": "Neil Palmer (CIAT)",
+      "attribution": "Neil Palmer (CIAT)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dawn_in_Llanos%2C_Colombia.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "599584e4e1a31874e2178e3e3c436dfcd2bc94959f89dbccebf5c764d8221a21"
+    },
     "nameCs": "Llanos",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2378,7 +3469,17 @@
       "longitude": -48.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-cerrado-savanna",
+      "workTitle": "Cerrado sul-mato-grossense (5801201223)",
+      "author": "Leandro Neumann Ciuffo",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cerrado_sul-mato-grossense_(5801201223).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "8da6d72c607a2b4d25c01d7a92bc71f5a5c9f689aa8dcf650b158e9fc25ce5cb"
+    },
     "nameCs": "Savana Cerrado",
     "geoReview": {
       "status": "pending",
@@ -2400,7 +3501,17 @@
       "longitude": -56.9,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-pantanal-wetlands",
+      "workTitle": "Southern Pantanal wetlands",
+      "author": "Stoni111121",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Southern_Pantanal_wetlands.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "7bc30bc8402a1f59f2b0ebadac987bb98047dd0fe894e64281608fc3d426290e"
+    },
     "nameCs": "Mokřady Pantanal",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2421,7 +3532,17 @@
       "longitude": -40.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-caatinga",
+      "workTitle": "Caatinga - Sítio Gravatá dos Velez, Queimadas - PB .2",
+      "author": "Trigueiro martins",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Caatinga_-_S%C3%ADtio_Gravat%C3%A1_dos_Velez%2C_Queimadas_-_PB_.2.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "ed37b3fc4ee558d8e08c456a4ad232fe4fb9e7b334c7c4515293cbee90c79372"
+    },
     "nameCs": "Caatinga",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2442,7 +3563,17 @@
       "longitude": -46.6,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-atlantic-forest",
+      "workTitle": "Atlantic forest",
+      "author": "Leonardo Brito Uniemelk 23:05, 27 January 2008 (UTC)",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlantic_forest.JPG",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "52571b57f3fedd7aac4ea6091ac377d909136e42702e2718022520b951f02703"
+    },
     "nameCs": "Atlantský les",
     "geoReview": {
       "status": "pending",
@@ -2464,7 +3595,17 @@
       "longitude": -67.5,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-altiplano-plateau",
+      "workTitle": "RN4 Bolivia Altiplano 03 2019 Cahuasi-Caracollo",
+      "author": "Eshko Timiou",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:RN4_Bolivia_Altiplano_03_2019_Cahuasi-Caracollo.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "96cb5afa8d14f0d4aa95817a72d696bb891844d8851980d3ef0dfbbaa07c9599"
+    },
     "nameCs": "Náhorní plošina Altiplano",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2485,7 +3626,17 @@
       "longitude": -69.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-lake-titicaca",
+      "workTitle": "Lake Titicaca near Capachica, Peru",
+      "author": "Miro Denck",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Titicaca_near_Capachica%2C_Peru.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "ce9450129c7eaf89f3dbbc641b2a108ac64209d9bc5bc5f69ac40b627a6aaf2f"
+    },
     "nameCs": "Jezero Titicaca",
     "geoReview": {
       "status": "pending",
@@ -2507,7 +3658,17 @@
       "longitude": -67.49,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-salar-de-uyuni",
+      "workTitle": "Reflection on the Salar de Uyuni, bolivia",
+      "author": "Christopher Crouzet",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni%2C_bolivia.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f43851e8a2390a17f96f2b7027009bfc73059b82b4ada7bdc04ef1272ce1b76b"
+    },
     "nameCs": "Solná pláň Uyuni",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2528,7 +3689,17 @@
       "longitude": -70.0109,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-aconcagua",
+      "workTitle": "Aconcagua 13",
+      "author": "Mariordo Mario Roberto Duran Ortiz",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aconcagua_13.JPG",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c38138b384a5f1202da41e186638139ba623198dc625daf7e3c2e26a2209c85a"
+    },
     "nameCs": "Aconcagua",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -2549,7 +3720,17 @@
       "longitude": -60.76,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-mount-roraima",
+      "workTitle": "Roraima vistaBase",
+      "author": "Csar13",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Roraima_vistaBase.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "986ec87ab160db82e717e7485fa1eb090c5fbd8a8911fe76d133e3e1b5cc4d6f"
+    },
     "nameCs": "Hora Roraima",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -2570,7 +3751,17 @@
       "longitude": -62.54,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-angel-falls",
+      "workTitle": "Salto del Angel-Canaima-Venezuela03",
+      "author": "Diego Delso",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela03.JPG",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1199223bccf5b95c10c5bb12c69e6c39ffcfd4d651f431b57b7fe2dacb36e602"
+    },
     "nameCs": "Salto Ángel",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2592,7 +3783,17 @@
       "longitude": -54.44,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-iguazu-falls",
+      "workTitle": "00 1838 Iguazu Falls from the Brazilian side",
+      "author": "W. Bulach",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "c80e2929da5f5d03a4e84c80157f0b7e328e5554e449d3eab36b44d5c6f2aba8"
+    },
     "nameCs": "Vodopády Iguazú",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2614,7 +3815,17 @@
       "longitude": -73.4,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-torres-del-paine",
+      "workTitle": "A view towards Torres Del Paine",
+      "author": "Winky from Oxford, UK",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_view_towards_Torres_Del_Paine.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a3d3c31854b44c132bbc595c333a46742ed9c25eef6e247d57364d2ac37398f6"
+    },
     "nameCs": "Torres del Paine",
     "geoReview": {
       "status": "pending",
@@ -2636,7 +3847,17 @@
       "longitude": -73.14,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-perito-moreno-glacier",
+      "workTitle": "PeritoMoreno005",
+      "author": "Christof Berger",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:PeritoMoreno005.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f7d26625d313ce3caa113e6b2116783f3361559828f1c4dee49d39fb5a5a9d9f"
+    },
     "nameCs": "Ledovec Perito Moreno",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2658,7 +3879,17 @@
       "longitude": -68.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-tierra-del-fuego",
+      "workTitle": "ARG-2016-Aerial-Tierra del Fuego (Ushuaia)–Valle Carbajal 01",
+      "author": "Godot13",
+      "attribution": "Andrew Shiva / Wikipedia · Photo: Andrew Shiva / Wikimedia Commons.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:ARG-2016-Aerial-Tierra_del_Fuego_(Ushuaia)%E2%80%93Valle_Carbajal_01.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "051c3de14ad9b5c79ebccece352c937e623d74b32fd0d145e831a8da454dfa90"
+    },
     "nameCs": "Ohňová země",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2679,7 +3910,17 @@
       "longitude": -59.48,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-south-america-kaieteur-falls",
+      "workTitle": "Kaieteur Falls Aerial 01",
+      "author": "Amanda",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Aerial_01.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1015e89991353ae09dbf33f1c4ddf6a72c3da3c0fa1bbe81e97d11e8e3495342"
+    },
     "nameCs": "Kaieteurovy vodopády",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -2701,7 +3942,17 @@
       "longitude": 147.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-great-barrier-reef",
+      "workTitle": "Heart Reef and Lagoon Great Barrier Reef",
+      "author": "Alphasauce",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Heart_Reef_and_Lagoon_Great_Barrier_Reef.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "6dd95cac7dc562391acd3901b1509d7a1e046d50d08585a6c3c2acca6697545b"
+    },
     "nameCs": "Velký bariérový útes",
     "geoReview": {
       "status": "pending",
@@ -2723,7 +3974,17 @@
       "longitude": 134.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-australian-outback",
+      "workTitle": "Lascar Australian outback (4563128400)",
+      "author": "Jorge Láscar from Australia",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lascar_Australian_outback_(4563128400).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d2c53547dc00ca0549b33740ffd2b940367a180e1b561db70b27e9df209ea976"
+    },
     "nameCs": "Australské vnitrozemí",
     "geoReview": {
       "status": "pending",
@@ -2745,7 +4006,17 @@
       "longitude": 150.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-great-dividing-range",
+      "workTitle": "Great Dividing Range seen from Gladfield, Queensland, 2023",
+      "author": "Chris Olszewski",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Dividing_Range_seen_from_Gladfield%2C_Queensland%2C_2023.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1cd257a778a90ace1b51e40aefca604d42f74dd6cce095c125c8132f3a954855"
+    },
     "nameCs": "Velké předělové pohoří",
     "geoReview": {
       "status": "pending",
@@ -2767,7 +4038,17 @@
       "longitude": 131.0369,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-uluru-ayers-rock",
+      "workTitle": "Uluru Panorama",
+      "author": "Stuart Edwards",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Uluru_Panorama.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "14bfbde092c83afc4ba94dcd90ee79a324401b0b8ee8270a004a44100178a91f"
+    },
     "nameCs": "Uluru",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -2788,7 +4069,17 @@
       "longitude": 130.73,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-kata-tjuta-the-olgas",
+      "workTitle": "MC Olgas pano",
+      "author": "Christian Mehlführer, User:Chmehl",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:MC_Olgas_pano.jpg",
+      "licenseName": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d56a9e9f345726a132c37084422a69e9f51299af62492fd0d87de4dafb88beb4"
+    },
     "nameCs": "Kata Tjuta",
     "geoReview": {
       "status": "pending",
@@ -2810,7 +4101,17 @@
       "longitude": 145.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-daintree-rainforest",
+      "workTitle": "Daintree Rainforest 2",
+      "author": "Killerscene",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Daintree_Rainforest_2.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "cb3410a285d8e5870c931ad25ce72dd0e977cefdff3e02d3fc6cf10fb73567eb"
+    },
     "nameCs": "Deštný les Daintree",
     "geoReview": {
       "status": "pending",
@@ -2832,7 +4133,17 @@
       "longitude": 132.8,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-kakadu-wetlands",
+      "workTitle": "Yellow Water wetlands in Kakadu National Park at dawn",
+      "author": "Justine Oh",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellow_Water_wetlands_in_Kakadu_National_Park_at_dawn.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "1277b58a8641174015bcc5f539e5e42319d96bc591e947922e8112693238a9eb"
+    },
     "nameCs": "Mokřady Kakadu",
     "geoReview": {
       "status": "pending",
@@ -2854,7 +4165,17 @@
       "longitude": 150.3,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-blue-mountains",
+      "workTitle": "Jamison Valley, Blue Mountains, Australia - Nov 2008",
+      "author": "Diliff",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jamison_Valley%2C_Blue_Mountains%2C_Australia_-_Nov_2008.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "9d9bc6bae78b4a9eaacee4edf6f393b93111d70602406c35aec51860de49d0e9"
+    },
     "nameCs": "Modré hory",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2875,7 +4196,17 @@
       "longitude": 143.104,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-twelve-apostles",
+      "workTitle": "Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0930",
+      "author": "Dietmar Rabich",
+      "attribution": "Dietmar Rabich",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Princetown_(AU)%2C_Port_Campbell_National_Park%2C_Twelve_Apostles_--_2019_--_0930.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b5f79c2c6e9be1d2194f7541af836a16a9a8691b9ebe79d65a9cbc80276986b7"
+    },
     "nameCs": "Dvanáct apoštolů",
     "geoReview": {
       "status": "pending",
@@ -2897,7 +4228,17 @@
       "longitude": 153.18,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-kgari-fraser-island",
+      "workTitle": "Fraser Island Creek",
+      "author": "UrbanDruid",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fraser_Island_Creek.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "44b5012cb9f38b6755078d3aba886c2faeb75da176d89c0119b86373fcef8ba2"
+    },
     "nameCs": "K’gari (Fraserův ostrov)",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -2918,7 +4259,17 @@
       "longitude": 113.9,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-ningaloo-reef",
+      "workTitle": "00 1860. Ningaloo Reef - Westaustralien",
+      "author": "W. Bulach",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:00_1860._Ningaloo_Reef_-_Westaustralien.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "72a6a225fec5025a75f6626fb0bb7fa4c8cf31794f37a52408cd73d078e5fa50"
+    },
     "nameCs": "Útes Ningaloo",
     "geoReview": {
       "status": "pending",
@@ -2940,7 +4291,17 @@
       "longitude": 171.0,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-southern-alps",
+      "workTitle": "009 NZ Southern Alps mountain landscape in New Zealand seen from Gillespies Beach, West Coast - sunset light",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "attribution": "Marek Slusarczyk",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:009_NZ_Southern_Alps_mountain_landscape_in_New_Zealand_seen_from_Gillespies_Beach%2C_West_Coast_-_sunset_light.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a3c1e6a5f77cdacec57b55152cd57a3ebe225f28ba31d5e763c5f9605031285e"
+    },
     "nameCs": "Jižní Alpy",
     "geoReview": {
       "status": "pending",
@@ -2962,7 +4323,17 @@
       "longitude": 167.93,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-milford-sound-piopiotahi",
+      "workTitle": "Milford Sound in Fiordland National Park 01",
+      "author": "Krzysztof Golik",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Milford_Sound_in_Fiordland_National_Park_01.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "dcfa818aa25af5537c665bf1c1219fcff404e0ffca5c5a4670e506e3b5f8be3e"
+    },
     "nameCs": "Fjord Milford / Piopiotahi",
     "geoReview": {
       "status": "pending",
@@ -2984,7 +4355,17 @@
       "longitude": 170.141,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-aoraki-mount-cook",
+      "workTitle": "Aoraki-Mount Cook from Tasman Lake outlet",
+      "author": "Avenue",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aoraki-Mount_Cook_from_Tasman_Lake_outlet.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "d831b6ddafec20f1ef4c45347d02c0a541843fffb182344e3708c74033ccf221"
+    },
     "nameCs": "Aoraki / Mount Cook",
     "geoReview": {
       "status": "natural_earth_point_checked",
@@ -3005,7 +4386,17 @@
       "longitude": 175.65,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-tongariro-volcanic-plateau",
+      "workTitle": "Tongariro And Ngauruhoe Panorama - Flickr - Geoff J Mckay",
+      "author": "Geoff McKay from Palmerston North, New Zealand",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tongariro_And_Ngauruhoe_Panorama_-_Flickr_-_Geoff_J_Mckay.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "cb5f105bea510c469ae123bd8ca39c91fc25ee455dc976848a96c6171bfea48a"
+    },
     "nameCs": "Sopečná plošina Tongariro",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -3026,7 +4417,17 @@
       "longitude": 175.9,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-lake-taupo",
+      "workTitle": "Lake Taupo 06",
+      "author": "Krzysztof Golik",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Taupo_06.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "4d3385af70c9355c716d0bec8bba6620a8689099af5cfe452a915dc069e164e9"
+    },
     "nameCs": "Jezero Taupō",
     "geoReview": {
       "status": "pending",
@@ -3048,7 +4449,17 @@
       "longitude": 141.4,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-new-guinea-highlands",
+      "workTitle": "PNG Highlands (5986725581) (2)",
+      "author": "eGuide Travel",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:PNG_Highlands_(5986725581)_(2).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "b7bfbc5888ff0b3ab28ba45c3bf6893e565e9563d596363810b863a436696362"
+    },
     "nameCs": "Novoguinejská vysočina",
     "geoReview": {
       "status": "natural_earth_area_checked",
@@ -3069,7 +4480,17 @@
       "longitude": 130.6,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-raja-ampat-islands",
+      "workTitle": "Piaynemo Island, Raja Ampat, West Papua, Indonesia",
+      "author": "Irma Ade",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Piaynemo_Island%2C_Raja_Ampat%2C_West_Papua%2C_Indonesia.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "2ea8e39572662f8a503121c67895ca354fcc35b30efdd19523e0e1a6606d63c3"
+    },
     "nameCs": "Souostroví Raja Ampat",
     "geoReview": {
       "status": "pending",
@@ -3091,7 +4512,17 @@
       "longitude": 169.45,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-mount-yasur",
+      "workTitle": "Mt Yasur eruption (420615528)",
+      "author": "Charmaine Tham from Melbourne, Australia",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt_Yasur_eruption_(420615528).jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "23e5fffcdd14ede0d1b1c7a6879a8c2ecb26a2a50d1fd8d12013e5cbc67ee4f7"
+    },
     "nameCs": "Sopka Yasur",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",
@@ -3113,7 +4544,17 @@
       "longitude": 166.6,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-new-caledonian-lagoons",
+      "workTitle": "Arrecife de Numea1",
+      "author": "Breebooks",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Arrecife_de_Numea1.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "a8ec2f19b4ff7c907777fa7409fe75812d095ac101ba59a565037e7d96108937"
+    },
     "nameCs": "Laguny Nové Kaledonie",
     "geoReview": {
       "status": "pending",
@@ -3135,7 +4576,17 @@
       "longitude": -151.7,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-bora-bora-lagoon",
+      "workTitle": "Bora-Bora Lagoon - French Polynesia",
+      "author": "jdolenga",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bora-Bora_Lagoon_-_French_Polynesia.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "0741e3d81f8b49536619aa67db256045c467b9a772cd042e4f59d4511dc81bb9"
+    },
     "nameCs": "Laguna Bora Bora",
     "geoReview": {
       "status": "pending",
@@ -3157,7 +4608,17 @@
       "longitude": 134.35,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-rock-islands",
+      "workTitle": "Rock-Islands-Palau-2-2016-aerial-view-Luka-Peternel",
+      "author": "Luka Peternel",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock-Islands-Palau-2-2016-aerial-view-Luka-Peternel.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "f27c5316d704ccf87dc1b96259efdb761cbe658a73e45a7a2e243740f4611b0f"
+    },
     "nameCs": "Skalnaté ostrovy Palau",
     "geoReview": {
       "status": "pending",
@@ -3179,7 +4640,17 @@
       "longitude": -171.56229,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-to-sua-ocean-trench",
+      "workTitle": "To Sua Ocean Trench - Lotofaga village - Samoa",
+      "author": "Neil",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench_-_Lotofaga_village_-_Samoa.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "7748b191a0d04d7a15aa73b7c39005723cc046812588ca3c65addc12802e7d1c"
+    },
     "nameCs": "Přírodní bazén To Sua",
     "geoReview": {
       "status": "corrected_official_map_checked",
@@ -3200,7 +4671,17 @@
       "longitude": 179.2,
       "kind": "representative"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-great-sea-reef",
+      "workTitle": "Cakaulevu Reef, Fiji",
+      "author": "Norman Kuring",
+      "attribution": "NASA image courtesy Norman Kuring, NASA Ocean Color Team. Družicový snímek Aqua/MODIS; bez vložených popisků.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cakaulevu_Reef%2C_Fiji.jpg",
+      "licenseName": "Public domain (US, NASA)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "9a82d392d9c6f3a3c75fcc92fbb8a30dc633d7d535f1c0938265006a6c1d346a"
+    },
     "nameCs": "Velký mořský útes na Fidži",
     "geoReview": {
       "status": "pending",
@@ -3222,7 +4703,17 @@
       "longitude": -155.287,
       "kind": "specific"
     },
-    "photo": null,
+    "photo": {
+      "localAsset": "wonder-photo-oceania-kilauea-volcano",
+      "workTitle": "Kīlauea - Volcano eruption",
+      "author": "Domino721",
+      "attribution": "",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_-_Volcano_eruption.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Zmenšený náhled Wikimedia; bez ořezu a dalších obrazových úprav.",
+      "sha256": "7348df871da478ad5bf1ee62c5239a98ab273e687ae74e313a2ac4f15f122cc7"
+    },
     "nameCs": "Sopka Kīlauea",
     "geoReview": {
       "status": "wikimedia_coordinate_cross_checked",

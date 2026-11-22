@@ -5,8 +5,1303 @@
       "fileTitle": "File:Julian Alps with Prisojnik and Razor.jpg",
       "subjectReviewed": true,
       "licenseReviewed": true,
-      "reviewedBy": "Codex — visual preview and original Commons file/CC BY 3.0 page reviewed 2026-11-22",
-      "additionalChanges": "none; displayed with aspect-fit, no crop"
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "95461842473e21d1802292c2d76dd88667fd1fb69642f2a06c5d97550f79c1ba",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-dolomites": {
+      "fileTitle": "File:Sella group panorama.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c96a21cf988866385a36ad9c3b1d80c0b33c63ecfe407371c9f35823330fb68e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-pyrenees": {
+      "fileTitle": "File:2019 - Parc national des Pyrenees - Gavarnie.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "cf9d0e2f140d1aae2f621d56d857e6ef84dc9bc72c8d339073692b6f1cacb851",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-carpathian-mountains": {
+      "fileTitle": "File:Morskie oko o swicie.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "614fb2c997cd3b3e8a1f96dc7ff09816597ca755cd0167b05420df01f354eea0",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-scandinavian-mountains": {
+      "fileTitle": "File:Ljungdalen April 2014.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bd53df2bea372d7f4758b53b7df7c696209ae3fa7f00e673a46404d05a33805b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-apennine-mountains": {
+      "fileTitle": "File:Due corni teramano.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bda5acdb519c4b7de86a5c0f32336c66d9671b7c1fbf1396d3a9bd38baff559a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-dinaric-alps": {
+      "fileTitle": "File:Balkan mountains near the city Foča. Dinaric Alps 02.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "3b43393e5349043518aeebcbc36a30edee5c7d915632d92107f121218afca614",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-balkan-mountains": {
+      "fileTitle": "File:Stara planina 06.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "0419b586869851f6e83db4ed264fd202e7bfe08fe3042af0dcdad46c0cad9621",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-scottish-highlands": {
+      "fileTitle": "File:Beinn an Dothaidh in morning sun, Scotland.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b2870a9a9396755703fd9f346fa6ffb7022d6b11d005cfdea65635256bac34b8",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-icelandic-highlands": {
+      "fileTitle": "File:Iceland Landscape 4568.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "dedba0729fe8f4c79c2fbc7988f891a4c9db4268694aabedce8e6199e2a3ba3a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-north-european-plain": {
+      "fileTitle": "File:Lüneburger Heide banner Zwischen Schneverdingen und Camp Reinsehlen.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "cc3930c5f888379b4fadb39088fd83ce14f06407bf4965ca8192607595bccea6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-ural-mountains": {
+      "fileTitle": "File:Зимний Зюраткуль.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f2f1f220c4170b00a0ead419023424ddc3f58ba0bd07a637886feae1d26a727f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-black-forest": {
+      "fileTitle": "File:Abondand track in the Black Forest at north of Obertal Baiersbronn 2020-03-11 03.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d9b68dd86c4b436a82255c41696836cd49e2e82751ab1d260a29b806590293c6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-norwegian-fjords": {
+      "fileTitle": "File:Fiordo de Geiranger desde Flydalsjuvet, Noruega, 2019-09-07, DD 59.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2ee5975c9bb5bec25528205b9dee0729ce51c28a2fe99a65cf8f6fe16305ce2a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-lofoten-islands": {
+      "fileTitle": "File:Hamnøy, Moskenesøya - Lofoten Islands, Norway.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d66567a0ea61e4d5549754921446339f2a50e2de1a99974e161e5775fce56106",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-white-cliffs-of-dover": {
+      "fileTitle": "File:White Cliffs of Dover 02.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "eb750290d71e060416cd4d53f30b5c1db389f72d57c67f45d6a2f395b69da234",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-cliffs-of-moher": {
+      "fileTitle": "File:Ireland cliffs of moher3 Pumbaa80.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d8b23f82088b453b50fbbdcd00c7f355ebbb31c1eea569455fddecf076e7b198",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-giant-s-causeway": {
+      "fileTitle": "File:Giant's Causeway Panoramic.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "55b2baf6c5051c7fa482c6c68bd8b642dc70cbbac985788d0f62c99518276cba",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-plitvice-lakes": {
+      "fileTitle": "File:Plitvice Lakes1.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "e7f9e4dd0d6231092e25e686a6662c25ebb5f1539657d23905f7f2f3941508d2",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-vatnajokull-glacier": {
+      "fileTitle": "File:Vatnajökull glacier.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "50b5ad705a1892c6fa4f5b598707c008ec0ef63925a42851aa03c9077f7961e9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-mount-etna": {
+      "fileTitle": "File:Mount Etna 2024 21.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b64553be6a7b0483f73fe8bbffc88c1231f88a8303122e3b5c0f747ed8fa6a4d",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "europe-santorini-caldera": {
+      "fileTitle": "File:Santorini panoramic from the crater rim above Athinios port - 02.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "37fd6e801d13db2a5c61cfa2538599ee625eb4dcefbf2969a85de5019e9a3925",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-danube-delta": {
+      "fileTitle": "File:Danube Delta Distributary.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "330bf05f30471f12174ea25f69b4eb5990ccc63b224712d69c2050a301d5c7dc",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-himalayas": {
+      "fileTitle": "File:Himalayas, Nepal.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "51c08676fd75471bf9b639bf682821e044f443dbcc316e6849f28c9a909ab9fd",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-mount-everest": {
+      "fileTitle": "File:Everest, Himalayas.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a190b2a813e529d608e5a179b293c626b86ef012279b75f283f11a018119d30f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-tibetan-plateau": {
+      "fileTitle": "File:Landscape of the Tibetan Plateau.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "23a40927abe50c96c7c825d69ddc2cc1c741e0929c16db4767eb25e8e80fe7f1",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-karakoram-mountains": {
+      "fileTitle": "File:Hunza Valley, view from Eagle's Nest.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b2e109d0ec18d0507616e7d5f58d92f5aa18c9ada449d15293b4e2d8aef18d5e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-pamir-mountains": {
+      "fileTitle": "File:Pamir Mountains panorama.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "e43667b0dbc49b2f38d483abeccbb1c2dfee7b37753e7c91af32933efcc94e3d",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-tian-shan-mountains": {
+      "fileTitle": "File:Tian Shan in Kyrgyzstan 02.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "fc0e77fc23a15b1ea1fc0fc3f331762ef9ddaf55bdd4b2ef7f8983b0ddfa3a28",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-altai-mountains": {
+      "fileTitle": "File:Lake Akkul, Altai Republic, Russia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "3a9e790c6cb3c5c72e04a3d8c6029f73a211e1f79c9f7461d33d76c821e15578",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-gobi-desert": {
+      "fileTitle": "File:Gobi, krajobraz pustyni (25).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "382006833f47bceb4cfdca8c55fcd210e26a66f63bb013eabb66c29eceae4c67",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-taklamakan-desert": {
+      "fileTitle": "File:Taklamakan desert.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bf52eae34a50b2300184df121d21c47bef4dc391c1b3b3ec586f46cd5433a980",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-thar-desert": {
+      "fileTitle": "File:Dunes, Désert du Thar.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "43396d303c5a8c7c6caff1df71e0b06194cbcd5a9520de58a4a1b056e6360c69",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-arabian-desert": {
+      "fileTitle": "File:Arabian Desert - panoramio.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2caa5d909b4439245deec13554d38cae791d634c86d382ad412a9e9b51696593",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-deccan-plateau": {
+      "fileTitle": "File:Gandikota Canyon, Cudappah district, Andhra Pradesh, India.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "001ddb191bc054e2a7d1d2d19d35858836a9f9ace0bf6ce0325ca749b8e7724f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-west-siberian-plain": {
+      "fileTitle": "File:Vasyugan.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "25b7550e2f2524fb28d0db31e8feb7f8c1f8321e38ab3ccbb2ed4a31c9f7e756",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-siberian-taiga": {
+      "fileTitle": "File:Forest, Siberian taiga, Krasnoyarsk Sea, Russia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f6d9b12f87b3f669b741a9e3e4d213fe4def3689016390b72ad462174d53e59e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-mongolian-steppe": {
+      "fileTitle": "File:Mongolian steppe.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "181934e78ce9f12b104045ec9ca95a019a91f2543c2cca3f6d3a71a6bb9a0770",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-lake-baikal": {
+      "fileTitle": "File:Baikal, Cape Burhan, Olkhon Island, Lake Baikal, Russia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "24f9407f7ba4a3d3eafd88dc93bf3758f68e7c3fa81cb5bf7bbee4e115780da3",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-dead-sea": {
+      "fileTitle": "File:Dead Sea from Jordan.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bb897878cd84a97ec249422fb2dfbabc15c58ef46dc14d429e97c45f08feb613",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-mount-fuji": {
+      "fileTitle": "File:Mount Fuji at sunset, March 2025.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2d3640e62360878b79dc62f11db6a226b7ba73e81b6e5868311e80573ac78cb0",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-mount-bromo": {
+      "fileTitle": "File:Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "40b658848cd701491b5a7b6a56a7185b48c816fd9a6f4af6267b87c17246cae1",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-ha-long-bay": {
+      "fileTitle": "File:View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b598bfb0d862f09d6e303b9c01c3c8cd289ab7daa8ae957bb394e7bfab4baa51",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-zhangjiajie-sandstone-pillars": {
+      "fileTitle": "File:Sandstone spire forest Zhangjiajie Hunan.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b8e20173b6ef5c9c28f00850be6be66e9e1789514bd71db6f9ce3b54e2fd3615",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-borneo-rainforest": {
+      "fileTitle": "File:Borneo rainforest.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "61df0dd1d6c38be8dc9e8e15210cf62dd579ac68b7b32c66ce18d39d78b8d42c",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "asia-sundarbans-mangrove-forest": {
+      "fileTitle": "File:Dense Mangrove Forest of the Sundarban Tiger Reserve during High Tide, West Bengal, India 02.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "0b0763449702bcd4b0278f4d163b423496cc944c73bb808efd5b62539277c8a3",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-socotra-island": {
+      "fileTitle": "File:Dragon’s blood trees, Diksam plateau, Socotra Island.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b74f2e0cfc43fdada7f75c45912107dafcdb766711ef663e07ac5b2a3b9fa10a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-sahara-desert": {
+      "fileTitle": "File:Siwa Oasis, Sahara Desert, Libyan Desert, Egypt.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c8dce6d57d5d84a2802dcf399d76e24240da29c6b3762d9ecfb8d782717f8645",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "africa-sahel": {
+      "fileTitle": "File:Sahel Scene - Dori - Sahel Region - Burkina Faso.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "453bfd65bac4bbe74217d41f1e2d0f597181e607d360e86f79cec1a8d28b4d4f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-atlas-mountains": {
+      "fileTitle": "File:Atlas mountains.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "13ea914872630911e506a8454f5a164f272443dc63a5b6941ed2fdd428acee0d",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-ahaggar-mountains": {
+      "fileTitle": "File:Hoggar5.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "4445c5d898f354eeb77e2b5c779e9bb8dd5d82300ac3cf3d6947bf2e76e7b574",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-ethiopian-highlands": {
+      "fileTitle": "File:Ethiopian Highlands 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "ed76be6c661625ebeef8a871586de72b958e2899628c1ed4e496f6346fb930d7",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "authorVerified": "Justin “Giustino” Clements"
+    },
+    "africa-simien-mountains": {
+      "fileTitle": "File:The Simien Mountains, Ethiopia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "38fc6e0df4732c21fd48408b1572dd2f9ccfcff81125b0ed060de8d73ad8981e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-danakil-depression": {
+      "fileTitle": "File:Dallol, Danakil Depression.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "3f97aea676bac5ad59922ce85ec9ff8e9c371967b734f7881d3bbd6f30755243",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-great-rift-valley": {
+      "fileTitle": "File:Great Rift Valley in Kenya by Renvoy (2).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f542efd8247d2a07f14f0be427b78816442353877fb6770cf9bf69f5de5cd531",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "africa-congo-rainforest": {
+      "fileTitle": "File:Rainforest - Ituri (20874628148).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f3db51cfe2d01b1ae4f52723b35544bd499f195bd86d5dac7aab127d31357935",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true,
+      "additionalCredit": "Photo: Abel Kavanagh / MONUSCO."
+    },
+    "africa-serengeti-plains": {
+      "fileTitle": "File:Eastern Serengeti 2012 05 31 2828 (7522638524).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "05ca506978ce5b9c92473a7efd70287f186801909611399188df128aa39b0fa9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-ngorongoro-crater": {
+      "fileTitle": "File:Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 57.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1c82158af39f87b7f8f3c89f6376caf320d71cea85901ede6cf6c872c193e87a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-mount-kilimanjaro": {
+      "fileTitle": "File:Mt. Kilimanjaro 12.2006.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1fcfe57ed941eb003af4f80ff349868cc1e8104bdfcaa49c8660e15baf6e3335",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true,
+      "authorVerified": "Chris 73 / Wikimedia Commons"
+    },
+    "africa-mount-kenya": {
+      "fileTitle": "File:MOUNT KENYA IN THE MORNING 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "4d331947117adab9e0c62be37e8b9112a05a8b2df1dc805f7a4f2f2e85cf873b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-virunga-mountains": {
+      "fileTitle": "File:Mount Mikeno (DR Congo) and Mount Karisimbi (Rwanda), two extinct volcanoes in the Virunga mountain range. (19556231290).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "15d630abba60ad6955648ffb2c0e0001c989140eb0c07617d752a346169ef8df",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true,
+      "additionalCredit": "Photo: Abel Kavanagh / MONUSCO."
+    },
+    "africa-okavango-delta": {
+      "fileTitle": "File:Okavango-delta-sunrise-april-2025.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1120354e2c0b9368a1df42e8f254607a6c2da89edf86145f877d29586984dfe4",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "africa-namib-desert": {
+      "fileTitle": "File:Namib-Naukluft Sand Dunes (2011).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c324c05ee471f2b7140ba043b9c8516b6aa9807729110c5c3dc87bb587ddbf03",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-drakensberg-mountains": {
+      "fileTitle": "File:Amphitheatre Drakensberg View.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "01824bdf88e5eda69ef10fc108a81c61d5be542e689be6a0c8fe651d580979b3",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-victoria-falls": {
+      "fileTitle": "File:Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 05.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "eea8e1557c8a095983ae41c7dfc9c51c176eab866656cc29b35383ab267f3b3a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-lake-victoria": {
+      "fileTitle": "File:Shores of Lake Victoria at Ssese Islands.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a40f8fbb807b66995431b5e591bc3636f5fa9c58b43bf241feff484fc8667317",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-lake-tanganyika": {
+      "fileTitle": "File:Lake Tanganyika.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bf59c55da7d91ee20276114f1df257ea192248cc9ce1cfb1b5d5b700484799d6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-table-mountain": {
+      "fileTitle": "File:Devil's Peak, Table Mountain and Lion's Head panorama from Signal Hill.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2998305ad98395679037c6e9fae5452187e3ddd801935968fde5ae313c099c31",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-cape-of-good-hope": {
+      "fileTitle": "File:Cape Town (ZA), Cape Peninsula National Park, Cape of Good Hope, Südspitze -- 2024 -- 3359.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "8bc1fe91d1220091c8e75d2070caab815fe59f7c4cc3a4bccfe08ff1c919ae6a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "africa-tsingy-de-bemaraha": {
+      "fileTitle": "File:Tsingy de Bemaraha, Madagascar.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d9d0e13e0e6205e0ed137e090437c8b20095a8de5741ab4b6a50c32b8cc23b8b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-pannonian-basin": {
+      "fileTitle": "File:Hortobágy National Park kz11.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c852b79411a6610558de797471f8876a1f2e228ca0147b6e2d569b281b4a9ce8",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "europe-biaowieza-forest": {
+      "fileTitle": "File:7242 June 2021 in Białowieża Forest.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "9eda6b214f680bfebdad6b0fd7bf56e79517eaad7079b6b3d845274376eeeeac",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "asia-komodo-islands": {
+      "fileTitle": "File:Panorama of Padar Island.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "db9cd04803a8db989811c8f041a66ccd434022ac3119f930aff0be05a97b5ff3",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-rocky-mountains": {
+      "fileTitle": "File:Athabasca Glacier from the valley floor, Jasper National Park, Alberta, Canada.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "4eff6740536a2921d992d406627afa26442c9382746bcd49ceb7ec1970bd8d6c",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-appalachian-mountains": {
+      "fileTitle": "File:Appalachian Mountains in North Carolina.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "360702ebe6b7500ae94e3f1b4ee3cd7ff740e926f3c373e6aa0e07644b2dc8c6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-cascade-range": {
+      "fileTitle": "File:Flight over the Cascade Range June 2025 2.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "34d257ed1b8a29917c68b226b798bb9ce43101b497415b709aed4c2cfdb82451",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-alaska-range": {
+      "fileTitle": "File:Peaks of the Alaska Range (1).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a55f738cb2c84da904d1faba49ceb6f838d15224d9415f8942a7befee2f8451a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-great-plains": {
+      "fileTitle": "File:Great Plains, Nebraska, U.S. 1.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "00bf266973059691715086c8b12ab8efb1e7a909cb4e5f9946885e6cd94b7271",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-canadian-shield": {
+      "fileTitle": "File:Canadian Shield landscape in Yellowknife NT.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "70bb65f44d85cafbba9c060e817a942418d37d1276bcbb88baa2ad03e38d3ab5",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-greenland-ice-sheet": {
+      "fileTitle": "File:Ice sheet near Kangerlussuaq (Greenland), Panorama.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "9eccd33527866de63090b0f009ff1df5f80f5e319365143ecedd91e034458c37",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-grand-canyon": {
+      "fileTitle": "File:Grand Canyon South Rim at Sunset.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "61be395f76116bdb4e0969a4a812e374313928d13ac782f4401e652af202405a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-yellowstone-caldera": {
+      "fileTitle": "File:Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2514.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1154227fb9d8a24b75ee989d2bb2c8d55a4c5eafbfc4d073238cb54f54fce460",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-yosemite-valley": {
+      "fileTitle": "File:Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "bc8a39a9591d998aac727be5570d5e78369ce875bda6a08968b28a606769208a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-niagara-falls": {
+      "fileTitle": "File:Niagara watervallen canada.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d010ac4487384f80d7f0f9879cec33028b7e5c8a4f846d7413cc1825006cacfc",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-death-valley": {
+      "fileTitle": "File:Devil's Golf Course in Death Valley NP.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "0a5c77a42a791054ff4b2fb3d1b15021e8a0f4c3aa43c8aab08f152463aa777a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-sonoran-desert": {
+      "fileTitle": "File:2010 Sonoran Desert 03.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "56e81c5b0695b6de730357a6482799588fa82d3ac82de18bea465dd9fbaa982a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-mojave-desert": {
+      "fileTitle": "File:Mojave Desert morning CA 2005.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "ef0a1b74fc6a6cb5ddfee9d81e75c1ac3aaae2bcfab112fe65cea2120f37412e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-chihuahuan-desert": {
+      "fileTitle": "File:Chihuahuan Desert 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a5ef965a2db51c14efb4b02cdb58280fdfed93a501fffee598491037edde3b11",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-everglades": {
+      "fileTitle": "File:Everglades Sawgrass Prairie Moni3.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2b745d966a8af23198629ff0d9f05e6da6680eec8b2f3f0edc3885d11316f37a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-redwood-forests": {
+      "fileTitle": "File:Redwood National Park, fog in the forest.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "28de403331fa6331c9fe862cda2741343c06f617c528795e2826331530f453b6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-copper-canyon": {
+      "fileTitle": "File:Piedra bolada - panoramio.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "02207c5ca74fb10614b967198189b7a1c27b7db77aeb7d0f7e936c648d8963c6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-great-blue-hole": {
+      "fileTitle": "File:The Great Blue Hole, Belize.png",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f76181f33c2cafa16408ddbdfd351790b6f208fe1fe95109742055fa53d67b08",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "additionalCredit": "Monja Šebela / Sentinel Hub. Contains modified Copernicus Sentinel data [2019], processed by Sentinel Hub."
+    },
+    "north-america-monteverde-cloud-forest": {
+      "fileTitle": "File:Monteverde Cloud Forest 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "55b270497997a8f98d0133405d197d4ccee12234eb7f1ffb5dc33f81f2efd512",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-pitons-of-saint-lucia": {
+      "fileTitle": "File:The Pitons, Soufriere district, Saint Lucia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a4c49b3e0e4bce599a18731754c5502bd5f025d0ea1fc0428bc44b017157246c",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "africa-kalahari-desert": {
+      "fileTitle": "File:Kalahari landscape, Kalahari, Northern Cape, South Africa (20531201262).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c4e98938fc57a8d5cbc294acd1f9a255490cbb33768a7d34b3186991d76cca55",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "africa-madagascar-eastern-rainforests": {
+      "fileTitle": "File:Ranomafana National Park 2013 4.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "824d8974163245d37c170cf1c0ec61fbb5f0867af4db0bb52483a1f847482bcd",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-andes-mountains": {
+      "fileTitle": "File:AndesEarlyAMArgentinoLake.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f475b1a2ee1c49ced32740c7c601a41de528a62a66c1b0c98a2c65e1fafb24f9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-brazilian-highlands": {
+      "fileTitle": "File:Vale do maytrea.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "045a1b3c110afba68893d9a9304f36b2e4696c3b3e2d88ec6d8cd9ccc72d0dbc",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-atacama-desert": {
+      "fileTitle": "File:Catedrales de Tara, Chile, 2016-02-07, DD 57-60 PAN.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1c2ebe1c00965d204781d06f381e9a3d5b0bb29b34ae99840d32c2f996a8573b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-guiana-highlands": {
+      "fileTitle": "File:Kukenan Tepuy at Sunset.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "4e38231c63e0dabb19b01ad4d4706a4d26cd89eadeedf044f3a4e36eb2ea5111",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-cerrado-savanna": {
+      "fileTitle": "File:Cerrado sul-mato-grossense (5801201223).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "8da6d72c607a2b4d25c01d7a92bc71f5a5c9f689aa8dcf650b158e9fc25ce5cb",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-pantanal-wetlands": {
+      "fileTitle": "File:Southern Pantanal wetlands.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "7bc30bc8402a1f59f2b0ebadac987bb98047dd0fe894e64281608fc3d426290e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-caatinga": {
+      "fileTitle": "File:Caatinga - Sítio Gravatá dos Velez, Queimadas - PB .2.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "ed37b3fc4ee558d8e08c456a4ad232fe4fb9e7b334c7c4515293cbee90c79372",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-atlantic-forest": {
+      "fileTitle": "File:Atlantic forest.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "52571b57f3fedd7aac4ea6091ac377d909136e42702e2718022520b951f02703",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-altiplano-plateau": {
+      "fileTitle": "File:RN4 Bolivia Altiplano 03 2019 Cahuasi-Caracollo.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "96cb5afa8d14f0d4aa95817a72d696bb891844d8851980d3ef0dfbbaa07c9599",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-lake-titicaca": {
+      "fileTitle": "File:Lake Titicaca near Capachica, Peru.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "ce9450129c7eaf89f3dbbc641b2a108ac64209d9bc5bc5f69ac40b627a6aaf2f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-salar-de-uyuni": {
+      "fileTitle": "File:Reflection on the Salar de Uyuni, bolivia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f43851e8a2390a17f96f2b7027009bfc73059b82b4ada7bdc04ef1272ce1b76b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-aconcagua": {
+      "fileTitle": "File:Aconcagua 13.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c38138b384a5f1202da41e186638139ba623198dc625daf7e3c2e26a2209c85a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-mount-roraima": {
+      "fileTitle": "File:Roraima vistaBase.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "986ec87ab160db82e717e7485fa1eb090c5fbd8a8911fe76d133e3e1b5cc4d6f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-angel-falls": {
+      "fileTitle": "File:Salto del Angel-Canaima-Venezuela03.JPG",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1199223bccf5b95c10c5bb12c69e6c39ffcfd4d651f431b57b7fe2dacb36e602",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-iguazu-falls": {
+      "fileTitle": "File:00 1838 Iguazu Falls from the Brazilian side.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "c80e2929da5f5d03a4e84c80157f0b7e328e5554e449d3eab36b44d5c6f2aba8",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-torres-del-paine": {
+      "fileTitle": "File:A view towards Torres Del Paine.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a3d3c31854b44c132bbc595c333a46742ed9c25eef6e247d57364d2ac37398f6",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-perito-moreno-glacier": {
+      "fileTitle": "File:PeritoMoreno005.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f7d26625d313ce3caa113e6b2116783f3361559828f1c4dee49d39fb5a5a9d9f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-tierra-del-fuego": {
+      "fileTitle": "File:ARG-2016-Aerial-Tierra del Fuego (Ushuaia)–Valle Carbajal 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "051c3de14ad9b5c79ebccece352c937e623d74b32fd0d145e831a8da454dfa90",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true,
+      "additionalCredit": "Photo: Andrew Shiva / Wikimedia Commons."
+    },
+    "south-america-kaieteur-falls": {
+      "fileTitle": "File:Kaieteur Falls Aerial 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1015e89991353ae09dbf33f1c4ddf6a72c3da3c0fa1bbe81e97d11e8e3495342",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-great-barrier-reef": {
+      "fileTitle": "File:Heart Reef and Lagoon Great Barrier Reef.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "6dd95cac7dc562391acd3901b1509d7a1e046d50d08585a6c3c2acca6697545b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-australian-outback": {
+      "fileTitle": "File:Lascar Australian outback (4563128400).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d2c53547dc00ca0549b33740ffd2b940367a180e1b561db70b27e9df209ea976",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-great-dividing-range": {
+      "fileTitle": "File:Great Dividing Range seen from Gladfield, Queensland, 2023.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1cd257a778a90ace1b51e40aefca604d42f74dd6cce095c125c8132f3a954855",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-daintree-rainforest": {
+      "fileTitle": "File:Daintree Rainforest 2.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "cb3410a285d8e5870c931ad25ce72dd0e977cefdff3e02d3fc6cf10fb73567eb",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-kakadu-wetlands": {
+      "fileTitle": "File:Yellow Water wetlands in Kakadu National Park at dawn.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "1277b58a8641174015bcc5f539e5e42319d96bc591e947922e8112693238a9eb",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-blue-mountains": {
+      "fileTitle": "File:Jamison Valley, Blue Mountains, Australia - Nov 2008.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "9d9bc6bae78b4a9eaacee4edf6f393b93111d70602406c35aec51860de49d0e9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-twelve-apostles": {
+      "fileTitle": "File:Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0930.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b5f79c2c6e9be1d2194f7541af836a16a9a8691b9ebe79d65a9cbc80276986b7",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-kgari-fraser-island": {
+      "fileTitle": "File:Fraser Island Creek.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "44b5012cb9f38b6755078d3aba886c2faeb75da176d89c0119b86373fcef8ba2",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-ningaloo-reef": {
+      "fileTitle": "File:00 1860. Ningaloo Reef - Westaustralien.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "72a6a225fec5025a75f6626fb0bb7fa4c8cf31794f37a52408cd73d078e5fa50",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-southern-alps": {
+      "fileTitle": "File:009 NZ Southern Alps mountain landscape in New Zealand seen from Gillespies Beach, West Coast - sunset light.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a3c1e6a5f77cdacec57b55152cd57a3ebe225f28ba31d5e763c5f9605031285e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-milford-sound-piopiotahi": {
+      "fileTitle": "File:Milford Sound in Fiordland National Park 01.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "dcfa818aa25af5537c665bf1c1219fcff404e0ffca5c5a4670e506e3b5f8be3e",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-aoraki-mount-cook": {
+      "fileTitle": "File:Aoraki-Mount Cook from Tasman Lake outlet.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d831b6ddafec20f1ef4c45347d02c0a541843fffb182344e3708c74033ccf221",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-tongariro-volcanic-plateau": {
+      "fileTitle": "File:Tongariro And Ngauruhoe Panorama - Flickr - Geoff J Mckay.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "cb5f105bea510c469ae123bd8ca39c91fc25ee455dc976848a96c6171bfea48a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-lake-taupo": {
+      "fileTitle": "File:Lake Taupo 06.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "4d3385af70c9355c716d0bec8bba6620a8689099af5cfe452a915dc069e164e9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-new-guinea-highlands": {
+      "fileTitle": "File:PNG Highlands (5986725581) (2).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b7bfbc5888ff0b3ab28ba45c3bf6893e565e9563d596363810b863a436696362",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-raja-ampat-islands": {
+      "fileTitle": "File:Piaynemo Island, Raja Ampat, West Papua, Indonesia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "2ea8e39572662f8a503121c67895ca354fcc35b30efdd19523e0e1a6606d63c3",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-mount-yasur": {
+      "fileTitle": "File:Mt Yasur eruption (420615528).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "23e5fffcdd14ede0d1b1c7a6879a8c2ecb26a2a50d1fd8d12013e5cbc67ee4f7",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-new-caledonian-lagoons": {
+      "fileTitle": "File:Arrecife de Numea1.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "a8ec2f19b4ff7c907777fa7409fe75812d095ac101ba59a565037e7d96108937",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-bora-bora-lagoon": {
+      "fileTitle": "File:Bora-Bora Lagoon - French Polynesia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "0741e3d81f8b49536619aa67db256045c467b9a772cd042e4f59d4511dc81bb9",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-rock-islands": {
+      "fileTitle": "File:Rock-Islands-Palau-2-2016-aerial-view-Luka-Peternel.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "f27c5316d704ccf87dc1b96259efdb761cbe658a73e45a7a2e243740f4611b0f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-to-sua-ocean-trench": {
+      "fileTitle": "File:To Sua Ocean Trench - Lotofaga village - Samoa.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "7748b191a0d04d7a15aa73b7c39005723cc046812588ca3c65addc12802e7d1c",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-kilauea-volcano": {
+      "fileTitle": "File:Kīlauea - Volcano eruption.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "7348df871da478ad5bf1ee62c5239a98ab273e687ae74e313a2ac4f15f122cc7",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "oceania-kata-tjuta-the-olgas": {
+      "fileTitle": "File:MC Olgas pano.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "d56a9e9f345726a132c37084422a69e9f51299af62492fd0d87de4dafb88beb4",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "north-america-sierra-nevada-mountains": {
+      "fileTitle": "File:Alabama Hills at Sierra Nevada in CA 4.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "7331cf1a7e64ba547b0526221ef1c43e445e849f7c1dc64f7a562a65d582a58f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-canadian-arctic-archipelago": {
+      "fileTitle": "File:Aerial view of Baffin Island and fjord, March 2023.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "fc4ef68eef234436d2c1135bd88ad56434e97cb310854f3cfb932f805a32df91",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-amazon-rainforest": {
+      "fileTitle": "File:Amazon17 (5641020319).jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "00333d0b6a69862892b2dea7a70163744862deac4c9f9835fee3a9560ddb822f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true,
+      "additionalCredit": "Photo: Neil Palmer / CIAT."
+    },
+    "north-america-great-lakes": {
+      "fileTitle": "File:Lake Superior at Neys Provincial Park Ontario.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "fe867e5c771e77e4ab8a1b8ca2b94194b3fc430b3f6aa2e98e702cc3eeb50784",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "north-america-yucatan-peninsula": {
+      "fileTitle": "File:Cenote Zaci, Valladolid, Yucatan, Mexico 30 Marzo 2021.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "12484699c92d9e983918cd5951b1f6dd50b898cfc9bf6f2b5b3835be4d1c26a8",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-pampas": {
+      "fileTitle": "File:Argentine Pampas.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "b37c129b1ebd26726f31bbc9250a4105a66eed2cd4109580b227a48bb78805a8",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "south-america-llanos": {
+      "fileTitle": "File:Dawn in Llanos, Colombia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "599584e4e1a31874e2178e3e3c436dfcd2bc94959f89dbccebf5c764d8221a21",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-gran-chaco": {
+      "fileTitle": "File:Chaco Boreal Paraguay.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "3062c562933472ae85aac70a651e46a328a16fbfc2ee342b93da89041a72c59b",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "authorVerified": "Ilosuna"
+    },
+    "oceania-uluru-ayers-rock": {
+      "fileTitle": "File:Uluru Panorama.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "14bfbde092c83afc4ba94dcd90ee79a324401b0b8ee8270a004a44100178a91f",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "shareAlikeReviewed": true
+    },
+    "south-america-galapagos-islands": {
+      "fileTitle": "File:Bartolome Island, Galapagos - panoramio.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "17b0a54bc48697df68d74bbb8baeba372beaffcab475eb5c1ce96167797bfbeb",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
+    },
+    "oceania-great-sea-reef": {
+      "fileTitle": "File:Cakaulevu Reef, Fiji.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "9a82d392d9c6f3a3c75fcc92fbb8a30dc633d7d535f1c0938265006a6c1d346a",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository.",
+      "additionalCredit": "NASA image courtesy Norman Kuring, NASA Ocean Color Team. Družicový snímek Aqua/MODIS; bez vložených popisků.",
+      "publicDomainStatusReviewed": true,
+      "rightsEvidenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rightsReviewNotes": "PD-USGov-NASA on original Commons page; original NASA Earth Observatory article credits Norman Kuring, NASA Ocean Color Team. Factual educational use, no NASA logo or endorsement. Natural-color satellite image, not an annotated diagram.",
+      "publicDomainLabel": "Public domain (US, NASA)"
+    },
+    "south-america-patagonia": {
+      "fileTitle": "File:Landscape of patagonia.jpg",
+      "subjectReviewed": true,
+      "licenseReviewed": true,
+      "reviewedBy": "Codex — original Commons description/licensing and actual local image visually reviewed, 2026-11-22",
+      "reviewedSha256": "fe4682530d5eea0eda01743da56eeec57ce775c2bd187160476355bbe5d5b256",
+      "additionalChanges": "Wikimedia thumbnail only; aspect-fit display, no further crop or image modification. Image retains its stated license; reusable thumbnail is included with attribution in the repository."
     }
   }
 }
