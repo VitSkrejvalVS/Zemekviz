@@ -527,27 +527,53 @@ final class MapTapTests: XCTestCase {
     }
 
     @MainActor
-    func testPrototypeDoesNotWriteXPAndReplayStartsASeparateChallenge() throws {
+    func testMapTapQuizzesPersistXPAndReplayStartsASeparateRun() throws {
         let defaults = UserDefaults.standard
         let old = defaults.object(forKey: "gameSettings")
         defer { defaults.set(old, forKey: "gameSettings") }
-        let repository = MemoryProfileRepository()
-        let model = AppViewModel(profileRepository: repository)
-        model.settings = .init(continent: .africa, mode: .seas, questionCount: -1)
-        model.start()
-        let first = try XCTUnwrap(model.countryQuestion)
-        XCTAssertEqual(model.session?.mapInteraction, .tapMap)
-        model.submitMapTap(first.countryID, questionID: first.question.id + 1)
-        XCTAssertNil(model.session?.selectedID)
-        model.submitMapTap(first.countryID, questionID: first.question.id)
-        XCTAssertEqual(model.session?.completedMapIDs, [first.countryID])
-        model.advance()
-        XCTAssertEqual(model.session?.completedMapIDs, [first.countryID])
-        model.home()
-        XCTAssertEqual(model.screen, .menu)
-        model.start()
-        XCTAssertEqual(model.session?.completedMapIDs, [])
-        XCTAssertTrue(try XCTUnwrap(repository.load()).sessions.isEmpty)
+        for mode in [GameMode.seas, .country] {
+            for length in [10, 0, -1] {
+                let repository = MemoryProfileRepository()
+                let model = AppViewModel(profileRepository: repository)
+                model.settings = .init(continent: .europe, mode: mode, questionCount: length)
+                model.start()
+                let runID = try XCTUnwrap(model.recordedRun?.id)
+                let limit = try XCTUnwrap(model.session?.questionLimit)
+                let attempts = length == 0 ? 13 : limit + (length == -1 ? 1 : 0)
+                for index in 0..<attempts {
+                    let context = try XCTUnwrap(model.countryQuestion)
+                    let question = context.question
+                    model.questionPresented(question.id)
+                    model.submitMapTap(question.correctID, questionID: question.id + 1)
+                    XCTAssertNil(model.session?.selectedID)
+                    let answer = index == 0
+                        ? try XCTUnwrap(question.options.first { $0.id != question.correctID && context.map.countryIDs.contains($0.id) }?.id)
+                        : question.correctID
+                    model.submitMapTap(answer, questionID: question.id)
+                    model.submitMapTap(answer, questionID: question.id)
+                    XCTAssertEqual(model.recordedRun?.attempts.count, index + 1)
+                    if length == -1 && index + 1 == limit {
+                        XCTAssertEqual(model.recordedRun?.status, .inProgress)
+                    }
+                    model.advance()
+                    XCTAssertNil(model.error)
+                }
+                if length == 0 { model.finish() }
+                XCTAssertEqual(model.screen, .results)
+                XCTAssertEqual(model.recordedRun?.status, length == 0 ? .endedByUser : .completed)
+                let saved = try XCTUnwrap(repository.load())
+                XCTAssertGreaterThan(saved.lifetimeXP, 0)
+                XCTAssertEqual(model.profileState?.lifetimeXP, saved.lifetimeXP)
+                XCTAssertEqual(model.recordedRun?.endingLifetimeXP, saved.lifetimeXP)
+                XCTAssertEqual(model.recordedAwards.map(\.breakdown.total).reduce(0, +), saved.lifetimeXP)
+                model.playAgain()
+                XCTAssertNotEqual(model.recordedRun?.id, runID)
+                XCTAssertEqual(model.session?.completedMapIDs, [])
+                model.home()
+                XCTAssertEqual(try repository.load()?.sessions.count, 2)
+                XCTAssertEqual(try repository.load()?.lifetimeXP, saved.lifetimeXP)
+            }
+        }
     }
 
     func testMixedMapQuestionsKeepTheNamePicker() throws {

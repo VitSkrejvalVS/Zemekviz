@@ -334,6 +334,28 @@ extension ProgressionTests {
         XCTAssertEqual(model.screen, .profile)
         XCTAssertEqual(try store.load()?.sessions.count, 2)
     }
+
+    @MainActor
+    func testMapTapAnswerCanRetryAfterProfileWriteFailsWithoutDuplicateCredit() throws {
+        let defaults = UserDefaults.standard
+        let previous = defaults.object(forKey: "gameSettings")
+        defer { defaults.set(previous, forKey: "gameSettings") }
+        let repository = FailingRepository()
+        let model = AppViewModel(profileRepository: repository)
+        model.settings = .init(continent: .europe, mode: .seas, questionCount: 10)
+        model.start()
+        let question = try XCTUnwrap(model.session?.question)
+        repository.fail = true
+        model.submitMapTap(question.correctID, questionID: question.id)
+        XCTAssertNotNil(model.error)
+        XCTAssertNil(model.session?.selectedID)
+        XCTAssertEqual(model.recordedRun?.attempts.count, 0)
+        repository.fail = false
+        model.submitMapTap(question.correctID, questionID: question.id)
+        model.submitMapTap(question.correctID, questionID: question.id)
+        XCTAssertEqual(model.session?.answered, 1)
+        XCTAssertEqual(try repository.load()?.sessions.last?.attempts.count, 1)
+    }
 }
 
 @MainActor

@@ -569,6 +569,18 @@ extension CountryQuizUITests {
         }
     }
 
+    func testMapTapSeaResultsShowEarnedXP() {
+        app.launchArguments = ["--ui-testing", "--snapshot-results", "--snapshot-seas", "--snapshot-region", "europe"]
+        app.launch()
+        let results = app.descendants(matching: .any)["resultsScreen"].firstMatch
+        XCTAssertTrue(results.waitForExistence(timeout: 8))
+        let xp = app.staticTexts["results.earnedXP"]
+        for _ in 0..<4 where !xp.isHittable { app.swipeUp() }
+        XCTAssertTrue(xp.exists)
+        XCTAssertEqual(xp.label, "+142 XP")
+        capture("Seas map tap · earned XP")
+    }
+
     func testMapTapSeaIgnoresLandAndShowsWrongWaterAnswer() throws {
         guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
         XCUIDevice.shared.orientation = .portrait

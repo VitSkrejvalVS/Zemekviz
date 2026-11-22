@@ -162,7 +162,7 @@ final class ProgressionCoordinator {
         try updateCurrent { run, _, date in run.lastObservedAt = date }
     }
 
-    func submit(question: QuizQuestion, selectedID: String, sequence: Int) throws {
+    func submit(question: QuizQuestion, selectedID: String, sequence: Int, isLastQuestion: Bool? = nil) throws {
         let instant = now()
         guard let run = current, run.status == .inProgress, sequence == run.attempts.count + 1,
               let selected = question.options.first(where: { $0.id == selectedID }),
@@ -185,7 +185,8 @@ final class ProgressionCoordinator {
                 run.timedEndOffsetMs = origin.duration(to: instant).progressionMilliseconds
             }
 
-            let finished = run.configuration.questionLimit > 0 && sequence == run.configuration.questionLimit
+            // Map completion can take extra attempts when missed areas are retried.
+            let finished = isLastQuestion ?? (run.configuration.questionLimit > 0 && sequence == run.configuration.questionLimit)
             if finished {
                 run.status = .completed
                 run.endedAt = date

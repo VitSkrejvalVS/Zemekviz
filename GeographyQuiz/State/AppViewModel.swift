@@ -17,7 +17,7 @@ final class AppViewModel: ObservableObject {
     private var progression: ProgressionCoordinator?
     private var profileUpdates: AnyCancellable?
     var recordedRun: QuizSessionRecord? {
-        guard session?.mapInteraction == .chooseName else { return nil }
+        guard session != nil else { return nil }
         return progression?.current
     }
     var recordedAwards: [XPTransaction] {
@@ -155,7 +155,7 @@ final class AppViewModel: ObservableObject {
     }
 
     func questionPresented(_ id: Int) {
-        guard screen == .quiz, session?.mapInteraction == .chooseName, session?.selectedID == nil, session?.question?.id == id else { return }
+        guard screen == .quiz, session?.selectedID == nil, session?.question?.id == id else { return }
         progression?.present(questionID: id)
     }
 
@@ -171,11 +171,7 @@ final class AppViewModel: ObservableObject {
             let seed = sessionSeed
             let next = try QuizSession(countries: countries, seas: seas, settings: settings, seed: seed,
                                        mapInteraction: preferredMapInteraction)
-            if next.mapInteraction == .tapMap {
-                if screen == .quiz && session?.mapInteraction == .chooseName { try progression?.leave() }
-            } else {
-                try progression?.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
-            }
+            try progression?.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
             countrySelection = nil
             session = next
             error = nil
@@ -191,9 +187,8 @@ final class AppViewModel: ObservableObject {
         guard screen == .quiz, var updated = session, let question = updated.question, updated.submit(id) else { return }
         do {
             // The engine's accepted answer and its reward become visible only after the durable write.
-            if updated.mapInteraction == .chooseName {
-                try progression?.submit(question: question, selectedID: id, sequence: updated.answered)
-            }
+            try progression?.submit(question: question, selectedID: id, sequence: updated.answered,
+                                    isLastQuestion: updated.isLastQuestion)
             session = updated
         } catch { self.error = error.localizedDescription }
     }
@@ -219,7 +214,6 @@ final class AppViewModel: ObservableObject {
     }
 
     private func closeRun() -> Bool {
-        guard session?.mapInteraction == .chooseName else { return true }
         do {
             try progression?.leave()
             return true
