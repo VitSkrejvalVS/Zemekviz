@@ -569,6 +569,88 @@ extension CountryQuizUITests {
         }
     }
 
+    func testRiversDifficultyMenuAndImmediatePinFeedback() {
+        app.launchArguments = ["--ui-testing"]
+        app.launch()
+        tapMenuChoice("mode.rivers")
+        let difficulty = element("river.difficulty")
+        XCTAssertTrue(difficulty.waitForExistence(timeout: 5))
+        difficulty.tap()
+        app.buttons["river.difficulty.easy"].tap()
+        XCTAssertTrue(difficulty.value as? String == "Lehké")
+        tapMenuChoice("mode.capitals")
+        XCTAssertFalse(element("river.difficulty").exists)
+        tapMenuChoice("mode.rivers")
+        XCTAssertEqual(element("river.difficulty").value as? String, "Lehké")
+
+        app.terminate()
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-rivers", "--snapshot-region", "europe"]
+        app.launch()
+        let target = app.staticTexts["mapTap.target"]
+        XCTAssertTrue(target.waitForExistence(timeout: 8))
+        let map = element("river.map")
+        XCTAssertTrue(map.exists)
+        XCTAssertTrue(app.staticTexts["Klepněte na řeku na mapě."].exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.05, dy: 0.05)).tap()
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        let clusters = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "river.pin.", ","))
+        XCTAssertGreaterThan(clusters.count, 0)
+        clusters.firstMatch.tap()
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        let zoomChanged = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label != %@", "100 %"), object: app.staticTexts["country.zoomState"])
+        XCTAssertEqual(XCTWaiter.wait(for: [zoomChanged], timeout: 3), .completed)
+        let pins = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND NOT identifier CONTAINS %@", "river.pin.", ","))
+        XCTAssertTrue(pins.firstMatch.waitForExistence(timeout: 5))
+        pins.firstMatch.doubleTap()
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            .press(forDuration: 0.05, thenDragTo: map.coordinate(withNormalizedOffset: CGVector(dx: 0.55, dy: 0.5)))
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        map.pinch(withScale: 1.2, velocity: 1)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        XCTAssertTrue(pins.firstMatch.waitForExistence(timeout: 5))
+        pins.firstMatch.tap()
+        let submitted = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: app.buttons["next"])
+        XCTAssertEqual(XCTWaiter.wait(for: [submitted], timeout: 3), .completed)
+        XCTAssertTrue(app.descendants(matching: .any)["mapTap.feedback"].exists)
+        capture("Rivers · immediate pin feedback")
+    }
+
+    func testRiverLargeTextAndResultsXP() {
+        app.launchArguments = ["--ui-testing", "--snapshot-results", "--snapshot-rivers", "--snapshot-region", "europe"]
+        app.launch()
+        XCTAssertTrue(element("resultsScreen").waitForExistence(timeout: 8))
+        let xp = app.staticTexts["results.earnedXP"]
+        for _ in 0..<4 where !xp.isHittable { app.swipeUp() }
+        XCTAssertEqual(xp.label, "+142 XP")
+        capture("Rivers · saved XP results")
+        app.terminate()
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-rivers", "--snapshot-region", "europe",
+                               "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+        XCTAssertTrue(element("river.map").exists)
+        XCTAssertFalse(app.buttons["next"].isEnabled)
+        capture("Rivers · accessibility text size")
+    }
+
+    func testRiverScreenshotsAllRegions() {
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
+        for region in Continent.playable {
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-rivers", "--snapshot-region", region.rawValue, "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+            XCTAssertTrue(element("river.map").exists)
+            if UIDevice.current.userInterfaceIdiom == .pad {
+                XCTAssertLessThan(element("river.map").frame.midX, app.staticTexts["mapTap.target"].frame.midX)
+            }
+            capture("Rivers · \(region.rawValue) · overview")
+            for _ in 0..<3 { app.buttons["country.zoomIn"].tap() }
+            capture("Rivers · \(region.rawValue) · zoomed")
+        }
+    }
+
     func testMapTapSeaResultsShowEarnedXP() {
         app.launchArguments = ["--ui-testing", "--snapshot-results", "--snapshot-seas", "--snapshot-region", "europe"]
         app.launch()

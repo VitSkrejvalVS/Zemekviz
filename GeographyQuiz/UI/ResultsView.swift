@@ -39,7 +39,7 @@ struct ResultsView: View {
                                 .accessibilityIdentifier("results.elapsed")
                         }
                         if session.isMapCompletion {
-                            resultRow("Dokončená území", "\(session.completedMapIDs.count) / \(session.questionLimit)")
+                            resultRow(session.settings.mode == .rivers ? "Dokončené řeky" : "Dokončená území", "\(session.completedMapIDs.count) / \(session.questionLimit)")
                         }
                         resultRow("Nesprávné odpovědi", result.incorrect.formatted())
                         AtlasRule()

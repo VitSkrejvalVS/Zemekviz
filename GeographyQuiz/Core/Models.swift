@@ -46,11 +46,13 @@ struct Sea: Decodable, Identifiable, Equatable {
 enum QuizSubject: Equatable {
     case country(Country)
     case sea(Sea, Continent)
+    case river(River)
 
     var id: String {
         switch self {
         case .country(let country): return country.id
         case .sea(let sea, _): return sea.id
+        case .river(let river): return river.id
         }
     }
 
@@ -58,6 +60,7 @@ enum QuizSubject: Equatable {
         switch self {
         case .country(let country): return country.nameCs
         case .sea(let sea, _): return sea.nameCs
+        case .river(let river): return river.nameCs
         }
     }
 
@@ -65,6 +68,7 @@ enum QuizSubject: Equatable {
         switch self {
         case .country(let country): return country.continent
         case .sea(_, let continent): return continent
+        case .river(let river): return river.continent
         }
     }
 
@@ -75,27 +79,27 @@ enum QuizSubject: Equatable {
 }
 
 enum GameMode: String, Codable, CaseIterable, Identifiable, Sendable {
-    case capitals, flags, country, seas, aroundWorld
+    case capitals, flags, country, seas, rivers, aroundWorld
     var id: String { rawValue }
     var title: String {
-        switch self { case .capitals: return "Hlavní města"; case .flags: return "Vlajky"; case .country: return "Země"; case .seas: return "Moře"; case .aroundWorld: return "Kolem světa" }
+        switch self { case .capitals: return "Hlavní města"; case .flags: return "Vlajky"; case .country: return "Země"; case .seas: return "Moře"; case .rivers: return "Řeky"; case .aroundWorld: return "Kolem světa" }
     }
-    var isMapQuiz: Bool { self == .country || self == .seas }
+    var isMapQuiz: Bool { self == .country || self == .seas || self == .rivers }
     var continentChoices: [Continent] {
         Continent.playable.filter { self != .seas || $0 == $0.seaSelection }
     }
     var minimumPoolCount: Int {
         switch self {
-        case .country, .aroundWorld: return 1
+        case .country, .rivers, .aroundWorld: return 1
         case .seas: return 2
         case .flags, .capitals: return 4
         }
     }
     var titleEn: String {
-        switch self { case .capitals: return "Capital Cities"; case .flags: return "Flags"; case .country: return "Country"; case .seas: return "Seas"; case .aroundWorld: return "Around the World" }
+        switch self { case .capitals: return "Capital Cities"; case .flags: return "Flags"; case .country: return "Country"; case .seas: return "Seas"; case .rivers: return "Rivers"; case .aroundWorld: return "Around the World" }
     }
     var icon: String {
-        switch self { case .capitals: return "building.2.crop.circle"; case .flags: return "flag.circle"; case .country: return "map.circle"; case .seas: return "water.waves"; case .aroundWorld: return "globe" }
+        switch self { case .capitals: return "building.2.crop.circle"; case .flags: return "flag.circle"; case .country: return "map.circle"; case .seas: return "water.waves"; case .rivers: return "point.topleft.down.to.point.bottomright.curvepath"; case .aroundWorld: return "globe" }
     }
     var detail: String {
         switch self {
@@ -103,6 +107,7 @@ enum GameMode: String, Codable, CaseIterable, Identifiable, Sendable {
         case .flags: return "Objevte svět podle jeho barev."
         case .country: return "Poznejte státy na slepé mapě."
         case .seas: return "Poznejte moře na slepé mapě."
+        case .rivers: return "Poznejte řeky podle jejich toku."
         case .aroundWorld: return "Střídejte hlavní města, vlajky, země a moře."
         }
     }
@@ -112,6 +117,7 @@ enum GameMode: String, Codable, CaseIterable, Identifiable, Sendable {
         case .flags: return "Kterému státu patří tato vlajka?"
         case .country: return "Která země je zvýrazněna na mapě?"
         case .seas: return "Které moře je zvýrazněno na mapě?"
+        case .rivers: return "Klepněte na řeku na mapě."
         case .aroundWorld: return "Kolem světa"
         }
     }
@@ -123,6 +129,7 @@ struct GameSettings: Codable, Equatable {
         if count == allCountriesQuestionCount {
             switch mode {
             case .seas: return "Všechna moře"
+            case .rivers: return "Všechny řeky"
             case .aroundWorld: return "Všechny otázky"
             default: return "Všechny země"
             }
@@ -137,6 +144,7 @@ struct GameSettings: Codable, Equatable {
     var showCountryName: Bool = true
     var showMapAnswerAfterMiss: Bool = true
     var keepCompletedMapAreasHighlighted: Bool = true
+    var riverDifficulty: RiverDifficulty = .all
     func save(to defaults: UserDefaults = .standard) {
         if let data = try? JSONEncoder().encode(self) { defaults.set(data, forKey: "gameSettings") }
     }
@@ -155,6 +163,7 @@ extension GameSettings {
         showCountryName = try values.decode(Bool.self, forKey: .showCountryName)
         showMapAnswerAfterMiss = try values.decodeIfPresent(Bool.self, forKey: .showMapAnswerAfterMiss) ?? true
         keepCompletedMapAreasHighlighted = try values.decodeIfPresent(Bool.self, forKey: .keepCompletedMapAreasHighlighted) ?? true
+        riverDifficulty = try values.decodeIfPresent(RiverDifficulty.self, forKey: .riverDifficulty) ?? .all
     }
 }
 struct AnswerOption: Identifiable, Equatable {

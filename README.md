@@ -22,15 +22,23 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 - Persisted region, mode, question count and capital-mode country-name visibility. Všechny země is a distinct finite-length choice that recomputes its total from the selected region.
 - Adaptive layouts, iPad content limits and larger vertically stacked answers, light/dark appearance, Dynamic Type, VoiceOver labels, non-colour answer feedback and Reduce Motion support.
 
-## Reverse-map prototype on dev
+## Map-tap quizzes
 
 Run the shared GeographyQuiz scheme on an iPhone or iPad simulator. In **Země** or **Moře**, choose a region and length, then tap the named area on the map. The next question appears only after you advance. Use the zoom buttons or pinch, drag to pan, and reset to return to the regional view. On iPad in landscape, the map is on the left.
 
-10, 20, and Unlimited show temporary feedback and use the standard question order. The setup has a separate switch to reveal the correct outline after a missed tap, enabled by default. All mode keeps correctly identified areas green by default. Its setup switch can clear the green fill on the next question while the game continues to track completed areas and ignore taps on them. A miss goes to the back of the retry queue. The initial seeded deck is asked once before retries, and the challenge ends when every unique area is correct. Results show accuracy across attempts, mistakes, and completion time. **Kolem světa** still uses the name picker for its map questions. Experimental map-tap sessions do not contribute to player XP or history.
+10, 20, and Unlimited show temporary feedback and use the standard question order. The setup has a separate switch to reveal the correct outline after a missed tap, enabled by default. All mode keeps correctly identified areas green by default. Its setup switch can clear the green fill on the next question while the game continues to track completed areas and ignore taps on them. A miss goes to the back of the retry queue. The initial seeded deck is asked once before retries, and the challenge ends when every unique area is correct. Results show accuracy across attempts, mistakes, and completion time. **Kolem světa** still uses the name picker for its map questions. Map-tap sessions record XP and history using the same durable progression system as the other quizzes.
 
 The canvas and hit tests use the same fitted projection, camera, and viewport clipping. Even-odd path containment respects polygon holes and separate islands. Land masks sea hit targets. Where bundled seas overlap, the smaller visible projected area wins, with stable IDs breaking ties. For example, the Irish Sea gets priority in its overlap with the Celtic Sea. Small areas may require substantial zoom. Outlines beyond the current zoomed view can be seen after panning or resetting. The visual map offers VoiceOver direct touch and feedback labels. A nonvisual way to solve geographical taps is outside this prototype.
 
 Run `swift test --filter MapTapTests` for geometry and session rules. The shared Xcode test scheme also includes map-tap UI tests for iPhone and iPad. The checkout uses the local `dev` branch of the existing repository.
+
+## Rivers on dev — partial catalog
+
+**Řeky** adds offline blue river centerlines and tappable midpoint pins on the existing continent maps. Choose Vše / Lehké / Střední / Těžké; counts and available lengths use only validated bundled records. Tap a neutral individual pin to answer, or a numbered cluster to zoom. Country/sea controls, immediate feedback, All-mode retries, XP and saved history are retained. Rivers always use pin taps, including when legacy map-answer testing is enabled. Rivers are not included in Kolem světa.
+
+This branch currently includes **165 connected mapped rivers out of the requested 380**: Europe 36, Asia 28, Africa 26, North America 30, South America 26, Oceania 19. Some tiers therefore have fewer than ten rivers; 10/20 are disabled when unavailable, while All and Unlimited work. The 215 unresolved candidates remain excluded. Natural Earth's mapped headwaters are cartographically generalized; complete hydrological/editorial source-to-mouth validation is not claimed. See [implementation report](Documentation/RIVERS-IMPLEMENTATION.md), [data policy](Documentation/RIVERS-DATA-POLICY.md), [validation](Documentation/RIVERS-VALIDATION.md), and the per-ID rejection manifest in `Documentation/RiverSources/`.
+
+Run the Python commands in the data policy to reproduce/validate the catalog. Full-content validation intentionally fails until all 380 and the exact original quotas are ready. `--allow-partial` validates the currently playable subset. `swift test` and the shared Xcode scheme include river geometry, pin/cluster, difficulty, scheduling, XP and backward-compatibility regressions. `--ui-testing --snapshot-game --snapshot-rivers --snapshot-region europe` launches a deterministic river screenshot session.
 
 ## Player progression
 

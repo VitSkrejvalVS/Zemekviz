@@ -135,6 +135,7 @@ struct ProfileView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Label(config.mode.title, systemImage: config.mode.icon).font(.headline)
                 Text("\(config.regionTitle) · \(config.length.title(mode: config.mode))").foregroundStyle(.secondary)
+                if let difficulty = config.riverDifficulty { Text("Obtížnost · \(difficulty.title)").font(.footnote) }
                 if config.length == .allEligible { Text("Délka sady · \(config.questionLimit)").font(.footnote) }
                 if let showsCountryName = config.showsCountryName {
                     Text(showsCountryName ? "S názvy států" : "Bez názvů států").font(.footnote)

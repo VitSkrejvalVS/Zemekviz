@@ -9,16 +9,17 @@ struct MapTapQuizView: View {
 
     var body: some View {
         GeometryReader { geometry in
-            if let context = model.countryQuestion, let session = model.session, let feedback = session.mapFeedback {
+            if let session = model.session, let question = session.question, let feedback = session.mapFeedback,
+               model.countryQuestion != nil || model.riverQuestion != nil {
                 VStack(spacing: 8) {
                     QuizHeaderView(session: session, availableWidth: geometry.size.width) { confirmHome = true }
                     if sizeClass == .regular && geometry.size.width > geometry.size.height {
                         HStack(spacing: 24) {
-                            map(context, feedback: feedback)
+                            map(question, feedback: feedback)
                                 .frame(width: (geometry.size.width - 68) * 0.65)
                             ViewThatFits(in: .vertical) {
-                                tabletDetails(context, session: session)
-                                ScrollView { tabletDetails(context, session: session) }
+                                tabletDetails(question, session: session)
+                                ScrollView { tabletDetails(question, session: session) }
                             }
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
                         }
@@ -26,14 +27,14 @@ struct MapTapQuizView: View {
                     } else {
                         ViewThatFits(in: .vertical) {
                             VStack(spacing: 10) {
-                                prompt(context)
-                                map(context, feedback: feedback).frame(minHeight: 220)
+                                prompt(question)
+                                map(question, feedback: feedback).frame(minHeight: 220)
                                 controls(session)
                             }
                             ScrollView {
                                 VStack(spacing: 10) {
-                                    prompt(context)
-                                    map(context, feedback: feedback).frame(height: max(220, geometry.size.height * 0.45))
+                                    prompt(question)
+                                    map(question, feedback: feedback).frame(height: max(220, geometry.size.height * 0.45))
                                     controls(session)
                                 }
                             }
@@ -42,7 +43,7 @@ struct MapTapQuizView: View {
                 }
                 .padding(.horizontal, 22)
                 .padding(.vertical, 8)
-                .onChange(of: context.region) { _, _ in camera.reset() }
+                .onChange(of: question.subject.continent) { _, _ in camera.reset() }
             } else {
                 VStack(spacing: 20) {
                     Text("Mapu se nepodařilo připravit.").font(.headline)
@@ -58,32 +59,39 @@ struct MapTapQuizView: View {
         }
     }
 
-    private func tabletDetails(_ context: CountryQuestionContext, session: QuizSession) -> some View {
+    private func tabletDetails(_ question: QuizQuestion, session: QuizSession) -> some View {
         VStack(alignment: .leading, spacing: 22) {
-            prompt(context)
+            prompt(question)
             AtlasRule()
             controls(session)
         }
         .padding(.vertical, 12)
     }
 
-    private func prompt(_ context: CountryQuestionContext) -> some View {
+    private func prompt(_ question: QuizQuestion) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(context.question.subject.nameCs)
+            Text(question.subject.nameCs)
                 .font(AtlasTypography.display(sizeClass == .regular ? 60 : 54))
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("mapTap.target")
-            Text(context.question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
+            Text(question.mode == .rivers ? "Klepněte na řeku na mapě." : question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
                 .font(.subheadline).foregroundStyle(Palette.muted)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    private func map(_ context: CountryQuestionContext, feedback: MapTapFeedback) -> some View {
-        CountryMapView(context: context, camera: $camera, focused: .constant(false), tapFeedback: feedback) { id in
-            model.submitMapTap(id, questionID: context.question.id)
+    @ViewBuilder
+    private func map(_ question: QuizQuestion, feedback: MapTapFeedback) -> some View {
+        if let context = model.riverQuestion {
+            RiverMapView(context: context, feedback: feedback, camera: $camera) { id in
+                model.submitMapTap(id, questionID: question.id)
+            }
+        } else if let context = model.countryQuestion {
+            CountryMapView(context: context, camera: $camera, focused: .constant(false), tapFeedback: feedback) { id in
+                model.submitMapTap(id, questionID: question.id)
+            }
         }
     }
 
@@ -94,7 +102,7 @@ struct MapTapQuizView: View {
                     Text("Dokončeno \(session.completedMapIDs.count) z \(session.questionLimit) · Chyby: \(session.result.incorrect)")
                         .font(.footnote)
                 }
-                .accessibilityLabel("Dokončená území")
+                .accessibilityLabel(session.settings.mode == .rivers ? "Dokončené řeky" : "Dokončená území")
                 .accessibilityValue("\(session.completedMapIDs.count) z \(session.questionLimit)")
                 .accessibilityIdentifier("mapTap.completed")
             }

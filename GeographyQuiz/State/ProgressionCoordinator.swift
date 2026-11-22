@@ -102,6 +102,7 @@ final class ProgressionCoordinator {
         let start = now()
         let configuration = RunConfiguration(mode: settings.mode, selectedRegion: settings.continent, length: length,
                                              questionLimit: questionLimit,
+                                             riverDifficulty: settings.mode == .rivers ? settings.riverDifficulty : nil,
                                              showsCountryName: settings.mode == .capitals || settings.mode == .aroundWorld
                                                  ? settings.showCountryName : nil,
                                              style: style, timingPolicy: style.timingPolicy,

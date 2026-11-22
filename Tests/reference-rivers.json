@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "river-danube",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-rhine",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-volga",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-dnieper",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-don",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-elbe",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-oder",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-vistula",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-seine",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-thames",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-loire",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-rhone",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-po",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ebro",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tiber",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tagus",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-douro",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-neva",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ural",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tisza",
+    "continent": "europe",
+    "tier": "easy"
+  },
+  {
+    "id": "river-meuse",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-moselle",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-main",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-neckar",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-inn",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-isar",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-lech",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-weser",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ems",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-scheldt",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-garonne",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-dordogne",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-saone",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-drava",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sava",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-morava",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-vltava",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-neman",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-daugava",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-dniester",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-prut",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-western-bug",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-southern-bug",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-guadalquivir",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-guadiana",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-arno",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-adige",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-neretva",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-maritsa",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-vah",
+    "continent": "europe",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sazava",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-berounka",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ohre",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-jizera",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-luznice",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-svratka",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-oka",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kama",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-desna",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kuban",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-torne",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kemijoki",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-oulujoki",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kymijoki",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kokemaenjoki",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-glomma",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-drammenselva",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-gota-alv",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-klaralven",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-lule-alv",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ume-alv",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-piave",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-adda",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ticino",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-mincio",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-isonzo",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-bosna",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-vrbas",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-una",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-aliakmon",
+    "continent": "europe",
+    "tier": "hard"
+  },
+  {
+    "id": "river-yangtze",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-yellow-river",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-mekong",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ganges",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-brahmaputra",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-indus",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tigris",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-euphrates",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ob",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-irtysh",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-yenisei",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-lena",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-amur",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-pearl-river",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-salween",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-irrawaddy",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-chao-phraya",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-jordan",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-amu-darya",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-syr-darya",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tarim",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-songhua",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-kolyma",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-godavari",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-krishna",
+    "continent": "asia",
+    "tier": "easy"
+  },
+  {
+    "id": "river-narmada",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-tapti",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-mahanadi",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kaveri",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-yamuna",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-chambal",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-gandak",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kosi",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sutlej",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-beas",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-chenab",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-jhelum",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ravi",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kura",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-aras",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-orontes",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-litani",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sakarya",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kzlrmak",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-seyhan",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ceyhan",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-tumen",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ussuri",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-zeya",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-bureya",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-angara",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-selenga",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-aldan",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-vilyuy",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-khatanga",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-yana",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-indigirka",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-han-river-korea",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-nakdong",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-red-river-vietnam",
+    "continent": "asia",
+    "tier": "medium"
+  },
+  {
+    "id": "river-se-kong",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-se-san",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-nam-ou",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-nam-khan",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-nam-ngum",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ping",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-nan",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-yom",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-wang",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-mae-klong",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-sittaung",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-chindwin",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-myitnge",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-shweli",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-barak",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-teesta",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-damodar",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ghaghara",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-betwa",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ken",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-sabarmati",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-periyar",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-vaigai",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-tungabhadra",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-bhima",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-penna",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-shilka",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-argun",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-onon",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ili",
+    "continent": "asia",
+    "tier": "hard"
+  },
+  {
+    "id": "river-nile",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-congo",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-niger",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-zambezi",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-orange",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-limpopo",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-senegal",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-gambia",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-volta",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-benue",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ubangi",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-okavango",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-white-nile",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-blue-nile",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-kasai",
+    "continent": "africa",
+    "tier": "easy"
+  },
+  {
+    "id": "river-chari",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-logone",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ogooue",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kwango",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-lualaba",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sankuru",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-sangha",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-lomami",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ruvuma",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-rufiji",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-tana-kenya",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-omo",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-awash",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-juba",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-shabelle",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kagera",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ruzizi",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-luangwa",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kafue",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-save-zimbabwemozambique",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kunene",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-komadugu-yobe",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-comoe",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-bandama",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-pra",
+    "continent": "africa",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kouilou-niari",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-draa",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-sebou",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-moulouya",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-medjerda",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-chelif",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-mono",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-oueme",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-sassandra",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-cavally",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ankobra",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-birim",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-black-volta",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-white-volta",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ruki",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-aruwimi",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-itimbiri",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-lindi",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-lukuga",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-malagarasi",
+    "continent": "africa",
+    "tier": "hard"
+  },
+  {
+    "id": "river-mississippi",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-missouri",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-colorado-river",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-rio-grande",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-columbia",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-yukon",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-mackenzie",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-st-lawrence",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-ohio",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-arkansas-river",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tennessee-river",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-snake",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-hudson",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-fraser",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-sacramento",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-san-joaquin",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-nelson",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-saskatchewan",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-peace",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-platte",
+    "continent": "northAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-red-river-of-the-north",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-red-river-of-the-south",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-canadian-river",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-brazos",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-pecos",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-gila",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-green-river-colorado-tributary",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-gunnison",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-klamath",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-willamette",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-deschutes",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-spokane",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-kootenay",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-athabasca",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-liard",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-slave-river",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ottawa",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-susquehanna",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-delaware",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-usumacinta",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-grijalva",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-papaloapan",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-balsas",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-lerma",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-panuco",
+    "continent": "northAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-connecticut-river",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-merrimack",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kennebec",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-penobscot",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-saint-john-river",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-allegheny",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-monongahela",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kanawha",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-wabash",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-illinois-river",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-cumberland",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kentucky-river",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-james-river-virginia",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-potomac",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-rappahannock",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-chattahoochee",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-apalachicola",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-flint-river-georgia",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-suwannee",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ocmulgee",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-oconee",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-neuse",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-cape-fear",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-roanoke",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-santiago-river-mexico",
+    "continent": "northAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-amazon",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-parana",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-orinoco",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-sao-francisco",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-uruguay",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-paraguay",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-magdalena",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-madeira",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-rio-negro-amazon",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tocantins",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-araguaia",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-tapajos",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-xingu",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-purus",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-mamore",
+    "continent": "southAmerica",
+    "tier": "easy"
+  },
+  {
+    "id": "river-jurua",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-japura-caqueta",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-putumayo-ica",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ucayali",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-maranon",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-napo",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-guapore",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-beni",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-pilcomayo",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-bermejo",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-salado-del-norte",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-colorado-river-argentina",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-rio-negro-argentina",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-santa-cruz-river-argentina",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-essequibo",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-branco",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-caroni",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-meta",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-guaviare",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-apure",
+    "continent": "southAmerica",
+    "tier": "medium"
+  },
+  {
+    "id": "river-casiquiare",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-caura",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-ventuari",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-inirida",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-atrato",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-cauca",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-patia",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-sinu",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-chubut",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-limay",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-neuquen",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-tiete",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-iguacu",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-paraiba-do-sul",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-parnaiba",
+    "continent": "southAmerica",
+    "tier": "hard"
+  },
+  {
+    "id": "river-murray",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-darling",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-murrumbidgee",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-waikato",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-clutha-mata-au",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-fly",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-sepik",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-fitzroy-river-queensland",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-burdekin",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-snowy-river",
+    "continent": "oceania",
+    "tier": "easy"
+  },
+  {
+    "id": "river-lachlan",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-macquarie-river",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-goulburn",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-cooper-creek",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-flinders-river",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ord-river",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-ramu",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-purari",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-whanganui",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-waitaki",
+    "continent": "oceania",
+    "tier": "medium"
+  },
+  {
+    "id": "river-condamine",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-balonne",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-barcoo",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-diamantina",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-daly",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-roper",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-markham",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-kikori",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-waimakariri",
+    "continent": "oceania",
+    "tier": "hard"
+  },
+  {
+    "id": "river-rangitata",
+    "continent": "oceania",
+    "tier": "hard"
+  }
+]

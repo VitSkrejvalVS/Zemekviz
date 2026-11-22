@@ -1,0 +1,381 @@
+id,continent,difficulty,nameEn,status
+river-danube,europe,easy,Danube,candidate_needs_geometry_review
+river-rhine,europe,easy,Rhine,candidate_needs_geometry_review
+river-volga,europe,easy,Volga,candidate_needs_geometry_review
+river-dnieper,europe,easy,Dnieper,candidate_needs_geometry_review
+river-don,europe,easy,Don,candidate_needs_geometry_review
+river-elbe,europe,easy,Elbe,candidate_needs_geometry_review
+river-oder,europe,easy,Oder,candidate_needs_geometry_review
+river-vistula,europe,easy,Vistula,candidate_needs_geometry_review
+river-seine,europe,easy,Seine,candidate_needs_geometry_review
+river-thames,europe,easy,Thames,candidate_needs_geometry_review
+river-loire,europe,easy,Loire,candidate_needs_geometry_review
+river-rhone,europe,easy,Rhône,candidate_needs_geometry_review
+river-po,europe,easy,Po,candidate_needs_geometry_review
+river-ebro,europe,easy,Ebro,candidate_needs_geometry_review
+river-tiber,europe,easy,Tiber,candidate_needs_geometry_review
+river-tagus,europe,easy,Tagus,candidate_needs_geometry_review
+river-douro,europe,easy,Douro,candidate_needs_geometry_review
+river-neva,europe,easy,Neva,candidate_needs_geometry_review
+river-ural,europe,easy,Ural,candidate_needs_geometry_review
+river-tisza,europe,easy,Tisza,candidate_needs_geometry_review
+river-meuse,europe,medium,Meuse,candidate_needs_geometry_review
+river-moselle,europe,medium,Moselle,candidate_needs_geometry_review
+river-main,europe,medium,Main,candidate_needs_geometry_review
+river-neckar,europe,medium,Neckar,candidate_needs_geometry_review
+river-inn,europe,medium,Inn,candidate_needs_geometry_review
+river-isar,europe,medium,Isar,candidate_needs_geometry_review
+river-lech,europe,medium,Lech,candidate_needs_geometry_review
+river-weser,europe,medium,Weser,candidate_needs_geometry_review
+river-ems,europe,medium,Ems,candidate_needs_geometry_review
+river-scheldt,europe,medium,Scheldt,candidate_needs_geometry_review
+river-garonne,europe,medium,Garonne,candidate_needs_geometry_review
+river-dordogne,europe,medium,Dordogne,candidate_needs_geometry_review
+river-saone,europe,medium,Saône,candidate_needs_geometry_review
+river-drava,europe,medium,Drava,candidate_needs_geometry_review
+river-sava,europe,medium,Sava,candidate_needs_geometry_review
+river-morava,europe,medium,Morava,candidate_needs_geometry_review
+river-vltava,europe,medium,Vltava,candidate_needs_geometry_review
+river-neman,europe,medium,Neman,candidate_needs_geometry_review
+river-daugava,europe,medium,Daugava,candidate_needs_geometry_review
+river-dniester,europe,medium,Dniester,candidate_needs_geometry_review
+river-prut,europe,medium,Prut,candidate_needs_geometry_review
+river-western-bug,europe,medium,Western Bug,candidate_needs_geometry_review
+river-southern-bug,europe,medium,Southern Bug,candidate_needs_geometry_review
+river-guadalquivir,europe,medium,Guadalquivir,candidate_needs_geometry_review
+river-guadiana,europe,medium,Guadiana,candidate_needs_geometry_review
+river-arno,europe,medium,Arno,candidate_needs_geometry_review
+river-adige,europe,medium,Adige,candidate_needs_geometry_review
+river-neretva,europe,medium,Neretva,candidate_needs_geometry_review
+river-maritsa,europe,medium,Maritsa,candidate_needs_geometry_review
+river-vah,europe,medium,Váh,candidate_needs_geometry_review
+river-sazava,europe,hard,Sázava,candidate_needs_geometry_review
+river-berounka,europe,hard,Berounka,candidate_needs_geometry_review
+river-ohre,europe,hard,Ohře,candidate_needs_geometry_review
+river-jizera,europe,hard,Jizera,candidate_needs_geometry_review
+river-luznice,europe,hard,Lužnice,candidate_needs_geometry_review
+river-svratka,europe,hard,Svratka,candidate_needs_geometry_review
+river-oka,europe,hard,Oka,candidate_needs_geometry_review
+river-kama,europe,hard,Kama,candidate_needs_geometry_review
+river-desna,europe,hard,Desna,candidate_needs_geometry_review
+river-kuban,europe,hard,Kuban,candidate_needs_geometry_review
+river-torne,europe,hard,Torne,candidate_needs_geometry_review
+river-kemijoki,europe,hard,Kemijoki,candidate_needs_geometry_review
+river-oulujoki,europe,hard,Oulujoki,candidate_needs_geometry_review
+river-kymijoki,europe,hard,Kymijoki,candidate_needs_geometry_review
+river-kokemaenjoki,europe,hard,Kokemäenjoki,candidate_needs_geometry_review
+river-glomma,europe,hard,Glomma,candidate_needs_geometry_review
+river-drammenselva,europe,hard,Drammenselva,candidate_needs_geometry_review
+river-gota-alv,europe,hard,Göta älv,candidate_needs_geometry_review
+river-klaralven,europe,hard,Klarälven,candidate_needs_geometry_review
+river-lule-alv,europe,hard,Lule älv,candidate_needs_geometry_review
+river-ume-alv,europe,hard,Ume älv,candidate_needs_geometry_review
+river-piave,europe,hard,Piave,candidate_needs_geometry_review
+river-adda,europe,hard,Adda,candidate_needs_geometry_review
+river-ticino,europe,hard,Ticino,candidate_needs_geometry_review
+river-mincio,europe,hard,Mincio,candidate_needs_geometry_review
+river-isonzo,europe,hard,Isonzo,candidate_needs_geometry_review
+river-bosna,europe,hard,Bosna,candidate_needs_geometry_review
+river-vrbas,europe,hard,Vrbas,candidate_needs_geometry_review
+river-una,europe,hard,Una,candidate_needs_geometry_review
+river-aliakmon,europe,hard,Aliakmon,candidate_needs_geometry_review
+river-yangtze,asia,easy,Yangtze,candidate_needs_geometry_review
+river-yellow-river,asia,easy,Yellow River,candidate_needs_geometry_review
+river-mekong,asia,easy,Mekong,candidate_needs_geometry_review
+river-ganges,asia,easy,Ganges,candidate_needs_geometry_review
+river-brahmaputra,asia,easy,Brahmaputra,candidate_needs_geometry_review
+river-indus,asia,easy,Indus,candidate_needs_geometry_review
+river-tigris,asia,easy,Tigris,candidate_needs_geometry_review
+river-euphrates,asia,easy,Euphrates,candidate_needs_geometry_review
+river-ob,asia,easy,Ob,candidate_needs_geometry_review
+river-irtysh,asia,easy,Irtysh,candidate_needs_geometry_review
+river-yenisei,asia,easy,Yenisei,candidate_needs_geometry_review
+river-lena,asia,easy,Lena,candidate_needs_geometry_review
+river-amur,asia,easy,Amur,candidate_needs_geometry_review
+river-pearl-river,asia,easy,Pearl River,candidate_needs_geometry_review
+river-salween,asia,easy,Salween,candidate_needs_geometry_review
+river-irrawaddy,asia,easy,Irrawaddy,candidate_needs_geometry_review
+river-chao-phraya,asia,easy,Chao Phraya,candidate_needs_geometry_review
+river-jordan,asia,easy,Jordan,candidate_needs_geometry_review
+river-amu-darya,asia,easy,Amu Darya,candidate_needs_geometry_review
+river-syr-darya,asia,easy,Syr Darya,candidate_needs_geometry_review
+river-tarim,asia,easy,Tarim,candidate_needs_geometry_review
+river-songhua,asia,easy,Songhua,candidate_needs_geometry_review
+river-kolyma,asia,easy,Kolyma,candidate_needs_geometry_review
+river-godavari,asia,easy,Godavari,candidate_needs_geometry_review
+river-krishna,asia,easy,Krishna,candidate_needs_geometry_review
+river-narmada,asia,medium,Narmada,candidate_needs_geometry_review
+river-tapti,asia,medium,Tapti,candidate_needs_geometry_review
+river-mahanadi,asia,medium,Mahanadi,candidate_needs_geometry_review
+river-kaveri,asia,medium,Kaveri,candidate_needs_geometry_review
+river-yamuna,asia,medium,Yamuna,candidate_needs_geometry_review
+river-chambal,asia,medium,Chambal,candidate_needs_geometry_review
+river-gandak,asia,medium,Gandak,candidate_needs_geometry_review
+river-kosi,asia,medium,Kosi,candidate_needs_geometry_review
+river-sutlej,asia,medium,Sutlej,candidate_needs_geometry_review
+river-beas,asia,medium,Beas,candidate_needs_geometry_review
+river-chenab,asia,medium,Chenab,candidate_needs_geometry_review
+river-jhelum,asia,medium,Jhelum,candidate_needs_geometry_review
+river-ravi,asia,medium,Ravi,candidate_needs_geometry_review
+river-kura,asia,medium,Kura,candidate_needs_geometry_review
+river-aras,asia,medium,Aras,candidate_needs_geometry_review
+river-orontes,asia,medium,Orontes,candidate_needs_geometry_review
+river-litani,asia,medium,Litani,candidate_needs_geometry_review
+river-sakarya,asia,medium,Sakarya,candidate_needs_geometry_review
+river-kzlrmak,asia,medium,Kızılırmak,candidate_needs_geometry_review
+river-seyhan,asia,medium,Seyhan,candidate_needs_geometry_review
+river-ceyhan,asia,medium,Ceyhan,candidate_needs_geometry_review
+river-tumen,asia,medium,Tumen,candidate_needs_geometry_review
+river-ussuri,asia,medium,Ussuri,candidate_needs_geometry_review
+river-zeya,asia,medium,Zeya,candidate_needs_geometry_review
+river-bureya,asia,medium,Bureya,candidate_needs_geometry_review
+river-angara,asia,medium,Angara,candidate_needs_geometry_review
+river-selenga,asia,medium,Selenga,candidate_needs_geometry_review
+river-aldan,asia,medium,Aldan,candidate_needs_geometry_review
+river-vilyuy,asia,medium,Vilyuy,candidate_needs_geometry_review
+river-khatanga,asia,medium,Khatanga,candidate_needs_geometry_review
+river-yana,asia,medium,Yana,candidate_needs_geometry_review
+river-indigirka,asia,medium,Indigirka,candidate_needs_geometry_review
+river-han-river-korea,asia,medium,Han River (Korea),candidate_needs_geometry_review
+river-nakdong,asia,medium,Nakdong,candidate_needs_geometry_review
+river-red-river-vietnam,asia,medium,Red River (Vietnam),candidate_needs_geometry_review
+river-se-kong,asia,hard,Se Kong,candidate_needs_geometry_review
+river-se-san,asia,hard,Se San,candidate_needs_geometry_review
+river-nam-ou,asia,hard,Nam Ou,candidate_needs_geometry_review
+river-nam-khan,asia,hard,Nam Khan,candidate_needs_geometry_review
+river-nam-ngum,asia,hard,Nam Ngum,candidate_needs_geometry_review
+river-ping,asia,hard,Ping,candidate_needs_geometry_review
+river-nan,asia,hard,Nan,candidate_needs_geometry_review
+river-yom,asia,hard,Yom,candidate_needs_geometry_review
+river-wang,asia,hard,Wang,candidate_needs_geometry_review
+river-mae-klong,asia,hard,Mae Klong,candidate_needs_geometry_review
+river-sittaung,asia,hard,Sittaung,candidate_needs_geometry_review
+river-chindwin,asia,hard,Chindwin,candidate_needs_geometry_review
+river-myitnge,asia,hard,Myitnge,candidate_needs_geometry_review
+river-shweli,asia,hard,Shweli,candidate_needs_geometry_review
+river-barak,asia,hard,Barak,candidate_needs_geometry_review
+river-teesta,asia,hard,Teesta,candidate_needs_geometry_review
+river-damodar,asia,hard,Damodar,candidate_needs_geometry_review
+river-ghaghara,asia,hard,Ghaghara,candidate_needs_geometry_review
+river-betwa,asia,hard,Betwa,candidate_needs_geometry_review
+river-ken,asia,hard,Ken,candidate_needs_geometry_review
+river-sabarmati,asia,hard,Sabarmati,candidate_needs_geometry_review
+river-periyar,asia,hard,Periyar,candidate_needs_geometry_review
+river-vaigai,asia,hard,Vaigai,candidate_needs_geometry_review
+river-tungabhadra,asia,hard,Tungabhadra,candidate_needs_geometry_review
+river-bhima,asia,hard,Bhima,candidate_needs_geometry_review
+river-penna,asia,hard,Penna,candidate_needs_geometry_review
+river-shilka,asia,hard,Shilka,candidate_needs_geometry_review
+river-argun,asia,hard,Argun,candidate_needs_geometry_review
+river-onon,asia,hard,Onon,candidate_needs_geometry_review
+river-ili,asia,hard,Ili,candidate_needs_geometry_review
+river-nile,africa,easy,Nile,candidate_needs_geometry_review
+river-congo,africa,easy,Congo,candidate_needs_geometry_review
+river-niger,africa,easy,Niger,candidate_needs_geometry_review
+river-zambezi,africa,easy,Zambezi,candidate_needs_geometry_review
+river-orange,africa,easy,Orange,candidate_needs_geometry_review
+river-limpopo,africa,easy,Limpopo,candidate_needs_geometry_review
+river-senegal,africa,easy,Senegal,candidate_needs_geometry_review
+river-gambia,africa,easy,Gambia,candidate_needs_geometry_review
+river-volta,africa,easy,Volta,candidate_needs_geometry_review
+river-benue,africa,easy,Benue,candidate_needs_geometry_review
+river-ubangi,africa,easy,Ubangi,candidate_needs_geometry_review
+river-okavango,africa,easy,Okavango,candidate_needs_geometry_review
+river-white-nile,africa,easy,White Nile,candidate_needs_geometry_review
+river-blue-nile,africa,easy,Blue Nile,candidate_needs_geometry_review
+river-kasai,africa,easy,Kasai,candidate_needs_geometry_review
+river-chari,africa,medium,Chari,candidate_needs_geometry_review
+river-logone,africa,medium,Logone,candidate_needs_geometry_review
+river-ogooue,africa,medium,Ogooué,candidate_needs_geometry_review
+river-kwango,africa,medium,Kwango,candidate_needs_geometry_review
+river-lualaba,africa,medium,Lualaba,candidate_needs_geometry_review
+river-sankuru,africa,medium,Sankuru,candidate_needs_geometry_review
+river-sangha,africa,medium,Sangha,candidate_needs_geometry_review
+river-lomami,africa,medium,Lomami,candidate_needs_geometry_review
+river-ruvuma,africa,medium,Ruvuma,candidate_needs_geometry_review
+river-rufiji,africa,medium,Rufiji,candidate_needs_geometry_review
+river-tana-kenya,africa,medium,Tana (Kenya),candidate_needs_geometry_review
+river-omo,africa,medium,Omo,candidate_needs_geometry_review
+river-awash,africa,medium,Awash,candidate_needs_geometry_review
+river-juba,africa,medium,Juba,candidate_needs_geometry_review
+river-shabelle,africa,medium,Shabelle,candidate_needs_geometry_review
+river-kagera,africa,medium,Kagera,candidate_needs_geometry_review
+river-ruzizi,africa,medium,Ruzizi,candidate_needs_geometry_review
+river-luangwa,africa,medium,Luangwa,candidate_needs_geometry_review
+river-kafue,africa,medium,Kafue,candidate_needs_geometry_review
+river-save-zimbabwemozambique,africa,medium,Save (Zimbabwe–Mozambique),candidate_needs_geometry_review
+river-kunene,africa,medium,Kunene,candidate_needs_geometry_review
+river-komadugu-yobe,africa,medium,Komadugu Yobe,candidate_needs_geometry_review
+river-comoe,africa,medium,Comoé,candidate_needs_geometry_review
+river-bandama,africa,medium,Bandama,candidate_needs_geometry_review
+river-pra,africa,medium,Pra,candidate_needs_geometry_review
+river-kouilou-niari,africa,hard,Kouilou-Niari,candidate_needs_geometry_review
+river-draa,africa,hard,Draa,candidate_needs_geometry_review
+river-sebou,africa,hard,Sebou,candidate_needs_geometry_review
+river-moulouya,africa,hard,Moulouya,candidate_needs_geometry_review
+river-medjerda,africa,hard,Medjerda,candidate_needs_geometry_review
+river-chelif,africa,hard,Chelif,candidate_needs_geometry_review
+river-mono,africa,hard,Mono,candidate_needs_geometry_review
+river-oueme,africa,hard,Ouémé,candidate_needs_geometry_review
+river-sassandra,africa,hard,Sassandra,candidate_needs_geometry_review
+river-cavally,africa,hard,Cavally,candidate_needs_geometry_review
+river-ankobra,africa,hard,Ankobra,candidate_needs_geometry_review
+river-birim,africa,hard,Birim,candidate_needs_geometry_review
+river-black-volta,africa,hard,Black Volta,candidate_needs_geometry_review
+river-white-volta,africa,hard,White Volta,candidate_needs_geometry_review
+river-ruki,africa,hard,Ruki,candidate_needs_geometry_review
+river-aruwimi,africa,hard,Aruwimi,candidate_needs_geometry_review
+river-itimbiri,africa,hard,Itimbiri,candidate_needs_geometry_review
+river-lindi,africa,hard,Lindi,candidate_needs_geometry_review
+river-lukuga,africa,hard,Lukuga,candidate_needs_geometry_review
+river-malagarasi,africa,hard,Malagarasi,candidate_needs_geometry_review
+river-mississippi,northAmerica,easy,Mississippi,candidate_needs_geometry_review
+river-missouri,northAmerica,easy,Missouri,candidate_needs_geometry_review
+river-colorado-river,northAmerica,easy,Colorado River,candidate_needs_geometry_review
+river-rio-grande,northAmerica,easy,Rio Grande,candidate_needs_geometry_review
+river-columbia,northAmerica,easy,Columbia,candidate_needs_geometry_review
+river-yukon,northAmerica,easy,Yukon,candidate_needs_geometry_review
+river-mackenzie,northAmerica,easy,Mackenzie,candidate_needs_geometry_review
+river-st-lawrence,northAmerica,easy,St. Lawrence,candidate_needs_geometry_review
+river-ohio,northAmerica,easy,Ohio,candidate_needs_geometry_review
+river-arkansas-river,northAmerica,easy,Arkansas River,candidate_needs_geometry_review
+river-tennessee-river,northAmerica,easy,Tennessee River,candidate_needs_geometry_review
+river-snake,northAmerica,easy,Snake,candidate_needs_geometry_review
+river-hudson,northAmerica,easy,Hudson,candidate_needs_geometry_review
+river-fraser,northAmerica,easy,Fraser,candidate_needs_geometry_review
+river-sacramento,northAmerica,easy,Sacramento,candidate_needs_geometry_review
+river-san-joaquin,northAmerica,easy,San Joaquin,candidate_needs_geometry_review
+river-nelson,northAmerica,easy,Nelson,candidate_needs_geometry_review
+river-saskatchewan,northAmerica,easy,Saskatchewan,candidate_needs_geometry_review
+river-peace,northAmerica,easy,Peace,candidate_needs_geometry_review
+river-platte,northAmerica,easy,Platte,candidate_needs_geometry_review
+river-red-river-of-the-north,northAmerica,medium,Red River of the North,candidate_needs_geometry_review
+river-red-river-of-the-south,northAmerica,medium,Red River of the South,candidate_needs_geometry_review
+river-canadian-river,northAmerica,medium,Canadian River,candidate_needs_geometry_review
+river-brazos,northAmerica,medium,Brazos,candidate_needs_geometry_review
+river-pecos,northAmerica,medium,Pecos,candidate_needs_geometry_review
+river-gila,northAmerica,medium,Gila,candidate_needs_geometry_review
+river-green-river-colorado-tributary,northAmerica,medium,Green River (Colorado tributary),candidate_needs_geometry_review
+river-gunnison,northAmerica,medium,Gunnison,candidate_needs_geometry_review
+river-klamath,northAmerica,medium,Klamath,candidate_needs_geometry_review
+river-willamette,northAmerica,medium,Willamette,candidate_needs_geometry_review
+river-deschutes,northAmerica,medium,Deschutes,candidate_needs_geometry_review
+river-spokane,northAmerica,medium,Spokane,candidate_needs_geometry_review
+river-kootenay,northAmerica,medium,Kootenay,candidate_needs_geometry_review
+river-athabasca,northAmerica,medium,Athabasca,candidate_needs_geometry_review
+river-liard,northAmerica,medium,Liard,candidate_needs_geometry_review
+river-slave-river,northAmerica,medium,Slave River,candidate_needs_geometry_review
+river-ottawa,northAmerica,medium,Ottawa,candidate_needs_geometry_review
+river-susquehanna,northAmerica,medium,Susquehanna,candidate_needs_geometry_review
+river-delaware,northAmerica,medium,Delaware,candidate_needs_geometry_review
+river-usumacinta,northAmerica,medium,Usumacinta,candidate_needs_geometry_review
+river-grijalva,northAmerica,medium,Grijalva,candidate_needs_geometry_review
+river-papaloapan,northAmerica,medium,Papaloapan,candidate_needs_geometry_review
+river-balsas,northAmerica,medium,Balsas,candidate_needs_geometry_review
+river-lerma,northAmerica,medium,Lerma,candidate_needs_geometry_review
+river-panuco,northAmerica,medium,Pánuco,candidate_needs_geometry_review
+river-connecticut-river,northAmerica,hard,Connecticut River,candidate_needs_geometry_review
+river-merrimack,northAmerica,hard,Merrimack,candidate_needs_geometry_review
+river-kennebec,northAmerica,hard,Kennebec,candidate_needs_geometry_review
+river-penobscot,northAmerica,hard,Penobscot,candidate_needs_geometry_review
+river-saint-john-river,northAmerica,hard,Saint John River,candidate_needs_geometry_review
+river-allegheny,northAmerica,hard,Allegheny,candidate_needs_geometry_review
+river-monongahela,northAmerica,hard,Monongahela,candidate_needs_geometry_review
+river-kanawha,northAmerica,hard,Kanawha,candidate_needs_geometry_review
+river-wabash,northAmerica,hard,Wabash,candidate_needs_geometry_review
+river-illinois-river,northAmerica,hard,Illinois River,candidate_needs_geometry_review
+river-cumberland,northAmerica,hard,Cumberland,candidate_needs_geometry_review
+river-kentucky-river,northAmerica,hard,Kentucky River,candidate_needs_geometry_review
+river-james-river-virginia,northAmerica,hard,James River (Virginia),candidate_needs_geometry_review
+river-potomac,northAmerica,hard,Potomac,candidate_needs_geometry_review
+river-rappahannock,northAmerica,hard,Rappahannock,candidate_needs_geometry_review
+river-chattahoochee,northAmerica,hard,Chattahoochee,candidate_needs_geometry_review
+river-apalachicola,northAmerica,hard,Apalachicola,candidate_needs_geometry_review
+river-flint-river-georgia,northAmerica,hard,Flint River (Georgia),candidate_needs_geometry_review
+river-suwannee,northAmerica,hard,Suwannee,candidate_needs_geometry_review
+river-ocmulgee,northAmerica,hard,Ocmulgee,candidate_needs_geometry_review
+river-oconee,northAmerica,hard,Oconee,candidate_needs_geometry_review
+river-neuse,northAmerica,hard,Neuse,candidate_needs_geometry_review
+river-cape-fear,northAmerica,hard,Cape Fear,candidate_needs_geometry_review
+river-roanoke,northAmerica,hard,Roanoke,candidate_needs_geometry_review
+river-santiago-river-mexico,northAmerica,hard,Santiago River (Mexico),candidate_needs_geometry_review
+river-amazon,southAmerica,easy,Amazon,candidate_needs_geometry_review
+river-parana,southAmerica,easy,Paraná,candidate_needs_geometry_review
+river-orinoco,southAmerica,easy,Orinoco,candidate_needs_geometry_review
+river-sao-francisco,southAmerica,easy,São Francisco,candidate_needs_geometry_review
+river-uruguay,southAmerica,easy,Uruguay,candidate_needs_geometry_review
+river-paraguay,southAmerica,easy,Paraguay,candidate_needs_geometry_review
+river-magdalena,southAmerica,easy,Magdalena,candidate_needs_geometry_review
+river-madeira,southAmerica,easy,Madeira,candidate_needs_geometry_review
+river-rio-negro-amazon,southAmerica,easy,Rio Negro (Amazon),candidate_needs_geometry_review
+river-tocantins,southAmerica,easy,Tocantins,candidate_needs_geometry_review
+river-araguaia,southAmerica,easy,Araguaia,candidate_needs_geometry_review
+river-tapajos,southAmerica,easy,Tapajós,candidate_needs_geometry_review
+river-xingu,southAmerica,easy,Xingu,candidate_needs_geometry_review
+river-purus,southAmerica,easy,Purús,candidate_needs_geometry_review
+river-mamore,southAmerica,easy,Mamoré,candidate_needs_geometry_review
+river-jurua,southAmerica,medium,Juruá,candidate_needs_geometry_review
+river-japura-caqueta,southAmerica,medium,Japurá / Caquetá,candidate_needs_geometry_review
+river-putumayo-ica,southAmerica,medium,Putumayo / Içá,candidate_needs_geometry_review
+river-ucayali,southAmerica,medium,Ucayali,candidate_needs_geometry_review
+river-maranon,southAmerica,medium,Marañón,candidate_needs_geometry_review
+river-napo,southAmerica,medium,Napo,candidate_needs_geometry_review
+river-guapore,southAmerica,medium,Guaporé,candidate_needs_geometry_review
+river-beni,southAmerica,medium,Beni,candidate_needs_geometry_review
+river-pilcomayo,southAmerica,medium,Pilcomayo,candidate_needs_geometry_review
+river-bermejo,southAmerica,medium,Bermejo,candidate_needs_geometry_review
+river-salado-del-norte,southAmerica,medium,Salado del Norte,candidate_needs_geometry_review
+river-colorado-river-argentina,southAmerica,medium,Colorado River (Argentina),candidate_needs_geometry_review
+river-rio-negro-argentina,southAmerica,medium,Río Negro (Argentina),candidate_needs_geometry_review
+river-santa-cruz-river-argentina,southAmerica,medium,Santa Cruz River (Argentina),candidate_needs_geometry_review
+river-essequibo,southAmerica,medium,Essequibo,candidate_needs_geometry_review
+river-branco,southAmerica,medium,Branco,candidate_needs_geometry_review
+river-caroni,southAmerica,medium,Caroní,candidate_needs_geometry_review
+river-meta,southAmerica,medium,Meta,candidate_needs_geometry_review
+river-guaviare,southAmerica,medium,Guaviare,candidate_needs_geometry_review
+river-apure,southAmerica,medium,Apure,candidate_needs_geometry_review
+river-casiquiare,southAmerica,hard,Casiquiare,candidate_needs_geometry_review
+river-caura,southAmerica,hard,Caura,candidate_needs_geometry_review
+river-ventuari,southAmerica,hard,Ventuari,candidate_needs_geometry_review
+river-inirida,southAmerica,hard,Inírida,candidate_needs_geometry_review
+river-atrato,southAmerica,hard,Atrato,candidate_needs_geometry_review
+river-cauca,southAmerica,hard,Cauca,candidate_needs_geometry_review
+river-patia,southAmerica,hard,Patía,candidate_needs_geometry_review
+river-sinu,southAmerica,hard,Sinú,candidate_needs_geometry_review
+river-chubut,southAmerica,hard,Chubut,candidate_needs_geometry_review
+river-limay,southAmerica,hard,Limay,candidate_needs_geometry_review
+river-neuquen,southAmerica,hard,Neuquén,candidate_needs_geometry_review
+river-tiete,southAmerica,hard,Tietê,candidate_needs_geometry_review
+river-iguacu,southAmerica,hard,Iguaçu,candidate_needs_geometry_review
+river-paraiba-do-sul,southAmerica,hard,Paraíba do Sul,candidate_needs_geometry_review
+river-parnaiba,southAmerica,hard,Parnaíba,candidate_needs_geometry_review
+river-murray,oceania,easy,Murray,candidate_needs_geometry_review
+river-darling,oceania,easy,Darling,candidate_needs_geometry_review
+river-murrumbidgee,oceania,easy,Murrumbidgee,candidate_needs_geometry_review
+river-waikato,oceania,easy,Waikato,candidate_needs_geometry_review
+river-clutha-mata-au,oceania,easy,Clutha / Mata-Au,candidate_needs_geometry_review
+river-fly,oceania,easy,Fly,candidate_needs_geometry_review
+river-sepik,oceania,easy,Sepik,candidate_needs_geometry_review
+river-fitzroy-river-queensland,oceania,easy,Fitzroy River (Queensland),candidate_needs_geometry_review
+river-burdekin,oceania,easy,Burdekin,candidate_needs_geometry_review
+river-snowy-river,oceania,easy,Snowy River,candidate_needs_geometry_review
+river-lachlan,oceania,medium,Lachlan,candidate_needs_geometry_review
+river-macquarie-river,oceania,medium,Macquarie River,candidate_needs_geometry_review
+river-goulburn,oceania,medium,Goulburn,candidate_needs_geometry_review
+river-cooper-creek,oceania,medium,Cooper Creek,candidate_needs_geometry_review
+river-flinders-river,oceania,medium,Flinders River,candidate_needs_geometry_review
+river-ord-river,oceania,medium,Ord River,candidate_needs_geometry_review
+river-ramu,oceania,medium,Ramu,candidate_needs_geometry_review
+river-purari,oceania,medium,Purari,candidate_needs_geometry_review
+river-whanganui,oceania,medium,Whanganui,candidate_needs_geometry_review
+river-waitaki,oceania,medium,Waitaki,candidate_needs_geometry_review
+river-condamine,oceania,hard,Condamine,candidate_needs_geometry_review
+river-balonne,oceania,hard,Balonne,candidate_needs_geometry_review
+river-barcoo,oceania,hard,Barcoo,candidate_needs_geometry_review
+river-diamantina,oceania,hard,Diamantina,candidate_needs_geometry_review
+river-daly,oceania,hard,Daly,candidate_needs_geometry_review
+river-roper,oceania,hard,Roper,candidate_needs_geometry_review
+river-markham,oceania,hard,Markham,candidate_needs_geometry_review
+river-kikori,oceania,hard,Kikori,candidate_needs_geometry_review
+river-waimakariri,oceania,hard,Waimakariri,candidate_needs_geometry_review
+river-rangitata,oceania,hard,Rangitata,candidate_needs_geometry_review

@@ -1,0 +1,977 @@
+{
+  "validatedPlayable": 165,
+  "required": 380,
+  "fullContentComplete": false,
+  "counts": {
+    "europe": {
+      "easy": 6,
+      "medium": 16,
+      "hard": 14
+    },
+    "asia": {
+      "easy": 4,
+      "medium": 12,
+      "hard": 12
+    },
+    "africa": {
+      "easy": 4,
+      "medium": 15,
+      "hard": 7
+    },
+    "northAmerica": {
+      "easy": 4,
+      "medium": 10,
+      "hard": 16
+    },
+    "southAmerica": {
+      "easy": 6,
+      "medium": 14,
+      "hard": 6
+    },
+    "oceania": {
+      "easy": 5,
+      "medium": 6,
+      "hard": 8
+    }
+  },
+  "missingIDs": [
+    "river-adige",
+    "river-aliakmon",
+    "river-amazon",
+    "river-amu-darya",
+    "river-amur",
+    "river-angara",
+    "river-ankobra",
+    "river-apalachicola",
+    "river-aras",
+    "river-athabasca",
+    "river-awash",
+    "river-balsas",
+    "river-bandama",
+    "river-barak",
+    "river-beas",
+    "river-berounka",
+    "river-birim",
+    "river-blue-nile",
+    "river-brahmaputra",
+    "river-bureya",
+    "river-canadian-river",
+    "river-cape-fear",
+    "river-caroni",
+    "river-caura",
+    "river-cavally",
+    "river-chao-phraya",
+    "river-chari",
+    "river-chattahoochee",
+    "river-chelif",
+    "river-chenab",
+    "river-chubut",
+    "river-colorado-river",
+    "river-colorado-river-argentina",
+    "river-columbia",
+    "river-comoe",
+    "river-congo",
+    "river-cooper-creek",
+    "river-damodar",
+    "river-danube",
+    "river-daugava",
+    "river-desna",
+    "river-dnieper",
+    "river-don",
+    "river-dordogne",
+    "river-douro",
+    "river-draa",
+    "river-drammenselva",
+    "river-drava",
+    "river-elbe",
+    "river-euphrates",
+    "river-fitzroy-river-queensland",
+    "river-flint-river-georgia",
+    "river-fly",
+    "river-fraser",
+    "river-gambia",
+    "river-ganges",
+    "river-gila",
+    "river-glomma",
+    "river-godavari",
+    "river-gota-alv",
+    "river-goulburn",
+    "river-green-river-colorado-tributary",
+    "river-guadalquivir",
+    "river-guadiana",
+    "river-guapore",
+    "river-guaviare",
+    "river-gunnison",
+    "river-han-river-korea",
+    "river-iguacu",
+    "river-illinois-river",
+    "river-indigirka",
+    "river-indus",
+    "river-inirida",
+    "river-irrawaddy",
+    "river-irtysh",
+    "river-isonzo",
+    "river-itimbiri",
+    "river-jhelum",
+    "river-jizera",
+    "river-jordan",
+    "river-kama",
+    "river-kasai",
+    "river-kaveri",
+    "river-kemijoki",
+    "river-ken",
+    "river-kikori",
+    "river-klamath",
+    "river-klaralven",
+    "river-kokemaenjoki",
+    "river-kootenay",
+    "river-kosi",
+    "river-kura",
+    "river-kymijoki",
+    "river-kzlrmak",
+    "river-lech",
+    "river-lena",
+    "river-lerma",
+    "river-limay",
+    "river-lindi",
+    "river-litani",
+    "river-loire",
+    "river-lualaba",
+    "river-luangwa",
+    "river-lule-alv",
+    "river-luznice",
+    "river-mackenzie",
+    "river-macquarie-river",
+    "river-magdalena",
+    "river-mahanadi",
+    "river-malagarasi",
+    "river-maritsa",
+    "river-markham",
+    "river-medjerda",
+    "river-mekong",
+    "river-mississippi",
+    "river-missouri",
+    "river-mono",
+    "river-morava",
+    "river-murray",
+    "river-myitnge",
+    "river-nam-khan",
+    "river-nam-ngum",
+    "river-nan",
+    "river-nelson",
+    "river-neretva",
+    "river-niger",
+    "river-nile",
+    "river-ob",
+    "river-oconee",
+    "river-oder",
+    "river-ogooue",
+    "river-ohio",
+    "river-oka",
+    "river-okavango",
+    "river-orange",
+    "river-ord-river",
+    "river-orinoco",
+    "river-orontes",
+    "river-ottawa",
+    "river-oueme",
+    "river-paraguay",
+    "river-paraiba-do-sul",
+    "river-parana",
+    "river-patia",
+    "river-peace",
+    "river-pearl-river",
+    "river-pecos",
+    "river-penna",
+    "river-periyar",
+    "river-ping",
+    "river-platte",
+    "river-potomac",
+    "river-pra",
+    "river-prut",
+    "river-ravi",
+    "river-red-river-of-the-north",
+    "river-red-river-of-the-south",
+    "river-rhine",
+    "river-rhone",
+    "river-rio-grande",
+    "river-rio-negro-amazon",
+    "river-rio-negro-argentina",
+    "river-roanoke",
+    "river-sabarmati",
+    "river-sacramento",
+    "river-sakarya",
+    "river-salado-del-norte",
+    "river-san-joaquin",
+    "river-santiago-river-mexico",
+    "river-sao-francisco",
+    "river-saskatchewan",
+    "river-sassandra",
+    "river-sava",
+    "river-se-kong",
+    "river-se-san",
+    "river-selenga",
+    "river-senegal",
+    "river-sepik",
+    "river-shabelle",
+    "river-shweli",
+    "river-sinu",
+    "river-sittaung",
+    "river-snake",
+    "river-songhua",
+    "river-spokane",
+    "river-sutlej",
+    "river-syr-darya",
+    "river-tagus",
+    "river-tana-kenya",
+    "river-tiete",
+    "river-tigris",
+    "river-tisza",
+    "river-tocantins",
+    "river-tungabhadra",
+    "river-ural",
+    "river-ussuri",
+    "river-usumacinta",
+    "river-vaigai",
+    "river-vilyuy",
+    "river-vistula",
+    "river-vltava",
+    "river-volga",
+    "river-waikato",
+    "river-wang",
+    "river-western-bug",
+    "river-white-nile",
+    "river-white-volta",
+    "river-xingu",
+    "river-yana",
+    "river-yangtze",
+    "river-yellow-river",
+    "river-yenisei",
+    "river-yukon",
+    "river-zambezi",
+    "river-zeya"
+  ],
+  "errors": [],
+  "collisions": [
+    {
+      "region": "europe",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 401,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 328,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 121,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 9,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 5,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 91,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 78,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 35,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 48,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 48,
+      "unexpandable": []
+    },
+    {
+      "region": "europe",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 17,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 126,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 101,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 47,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 1,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 0,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 0,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 15,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 14,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 11,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 27,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 22,
+      "unexpandable": []
+    },
+    {
+      "region": "asia",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 11,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 134,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 60,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 25,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 1,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 0,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 53,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 21,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 7,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 7,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 5,
+      "unexpandable": []
+    },
+    {
+      "region": "africa",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 254,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 224,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 109,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 5,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 4,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 1,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 13,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 11,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 6,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 112,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 104,
+      "unexpandable": []
+    },
+    {
+      "region": "northAmerica",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 52,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 151,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 35,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 23,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 10,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 3,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 48,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 14,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 12,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 6,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "southAmerica",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "all",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 79,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "all",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 52,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "all",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 29,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "easy",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 7,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "easy",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 4,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "easy",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 3,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "medium",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 5,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "medium",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "medium",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 2,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "hard",
+      "size": [
+        346,
+        220
+      ],
+      "overviewCollisions": 12,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "hard",
+      "size": [
+        390,
+        500
+      ],
+      "overviewCollisions": 9,
+      "unexpandable": []
+    },
+    {
+      "region": "oceania",
+      "tier": "hard",
+      "size": [
+        800,
+        550
+      ],
+      "overviewCollisions": 6,
+      "unexpandable": []
+    }
+  ]
+}

@@ -12,6 +12,7 @@ enum Palette {
     static let onAccent = adaptive(0xFFFFFF, 0x16342A)
     static let selection = adaptive(0xDCE9DD, 0x274C40)
     static let selectionBorder = adaptive(0x78988A, 0x8BA79C)
+    static let mapRiver = adaptive(0x1E6592, 0x39B8FF)
     static let mapHighlight = adaptive(0x246C95, 0x8DCFF1)
     static let mapLand = adaptive(0xF4EFDC, 0x3F5045)
     static let mapWater = adaptive(0xC7DEDF, 0x27454E)

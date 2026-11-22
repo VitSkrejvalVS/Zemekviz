@@ -121,7 +121,7 @@ enum GameplayStyle: String, Codable, Sendable {
 
 enum TimingPolicy: String, Codable, Sendable { case activeAnswers, continuous }
 
-enum AnswerInteraction: String, Codable, Sendable { case fourChoices, searchableList }
+enum AnswerInteraction: String, Codable, Sendable { case fourChoices, searchableList, pinTap }
 
 struct TimingReferences: Sendable {
     struct Key: Hashable, Sendable {
@@ -134,13 +134,13 @@ struct TimingReferences: Sendable {
     let values: [Key: Int64]
 
     func milliseconds(mode: GameMode, region: Continent) -> Int64? {
-        let interaction: AnswerInteraction = mode.isMapQuiz ? .searchableList : .fourChoices
+        let interaction: AnswerInteraction = mode == .rivers ? .pinTap : mode.isMapQuiz ? .searchableList : .fourChoices
         return values[Key(mode: mode, region: region, interaction: interaction)]
             ?? values[Key(mode: mode, region: nil, interaction: interaction)]
     }
 
     // Provisional defaults in milliseconds. A calibration change needs a new version.
-    static let initial = Self(version: 1, values: [
+    static let initial = Self(version: 2, values: [
         .init(mode: .flags, region: nil, interaction: .fourChoices): 6_000,
         .init(mode: .capitals, region: nil, interaction: .fourChoices): 8_000,
         .init(mode: .country, region: nil, interaction: .searchableList): 18_000,

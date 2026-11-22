@@ -91,12 +91,13 @@ struct QuestionAttemptRecord: Codable, Identifiable, Sendable {
 struct RunConfiguration: Codable, Hashable, Sendable {
     // Increment these when question generation/scoring or bundled content change.
     static let currentRules = 1
-    static let currentDataset = "map-focus-countries-seas-v1"
+    static let currentDataset = "map-focus-countries-seas-rivers-v2"
 
     let mode: GameMode
     let selectedRegion: Continent?
     let length: QuizLength
     let questionLimit: Int
+    let riverDifficulty: RiverDifficulty?
     let showsCountryName: Bool?
     let style: GameplayStyle
     let timingPolicy: TimingPolicy

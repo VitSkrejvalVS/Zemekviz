@@ -58,14 +58,14 @@ struct QuizSession {
         let visibleCompletedIDs = settings.keepCompletedMapAreasHighlighted ? completedMapIDs : []
         return MapTapFeedback(completed: visibleCompletedIDs, temporary: temporary)
     }
-    init(countries: [Country], seas: [Sea] = [], settings: GameSettings,
+    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], settings: GameSettings,
          seed: UInt64 = .random(in: .min ... .max), mapInteraction: MapAnswerInteraction = .chooseName, now: @escaping () -> ContinuousClock.Instant = { .now }) throws {
         self.settings = settings
-        self.mapInteraction = settings.mode.isMapQuiz ? mapInteraction : .chooseName
+        self.mapInteraction = settings.mode == .rivers ? .tapMap : settings.mode.isMapQuiz ? mapInteraction : .chooseName
         if settings.mode == .aroundWorld {
             self.engine = try MixedQuizEngine(countries: countries, seas: seas, settings: settings, seed: seed)
         } else {
-            self.engine = try QuizEngine(countries: countries, seas: seas, settings: settings, seed: seed)
+            self.engine = try QuizEngine(countries: countries, seas: seas, rivers: rivers, settings: settings, seed: seed)
         }
         self.questionLimit = engine.questionLimit
         self.question = try engine.nextQuestion()

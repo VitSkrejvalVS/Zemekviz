@@ -21,6 +21,7 @@ struct MainMenuView: View {
                 topicPicker
                 AtlasRule()
                 regionPicker
+                if model.settings.mode == .rivers { riverDifficultyPicker }
                 AtlasRule()
                 lengthPicker
                 if model.showsMapTapSettings { mapHints }
@@ -46,6 +47,8 @@ struct MainMenuView: View {
                         Link("Databáze a licence ODbL", destination: URL(string: "https://github.com/mledoze/countries")!)
                         Link("Keltské moře a moře Scotia: BODC, SeaVoX v19, CC BY 4.0", destination: URL(string: "https://doi.org/10.14284/590")!)
                         Link("Licence CC BY 4.0", destination: URL(string: "https://creativecommons.org/licenses/by/4.0/")!)
+                        Text("Řeky: Natural Earth 1:10m, veřejná doména. České názvy: Wikidata, CC0. Zatím jen ověřené souvislé mapové toky; úplný soubor 380 řek není dokončen.")
+                        Link("Zdroj řek a licence", destination: URL(string: "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/")!)
                         Link("Zdroj vlajek", destination: URL(string: "https://github.com/hampusborgos/country-flags")!)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.top, 12)
                 }.font(.subheadline).quizCard()
@@ -138,6 +141,37 @@ struct MainMenuView: View {
 
     private func isCombinedAmericas(_ continent: Continent?) -> Bool {
         model.settings.mode == .seas && continent == .northAmerica
+    }
+
+    private var riverDifficultyPicker: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack {
+                Text("Obtížnost").font(.headline).fixedSize()
+                Spacer(minLength: 16)
+                riverDifficultyMenu
+            }
+            VStack(alignment: .leading) {
+                Text("Obtížnost").font(.headline)
+                riverDifficultyMenu
+            }
+        }
+    }
+
+    private var riverDifficultyMenu: some View {
+        Menu {
+            ForEach(RiverDifficulty.allCases) { difficulty in
+                Button(difficulty.title) { model.selectRiverDifficulty(difficulty) }
+                    .accessibilityIdentifier("river.difficulty.\(difficulty.rawValue)")
+            }
+        } label: {
+            HStack(spacing: 8) {
+                Text(model.settings.riverDifficulty.title).font(.body.weight(.semibold))
+                Image(systemName: "chevron.up.chevron.down").font(.caption)
+            }.frame(minHeight: 44).foregroundStyle(Palette.highlight)
+        }
+        .accessibilityLabel("Obtížnost řek")
+        .accessibilityValue(model.settings.riverDifficulty.title)
+        .accessibilityIdentifier("river.difficulty")
     }
 
     private var lengthPicker: some View {
