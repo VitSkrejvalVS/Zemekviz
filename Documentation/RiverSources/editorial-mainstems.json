@@ -1,0 +1,4062 @@
+{
+  "river-danube": {
+    "sourceID": "Q1653",
+    "continent": "europe",
+    "nameEn": "Danube",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115307",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 542,
+        "sha256": "c292606e3f2beda5f4e0e26e7348fcd1bd774faacf1d143e5eb589c470561b44",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118769",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 179,
+        "sha256": "c5381fcbbeac7390c0007a0bdcb0a3ceb6db0031631ae46dd5b2cc7b2a95bd3d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118769",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 179,
+        "sha256": "0a2f9b8603cbb87f8a650823f752132c08c75b6ae2ae2bb260cb7cbe065eab36",
+        "reverse": true,
+        "maxJoinMeters": 827
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-rhine": {
+    "sourceID": "Q584",
+    "continent": "europe",
+    "nameEn": "Rhine",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112519",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 278,
+        "sha256": "4b00277e54f8a9e3821aee37c18d015ba74714ae8916393ee653a572825482d3",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112359",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 159,
+        "sha256": "f69c045290b757b55e78ed56a288a75834db96553e9ff4be6e0c0efd407c393e",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110393",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "708d0d25ba374fcdc26a52ac2b2ff9aef45fb99a12941fd2883dc4609c6aab50",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110403",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 1,
+        "sha256": "0ed389a744d44440e0f4c8afca9986bd205fbec6fe2932d439013222899889a4",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110393",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "9edfc9807d82680e063cb9a0c6e22c54cab31599045386c10bfef607527e14ac",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110403",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 30,
+        "sha256": "7c86f618a13cf54ad3cbcfab364a030b3bc08a260687aab83ce869791ff62943",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110403",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 20,
+        "sha256": "8436824f07d02c9f3319a524991ac147ed4fea7816a5eed705620eb100b10347",
+        "reverse": true,
+        "maxJoinMeters": 523
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-volga": {
+    "sourceID": "Q626",
+    "continent": "europe",
+    "nameEn": "Volga",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 194,
+        "sha256": "b7b378ea8da1e70fe443c9ee38161eda03063b9c7678d27a138b955e2af28faf",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 30,
+        "sha256": "72e1eaa0210e8c2873d8df0468c43ff6bcfd0d73a7a6f1eaa3a7a9f213d07ee2",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 32,
+        "sha256": "4c1c7a92ec1f3c6a14e0d7c8d2e7e01df510e71bff4a22e8b7e4860a32c345c5",
+        "reverse": true,
+        "maxJoinMeters": 215
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "1fb3a231abc2ba3ce59c33f14d3b14cd4c4a21b8b92c27d0b9957b6922f5415d",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "8ba9bb648b4115050c126e431f5770eafae03b19cd5380dbf0bd9c8f9281824f",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "bafdda670027a7f89f532fe92406667d423b287939c7c33fbd8f521cf0f73141",
+        "reverse": false,
+        "maxJoinMeters": 323
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 27,
+        "sha256": "18cfdb46787b870fb987bf886df2824f57ab63900063efd6f82e2eff940cf605",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 30,
+        "sha256": "82901c93d9c96ca1ccfa713c70f20481534876f27b2b6114d7695bfa31e2ffe8",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 29,
+        "sha256": "c5d369ec41f0b99e0194bf42035a417e06dc076b301f7cf8c01a295bb9214d34",
+        "reverse": true,
+        "maxJoinMeters": 74
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 39,
+        "sha256": "f451bf59a6e7824bb5308c6266baf972aa12b1dac26a4245d8388d6999f3edcc",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 71,
+        "sha256": "08c958206df025ad30d0860e66cde2a8294d00c3ea3fd9e090134802a1c42829",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 7,
+        "startIndex": 0,
+        "endIndex": 62,
+        "sha256": "6587443deeab1d4f21660b83e36eaaee1da45860291de049a1acff9ff50a0398",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 23,
+        "sha256": "e27c795821bcde857ad0811e8ef22837ae544fbd217c921ffc08a0316e1d71cb",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 60,
+        "sha256": "0f65cec36f991e4ad7feb27e6011643860bc96edb5fb228a285ed0a0fbfdc524",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 9,
+        "startIndex": 0,
+        "endIndex": 46,
+        "sha256": "89ba3f0756ba4ce99fa60af7c6d504bdf87846c1162c0e1e8390125d82645273",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 8,
+        "startIndex": 0,
+        "endIndex": 55,
+        "sha256": "0393e460dcc6fe6d9b2c47640c927872f126a486c99770cfb05a32ae1f8a8e54",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 8,
+        "startIndex": 0,
+        "endIndex": 31,
+        "sha256": "bd87f0b937d1083ebbe06fc72f6029146aa42d5bdb2c2869934345b948e30128",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125617",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 84,
+        "sha256": "0d4bf09290c5f444a35d6bc5bdd77c7f74d2a9e16dfc2f24cd0a2eab4ee14a1d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125629",
+        "pathIndex": 7,
+        "startIndex": 0,
+        "endIndex": 254,
+        "sha256": "ef7661a166c5495e6ec35a159dd67dd7b6fc358e3356d4a63c83241af1bac261",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-dnieper": {
+    "sourceID": "Q40855",
+    "continent": "europe",
+    "nameEn": "Dnieper",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 29,
+        "sha256": "0686c83fa141b9e63ae5d34dd4586529cf1605ae0577e437155c51e8846990a9",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111985",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 46,
+        "sha256": "a986de584c74d9122f0866593c3f3c240522225082618226bdb670739c972e86",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 68,
+        "sha256": "14e67dab8e9ea71f6c48b9517f7211cecd39a129ac76b6fff85c3fb71cbbf1e3",
+        "reverse": true,
+        "maxJoinMeters": 163
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111985",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 38,
+        "sha256": "bb77bab745f4d892f467db282d3c4ce4380c2a21cccacc95ac85eacf3067c7c2",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 5,
+        "sha256": "d3cc6eb10429ba71e80a339a8a1775ad9bb936425595dfbeb8a79c39699c0519",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111985",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 16,
+        "sha256": "d4d8506c062e169a34db97e4c12d205444a06f42e8b555f9560915c27dccd0a2",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 20,
+        "sha256": "6192a92da564d8ef2071e1428bbf7d3fa6f1c9f44e0fe8bb340eaa37c44ca52f",
+        "reverse": false,
+        "maxJoinMeters": 111
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111985",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "f5ea8d4f12b73d89150ff016d31bd436099c34dcf9a116715b70805f430315ed",
+        "reverse": false,
+        "maxJoinMeters": 453
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 43,
+        "sha256": "e103e5411cc139b35fa56527dd6c73b5c526135dfdc24f120397c60856b2c95b",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111985",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "5688f1fb1d898cc4b70395986513d4e76d51acceb4a7e3ebfec7f05b43f8ebc2",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112001",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 471,
+        "sha256": "af957cdfe700c5af6a4be76132fa8369190c04dde719b0b55c29641cf99f197d",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112073",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 73,
+        "sha256": "b857c666073a86952900e4bb335097436490998abc97e52c6bcb889b8832fe0f",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-don": {
+    "sourceID": "Q1229",
+    "continent": "europe",
+    "nameEn": "Don",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115995",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 178,
+        "sha256": "fa69fdf9988ea385fb1018053c1ed579ee5ded68e79124aedf2488796509cb7c",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115995",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 352,
+        "sha256": "ffdd5d3e6f0c30ae8aa8826eae91ca44cad3f5895ed43dded6f04f6c2f76f512",
+        "reverse": false,
+        "maxJoinMeters": 754
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115979",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 100,
+        "sha256": "c24b5b79174ed68cd6c2d33cacfc92d8969e4a6267849439fe813a0865faec0b",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115995",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 118,
+        "sha256": "7c59cf11e581d43964440eec4df14b0a81743eed18710d32fdd43e072f0dad28",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-elbe": {
+    "sourceID": "Q1644",
+    "continent": "europe",
+    "nameEn": "Elbe",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112751",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "ac67b45f09ce7bbf0e8ff35775c3325f8f6a736301b7753bac2ec7bb18a8eed4",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112751",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 261,
+        "sha256": "14dbdc2979b46f46edc688e56fa5f39988e1622da510b646f7ebdaa0711f035b",
+        "reverse": true,
+        "maxJoinMeters": 1165
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112751",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 229,
+        "sha256": "9da74c9f51ba5fe6bdbb2115765f6b05fcdccbddef55156bd57ee46be734260d",
+        "reverse": true,
+        "maxJoinMeters": 476
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-oder": {
+    "sourceID": "Q552",
+    "continent": "europe",
+    "nameEn": "Oder",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112201",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 385,
+        "sha256": "ef6cc8dfcf22b60b20057024e30ab506de5015b80aa94970e27171d244e5bcba",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-vistula": {
+    "sourceID": "Q548",
+    "continent": "europe",
+    "nameEn": "Vistula",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112951",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 12,
+        "sha256": "83ce888e1f96d4db0c376f84b26d357cf21216d63a164f546fbda97d06b490c7",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112937",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "08d2fb4c3771df20b405394b1baf9a63d980f853241602c16ed16333253f16d1",
+        "reverse": true,
+        "maxJoinMeters": 15
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112951",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 442,
+        "sha256": "4027bbb4e014ac84397432f830e7d6fde44fad6e1b125cefc2d10dcfdfd5261e",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-loire": {
+    "sourceID": "Q1469",
+    "continent": "europe",
+    "nameEn": "Loire",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129677",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 167,
+        "sha256": "c6ed65f4a8ff01988b92bde8e3e0e9aa2f9a3fc1917024137bd963ce9f60bbd5",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129677",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 180,
+        "sha256": "837f882ad69951f16f5056dbabddf358927b952c1c9bfb12156103dc6e3cd951",
+        "reverse": false,
+        "maxJoinMeters": 10
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-rhone": {
+    "sourceID": "Q602",
+    "continent": "europe",
+    "nameEn": "Rhône",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115107",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 45,
+        "sha256": "679a63847f4c0b6ae1600b26ceb13f6c21e990cfa79f080ffd5c384dfd8ab6f0",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115093",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "8a2f6bc08d87800b1ef3b4ff5691e8332b7077d1ba9f068a11f0918744025e4b",
+        "reverse": false,
+        "maxJoinMeters": 28
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115107",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 188,
+        "sha256": "eebfe59017f153d89cba281ec4424aec240bdd799abbf634f23f57f5f9cfe702",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-tagus": {
+    "sourceID": "Q14294",
+    "continent": "europe",
+    "nameEn": "Tagus",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112927",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 40,
+        "sha256": "9819a191538ded2e449a7a1af5f5aa0f705caeb8fc4cca3cc760488e99090a0a",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112911",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 13,
+        "sha256": "d27fefb8530d27be424b12a7dadb80fc35a8dd17f4d96293af494e25f084741d",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112927",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 111,
+        "sha256": "2d42a176fa788822acf1bd2564295de4a60c17593e30a7ccbdf137e7dee4600c",
+        "reverse": true,
+        "maxJoinMeters": 81
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112911",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 23,
+        "sha256": "e5b7ccbdd81859fecca463184c1ba2cb89e39108cd21498f0cb70e8f7c8117fb",
+        "reverse": true,
+        "maxJoinMeters": 160
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112927",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 25,
+        "sha256": "fb539dd23cea42703be2b757eb87cb962dc804cbf919790398e48042ebd356d7",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113655",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 65,
+        "sha256": "6e1f5863360dc17fa28912e1f53164d45e7adea2e762da272e1a367d4c5d2b8d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-douro": {
+    "sourceID": "Q14299",
+    "continent": "europe",
+    "nameEn": "Douro",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116751",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 269,
+        "sha256": "4aecf5f83b9cebcd6567ba37e2a993a71c15cf1cc5c8fdf8ca80be0de01ecf7a",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116751",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 32,
+        "sha256": "980ce7fb6f681af2c3d4fe26bcbaf50f0a9bf63015920074bf7830f9d7294318",
+        "reverse": true,
+        "maxJoinMeters": 1030
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-ural": {
+    "sourceID": "Q80240",
+    "continent": "europe",
+    "nameEn": "Ural",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111461",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 205,
+        "sha256": "6d4c3fe68e221785b9990bd23bbb5a2629b236a784a619a2194e8ef5ba68ec0f",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111455",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 24,
+        "sha256": "3d4f5f7d541169610d2adaaccc6871987537f49b675712805b68b15427cd7ce3",
+        "reverse": true,
+        "maxJoinMeters": 153
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111461",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 791,
+        "sha256": "b93862c0bf36008adf3aeb5e9ee733e7ac4e9cd3112536b24729c5c6e1a7c86b",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-tisza": {
+    "sourceID": "Q134350",
+    "continent": "europe",
+    "nameEn": "Tisza",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117275",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 111,
+        "sha256": "36692dab24f0df569f7477410f2365a2fc155127a19c883ada884f7ad5a32fc7",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117275",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 176,
+        "sha256": "8995cba3f56f5b29ed672f01a103fb483b906f5f5460e740901afc5d21994c6e",
+        "reverse": true,
+        "maxJoinMeters": 555
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118059",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 80,
+        "sha256": "5a7c966503b37f90f7adcafa9342c227ca84e2f7e925f4cb538a8e296ebcf323",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-yangtze": {
+    "sourceID": "Q5413",
+    "continent": "asia",
+    "nameEn": "Yangtze",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113707",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 263,
+        "sha256": "963b475d569feb15ef0e9cf2513bd0541fec1a26fa64aaf7a740e72c71fe8ade",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113707",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 49,
+        "sha256": "7044bf1d4f051c57f4a6d552ac2b73f5cb0085b9a533c72887783cba2da86317",
+        "reverse": false,
+        "maxJoinMeters": 950
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113509",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 43,
+        "sha256": "9293f26908f7c6271b8292977d989234d6dd1b16ed4f22a2ba23776503addd95",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113509",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 513,
+        "sha256": "eeb4ba07e3ef4ac9b98524d0dac0d34addb2bd2146491aa86009e7f1ff1c8a67",
+        "reverse": true,
+        "maxJoinMeters": 677
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-yellow-river": {
+    "sourceID": "Q7355",
+    "continent": "asia",
+    "nameEn": "Yellow River",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128895",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 213,
+        "sha256": "c8ebac3b00743d59a7e233c5952616e857b324a9420fc6546d3bbeec601b5729",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128895",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 196,
+        "sha256": "4efefacdaa165831340aa576361849447850bb78c15a715000b33ae9e18376ec",
+        "reverse": false,
+        "maxJoinMeters": 625
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124959",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 1484,
+        "sha256": "0be87e42c7008caf831b56248c9421a855db460a583b8300d0efe625f462f03d",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124945",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 8,
+        "sha256": "35f9cd6e3544414fca9249c2b90008adbeb71aa6939262b86818caa3befa95d7",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124959",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 9,
+        "sha256": "51cf315131a1d0cf4c65dd8a371519a3f47c443c5e4c9a8592c99c457c75e755",
+        "reverse": false,
+        "maxJoinMeters": 100
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124945",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 9,
+        "sha256": "93f4d1f3858adab10c372cc0622a0fd89f26eaabab1e4364c148cfacb2b36425",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124959",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "486935f0eac77d4a3be1b3f51f165925e953443f1c297611fcfd191f7d7b9b0c",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Includes the two Huang lake-centerline paths in feature 1159124945, which have no identity tag."
+  },
+  "river-mekong": {
+    "sourceID": "Q41179",
+    "continent": "asia",
+    "nameEn": "Mekong",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159119517",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 860,
+        "sha256": "e7a8ca6dc78dd4840b3a628e1908c10e48262f50b2161510323904ce2108cfae",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121023",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 71,
+        "sha256": "0bc039bf8fe0b8901a000a7a90df1d149e6248be1c4062def364b90d3cd6c349",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121023",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 191,
+        "sha256": "dbb2999591bf09b9d76e4b1659e48c93b677c746dd7d14bcc59be08380eb326c",
+        "reverse": false,
+        "maxJoinMeters": 530
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121023",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 219,
+        "sha256": "76eeb3966642be172d1345cd56953448832348826d5671743f43b842c2e4f8a9",
+        "reverse": false,
+        "maxJoinMeters": 2120
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121023",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 63,
+        "sha256": "069f56d6512438834379cb7840aeebe9498018ddb3557c4fea4928d6aa6b7c91",
+        "reverse": true,
+        "maxJoinMeters": 377
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-ganges": {
+    "sourceID": "Q5089",
+    "continent": "asia",
+    "nameEn": "Ganges",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122643",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 817,
+        "sha256": "772b9336fefab73879135118e4580aa2abe47f522895384ec5e5e3233ed7cf0c",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-brahmaputra": {
+    "sourceID": "Q45403",
+    "continent": "asia",
+    "nameEn": "Brahmaputra",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121213",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 226,
+        "sha256": "c1150de4375378c1593b29ad999e73f2d3187cf9061988d26ec8f444b726147e",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121927",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 383,
+        "sha256": "2a0673f923604ccf7f1728991082f3927ebe10d5a4d753de266a4146294f1be2",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-indus": {
+    "sourceID": "Q7348",
+    "continent": "asia",
+    "nameEn": "Indus",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122839",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "547e1cb6defad63d4d18d04b2f0343870b9adbce2588c25acd20431c91c30b39",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122839",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 349,
+        "sha256": "29149cf5318455f02473d4b8e71d69f174c9a42ff47e24ac47f81e66a58612b3",
+        "reverse": false,
+        "maxJoinMeters": 1037
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122813",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 26,
+        "sha256": "18e0190fb0fe3c5aa70bd556097c98e18814efa2edd6b4615e51703790175552",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122839",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 747,
+        "sha256": "226ff63bea6330507dc4a26bf1a016ceb9e183553a833518d39385b2ac4eb80c",
+        "reverse": false,
+        "maxJoinMeters": 12
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-tigris": {
+    "sourceID": "Q35591",
+    "continent": "asia",
+    "nameEn": "Tigris",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112275",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 163,
+        "sha256": "09b824b67e67c28dc92fddf228660867ece4c4f0f12d7d03c25fa5711eb30494",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112275",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 571,
+        "sha256": "d8a3c70c2f47336e604ba64c8fa953f38597a8e4e75ee7582ce6b42d9c425d4b",
+        "reverse": true,
+        "maxJoinMeters": 990
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112059",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 199,
+        "sha256": "1c2520e6cd561792936f76108e4525afb77c1260c1567a9f2e12a1f7c352ec26",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-euphrates": {
+    "sourceID": "Q34589",
+    "continent": "asia",
+    "nameEn": "Euphrates",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124669",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 122,
+        "sha256": "d5835aaf2bc36a1b83ada274268d7030049ebe424d871ea324f43d70ef51ab28",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124657",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "20da9e842841ee624e9c6021bf54c1bd57ba1e8d9c1916313bd51cf0e36dc968",
+        "reverse": false,
+        "maxJoinMeters": 7
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124669",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 16,
+        "sha256": "5e4343325e2952dec16763a7ae9587fba724095b70df39f47c505d2e8f5f39ec",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124657",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 46,
+        "sha256": "1618f7a866b97397e0bda5daa61efc256c61318aa8431709c3274c9b9619d1cc",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124669",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 23,
+        "sha256": "2a90af7f2fe273df1a46069af617c6afeb5301f5863abea70ce9255022f50737",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124657",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 52,
+        "sha256": "595ef12173a5125721f8a9125ffc692869b2e895a3c7eeb1d33daf2d8ce1f0a0",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124669",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 78,
+        "sha256": "8f118100e5f8b459e2d845958b20c00104f21a99a81a282e4b682966f4166261",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125949",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 36,
+        "sha256": "2f5407db4524062e860190509b1a0ace8f8b75f48868171a8cb569d12a2d989f",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125935",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 37,
+        "sha256": "4cd7580d360591215e8e6a5d08a96ef220a4ac89448be1a9ab53d4e729564630",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159125949",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 256,
+        "sha256": "1b3fa8fb0eee31212be777cc9204397ed14f311da38d0283a3c5cd24662a9e82",
+        "reverse": true,
+        "maxJoinMeters": 132
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123947",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 431,
+        "sha256": "09d24a259a6b6bff30c9ded5a00fc7d37e58b3c93c7c1b67c60da35fa406183d",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123947",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 87,
+        "sha256": "9a53ce345189fa84aaf1a8261f4483bbb7dd3bf47a6d6f945e3ad3257f4ed3b4",
+        "reverse": false,
+        "maxJoinMeters": 359
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-ob": {
+    "sourceID": "Q973",
+    "continent": "asia",
+    "nameEn": "Ob",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111937",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 144,
+        "sha256": "39f1e0abe1202b2e2004bb6a3a889fcfd415c94608b54691c59c44618eed31b4",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111921",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 31,
+        "sha256": "e9b9e7654250bcf5dc53f4e1d25dde921d69a57ecf5e8795dd78a428a4062df4",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111937",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 734,
+        "sha256": "be82ddc5a18cdd03b6c9ce5207754fe09fd669d17efd117f9627b82154b481d0",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114911",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 307,
+        "sha256": "e6d962978bce47e17617f4eb585c4453a48ce1deb8c95cbae20ef0d981179c68",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-irtysh": {
+    "sourceID": "Q128102",
+    "continent": "asia",
+    "nameEn": "Irtysh",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116855",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 197,
+        "sha256": "c0f7d553d76db981ebea98e845a3b1407250bbef006e8e96f07fb98d527180b5",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116609",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 31,
+        "sha256": "7f0adf23a899391109328684c0ced62c98753c2c480422fc02b135df457612d7",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116591",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 77,
+        "sha256": "b5d96ae6ca53c549adbaf629ac00c4156b77c283cce3ea19d9184293b33d9265",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159116609",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 569,
+        "sha256": "481100a3f3d1def1e3073b2ea5d26c8802d928ff5280ed8f3dd5096b3c9eea5f",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120669",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 42,
+        "sha256": "957d2aff099afd3f9566b905b61eb17e272b745adf02118562d505345bef5e31",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120669",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 509,
+        "sha256": "92c6642b6021d961a17cf555d108b62b9cb8c7d00af01fbc2411c17bc6d0f187",
+        "reverse": true,
+        "maxJoinMeters": 411
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120669",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 296,
+        "sha256": "4da2918ebf8fb089b5e85344462a02faaef0982a7bf7f8c30fde47b204360cc0",
+        "reverse": false,
+        "maxJoinMeters": 334
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-yenisei": {
+    "sourceID": "Q78707",
+    "continent": "asia",
+    "nameEn": "Yenisei",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111765",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 486,
+        "sha256": "e51e141704cce06db56ba1a1595af61098b32177c266473512116e7417e65878",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112435",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 159,
+        "sha256": "660dafffa2be5ad2b1d6f2702443a1cdb8a4eb99e5ee6a2bf66e20628f49331f",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112425",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 60,
+        "sha256": "4a22a9f8bc3d911318c2860738d384fdf9982da14befc588c909daca94a4a96a",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112435",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 194,
+        "sha256": "e76c33004f43ac1b23ec12e09096a625cf53a295942980e398637fa8bb6372b8",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Includes the mapped Verkhniy Yenisey lake centerline 1159112425, which has no identity tag; no 205 km invented connector."
+  },
+  "river-lena": {
+    "sourceID": "Q46841",
+    "continent": "asia",
+    "nameEn": "Lena",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112191",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 775,
+        "sha256": "72c94c23365724c2ea75f48b3122df7e7ed8a7c2260b51da55d79970ee743534",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112191",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 303,
+        "sha256": "1c3153db76ec4019174f680981488447e2e488f0efe1bac6a07f36edfb49adb4",
+        "reverse": false,
+        "maxJoinMeters": 469
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-amur": {
+    "sourceID": "Q6862",
+    "continent": "asia",
+    "nameEn": "Amur",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128755",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 308,
+        "sha256": "fefe0132b84ac47d2575e103fd31e0b0d684e90cef9d0fd73ef00166ec0f5546",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126543",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 427,
+        "sha256": "40dc20873e03effd172d479bfec17108f580ab14085da570d8f40605c8dd26bc",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126525",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 27,
+        "sha256": "1c325df82d979554032597f84c8d74ac02ebfb5d300fa9b0e03e72dae88d7450",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126543",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 66,
+        "sha256": "7eadcb35f1509af3a9cdfa62d9e790ee6eeba447d918860a559896fba636201d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126525",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "1efae5f92b5590cf1e7ae82ab2fc0b7b1ace9ba1875f6aba6dbfdcc8e9313f52",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126543",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 117,
+        "sha256": "c09905c4886df82c0cfe56b732253dec60327c00827111575d0fbbd16074268e",
+        "reverse": true,
+        "maxJoinMeters": 10
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-pearl-river": {
+    "sourceID": "Q201463",
+    "continent": "asia",
+    "nameEn": "Pearl River",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128943",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 100,
+        "sha256": "df3dd9bca8c448943106a511bcfa089c01625656a5e0ee0d58b0454415a4d62e",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112491",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 92,
+        "sha256": "86da586d44261c8dfb715503de680ed77b0a4028ec29d992b258a200136e33b3",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112477",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 47,
+        "sha256": "25685a79ea1a4de738732c70f8696e103d4994d86dc377794151d3de66935c76",
+        "reverse": false,
+        "maxJoinMeters": 348
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112463",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 215,
+        "sha256": "31c4155775c8a56b9b99b7c35a999365c0bdb1d1f0f2a488dd5b4f71b0aaf431",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112165",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 340,
+        "sha256": "bc8c9ea94d7056e9e414931f99aecb35c7d6f78bc4d2313387f35f6e41082546",
+        "reverse": true,
+        "maxJoinMeters": 759
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Uses the western Pearl-system main course Nanpan–Hongshui–Qian–Xun–Xi; excludes Bei/Dong tributaries and alternate delta branches. The question identifies the Pearl system, not just the short Guangzhou branch."
+  },
+  "river-irrawaddy": {
+    "sourceID": "Q26076",
+    "continent": "asia",
+    "nameEn": "Irrawaddy",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112315",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 490,
+        "sha256": "4b2a184de6468c8448753d9e95db591d9399a64949f51ef4ddfe2fd6dd6d7afa",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-chao-phraya": {
+    "sourceID": "Q118850",
+    "continent": "asia",
+    "nameEn": "Chao Phraya",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124051",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 168,
+        "sha256": "6b2d4a10d218ac04f88d795c988d86183a021d27f0cfc442b0802f6f1f8bcfc3",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-jordan": {
+    "sourceID": "Q40059",
+    "continent": "asia",
+    "nameEn": "Jordan",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114369",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "25dbede2f33430414bfe1f352defa8a140036e567455856ab5f8411b845f7010",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114351",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "a0b90fe3e0bad1c566cc452bc33cff20e7273d5d74bbd745146624f48fc1a7f3",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114369",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 110,
+        "sha256": "f0b22814f3808a2dac6432710cf0f0d04b7a6a9739505d41bba80b673601b9c1",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114351",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 15,
+        "sha256": "f4601419f871d88fcdf9c115ee1d6ef37bd01661e44e69355ca767a0c108ac6f",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114369",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "54d8d77b307be258ad15d1c8ae8ad4f88d20c73869ff6b6e93d208410cdefc0d",
+        "reverse": true,
+        "maxJoinMeters": 85
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-amu-darya": {
+    "sourceID": "Q8493",
+    "continent": "asia",
+    "nameEn": "Amu Darya",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113673",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 452,
+        "sha256": "cfcbb60949a52c53b591d50f2cbdf3f70a57d7c51d441be6c8603b931e6c6fd9",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-syr-darya": {
+    "sourceID": "Q483159",
+    "continent": "asia",
+    "nameEn": "Syr Darya",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113079",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 13,
+        "sha256": "b1518d85a4767b8fbc736c50ef425c92946321d5e9f3622635cf513246d4fa06",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113097",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 145,
+        "sha256": "475c8b1e5f5c68d425d6665d4fbed15909cd054027cd4f0136badab6dbde2591",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113079",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 11,
+        "sha256": "6b17ab8ad71d7066652026c8dc7df38327c5cc4359c53d624b299dbecd279412",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113097",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 790,
+        "sha256": "0828458ff8e595c313c85eb77e59701cb3c359fd19a8943e108e8e6470ab15fc",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113079",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 5,
+        "sha256": "fbf108d082331c9be2f7ebeff7d6ac562836119373ad7652731aed05a656eca5",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113097",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "b3b3422f3088b5c36809bc4dbd6a4a2499475a2424346bb4ddeef75539de1c6d",
+        "reverse": true,
+        "maxJoinMeters": 37
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-songhua": {
+    "sourceID": "Q210326",
+    "continent": "asia",
+    "nameEn": "Songhua",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124271",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 75,
+        "sha256": "3c28696b4b43bdf928530ac97558df45b7d2fbef3f74cc236b70fc036eb153d3",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124255",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "60edf28ab1ca5b595eb4f8ceb4931ca9c53c918b98db3bd05d6f6d7190a68d49",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124271",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 173,
+        "sha256": "3437dba91b88ca53ce06da9e5141317e185325d32810d007a6116e32d2d4eb20",
+        "reverse": true,
+        "maxJoinMeters": 155
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118095",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 277,
+        "sha256": "450bdacb95e0fc94ae3812dbbe4306cc0c5c9b68d7855cb8015ac33d65007b3e",
+        "reverse": true,
+        "maxJoinMeters": 1845
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118095",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 91,
+        "sha256": "c18455aa406de3942bbcc9e23284f615bf459cc6c1e0ffffd59bb4224ae53fe3",
+        "reverse": false,
+        "maxJoinMeters": 327
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the upper Songhua course and lower main channel, excluding the northwestern arm; closes endpoint mismatches up to approximately 1.85 km."
+  },
+  "river-godavari": {
+    "sourceID": "Q191314",
+    "continent": "asia",
+    "nameEn": "Godavari",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113319",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 637,
+        "sha256": "779d25017c34fea8a80f2c784853df35b306ef2c2c3a4aca4920de469f827a66",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-nile": {
+    "sourceID": "Q3392",
+    "continent": "africa",
+    "nameEn": "Nile",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121589",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 402,
+        "sha256": "0ef28aff507c7ef964868d80016a377d4a39bbc3bf0f46255be94023efa59cf6",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121573",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 101,
+        "sha256": "798563faafcbfa5671c20e710e5c536736123d633b31a4a86cb13cf5576a4e0e",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121589",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 330,
+        "sha256": "124af86ac7ebba046b91a150cd555ac10ea675f144572492c3d42ebf90bb7fdc",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the three connected mapped Nile reaches; excludes the isolated 20 km side reach. Mapped extent is Khartoum to the Cairo area."
+  },
+  "river-congo": {
+    "sourceID": "Q3503",
+    "continent": "africa",
+    "nameEn": "Congo",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159119889",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 152,
+        "sha256": "1cc014137030d8d3a7ea68c5ac53391984daa060dd2ab10db0fd4c6cc21fe8cf",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120477",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 88,
+        "sha256": "29e3e6cbae0cd0e6d704b0c89c92da7571ca341f2d1d4cc107acbb7cf663f3be",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120477",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 126,
+        "sha256": "3536c76acf16137062bb921c23a3ff46a5ec9a1fadab67fcec3f1e34536e5353",
+        "reverse": false,
+        "maxJoinMeters": 828
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120849",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 420,
+        "sha256": "8b7b43ada4f8389073d2b6b3770e9dbda84950304c92b423f5f33cdf3358b46c",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Retains the Congo and connecting Lualaba reaches; closes only the approximately 826 m source endpoint mismatch, not the previously apparent 765 km identity gap."
+  },
+  "river-niger": {
+    "sourceID": "Q3542",
+    "continent": "africa",
+    "nameEn": "Niger",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123305",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 533,
+        "sha256": "5ab5309e99b6ba90624210978d8e8a45f10ee981ae0e69bccd3a9fcddd5fb5f7",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123295",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 13,
+        "sha256": "6483463fd35f39a9054816fa431e7e49f186a41d23fea50b7440e249a9177e00",
+        "reverse": true,
+        "maxJoinMeters": 11
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123305",
+        "pathIndex": 0,
+        "startIndex": 84,
+        "endIndex": 180,
+        "sha256": "61fb5ffb1867c98251c0bdd0231427ace523e31e2a264d226030cb22c59b059d",
+        "reverse": true,
+        "maxJoinMeters": 13
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123305",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 527,
+        "sha256": "22b5d820839af5fff25a247c84e48b88bc44d0898fef1efd3a406395b96b0585",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123295",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 30,
+        "sha256": "04d3daf6ee5d5741c68d73f05de99148faf5bb5da82b91f7c986208bbc6c1189",
+        "reverse": false,
+        "maxJoinMeters": 235
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123305",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 272,
+        "sha256": "542259bdbda2a30339d18b5519bfdcf473852b2482b3cabbe9a3c0a9f16a7171",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the mapped main passage through the inland delta, clipping feature 1159123305 path 0 at vertex 84 where the lower course starts. Alternate delta branches are excluded."
+  },
+  "river-zambezi": {
+    "sourceID": "Q43106",
+    "continent": "africa",
+    "nameEn": "Zambezi",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126215",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 491,
+        "sha256": "c2ee128e8cbccce9d33675048bbf67de43d3455f8b812beb1225ba29742f8d66",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126201",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 27,
+        "sha256": "29110e7a4ecdfc99be55e96d7315590ce7e03cbd785b9797e2b2355bd730128c",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126215",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 89,
+        "sha256": "78e7e58c191ab77417c5f6f398cfee557c5ee6e1ec0b9c19adfbd800c5af6be4",
+        "reverse": false,
+        "maxJoinMeters": 33
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126201",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 56,
+        "sha256": "8b067fefa95b2f5ade3aa9bd6297a5571438a80dbcad57c94371ba16fcd4e1a9",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126215",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 184,
+        "sha256": "783821034b3d2daf3abb3dc38f251e598e095c60fda38020d748908e6573a15d",
+        "reverse": false,
+        "maxJoinMeters": 137
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-orange": {
+    "sourceID": "Q181475",
+    "continent": "africa",
+    "nameEn": "Orange",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114147",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 169,
+        "sha256": "56de56d67f87139af26de63ca55309d6f4cf2f5d5708f7a87708d376cd868a24",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114147",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 119,
+        "sha256": "145d06d456931bca0fe4f209732f729476ce2b22705b8de9b8d09afbfeb0424b",
+        "reverse": false,
+        "maxJoinMeters": 1067
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114127",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 33,
+        "sha256": "e5006e504ca33e598dd2e6533b4faf1b4ec1aafeba9d1974fdfb1296b70103e4",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114147",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "1c479b98b044023294a8c4499bbde7264d83ac0edf4a6fb9c7fef66877858c03",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114127",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 14,
+        "sha256": "42d6e5e7844e4d7bf0e3d6c83e2cb49db1a265a2bbcb86e21b411948958a2daf",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114147",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 68,
+        "sha256": "de89a8be4afa009ca93e677d0ed9acb8a7b09c56ea0ab08ab1b5174ff8abc845",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129067",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 404,
+        "sha256": "a21b4266f2bb0f0d048e67302d32c1702631b647e4871c7aea903d36fe934a3c",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-senegal": {
+    "sourceID": "Q3569",
+    "continent": "africa",
+    "nameEn": "Senegal",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112231",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 135,
+        "sha256": "e287e572964cffa61aa5313f06ac700d68f891410acb4ab0bb54c5a5015f3c6b",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112231",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 277,
+        "sha256": "9a9b16c62682b7a9657dea829cf362d0ad55557702ada27f2da2d8d0d1598b91",
+        "reverse": true,
+        "maxJoinMeters": 1041
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-gambia": {
+    "sourceID": "Q160819",
+    "continent": "africa",
+    "nameEn": "Gambia",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120325",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 296,
+        "sha256": "c1edd8cdfd4d57f5bc821ee652cd7e6ab8b64c0a5608623d169911709abe0e5f",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159120325",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 168,
+        "sha256": "a2f8cccf79caf09f0f604c2daef87a586530f13615829d37ebc9e3d581f6f8bf",
+        "reverse": false,
+        "maxJoinMeters": 688
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-okavango": {
+    "sourceID": "Q188773",
+    "continent": "africa",
+    "nameEn": "Okavango",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114093",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 12,
+        "sha256": "0c49db4df2e4e871149daed99b45a8764d0fc049b098ae191a979337d000c80a",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114093",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 137,
+        "sha256": "c10ef01349ac201b801d66057380651aa3a037e3f1ffcc56370372dcd3a25b24",
+        "reverse": false,
+        "maxJoinMeters": 354
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114105",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 451,
+        "sha256": "ad5ea0d39ea2efb9271a9e1ad9ab5913ad862cc86ccaae23dbfbee2bc9ef82f0",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-white-nile": {
+    "sourceID": "Q4814791",
+    "continent": "africa",
+    "nameEn": "White Nile",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123321",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 17,
+        "sha256": "6f59d1484658bce899f94150b19a95e3d164f3293a21bd254140d22f6ec3fc34",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123335",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 22,
+        "sha256": "d9ebf97297c8c611fb385b0e08297ad64261e8ab49c0fc20e3bd0f43a9c96767",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123321",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "97d5cb3ae301032d01b87714102e4c7b70d85366511f3444746a57fe64d2c99f",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123335",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "e4f7ab54c5d207e1e1d64f5a22a65816289718f5e52c819f934aabff721513b6",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123321",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "6d80432e8b4cea53c5a519784c0631e309205d991c4e0814fe75c51125ae34b8",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123335",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 85,
+        "sha256": "d5c43f6f2b315d009ef41fd4cf95034c1c1a29b65b4c31e6ccbfa58fdfd468cf",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129205",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 15,
+        "sha256": "8e04be8b63b3d097e3e3866e43ee9204f2aa98e5714e7b8b30b9567f0c036263",
+        "reverse": true,
+        "maxJoinMeters": 123
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129211",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 76,
+        "sha256": "c57c3673efae9fda7900f8fe9eba26a141923d06717e30afe10cb28161095774",
+        "reverse": false,
+        "maxJoinMeters": 38
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112505",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 103,
+        "sha256": "27eb6462191b58f239d53478ab38cad4d969eddf8b43745360dcd09df390d1a0",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113063",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 239,
+        "sha256": "4ce25f1e97d9b02608b29a9a253b74dc065afdf3e543011c96537037603da66c",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113335",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 219,
+        "sha256": "95d6d5f655ffe5fcd2249799a28038ae67f2693c833ed1ffd6003231b3121e22",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-blue-nile": {
+    "sourceID": "Q882739",
+    "continent": "africa",
+    "nameEn": "Blue Nile",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126701",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 265,
+        "sha256": "8b8701779b69ac09187e8b9c48bbbe85e068dcd731d146467dd0776e88fc4f9f",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126685",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 16,
+        "sha256": "3046b3338384f6bb082c23c8b10b39cd328ddb0085d70318b5585bbaabf2ae56",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159126701",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 83,
+        "sha256": "59d5759b0a68a17ba7d5b74aab0417a8d417ba690f1deb349c2f56a073f3068e",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128181",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 294,
+        "sha256": "dff16cdba3b346262e9d322ce44a3de944edb26a0bae1a2d4e113092b19416d8",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-kasai": {
+    "sourceID": "Q186541",
+    "continent": "africa",
+    "nameEn": "Kasai",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159127863",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 468,
+        "sha256": "4bb8d142fdb36b3070457c65c9f17b2453c91923dc9ae8c6eeb473a5f3d758fe",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159127863",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 37,
+        "sha256": "d3a1dd140de406a8fe4ae7d7e5c904f9f7dba9fa0cc59fff94c95460f652bea1",
+        "reverse": true,
+        "maxJoinMeters": 724
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-mississippi": {
+    "sourceID": "Q1497",
+    "continent": "northAmerica",
+    "nameEn": "Mississippi",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112621",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 29,
+        "sha256": "2d4efa38549e3bca039a6acc059240a58334eff112c981e17ef81358a9e35946",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112609",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 8,
+        "sha256": "a11efb262fcb5513d849e1117598b707c8593cbea713de070f7c509d11980670",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112621",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 3,
+        "sha256": "66779bb44703e28553a6fab84f4c3ed768afa759c7321466747a00b2cfdbae8d",
+        "reverse": true,
+        "maxJoinMeters": 72
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112609",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 8,
+        "sha256": "dc6683633391abfa39ddd3e6e8f72946e42f2b8b78eb73e9e70094d1ab83b268",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112621",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 488,
+        "sha256": "5fa7d45b94a41c198d4ff53d484cc4851f2e76210ad350a92d5edffe00a00927",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159119147",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 261,
+        "sha256": "e83aced8a545fc332cafcf415c45fbec9543e3f98ed694f4bac055f933e50018",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159119147",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 382,
+        "sha256": "88f71ef707920ba92e7638a83a7f75cfa395fb8d4165b39752c057e892d62622",
+        "reverse": false,
+        "maxJoinMeters": 1174
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159119147",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 5,
+        "sha256": "fb7dc02c9bdbdc2a07f3ca1d0a77fd83251d6d8d1d194509feb1d141247c7c6c",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the US Mississippi under Q1497, excluding the Canadian namesake and side delta outlets."
+  },
+  "river-missouri": {
+    "sourceID": "Q5419",
+    "continent": "northAmerica",
+    "nameEn": "Missouri",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128481",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 565,
+        "sha256": "67472b28385da6ace2f325fb678392c0c737c2f7c8a70a1e4406faa2f15d590a",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128475",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 63,
+        "sha256": "5075d05af7296653599b4c7520b1b60c5a829c1417929821ea02243371d5ac90",
+        "reverse": true,
+        "maxJoinMeters": 692
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128481",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 45,
+        "sha256": "89771264ff90159523ea8369ea88d12cd6cbba150d85244768fc60c36e32cf1e",
+        "reverse": false,
+        "maxJoinMeters": 50
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128475",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 113,
+        "sha256": "2d3664f482782d9295f7755603a3cba72c14ac564109c5360912e8bfc5513ecb",
+        "reverse": true,
+        "maxJoinMeters": 134
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128481",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 51,
+        "sha256": "8672902760492ecd894c33fa88252927ee6158d8992cc3215d528e0108269c69",
+        "reverse": false,
+        "maxJoinMeters": 48
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128475",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 85,
+        "sha256": "3c10c72d3ed45d1399e6a85bf037514763a87c24d77d791b7bab5f8ce8e804ba",
+        "reverse": false,
+        "maxJoinMeters": 56
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128481",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 135,
+        "sha256": "f1b2fbd5d71503f3193cbde3af3f049c301c39836a3075f5444e73fbbc3b91f0",
+        "reverse": false,
+        "maxJoinMeters": 208
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128475",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 54,
+        "sha256": "89144a5359345928fa345c8aa36fb4c0d862bdf0a4c666af67064de1518ed87a",
+        "reverse": true,
+        "maxJoinMeters": 52
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128481",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 203,
+        "sha256": "06fb5f3ce162b3dcb570568de4118f27a55333685ce82e12bdbb9efd96477474",
+        "reverse": false,
+        "maxJoinMeters": 433
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128475",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 9,
+        "sha256": "f176ed8bc83b9b3cf9bee5a1dfefa665a4a450b02843fc8a0812b97f9f3f3323",
+        "reverse": false,
+        "maxJoinMeters": 167
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-colorado-river": {
+    "sourceID": "Q1265",
+    "continent": "northAmerica",
+    "nameEn": "Colorado River",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "4dab9505e69b8cfc590dffe8c722429a065c271f57886c186a7176e50d0d10fb",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112837",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "f884da9c6766e015804cfc9dfbeb7c892a334b5dbb1c2993b1ab3970ded170bd",
+        "reverse": true,
+        "maxJoinMeters": 45
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 168,
+        "sha256": "2c8e1e3e8a35813d0f84af28d9ed5dc5420391b2c43658c034c45ca21dee1415",
+        "reverse": false,
+        "maxJoinMeters": 79
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112837",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 74,
+        "sha256": "f6382d741683afee53c3c3c2650962f0ff11e51bbcfa0029f4842fbc8d5cb5c3",
+        "reverse": true,
+        "maxJoinMeters": 19
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 136,
+        "sha256": "de698a798c30ce8a2c58daf9fbb36af43ca42d9829427790567452b9c8c204f8",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 44,
+        "sha256": "159ba45f047f8739fe8307b2a2a02e6f4e4aea7ef2b32014c9a70026daaf653d",
+        "reverse": true,
+        "maxJoinMeters": 451
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112837",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 77,
+        "sha256": "a6c77985ceb26b9571db78ca799a79af19461f719d5774fdc16397869b94dccc",
+        "reverse": true,
+        "maxJoinMeters": 17
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 14,
+        "sha256": "d2b61a47f49897b4d09b5ef7e9b185e1df30ec12e07336fc27345f66d58dc49e",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112837",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "bdbb77423a33e3982070e886c5f1e1d5237ae8c394502b4df48904a99339dcc4",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 39,
+        "sha256": "5a149407a1a46452eccda866d4c762b92c9d5f062e89e72f93ae409e4dd74c73",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112837",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 24,
+        "sha256": "f08a2ff89311c86bdf2a877aff03adee648a2654a4696c5af82f19698a79f15d",
+        "reverse": true,
+        "maxJoinMeters": 211
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 7,
+        "startIndex": 0,
+        "endIndex": 90,
+        "sha256": "f1590eb38e8c19644bf9774c6c4b7149e1ea911556b511eea34dcae1c651170a",
+        "reverse": true,
+        "maxJoinMeters": 348
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112855",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 58,
+        "sha256": "1b728379701aaf2c29f232968b5b0b873b41584cead7113d718301a7f48f4ebc",
+        "reverse": true,
+        "maxJoinMeters": 8
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Uses US main-channel river and lake-centerline features 1159112855 / 1159112837; corrects the erroneous Argentina Q270627 tag on the US river reaches. Texas, Mexican and Argentine namesakes are excluded."
+  },
+  "river-rio-grande": {
+    "sourceID": "Q160636",
+    "continent": "northAmerica",
+    "nameEn": "Rio Grande",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 239,
+        "sha256": "5417f662fc70e7da36bdc76248ce2f301d18c5ee96a00a6740431685cec5600c",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111297",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "f799f80f7d66ab502682c7a8de60f773702700fadf28f12e34310592394fee46",
+        "reverse": false,
+        "maxJoinMeters": 34
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "cd9117550aa1104fe8c465e07f72c034a8afcaf7eb9275192138ccbb281a56a1",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111297",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "e65fd000e4cc660ad4ceeedf6e4e3a4ba644b1348a06da04394ca50a798e3c6f",
+        "reverse": false,
+        "maxJoinMeters": 195
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 61,
+        "sha256": "b5c02911c94896b968d5700ddaedb8808a3847f7ee83921db52524b471217fa9",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 355,
+        "sha256": "e69b12eb1d6d613ddba637913d9ac2f740decc5d8ee472ff130f1a5fdffb027b",
+        "reverse": false,
+        "maxJoinMeters": 8
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111297",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "bdb16e99481fe0de12e99d749cdaf91bff38e4a56c80bc4acc9eebe3c033a367",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 186,
+        "sha256": "807a1b8965865840eb0032e8429f3cef921948eb79f9e0a52321f1ac0286cebb",
+        "reverse": true,
+        "maxJoinMeters": 40
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111297",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 22,
+        "sha256": "ce97f733cd0460f30b252e1f3cb01cefe1c5f05880de213abd7c2caaefddacfd",
+        "reverse": true,
+        "maxJoinMeters": 10
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111317",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 119,
+        "sha256": "9d7a24f89137945aeba1a399b3be1b93c69d648272197e7527810821f7fdca1c",
+        "reverse": true,
+        "maxJoinMeters": 200
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-columbia": {
+    "sourceID": "Q2251",
+    "continent": "northAmerica",
+    "nameEn": "Columbia",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 7,
+        "startIndex": 0,
+        "endIndex": 46,
+        "sha256": "1ed5999497be4c7b6f6a724be0e4011aeba8c17a09cb131d9c7d515d16e26638",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 6,
+        "startIndex": 0,
+        "endIndex": 68,
+        "sha256": "b495e5ca0584ffd95540dec7fe21fd64aca38370229082aa16b3a560d00c2290",
+        "reverse": true,
+        "maxJoinMeters": 13
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110085",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "cba1d0f36b5f5dc1a607ef90adc5c8b9a6d03a44be33ad3b95accb833a6f905a",
+        "reverse": true,
+        "maxJoinMeters": 10
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 5,
+        "startIndex": 0,
+        "endIndex": 201,
+        "sha256": "44cf4d41b6f584ac47da32933113de8a1e1e2f66d070ad6769a85e529d8518bf",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124363",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 17,
+        "sha256": "6186adcbe954063805b6422b85a62463082abdf87db5ee4adc5a55af3e649356",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 44,
+        "sha256": "8ebc9d6240d309eacad99b856a0cbf6d30b204205edd0bbe3feb87d9bf5257de",
+        "reverse": false,
+        "maxJoinMeters": 108
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124363",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 8,
+        "sha256": "41476a59ca1aeb015ad68f4d894840c82236ba273d18c71e3b0e8034a57d59ac",
+        "reverse": false,
+        "maxJoinMeters": 12
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 15,
+        "sha256": "2288413dc7a9799c5a100fc2d8781fd961f3067b491f5856b3adf88fea6a4ac8",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124363",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 15,
+        "sha256": "8b36e0194e5677c41c26123cf3b8b21d37e28df79764b9eb5534376059734edf",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 56,
+        "sha256": "b87083e27eb5ab91888983cb71d7489bbf46abff2ceecd206ce3bb2a625f644b",
+        "reverse": false,
+        "maxJoinMeters": 112
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124363",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "f79434faa0d5420303ca8af14851a2f85498fb92f926d3b4aace2e49e78b0b6c",
+        "reverse": true,
+        "maxJoinMeters": 213
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 12,
+        "sha256": "2cd60db188c939efb2aaca7ce99968b34a3ee99927dc61065db3c8fb7944b0be",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124363",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 13,
+        "sha256": "16f94c1208dc60f52b3ca56626eb1ff28e68b9f71e71d6aac4fc2a2485ddd718",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159124377",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 36,
+        "sha256": "15fb22f5536111ab5b890fe927ebe83890636b6739d76c63304f0ae4196c69a7",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Includes the connecting lower main-channel path 4 of feature 1159110085, mislabeled Snake; retains the complete mapped lower Columbia."
+  },
+  "river-yukon": {
+    "sourceID": "Q104437",
+    "continent": "northAmerica",
+    "nameEn": "Yukon",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122327",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 407,
+        "sha256": "2df717a255dc7b9e6a30973612b794c3821463904744f1bcc90ae8e32a855ce6",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122327",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 206,
+        "sha256": "2bed1ee5d85c5809f7f634d4a4e93f0c570fcfc89611316d14846a1b3868b2f3",
+        "reverse": false,
+        "maxJoinMeters": 322
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122327",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 345,
+        "sha256": "da1ffacf61d2ad158cc24b0f479e713925831e723c18d65dc05479790467457e",
+        "reverse": true,
+        "maxJoinMeters": 331
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122327",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 152,
+        "sha256": "8ad8f34ac1b499cf127f4e15b39995a1a87314a125d41a228b0162456f7b648d",
+        "reverse": false,
+        "maxJoinMeters": 2114
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-mackenzie": {
+    "sourceID": "Q3411",
+    "continent": "northAmerica",
+    "nameEn": "Mackenzie",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117649",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 35,
+        "sha256": "3a5472addf53b704370adc2f02841a438610fa287c0ce235332d7db17b4f5ad3",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117661",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 506,
+        "sha256": "f55f9e68e44eb0f9ff365d797dee78bb7fe040e0cc7f6f88af9ed050c31a8c2c",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-ohio": {
+    "sourceID": "Q4915",
+    "continent": "northAmerica",
+    "nameEn": "Ohio",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128673",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 334,
+        "sha256": "89dc3bacc3e28026f221e2b6f9c2b3c8212fecfeb99efbca06ffbe769b8d47d1",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128673",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 225,
+        "sha256": "6a9a8d95b30f94d31bc44d93b184377a128285fbd0088e4dac57755da659f357",
+        "reverse": false,
+        "maxJoinMeters": 10
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-snake": {
+    "sourceID": "Q272074",
+    "continent": "northAmerica",
+    "nameEn": "Snake",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110085",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 59,
+        "sha256": "aac01f1da3084ee0f9e6776b2913f336065e7f63192f6242867e8a19bfd63caa",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110075",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "143188e469e3418bba65c55e7f04db8f7419f46809e83ae8b815078b56bb8052",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110085",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 80,
+        "sha256": "72198b3f727f06f57c1c9f22d61e382102c7dffdfa9e4b4d3a4611656ff912ad",
+        "reverse": true,
+        "maxJoinMeters": 188
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110075",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "c1b832305fda542aa3cf62028732a7baf0ce334171abe34085f6b45428dd21d9",
+        "reverse": false,
+        "maxJoinMeters": 22
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110085",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 8,
+        "sha256": "2db58f052732d7309566427927e10d73ffd1a562f0d1dcff7a79e727cbdf9854",
+        "reverse": true,
+        "maxJoinMeters": 142
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110075",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "321a9af3a9e5515f3befc3891ac5b2ac80f9103b4f1f007d470eb92926595a8b",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110085",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 390,
+        "sha256": "7af034c8a3091ebbe2a3eef9290a67bea5722551744046aa8c8a6f4e6bb9169f",
+        "reverse": false,
+        "maxJoinMeters": 144
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Excludes the lower Columbia reach mislabeled Snake (1159110085 path 4); stops at the mapped Snake confluence."
+  },
+  "river-fraser": {
+    "sourceID": "Q269710",
+    "continent": "northAmerica",
+    "nameEn": "Fraser",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113463",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 551,
+        "sha256": "948a09e0f9933643ffdeca549237a6ca32cf6897a9a55ad9692c967ad7cfa351",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the Canadian Fraser under Q269710, excluding the short namesake Q22507743."
+  },
+  "river-sacramento": {
+    "sourceID": "Q335575",
+    "continent": "northAmerica",
+    "nameEn": "Sacramento",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112993",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 33,
+        "sha256": "48ef546c70ba6fa96fa92cbcbd993e00eb6887acf9ceafd4233c5289114a2f6c",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112977",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "870986aa210257dbf3e25327c6f4819ff6d1ceb40a60ca43ae4ec2c1424becf4",
+        "reverse": false,
+        "maxJoinMeters": 24
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112993",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 171,
+        "sha256": "b9f08fee1f12c7cf1d6807c99dab8a0bc87c86016d4ca68dff60186751d17f80",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112993",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 43,
+        "sha256": "ffa08cc88876097f33b78f5a351f4ccf2be603ef723414d1889ef3f7743dc1d4",
+        "reverse": true,
+        "maxJoinMeters": 15
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-san-joaquin": {
+    "sourceID": "Q751347",
+    "continent": "northAmerica",
+    "nameEn": "San Joaquin",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114891",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 54,
+        "sha256": "30819e8f0e5c25e2c0b06f41d52a7c483d6ec4f491465f67fc7cec8264d024a8",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114865",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 4,
+        "sha256": "a9eba087bf04c7b259dad2f62217c7382a211c2bcc6429a26d0e5e19ece3d8a5",
+        "reverse": false,
+        "maxJoinMeters": 24
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114891",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 93,
+        "sha256": "528803ecc36837f131c3b6be371d8c51686077a0c544277236246c3b16ad8085",
+        "reverse": true,
+        "maxJoinMeters": 8
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159114891",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 25,
+        "sha256": "e15438d7e4d8f85a269286c52167b4046200ecf7932ad4229bbafd1fe206639f",
+        "reverse": true,
+        "maxJoinMeters": 12
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-nelson": {
+    "sourceID": "Q3292",
+    "continent": "northAmerica",
+    "nameEn": "Nelson",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115909",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 19,
+        "sha256": "9ff5bc8fe3a12f98fff4572d5309c920eb2a6c4aedb687d6fc76c2c64a27d1ae",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115901",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 12,
+        "sha256": "0c03d4a2775a65b01cb7a24b53b231aa5b28ae9f7282224dfe8aac83d5e9a2ef",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115909",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 16,
+        "sha256": "8a96503c516ef14df6666153d2f84c34aa15eca09abdbb6c4d15ab23f6ec9152",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115901",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 17,
+        "sha256": "fedb893d68fd9f2ce473292fe8027049e5f71830b4ebf70ec46590f7dc73d165",
+        "reverse": true,
+        "maxJoinMeters": 88
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115909",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 33,
+        "sha256": "44450f975e8236b94e901b4c929034692a1e07e966fdfbee84d8bc77b30fab97",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115901",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 14,
+        "sha256": "475ec67f5fcc20819a43f59901d0a8265122ea030baf75ef8a83d9e9c761ea7b",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115909",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "5ae5853a88712e762a80c3a3a76cc53c666132048677db783fcb23f7b32c6305",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115901",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "4b1add515acd682e5e47c23cec56f9de9483947994d58193c1c95ec85c499153",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115909",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 34,
+        "sha256": "dbdd19b6edccfa20deb69a3dfea57a5df147902f3b262bc74fac3a132e0026ad",
+        "reverse": false,
+        "maxJoinMeters": 27
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159115901",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 18,
+        "sha256": "b1289d15de77971036584de482ac69c7a1ec47c713013828fa7308a4e6b3a9d7",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-saskatchewan": {
+    "sourceID": "Q3047",
+    "continent": "northAmerica",
+    "nameEn": "Saskatchewan",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111543",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 9,
+        "sha256": "dee6369544e2351295c395105292a142d84d5c1ac31133553718553c2627bc71",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111555",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 7,
+        "sha256": "8f5e36062d56de3aacd355a5f846eca90645bd3d75bbe128890a636c9091ed76",
+        "reverse": false,
+        "maxJoinMeters": 25
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111543",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "60c2cc918ec1f1e137a45f050687249599309f65d84e586a124451bc9420c3a1",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111555",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 78,
+        "sha256": "d8a40e7391816ef3ed7d57ca8415c6e603c57057ec7d956192a8440e6731d8c0",
+        "reverse": false,
+        "maxJoinMeters": 207
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111543",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 5,
+        "sha256": "815caaa2e0c3354a8d4641dfa7f0b290691542b9477046130753f2f493b2351a",
+        "reverse": true,
+        "maxJoinMeters": 9
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111555",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 55,
+        "sha256": "384cd4b5c2253857a6199ba50a1a027542c0ff5e61ed01c4fb9b8a95c258cdfc",
+        "reverse": false,
+        "maxJoinMeters": 183
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111543",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 21,
+        "sha256": "6dfcb8317b0141de7b44c8f80f922d473ef5d34effe65d7d792967d9c63cc58d",
+        "reverse": true,
+        "maxJoinMeters": 99
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111555",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 56,
+        "sha256": "de351ae83b8f90a1ff65faf674337e98497f9edf63e19e61665b3a65f4793984",
+        "reverse": false,
+        "maxJoinMeters": 198
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-peace": {
+    "sourceID": "Q2220",
+    "continent": "northAmerica",
+    "nameEn": "Peace",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117447",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 50,
+        "sha256": "75b06b601b172515af5d513f4a1b92cb0c4e699f3c46bb08800e923820a8d240",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117465",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 388,
+        "sha256": "c4e0831457c866cbf05c47a5a61799ba523ff930f8d50d38edb319e81903e82c",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117447",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 6,
+        "sha256": "51c5b541fdd3a8f270184d2f6b785a1b803a27b343f21cc917b29f89d29765e3",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117465",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 108,
+        "sha256": "94854edf2508d2e604dbd8b01644c964d119be6e7574e7b474e60cd5f6df11a0",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-platte": {
+    "sourceID": "Q655754",
+    "continent": "northAmerica",
+    "nameEn": "Platte",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123399",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 72,
+        "sha256": "fe6b8c08c0efcc071a40b6750479fffc6c05ef84aa78f2a763462098a2e8dea1",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-parana": {
+    "sourceID": "Q127892",
+    "continent": "southAmerica",
+    "nameEn": "Paraná",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129199",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 54,
+        "sha256": "9e80b7df1aa05098a8bbc012e0377ea218a9a3477a6e5fb8d950453b47dd9753",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129191",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 20,
+        "sha256": "79772f12fa574bdd6c58eef83a485c500ae2837402864d711595604a0bf3ee17",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129199",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 30,
+        "sha256": "b1e768cca021692365640bf7357cd9dc4c07a3963c900cda7c614e050585eb42",
+        "reverse": true,
+        "maxJoinMeters": 58
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129191",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 47,
+        "sha256": "81d39483895baaf2f39f104e025cbeac07a99201b63741c1aa6e8013020ae9ad",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129199",
+        "pathIndex": 0,
+        "startIndex": 28,
+        "endIndex": 67,
+        "sha256": "76dc7f1a7f8a47c000dc0f7ec90f0259fc2b5be8924de80b0aca41b8f58dcacf",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129199",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 1,
+        "sha256": "3592e2be46f350ad10121efe66d73f6d642183c7e69521b94adbfad583f593f0",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129191",
+        "pathIndex": 3,
+        "startIndex": 0,
+        "endIndex": 37,
+        "sha256": "2667ddfbd332c3dfa999c402656721a3a665c7e2f788c8350652fb07e7041513",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129199",
+        "pathIndex": 4,
+        "startIndex": 0,
+        "endIndex": 195,
+        "sha256": "644bb0e3ff4fbac34deb856de559920ed3daec9efedee53ed6b986730c2022a8",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118169",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 264,
+        "sha256": "715548600f3fc7839aeac690904badb432bbb9dea8b59ed35f531e00e6819af4",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Corrects the lower-course identity tag and excludes the Paraguay and delta side channels. Feature 1159129199 path 0 is clipped at vertex 28 where the downstream centerline starts, excluding a parallel return arm. The apparent 89.7 km gap is resolved by selecting that existing interior join; no long connector is invented. Only the approximately 56 m upper endpoint mismatch is approximated. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-orinoco": {
+    "sourceID": "Q131792",
+    "continent": "southAmerica",
+    "nameEn": "Orinoco",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159127013",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 641,
+        "sha256": "5d68b2e70298fad3867b80a86584cbf14649fe60856c9aaffba770a1215d0ad4",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-sao-francisco": {
+    "sourceID": "Q142148",
+    "continent": "southAmerica",
+    "nameEn": "São Francisco",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110233",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 55,
+        "sha256": "c2d093a0b0b9e0d98a5a6dadec7731c8d611433c68c85c98672979f73b819dc8",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110245",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 312,
+        "sha256": "f36594c26b7f659acc71ba639e3f235911ef73f0279cfa2f9f59ad8443f13bd8",
+        "reverse": false,
+        "maxJoinMeters": 129
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110233",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 62,
+        "sha256": "d08a3a9d375802202f7c46edb6c9bd2d28d84a371d8b9e0b6bad8ae7e9757c13",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159110245",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 241,
+        "sha256": "b5e0778c4e256237a503c47ede20f893d66ede1a5622b3e6ba1b889e78045103",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-paraguay": {
+    "sourceID": "Q179396",
+    "continent": "southAmerica",
+    "nameEn": "Paraguay",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159118169",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 963,
+        "sha256": "cd6111b3202121acf31e91ff56e425af2548a275892e9ddefceb544b44f97947",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Corrects mislabeled Paraná feature 1159118169 path 0 to Paraguay (Q179396); stops at the Paraná confluence and excludes the lower Paraná paths."
+  },
+  "river-magdalena": {
+    "sourceID": "Q191829",
+    "continent": "southAmerica",
+    "nameEn": "Magdalena",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112139",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 351,
+        "sha256": "239491ae1a36a55819963a0d64a08dd1cc4cb91a1fcbdfe50c2b20dbe39d0685",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159112139",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 175,
+        "sha256": "cba6c6cc4ec1375c527fc686f8a38844a0cc88977e934490d41c362291920aef",
+        "reverse": false,
+        "maxJoinMeters": 755
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-rio-negro-amazon": {
+    "sourceID": "Q118771",
+    "continent": "southAmerica",
+    "nameEn": "Rio Negro (Amazon)",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159127465",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 437,
+        "sha256": "51647fc53890c3cf806d87c1e6100e40da6033f8f1cd21d28c37363835c952e8",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the continuous Amazon-basin Rio Negro main course; excludes two distant Orinoco/Guaviare-area paths carrying the same source identity."
+  },
+  "river-tocantins": {
+    "sourceID": "Q156054",
+    "continent": "southAmerica",
+    "nameEn": "Tocantins",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111967",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 47,
+        "sha256": "01bc517cc508a7bda52e783b1a0287ef9d91c55ba43eb378cb27a5dd89a3ea5a",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159111951",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 34,
+        "sha256": "9618a8c0f58526aa632a33f3cf5a6d9353943f9c9ecd374404acf3a99e772244",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159109637",
+        "pathIndex": 0,
+        "startIndex": 595,
+        "endIndex": 604,
+        "sha256": "fe414cb082c334fb35dde5544bc395d4a22fdb0302fd35bf52b1a37f01cc5094",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117365",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 282,
+        "sha256": "d43282419ba8c70148fbe17d736365fbce983295f91e8ce8d46611dc5572d6f3",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159117365",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 317,
+        "sha256": "2b40494e7339cc0581cb835cd79a9975da1257198d4d96e07376bf5f3394625c",
+        "reverse": true,
+        "maxJoinMeters": 745
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Includes only vertices 595–604 of the mapped Araguaia feature 1159109637, which actually continue the lower Tocantins below their confluence."
+  },
+  "river-xingu": {
+    "sourceID": "Q49544",
+    "continent": "southAmerica",
+    "nameEn": "Xingu",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159113639",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 418,
+        "sha256": "8784cbed50d639d26d6885bc4e516a6631e7decc326a3e680d88a3eef3247820",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects the continuous mapped main path and excludes the isolated sub-kilometer side reach."
+  },
+  "river-murray": {
+    "sourceID": "Q183078",
+    "continent": "oceania",
+    "nameEn": "Murray",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128985",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 78,
+        "sha256": "f165c3e57ddd54bf8010ba17aad8d7234b75cb6187b81efb6e96d2d097065cb6",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128979",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 11,
+        "sha256": "2308f97f985b724c2a8464de4f58602735fd5e1f4f695242a364384430e3351b",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128985",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 42,
+        "sha256": "5bc0aea1f2debb404e9d127035f1a7cb83da935120587bc2978184a0cebfd7fb",
+        "reverse": true,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128979",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 10,
+        "sha256": "2ad35d86bd5b34fdc6c92a22a292e21097aef52e13a506cd40e6632b2e28205d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128985",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 245,
+        "sha256": "a27868f82df7ed0209820355c44f91da379453d64a220a44febc1c6d45cd6c0b",
+        "reverse": false,
+        "maxJoinMeters": 1
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159122485",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 287,
+        "sha256": "6a267555d404b4e78daf0b058eb415bcf270357f7487084e768b490876e8487d",
+        "reverse": false,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Uses the continuous Murray course under Q183078 from the base archive; excludes the Western Australian namesake and overlapping supplemental geometry."
+  },
+  "river-waikato": {
+    "sourceID": "Q1048219",
+    "continent": "oceania",
+    "nameEn": "Waikato",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129609",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 9,
+        "sha256": "f6915e3a3b1e8a8316115a5220409c8dd99904788feaed56aae54fcafa6e4cf7",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159129617",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 90,
+        "sha256": "8316b105cb1324b916ee3def39f519380b74120aa78ed604d785d74fa3622c84",
+        "reverse": false,
+        "maxJoinMeters": 60
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-fly": {
+    "sourceID": "Q739751",
+    "continent": "oceania",
+    "nameEn": "Fly",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121335",
+        "pathIndex": 1,
+        "startIndex": 0,
+        "endIndex": 25,
+        "sha256": "226247e4fce5c690b361fb1ec9268f2d52d547d083870d18aeaa4830f21af227",
+        "reverse": false,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121335",
+        "pathIndex": 2,
+        "startIndex": 0,
+        "endIndex": 149,
+        "sha256": "0114039ca3af7a45716423d88b9406827a1593fd9da82934586fc98795abb7c8",
+        "reverse": false,
+        "maxJoinMeters": 890
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159121335",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 153,
+        "sha256": "10858d66d733a21a960e57d0b3465d6efe09acb31972cae5fdfbd6ff675720c1",
+        "reverse": true,
+        "maxJoinMeters": 746
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-sepik": {
+    "sourceID": "Q848308",
+    "continent": "oceania",
+    "nameEn": "Sepik",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159123369",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 457,
+        "sha256": "44dd80be37b1f22b75e236ca2db8c67f3332a2b10be7a6ce492f01df7c03a7c2",
+        "reverse": false,
+        "maxJoinMeters": 0
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage."
+  },
+  "river-fitzroy-river-queensland": {
+    "sourceID": "Q1421409",
+    "continent": "oceania",
+    "nameEn": "Fitzroy River (Queensland)",
+    "paths": [
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128907",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 53,
+        "sha256": "cab356fa23b08038fc11c2b418ba0c6428a0146d0e78977069f3fe753339991e",
+        "reverse": true,
+        "maxJoinMeters": 0
+      },
+      {
+        "source": "ne_10m_rivers_lake_centerlines",
+        "featureID": "1159128907",
+        "pathIndex": 0,
+        "startIndex": 0,
+        "endIndex": 36,
+        "sha256": "1c568b8b42dab74e44c8bd6b582f74b6c9eff5970012d3b0a64ec9b81d2adc72",
+        "reverse": true,
+        "maxJoinMeters": 1
+      }
+    ],
+    "notes": "Explicit editorial main-channel selection from pinned Natural Earth geometry. Short endpoint gaps are approximated by geodesic joins; side/duplicate reaches are omitted. Mapped extent only, not surveyed physical source-to-mouth coverage. Selects Q1421409 in Queensland; excludes the Western Australian Fitzroy Q1421418."
+  }
+}

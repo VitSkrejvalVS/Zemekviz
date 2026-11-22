@@ -1,35 +1,35 @@
 {
-  "validatedPlayable": 166,
+  "validatedPlayable": 241,
   "required": 380,
   "fullContentComplete": false,
   "counts": {
     "europe": {
-      "easy": 6,
+      "easy": 20,
       "medium": 16,
       "hard": 14
     },
     "asia": {
-      "easy": 4,
+      "easy": 25,
       "medium": 12,
       "hard": 12
     },
     "africa": {
-      "easy": 4,
+      "easy": 15,
       "medium": 15,
       "hard": 7
     },
     "northAmerica": {
-      "easy": 4,
+      "easy": 20,
       "medium": 10,
       "hard": 16
     },
     "southAmerica": {
-      "easy": 7,
+      "easy": 15,
       "medium": 14,
       "hard": 6
     },
     "oceania": {
-      "easy": 5,
+      "easy": 10,
       "medium": 6,
       "hard": 8
     }
@@ -37,8 +37,6 @@
   "missingIDs": [
     "river-adige",
     "river-aliakmon",
-    "river-amu-darya",
-    "river-amur",
     "river-angara",
     "river-ankobra",
     "river-apalachicola",
@@ -51,48 +49,30 @@
     "river-beas",
     "river-berounka",
     "river-birim",
-    "river-blue-nile",
-    "river-brahmaputra",
     "river-bureya",
     "river-canadian-river",
     "river-cape-fear",
     "river-caroni",
     "river-caura",
     "river-cavally",
-    "river-chao-phraya",
     "river-chari",
     "river-chattahoochee",
     "river-chelif",
     "river-chenab",
     "river-chubut",
-    "river-colorado-river",
     "river-colorado-river-argentina",
-    "river-columbia",
     "river-comoe",
-    "river-congo",
     "river-cooper-creek",
     "river-damodar",
-    "river-danube",
     "river-daugava",
     "river-desna",
-    "river-dnieper",
-    "river-don",
     "river-dordogne",
-    "river-douro",
     "river-draa",
     "river-drammenselva",
     "river-drava",
-    "river-elbe",
-    "river-euphrates",
-    "river-fitzroy-river-queensland",
     "river-flint-river-georgia",
-    "river-fly",
-    "river-fraser",
-    "river-gambia",
-    "river-ganges",
     "river-gila",
     "river-glomma",
-    "river-godavari",
     "river-gota-alv",
     "river-goulburn",
     "river-green-river-colorado-tributary",
@@ -105,17 +85,12 @@
     "river-iguacu",
     "river-illinois-river",
     "river-indigirka",
-    "river-indus",
     "river-inirida",
-    "river-irrawaddy",
-    "river-irtysh",
     "river-isonzo",
     "river-itimbiri",
     "river-jhelum",
     "river-jizera",
-    "river-jordan",
     "river-kama",
-    "river-kasai",
     "river-kaveri",
     "river-kemijoki",
     "river-ken",
@@ -129,125 +104,75 @@
     "river-kymijoki",
     "river-kzlrmak",
     "river-lech",
-    "river-lena",
     "river-lerma",
     "river-limay",
     "river-lindi",
     "river-litani",
-    "river-loire",
     "river-lualaba",
     "river-luangwa",
     "river-lule-alv",
     "river-luznice",
-    "river-mackenzie",
     "river-macquarie-river",
-    "river-magdalena",
     "river-mahanadi",
     "river-malagarasi",
     "river-maritsa",
     "river-markham",
     "river-medjerda",
-    "river-mekong",
-    "river-mississippi",
-    "river-missouri",
     "river-mono",
     "river-morava",
-    "river-murray",
     "river-myitnge",
     "river-nam-khan",
     "river-nam-ngum",
     "river-nan",
-    "river-nelson",
     "river-neretva",
-    "river-niger",
-    "river-nile",
-    "river-ob",
     "river-oconee",
-    "river-oder",
     "river-ogooue",
-    "river-ohio",
     "river-oka",
-    "river-okavango",
-    "river-orange",
     "river-ord-river",
-    "river-orinoco",
     "river-orontes",
     "river-ottawa",
     "river-oueme",
-    "river-paraguay",
     "river-paraiba-do-sul",
-    "river-parana",
     "river-patia",
-    "river-peace",
-    "river-pearl-river",
     "river-pecos",
     "river-penna",
     "river-periyar",
     "river-ping",
-    "river-platte",
     "river-potomac",
     "river-pra",
     "river-prut",
     "river-ravi",
     "river-red-river-of-the-north",
     "river-red-river-of-the-south",
-    "river-rhine",
-    "river-rhone",
-    "river-rio-grande",
-    "river-rio-negro-amazon",
     "river-rio-negro-argentina",
     "river-roanoke",
     "river-sabarmati",
-    "river-sacramento",
     "river-sakarya",
     "river-salado-del-norte",
-    "river-san-joaquin",
     "river-santiago-river-mexico",
-    "river-sao-francisco",
-    "river-saskatchewan",
     "river-sassandra",
     "river-sava",
     "river-se-kong",
     "river-se-san",
     "river-selenga",
-    "river-senegal",
-    "river-sepik",
     "river-shabelle",
     "river-shweli",
     "river-sinu",
     "river-sittaung",
-    "river-snake",
-    "river-songhua",
     "river-spokane",
     "river-sutlej",
-    "river-syr-darya",
-    "river-tagus",
     "river-tana-kenya",
     "river-tiete",
-    "river-tigris",
-    "river-tisza",
-    "river-tocantins",
     "river-tungabhadra",
-    "river-ural",
     "river-ussuri",
     "river-usumacinta",
     "river-vaigai",
     "river-vilyuy",
-    "river-vistula",
     "river-vltava",
-    "river-volga",
-    "river-waikato",
     "river-wang",
     "river-western-bug",
-    "river-white-nile",
     "river-white-volta",
-    "river-xingu",
     "river-yana",
-    "river-yangtze",
-    "river-yellow-river",
-    "river-yenisei",
-    "river-yukon",
-    "river-zambezi",
     "river-zeya"
   ],
   "errors": [],
@@ -259,7 +184,7 @@
         346,
         220
       ],
-      "overviewCollisions": 401,
+      "overviewCollisions": 692,
       "unexpandable": []
     },
     {
@@ -269,7 +194,7 @@
         390,
         500
       ],
-      "overviewCollisions": 328,
+      "overviewCollisions": 555,
       "unexpandable": []
     },
     {
@@ -279,7 +204,7 @@
         800,
         550
       ],
-      "overviewCollisions": 121,
+      "overviewCollisions": 190,
       "unexpandable": []
     },
     {
@@ -289,7 +214,7 @@
         346,
         220
       ],
-      "overviewCollisions": 9,
+      "overviewCollisions": 85,
       "unexpandable": []
     },
     {
@@ -299,7 +224,7 @@
         390,
         500
       ],
-      "overviewCollisions": 5,
+      "overviewCollisions": 58,
       "unexpandable": []
     },
     {
@@ -309,7 +234,7 @@
         800,
         550
       ],
-      "overviewCollisions": 2,
+      "overviewCollisions": 17,
       "unexpandable": []
     },
     {
@@ -379,7 +304,7 @@
         346,
         220
       ],
-      "overviewCollisions": 126,
+      "overviewCollisions": 356,
       "unexpandable": []
     },
     {
@@ -389,7 +314,7 @@
         390,
         500
       ],
-      "overviewCollisions": 101,
+      "overviewCollisions": 277,
       "unexpandable": []
     },
     {
@@ -399,7 +324,7 @@
         800,
         550
       ],
-      "overviewCollisions": 47,
+      "overviewCollisions": 113,
       "unexpandable": []
     },
     {
@@ -409,7 +334,7 @@
         346,
         220
       ],
-      "overviewCollisions": 1,
+      "overviewCollisions": 80,
       "unexpandable": []
     },
     {
@@ -419,7 +344,7 @@
         390,
         500
       ],
-      "overviewCollisions": 0,
+      "overviewCollisions": 62,
       "unexpandable": []
     },
     {
@@ -429,7 +354,7 @@
         800,
         550
       ],
-      "overviewCollisions": 0,
+      "overviewCollisions": 19,
       "unexpandable": []
     },
     {
@@ -499,7 +424,7 @@
         346,
         220
       ],
-      "overviewCollisions": 134,
+      "overviewCollisions": 233,
       "unexpandable": []
     },
     {
@@ -509,7 +434,7 @@
         390,
         500
       ],
-      "overviewCollisions": 60,
+      "overviewCollisions": 99,
       "unexpandable": []
     },
     {
@@ -519,7 +444,7 @@
         800,
         550
       ],
-      "overviewCollisions": 25,
+      "overviewCollisions": 42,
       "unexpandable": []
     },
     {
@@ -529,7 +454,7 @@
         346,
         220
       ],
-      "overviewCollisions": 2,
+      "overviewCollisions": 28,
       "unexpandable": []
     },
     {
@@ -539,7 +464,7 @@
         390,
         500
       ],
-      "overviewCollisions": 1,
+      "overviewCollisions": 11,
       "unexpandable": []
     },
     {
@@ -549,7 +474,7 @@
         800,
         550
       ],
-      "overviewCollisions": 0,
+      "overviewCollisions": 4,
       "unexpandable": []
     },
     {
@@ -619,7 +544,7 @@
         346,
         220
       ],
-      "overviewCollisions": 254,
+      "overviewCollisions": 463,
       "unexpandable": []
     },
     {
@@ -629,7 +554,7 @@
         390,
         500
       ],
-      "overviewCollisions": 224,
+      "overviewCollisions": 385,
       "unexpandable": []
     },
     {
@@ -639,7 +564,7 @@
         800,
         550
       ],
-      "overviewCollisions": 109,
+      "overviewCollisions": 153,
       "unexpandable": []
     },
     {
@@ -649,7 +574,7 @@
         346,
         220
       ],
-      "overviewCollisions": 5,
+      "overviewCollisions": 94,
       "unexpandable": []
     },
     {
@@ -659,7 +584,7 @@
         390,
         500
       ],
-      "overviewCollisions": 4,
+      "overviewCollisions": 71,
       "unexpandable": []
     },
     {
@@ -669,7 +594,7 @@
         800,
         550
       ],
-      "overviewCollisions": 1,
+      "overviewCollisions": 17,
       "unexpandable": []
     },
     {
@@ -739,7 +664,7 @@
         346,
         220
       ],
-      "overviewCollisions": 170,
+      "overviewCollisions": 261,
       "unexpandable": []
     },
     {
@@ -749,7 +674,7 @@
         390,
         500
       ],
-      "overviewCollisions": 40,
+      "overviewCollisions": 69,
       "unexpandable": []
     },
     {
@@ -759,7 +684,7 @@
         800,
         550
       ],
-      "overviewCollisions": 25,
+      "overviewCollisions": 48,
       "unexpandable": []
     },
     {
@@ -769,7 +694,7 @@
         346,
         220
       ],
-      "overviewCollisions": 15,
+      "overviewCollisions": 54,
       "unexpandable": []
     },
     {
@@ -779,7 +704,7 @@
         390,
         500
       ],
-      "overviewCollisions": 6,
+      "overviewCollisions": 15,
       "unexpandable": []
     },
     {
@@ -789,7 +714,7 @@
         800,
         550
       ],
-      "overviewCollisions": 4,
+      "overviewCollisions": 11,
       "unexpandable": []
     },
     {
@@ -859,7 +784,7 @@
         346,
         220
       ],
-      "overviewCollisions": 79,
+      "overviewCollisions": 124,
       "unexpandable": []
     },
     {
@@ -869,7 +794,7 @@
         390,
         500
       ],
-      "overviewCollisions": 52,
+      "overviewCollisions": 81,
       "unexpandable": []
     },
     {
@@ -879,7 +804,7 @@
         800,
         550
       ],
-      "overviewCollisions": 29,
+      "overviewCollisions": 45,
       "unexpandable": []
     },
     {
@@ -889,7 +814,7 @@
         346,
         220
       ],
-      "overviewCollisions": 7,
+      "overviewCollisions": 21,
       "unexpandable": []
     },
     {
@@ -899,7 +824,7 @@
         390,
         500
       ],
-      "overviewCollisions": 4,
+      "overviewCollisions": 12,
       "unexpandable": []
     },
     {
@@ -909,7 +834,7 @@
         800,
         550
       ],
-      "overviewCollisions": 3,
+      "overviewCollisions": 8,
       "unexpandable": []
     },
     {

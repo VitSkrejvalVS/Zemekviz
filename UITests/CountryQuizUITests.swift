@@ -690,16 +690,20 @@ extension CountryQuizUITests {
         XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
         for _ in 0..<8 {
             let pin = app.buttons["river.pin.river-amazon"]
-            if pin.exists && pin.isHittable {
+            if pin.waitForExistence(timeout: 1) && pin.isHittable {
                 pin.tap()
                 XCTAssertTrue(element("mapTap.feedback").waitForExistence(timeout: 3))
                 XCTAssertTrue(app.buttons["next"].isEnabled)
                 capture("Amazonka · playable main channel")
                 return
             }
-            let cluster = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@", "river.pin.", "river-amazon")).firstMatch
+            let cluster = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier CONTAINS %@ AND identifier CONTAINS %@", "river.pin.", "river-amazon", ",")).firstMatch
             XCTAssertTrue(cluster.waitForExistence(timeout: 3))
+            let oldID = cluster.identifier
             cluster.tap()
+            let previousCluster = app.buttons.matching(NSPredicate(format: "identifier == %@", oldID)).firstMatch
+            let changed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: previousCluster)
+            XCTAssertEqual(XCTWaiter.wait(for: [changed], timeout: 3), .completed)
         }
         XCTFail("Amazonka pin did not separate from its cluster")
     }

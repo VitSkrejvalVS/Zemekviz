@@ -1,6 +1,10 @@
-# Major excluded rivers: source geometry audit
+# Major rivers: original source geometry audit
 
-Checked all **75 excluded Easy-tier candidates** against the four pinned Natural Earth archives on 22 November 2026. Amazonka is now included and is covered separately in the data policy. This report checks source availability; it does not automatically admit any additional rivers.
+**Implementation update:** All 75 candidates below are now playable, bringing the catalog to 241 rivers and completing all 105 Easy-tier candidates. The table and findings retain the original pre-implementation audit; they no longer describe missing gameplay content. Explicit selections and resolved identity/interior-join issues are documented in [Easy-tier implementation](RIVERS-EASY-IMPLEMENTATION.md).
+
+## Original source-audit snapshot
+
+Checked all **75 then-excluded Easy-tier candidates** against the four pinned Natural Earth archives on 22 November 2026. Amazonka is now included and is covered separately in the data policy. This original report checked source availability; the later implementation explicitly admits all 75.
 
 Connected components below join source reach endpoints within 1 m, as the importer does. Lengths sum raw reaches within each component; overlaps/branches can inflate totals. A component is not necessarily an unbranched mainstem or a complete source-to-mouth river. Endpoint gaps are measured distances, not approved straight-line connectors. Different Wikidata IDs are reported separately and need geographic identity review.
 
@@ -110,4 +114,4 @@ Connected components below join source reach endpoints within 1 m, as the import
 
 Exact per-identity feature IDs and lengths: [audit JSON](RiverSources/major-river-audit.json). Archive URLs, versions and hashes: [source manifest](RiverSources/manifest.json).
 
-Not checked: medium/hard excluded candidates, alternate source-name searches for unmatched candidates, satellite/field confirmation, and full hydrological mainstem continuity. No additional river has been enabled based only on component length.
+Not checked: medium/hard excluded candidates, alternate source-name searches for unmatched candidates, satellite/field confirmation, and full hydrological mainstem continuity. The later implementation uses explicit per-river source paths and joins, rather than enabling rivers based only on component length.

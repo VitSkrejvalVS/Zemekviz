@@ -86,6 +86,12 @@ def validate(allow_partial=False):
     check(len({r['nameCs'] for r in catalog})==len(catalog),'duplicate Czech names')
     check(len({r['sourceID'] for r in catalog})==len(catalog),'duplicate geographic identities')
     manifest=json.loads((ROOT/'Documentation/RiverSources/manifest.json').read_text())
+    editorial_path=ROOT/'Documentation/RiverSources/editorial-mainstems.json'
+    editorial=json.loads(editorial_path.read_text())
+    check(manifest['editorialMainstems']['sha256']==hashlib.sha256(editorial_path.read_bytes()).hexdigest(),'editorial provenance checksum')
+    check(set(manifest['editorialMainstems']['ids'])==set(editorial)<=ids,'editorial rivers missing from catalog')
+    original_audit=json.loads((ROOT/'Documentation/RiverSources/major-river-audit.json').read_text())
+    check(set(editorial)=={r['id'] for r in original_audit},'original Easy audit inventory mismatch')
     labels=json.loads((ROOT/'Documentation/RiverSources/czech-labels.json').read_text())
     check(manifest['nameSource']['license']=='CC0' and manifest['nameSource']['sha256']==hashlib.sha256((ROOT/'Documentation/RiverSources/czech-labels.json').read_bytes()).hexdigest(),'Czech name provenance checksum')
     source_ids={s['id'] for s in manifest['sources'] if s['license']=='Public domain' and len(s['sha256'])==64}
@@ -130,7 +136,7 @@ def validate(allow_partial=False):
     report=dict(validatedPlayable=len(catalog),required=380,fullContentComplete=full,counts={region:{tier:sum(r['continent']==region and r['tier']==tier for r in catalog) for tier in TIERS} for region in QUOTAS},missingIDs=missing,errors=errors,collisions=collision_report)
     (ROOT/'Documentation/river-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     lines=['# Rivers validation','',f'Playable connected cartographic records: **{len(catalog)} / 380**. Full-content acceptance: **'+('PASS' if full and not errors else 'FAIL')+'**.','',
-      'Natural Earth geometry is cartographically generalized; the anchors are midpoints of the complete connected named mapped chains, not a claim of survey-grade physical headwaters. Unresolved candidates remain excluded.','',
+      'Natural Earth geometry is cartographically generalized. All Easy-tier candidates are included using explicit reviewed path selections and documented approximate endpoint joins where needed; see `RiverSources/editorial-mainstems.json`. Anchors describe mapped extents, not surveyed physical headwaters. Unresolved Medium/Hard candidates remain excluded.','',
       '| Region | Easy | Medium | Hard | Total |','|---|---:|---:|---:|---:|']
     for region,counts in report['counts'].items():lines.append('| '+region+' | '+' | '.join(str(counts[t]) for t in TIERS)+' | '+str(sum(counts.values()))+' |')
     lines+=['','## Checks','',f'- Runtime dataset errors: {len(errors)}.',f'- Missing candidates: {len(missing)}; per-ID causes in `RiverSources/manifest.json`.',

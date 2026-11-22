@@ -1,9 +1,31 @@
 """Synthetic geodesic and strict reach-stitching regression tests."""
 import unittest
-from prepare_river_maps import GEOD, amazon_mainstem, midpoint, stitch
+import hashlib
+import json
+from prepare_river_maps import GEOD, amazon_mainstem, editorial_mainstem, midpoint, stitch
 from validate_river_data import nearest_chainage
 
 class RiverPreparationTests(unittest.TestCase):
+    def test_editorial_replay_clips_reverses_and_checks_approved_joins(self):
+        feature=dict(source='test',record=dict(ne_id=1),paths=[[(0,0),(.01,0),(.02,0),(.03,0)]])
+        reach=dict(source='test',featureID='1',pathIndex=0,startIndex=1,endIndex=2,
+                   sha256=hashlib.sha256(json.dumps(feature['paths'][0],separators=(',',':')).encode()).hexdigest(),
+                   reverse=True,maxJoinMeters=0)
+        points,selected=editorial_mainstem([feature],dict(paths=[reach]))
+        self.assertEqual(points,[(.02,0),(.01,0)])
+        self.assertEqual(selected,[feature])
+        continuation=dict(reach,startIndex=2,endIndex=3,reverse=False,maxJoinMeters=1200)
+        points,_=editorial_mainstem([feature],dict(paths=[reach,continuation]))
+        self.assertEqual(points,[(.02,0),(.01,0),(.02,0),(.03,0)])
+        with self.assertRaises(ValueError):
+            editorial_mainstem([feature],dict(paths=[reach,dict(continuation,maxJoinMeters=1000)]))
+        with self.assertRaises(ValueError):
+            editorial_mainstem([feature],dict(paths=[dict(reach,sha256='changed')]))
+        with self.assertRaises(ValueError):
+            editorial_mainstem([feature,feature],dict(paths=[reach]))
+        with self.assertRaises(ValueError):
+            editorial_mainstem([feature],dict(paths=[dict(reach,endIndex=99)]))
+
     def test_amazon_editorial_selection_preserves_main_channel_and_rejects_changed_input(self):
         start=(-73.48862304687499, -4.444854425005886)
         end=(-52.71176757812499, -1.5838192687558887)

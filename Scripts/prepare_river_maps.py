@@ -160,6 +160,37 @@ def amazon_mainstem(features):
         raise ValueError('Amazon mainstem changed; review editorial selection')
     return stitch(paths)
 
+def editorial_mainstem(features, recipe):
+    """Replay reviewed paths only; never guess a branch or accept a new source gap."""
+    points, selected = [], []
+    for reach in recipe['paths']:
+        matches=[]
+        for feature in features:
+            if feature['source']!=reach['source'] or str(feature['record']['ne_id'])!=reach['featureID']:
+                continue
+            if not 0 <= reach['pathIndex'] < len(feature['paths']):
+                continue
+            path=feature['paths'][reach['pathIndex']]
+            digest=hashlib.sha256(json.dumps(path,separators=(',',':')).encode()).hexdigest()
+            if digest==reach['sha256']:
+                matches.append((feature,path))
+        if len(matches)!=1:
+            raise ValueError('editorial source path missing, changed or ambiguous')
+        feature,path=matches[0]
+        if not 0 <= reach['startIndex'] < reach['endIndex'] < len(path):
+            raise ValueError('invalid editorial path extent')
+        path=path[reach['startIndex']:reach['endIndex']+1]
+        if reach['reverse']:path=list(reversed(path))
+        gap=distance(points[-1],path[0]) if points else 0
+        if not 0 <= reach['maxJoinMeters'] <= 2200 or gap>reach['maxJoinMeters']:
+            raise ValueError('editorial join exceeds its reviewed limit')
+        # shortcut: joins approximate missing centerlines; replace with permitted mapped geometry when available.
+        points.extend(path[1:] if points and gap<1 else path)
+        if feature not in selected:selected.append(feature)
+    if len(points)<2:
+        raise ValueError('empty editorial mainstem')
+    return points,selected
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-dir',type=Path,required=True)
@@ -168,6 +199,8 @@ def main():
     features,manifest=read_sources(args.source_dir,args.fetch)
     candidates=list(csv.DictReader((ROOT/'Documentation/RiverSources/candidates.csv').open()))
     labels=json.loads((ROOT/'Documentation/RiverSources/czech-labels.json').read_text())
+    editorial_path=ROOT/'Documentation/RiverSources/editorial-mainstems.json'
+    editorial=json.loads(editorial_path.read_text())
     catalog,geometries,rejected=[],[],[]
     for candidate in candidates:
         names={normalize(n) for n in [candidate['nameEn']]+ALIASES.get(candidate['id'],[])}
@@ -175,11 +208,17 @@ def main():
                  and any(inside(p[len(p)//2],candidate['continent']) for p in f['paths'])]
         qids={f['record'].get('wikidataid') for f in matches if f['record'].get('wikidataid')}
         try:
-            if len(qids)!=1:
+            recipe=editorial.get(candidate['id'])
+            if recipe and recipe['continent']!=candidate['continent']:
+                raise ValueError('editorial region mismatch')
+            if not recipe and len(qids)!=1:
                 raise ValueError('missing or ambiguous river identity: '+','.join(sorted(qids)))
-            qid=next(iter(qids))
-            selected=[f for f in features if f['record'].get('wikidataid')==qid]
-            points=amazon_mainstem(selected) if candidate['id']=='river-amazon' else stitch([p for f in selected for p in f['paths']])
+            qid=recipe['sourceID'] if recipe else next(iter(qids))
+            if recipe:
+                points,selected=editorial_mainstem(features,recipe)
+            else:
+                selected=[f for f in features if f['record'].get('wikidataid')==qid]
+                points=amazon_mainstem(selected) if candidate['id']=='river-amazon' else stitch([p for f in selected for p in f['paths']])
             if any(not (math.isfinite(x) and math.isfinite(y) and -180<=x<=180 and -90<=y<=90) for x,y in points):
                 raise ValueError('invalid coordinate')
             pin,length=midpoint(points)
@@ -197,6 +236,7 @@ def main():
                     manuallyAdjusted=False,overrideReason=None),
                 notes='Complete connected named Natural Earth cartographic chain; mapped headwaters, not surveyed hydrological source. Flow orientation follows length-weighted source reach direction. No simplification.')
             catalog.append(record)
+            if recipe:record['notes']=recipe['notes']
             if candidate['id']=='river-amazon':
                 record['sourceFeatures']=['1159116655']
                 record['notes']='Editorial mainstem selection: 675-vertex continuous Amazonas path from Natural Earth feature 1159116655. Excludes its 26-vertex parallel reach and feature 1159116629 (16-vertex lake centerline). No gap fillers or simplification. Mapped extent only: omits Andean headwaters and the Atlantic estuary; length and midpoint describe this mapped course, not the full hydrological river.'
@@ -216,6 +256,7 @@ def main():
     save('GeographyQuiz/Resources/rivers.json',catalog)
     save('GeographyQuiz/Resources/river-maps.geojson',dict(type='FeatureCollection',features=geometries))
     save('Documentation/RiverSources/manifest.json',dict(sources=manifest,
+        editorialMainstems=dict(path='editorial-mainstems.json',sha256=hashlib.sha256(editorial_path.read_bytes()).hexdigest(),ids=sorted(editorial)),
         nameSource=dict(url='https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&languages=cs',license='CC0',
                         snapshotDate='2026-11-22',sha256=hashlib.sha256((ROOT/'Documentation/RiverSources/czech-labels.json').read_bytes()).hexdigest()),
         rejected=rejected))

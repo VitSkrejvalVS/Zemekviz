@@ -51,9 +51,11 @@ final class RiverTests: XCTestCase {
         let countries = try CountryRepository.load()
         let repository = try RiverRepository.load(countries: countries)
         // Partial release inventory; the separate full-content validator still requires 380.
-        let counts: [Continent: [Int]] = [.europe: [6,16,14], .asia: [4,12,12], .africa: [4,15,7],
-            .northAmerica: [4,10,16], .southAmerica: [7,14,6], .oceania: [5,6,8]]
-        XCTAssertEqual(rivers.count, 166)
+        let counts: [Continent: [Int]] = [.europe: [20,16,14], .asia: [25,12,12], .africa: [15,15,7],
+            .northAmerica: [20,10,16], .southAmerica: [15,14,6], .oceania: [10,6,8]]
+        XCTAssertEqual(rivers.count, 241)
+        XCTAssertEqual(Set(rivers.filter { $0.tier == .easy }.map(\.id)),
+                       Set(reference.filter { $0.tier == .easy }.map(\.id)))
         let amazon = try XCTUnwrap(rivers.first { $0.id == "river-amazon" })
         XCTAssertEqual(amazon.nameCs, "Amazonka")
         XCTAssertEqual(amazon.continent, .southAmerica)
@@ -163,7 +165,7 @@ final class RiverTests: XCTestCase {
         model.selectMode(.rivers)
         model.selectContinent(.oceania)
         model.selectRiverDifficulty(.easy)
-        XCTAssertFalse(model.canUseCount(10));XCTAssertFalse(model.canUseCount(20))
+        XCTAssertTrue(model.canUseCount(10));XCTAssertFalse(model.canUseCount(20))
         XCTAssertTrue(model.canUseCount(-1));XCTAssertTrue(model.canUseCount(0))
         model.selectMode(.seas);model.selectMode(.rivers)
         XCTAssertEqual(model.settings.riverDifficulty,.easy)
