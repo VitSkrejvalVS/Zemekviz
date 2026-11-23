@@ -24,6 +24,8 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 
 ## Map-tap quizzes
 
+**Moře** includes 90 offline marine polygons: all 65 original seas plus 25 gulfs, bays and channels. Every selectable area inherits the existing striped fill and thicker borders. Americas remains one 18-area selection; Aden and Suez are available on both Africa and Asia maps. The Africa sea-only window now includes the full Mozambique Channel. [Sources, geography and validation](Documentation/SEAS-EXPANSION.md).
+
 Run the shared GeographyQuiz scheme on an iPhone or iPad simulator. In **Země** or **Moře**, choose a region and length, then tap the named area on the map. The next question appears only after you advance. Use the zoom buttons or pinch, drag to pan, and reset to return to the regional view. On iPad in landscape, the map is on the left.
 
 10, 20, and Unlimited show temporary feedback and use the standard question order. The setup has a separate switch to reveal the correct outline after a missed tap, enabled by default. All mode keeps correctly identified areas green by default. Its setup switch can clear the green fill on the next question while the game continues to track completed areas and ignore taps on them. A miss goes to the back of the retry queue. The initial seeded deck is asked once before retries, and the challenge ends when every unique area is correct. Results show accuracy across attempts, mistakes, and completion time. **Kolem světa** still uses the name picker for its map questions. Map-tap sessions record XP and history using the same durable progression system as the other quizzes.

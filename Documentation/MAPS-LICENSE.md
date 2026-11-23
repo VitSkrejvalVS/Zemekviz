@@ -26,7 +26,7 @@ The script verifies the source checksum and validates all 197 playable IDs again
 
 ## Sea quiz geometry
 
-The quiz includes 65 distinct seas. The Mediterranean, Red, Marmara and Alboran seas are available in two continent filters and appear once in worldwide play. The Amerika filter combines North and South America into 10 questions, including the Caribbean Sea once. Each question uses its target's North or South America map, with the Caribbean Sea shown on the North America map. The displayed outlines are generalized for the quiz.
+The quiz includes 90 distinct marine areas (65 original seas plus 25 gulfs, bays and channels). The Mediterranean, Red, Marmara, Alboran, Aden and Suez areas are available in two continent filters and appear once in worldwide play. The Amerika filter combines North and South America into 18 unique questions, including the Caribbean Sea once. Each question uses its target's North or South America map, with the Caribbean Sea shown on the North America map. The displayed outlines are generalized for the quiz.
 
 Most sea polygons come from the public-domain [Natural Earth 1:50m physical vectors](https://www.naturalearthdata.com/downloads/50m-physical-vectors/) at the same pinned commit as the country layer. [Exact marine source file](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson). Its SHA-256 is `6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97`.
 
@@ -39,12 +39,37 @@ The Argentine Sea outline approximates the shallow Atlantic shelf from the Río 
 - 0 m layer SHA-256 `e5efd9f47d56791c949de6d099d6a9cdd4d1aeca98d5dd63947c0b44b9966008`. [Exact 0 m layer](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_bathymetry_L_0.geojson)
 - 200 m layer SHA-256 `5c6c182da8608153ea2dce22dfb32c987e5390e0bd4a122266143ba181a7b636`. [Exact 200 m layer](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_bathymetry_K_200.geojson)
 
-Rebuild the bundled resource from the downloaded GeoJSON files. The Argentine Sea preparation requires Shapely 2.2.0. The app uses the generated resource directly.
+## Sea expansion: sources and offline reproduction
+
+All 25 additions use **Natural Earth public-domain geometry** at the same exact pinned commit above: 20 named 1:50m areas, four named 1:10m areas (Guayaquil, Sidra, Suez and Papua), and one independently derived 1:10m coastal outline for the Gulf of Venezuela. Source attributes `name`, `name_en` and `label` are reconciled to the canonical Czech names/IDs/regions in `SeaSources/additions.csv`. No IHO Sea Areas v3 geometry, noncommercial dataset or ODbL geometry has been added.
+
+The named Gulf of Guinea and Great Australian Bight retain Natural Earth's area conventions, including the broad Bight limits. Venezuela follows the published Punta Espada–Punta Macolla entrance convention and uses only an extracted Natural Earth coastal arc; see [derivation and precision limits](SeaSources/VENEZUELA-DERIVATION.md). Its coastline headland proxies are generalized by approximately 2.4/3.8 km; it is not an authoritative navigational polygon.
+
+[Per-addition source manifest](SeaSources/manifest.json) records all 25 canonical IDs and Czech names, regions, provider/dataset, exact Git version, upstream URL, source names and feature IDs, uncompressed source checksum, license and modifications. It also pins all legacy inputs and the generated catalog checksum. The original 65 features retain exactly the same geometry and metadata; their independent fingerprints are in `Tests/reference-seas.json`.
+
+Compressed, exact developer-time input snapshots are committed under `Documentation/SeaSources/inputs/`. They are not app resources and require no runtime download. The SeaVoX snapshots contain only the two already-used Celtic/Scotia features, attributed to BODC (2023), SeaVoX v19, DOI [10.14284/590](https://doi.org/10.14284/590), CC BY 4.0. They match the existing geometry exactly. SeaVoX metadata/license and the download page were rechecked on 23 November 2026: [dataset record](https://marineinfo.org/imis?dasid=8194&module=dataset), [license page](https://www.marineregions.org/download_file.php?name=SeaVoX_sea_areas_polygons_v19.zip). Attribution and license links remain in the app's existing menu credits.
+
+The cached Argentine geometry is an unchanged extracted snapshot of the existing derived outline, whose original public-domain bathymetric sources and method are documented above. Re-deriving that old shelf with `prepare_argentine_sea.py` requires its original bathymetry inputs and Shapely; adopting a different result requires review rather than silently changing the original area. The sea generator itself uses only the Python standard library and accepts plain or gzipped inputs, verifying their uncompressed checksums first.
+
+Run fully offline from the repository root:
 
 ```sh
-python3 Scripts/prepare_argentine_sea.py bathymetry-0.geojson bathymetry-200.geojson argentine.geojson
-python3 Scripts/prepare_sea_maps.py marine.geojson scotia.json GeographyQuiz/Resources/sea-maps.geojson \
-    --detailed-source marine-10m.geojson --celtic celtic.geojson --argentine argentine.geojson
+python3 Scripts/prepare_sea_maps.py \
+  Documentation/SeaSources/inputs/ne_50m_geography_marine_polys.geojson.gz \
+  Documentation/SeaSources/inputs/scotia.json.gz \
+  GeographyQuiz/Resources/sea-maps.geojson \
+  --detailed-source Documentation/SeaSources/inputs/ne_10m_geography_marine_polys.geojson.gz \
+  --celtic Documentation/SeaSources/inputs/celtic.json.gz \
+  --argentine Documentation/SeaSources/inputs/argentine.geojson.gz
+python3 -m unittest discover -s Scripts -p test_sea_preparation.py
+# Topology validation reuses the existing Shapely pin from Natural Wonders tooling:
+python3 -m venv /tmp/sea-gis
+/tmp/sea-gis/bin/pip install -r Scripts/requirements-natural-wonders.txt
+/tmp/sea-gis/bin/python Scripts/validate_sea_data.py
 ```
 
-Bundled SHA-256 is `51d3e84dd7a3af656ee41c7ae53413acd53db31317ce97b633e56e81ee668e05`.
+The original positional CLI is preserved; `--additions` and `--manifest` optionally override the canonical CSV and provenance-output paths. Rebuild is deterministic and fails before overwriting the resource if an input fingerprint changes or a requested named area is absent. Rings and holes are retained, with no simplification or repair of the originals.
+
+Bundled SHA-256: `82988cab4663667a04689c3d585508b849eea0a0b01bb1e2b9c6d22c53c99eca`.
+
+[Implementation and validation report](SEAS-EXPANSION.md) · [Independent data audit](SeaSources/validation.json).

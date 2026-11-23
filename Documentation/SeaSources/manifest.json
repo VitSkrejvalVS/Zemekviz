@@ -1,0 +1,514 @@
+{
+  "additions": [
+    {
+      "id": "sea-gulf-of-mexico",
+      "nameCs": "Mexický záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Mexico"
+      ],
+      "sourceIDs": [
+        "1159115399"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-hudson-bay",
+      "nameCs": "Hudsonův záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Hudson Bay"
+      ],
+      "sourceIDs": [
+        "1159115441"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-california",
+      "nameCs": "Kalifornský záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Golfo de California"
+      ],
+      "sourceIDs": [
+        "1159116479"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-alaska",
+      "nameCs": "Aljašský záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Alaska"
+      ],
+      "sourceIDs": [
+        "1159115503"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-baffin-bay",
+      "nameCs": "Baffinův záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Baffin Bay"
+      ],
+      "sourceIDs": [
+        "1159115483"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-st-lawrence",
+      "nameCs": "Záliv svatého Vavřince",
+      "regions": [
+        "northAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Saint Lawrence"
+      ],
+      "sourceIDs": [
+        "1159116715"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-guayaquil",
+      "nameCs": "Guayaquilský záliv",
+      "regions": [
+        "southAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "10m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Golfo de Guayaquil"
+      ],
+      "sourceIDs": [
+        "1159118151"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-venezuela",
+      "nameCs": "Venezuelský záliv",
+      "regions": [
+        "southAmerica"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "10m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Caribbean Sea"
+      ],
+      "sourceIDs": [
+        "1159115379"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "modifications": "Derived Caribbean coastal arc vertices 116–157, closed across the natural entrance Punta Macolla–Punta Espada; generalized headland snaps approximately 2.4/3.8 km. See VENEZUELA-DERIVATION.md. No copyrighted polygon is traced."
+    },
+    {
+      "id": "sea-bay-of-biscay",
+      "nameCs": "Biskajský záliv",
+      "regions": [
+        "europe"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Bay of Biscay"
+      ],
+      "sourceIDs": [
+        "1159115749"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-english-channel",
+      "nameCs": "Lamanšský průliv",
+      "regions": [
+        "europe"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "English Channel"
+      ],
+      "sourceIDs": [
+        "1159116535"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-bothnia",
+      "nameCs": "Botnický záliv",
+      "regions": [
+        "europe"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Bothnia"
+      ],
+      "sourceIDs": [
+        "1159116589"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-finland",
+      "nameCs": "Finský záliv",
+      "regions": [
+        "europe"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Finland"
+      ],
+      "sourceIDs": [
+        "1159116517"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-guinea",
+      "nameCs": "Guinejský záliv",
+      "regions": [
+        "africa"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Guinea"
+      ],
+      "sourceIDs": [
+        "1159115791"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-aden",
+      "nameCs": "Adenský záliv",
+      "regions": [
+        "africa",
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Aden"
+      ],
+      "sourceIDs": [
+        "1159116333"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-mozambique-channel",
+      "nameCs": "Mosambický průliv",
+      "regions": [
+        "africa"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Mozambique Channel"
+      ],
+      "sourceIDs": [
+        "1159115771"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-sidra",
+      "nameCs": "Velká Syrta",
+      "regions": [
+        "africa"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "10m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Sidra"
+      ],
+      "sourceIDs": [
+        "1159118407"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-suez",
+      "nameCs": "Suezský záliv",
+      "regions": [
+        "africa",
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "10m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Suez"
+      ],
+      "sourceIDs": [
+        "1159119103"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-bay-of-bengal",
+      "nameCs": "Bengálský záliv",
+      "regions": [
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Bay of Bengal"
+      ],
+      "sourceIDs": [
+        "1159115253"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-persian-gulf",
+      "nameCs": "Perský záliv",
+      "regions": [
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Persian Gulf"
+      ],
+      "sourceIDs": [
+        "1159115597"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-oman",
+      "nameCs": "Ománský záliv",
+      "regions": [
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Oman"
+      ],
+      "sourceIDs": [
+        "1159116359"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-thailand",
+      "nameCs": "Thajský záliv",
+      "regions": [
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Thailand"
+      ],
+      "sourceIDs": [
+        "1159116123"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-tonkin",
+      "nameCs": "Tonkinský záliv",
+      "regions": [
+        "asia"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Tonkin"
+      ],
+      "sourceIDs": [
+        "1159116787"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-carpentaria",
+      "nameCs": "Carpentarský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Carpentaria"
+      ],
+      "sourceIDs": [
+        "1159116451"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-great-australian-bight",
+      "nameCs": "Velký australský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "50m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Great Australian Bight"
+      ],
+      "sourceIDs": [
+        "1159116315"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_50m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    },
+    {
+      "id": "sea-gulf-of-papua",
+      "nameCs": "Papuánský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "provider": "Natural Earth",
+      "dataset": "10m Geography Marine Polygons",
+      "version": "9380cca83db5f9aef52d5e762765100745f84b27",
+      "sourceNames": [
+        "Gulf of Papua"
+      ],
+      "sourceIDs": [
+        "1159118329"
+      ],
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/9380cca83db5f9aef52d5e762765100745f84b27/geojson/ne_10m_geography_marine_polys.geojson",
+      "license": "Public domain",
+      "sourceSHA256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "modifications": "All source polygons, rings and holes retained; normalized to MultiPolygon; canonical Czech metadata added."
+    }
+  ],
+  "inputs": {
+    "marine50": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+    "marine10": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+    "scotia": "28e2b4224df367072b8d1eb1d1f66ede8bf25a4d03cf18ce0aa7ccab0e0c1475",
+    "celtic": "04578119f0918b45dbedd4d339ac4ebbd43df19e753782bb28c630f20c7f8689",
+    "argentine": "9bba06f02e890e42b1199a18ebbc49358fdee43d01930ab3aa6075fb7cd5e47d"
+  },
+  "catalogSHA256": "82988cab4663667a04689c3d585508b849eea0a0b01bb1e2b9c6d22c53c99eca"
+}

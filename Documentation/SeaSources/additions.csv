@@ -1,0 +1,26 @@
+id,name_en,name_cs,regions,priority,source_name_aliases
+sea-gulf-of-mexico,Gulf of Mexico,Mexický záliv,northAmerica,Essential,Gulf of Mexico
+sea-hudson-bay,Hudson Bay,Hudsonův záliv,northAmerica,Essential,Hudson Bay
+sea-gulf-of-california,Gulf of California,Kalifornský záliv,northAmerica,Essential,Sea of Cortez; Vermilion Sea
+sea-gulf-of-alaska,Gulf of Alaska,Aljašský záliv,northAmerica,Essential,Gulf of Alaska
+sea-baffin-bay,Baffin Bay,Baffinův záliv,northAmerica,High,Baffin Bay
+sea-gulf-of-st-lawrence,Gulf of St. Lawrence,Záliv svatého Vavřince,northAmerica,High,Gulf of Saint Lawrence; Gulf of St Lawrence
+sea-gulf-of-guayaquil,Gulf of Guayaquil,Guayaquilský záliv,southAmerica,High,Golfo de Guayaquil
+sea-gulf-of-venezuela,Gulf of Venezuela,Venezuelský záliv,southAmerica,Medium,Golfo de Venezuela
+sea-bay-of-biscay,Bay of Biscay,Biskajský záliv,europe,Essential,Bay of Biscay; Gulf of Biscay
+sea-english-channel,English Channel,Lamanšský průliv,europe,Essential,La Manche; English Channel
+sea-gulf-of-bothnia,Gulf of Bothnia,Botnický záliv,europe,High,Gulf of Bothnia
+sea-gulf-of-finland,Gulf of Finland,Finský záliv,europe,High,Gulf of Finland
+sea-gulf-of-guinea,Gulf of Guinea,Guinejský záliv,africa,Essential,Gulf of Guinea
+sea-gulf-of-aden,Gulf of Aden,Adenský záliv,africa;asia,Essential,Gulf of Aden
+sea-mozambique-channel,Mozambique Channel,Mosambický průliv,africa,Essential,Mozambique Channel
+sea-gulf-of-sidra,Gulf of Sidra,Velká Syrta,africa,High,Gulf of Sidra; Gulf of Sirte; Gulf of Sirt
+sea-gulf-of-suez,Gulf of Suez,Suezský záliv,africa;asia,High,Gulf of Suez
+sea-bay-of-bengal,Bay of Bengal,Bengálský záliv,asia,Essential,Bay of Bengal
+sea-persian-gulf,Persian Gulf,Perský záliv,asia,Essential,Persian Gulf
+sea-gulf-of-oman,Gulf of Oman,Ománský záliv,asia,High,Gulf of Oman
+sea-gulf-of-thailand,Gulf of Thailand,Thajský záliv,asia,High,Gulf of Thailand; Gulf of Siam
+sea-gulf-of-tonkin,Gulf of Tonkin,Tonkinský záliv,asia,High,Gulf of Tonkin
+sea-gulf-of-carpentaria,Gulf of Carpentaria,Carpentarský záliv,oceania,Essential,Gulf of Carpentaria
+sea-great-australian-bight,Great Australian Bight,Velký australský záliv,oceania,Essential,Great Australian Bight
+sea-gulf-of-papua,Gulf of Papua,Papuánský záliv,oceania,High,Gulf of Papua

@@ -205,6 +205,53 @@ final class MapAnswerSearchTests: XCTestCase {
 }
 
 final class SeaQuizTests: XCTestCase {
+    func testNinetySeasAndEveryAdditionHasAMarineHitInEveryAssignedRegion() throws {
+        struct Addition: Decodable { let id: String; let nameCs: String; let regions: [Continent]; let coordinate: [Double] }
+        struct Reference: Decodable { let originals: [Sea]; let additions: [Addition] }
+        #if SWIFT_PACKAGE
+        let bundle = Bundle.module
+        #else
+        let bundle = Bundle(for: Self.self)
+        #endif
+        let url = try XCTUnwrap(bundle.url(forResource: "reference-seas", withExtension: "json"))
+        let reference = try JSONDecoder().decode(Reference.self, from: Data(contentsOf: url))
+        let repository = try SeaMapRepository.load()
+        XCTAssertEqual(reference.originals.count, 65)
+        XCTAssertEqual(reference.additions.count, 25)
+        XCTAssertEqual(repository.seas.count, 90)
+        XCTAssertEqual(Set(repository.seas.map(\.id)), Set(reference.originals.map(\.id) + reference.additions.map(\.id)))
+        for original in reference.originals {
+            XCTAssertEqual(repository.seas.first { $0.id == original.id }, original)
+        }
+        for addition in reference.additions {
+            let actual = try XCTUnwrap(repository.seas.first { $0.id == addition.id })
+            XCTAssertEqual(actual.nameCs, addition.nameCs)
+            XCTAssertEqual(actual.regions, addition.regions)
+            for region in addition.regions {
+                let map = try repository.region(for: region)
+                let projection = MapProjection(window: region.seaMapWindow)
+                let point = try projection.project(.init(longitude: addition.coordinate[0], latitude: addition.coordinate[1]))
+                for size in [CGSize(width: 346, height: 220), CGSize(width: 390, height: 500), CGSize(width: 1000, height: 550)] {
+                    for zoom in [1.0, 4.0, 16.0] {
+                        var camera = MapCamera()
+                        camera.zoom(by: zoom)
+                        let before = MapViewport(bounds: map.bounds, size: size, zoom: camera.zoom)
+                        let target = before.screenPoint(point)
+                        camera.pan(by: .init(x: (size.width / 2 - target.x) / size.width,
+                                             y: (size.height / 2 - target.y) / size.height))
+                        let view = MapViewport(bounds: map.bounds, size: size, zoom: camera.zoom, offset: camera.offset)
+                        XCTAssertEqual(map.hitID(at: view.screenPoint(point), viewport: view, isSea: true), addition.id,
+                                       "\(addition.id), \(region), \(size), zoom \(zoom)")
+                    }
+                }
+            }
+        }
+        // Southern channel waters were outside the previous Africa sea-only crop.
+        let africa = try repository.region(for: .africa)
+        let south = try MapProjection(window: Continent.africa.seaMapWindow).project(.init(longitude: 38, latitude: -25))
+        XCTAssertEqual(africa.hitID(at: south, isSea: true), "sea-mozambique-channel")
+    }
+
     @MainActor
     func testAmericasShareASeaPoolAndKeepSeparateMaps() throws {
         let model = AppViewModel(profileRepository: MemoryProfileRepository(), mapInteraction: .chooseName)
@@ -213,7 +260,7 @@ final class SeaQuizTests: XCTestCase {
         let americas: Set<Continent> = [.northAmerica, .southAmerica]
         let catalog = try SeaMapRepository.loadCatalog()
         let expected = Set(catalog.filter { !americas.isDisjoint(with: $0.regions) }.map(\.id))
-        XCTAssertEqual(expected.count, 10)
+        XCTAssertEqual(expected.count, 18)
 
         model.settings = GameSettings(continent: .southAmerica, mode: .country, questionCount: -1)
         model.selectMode(.seas)

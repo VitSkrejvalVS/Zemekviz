@@ -119,7 +119,8 @@ final class QuizTests: XCTestCase {
         let previous = model.settings
         defer { model.settings = previous }
         model.settings = GameSettings(continent: .europe, mode: .aroundWorld, questionCount: 10)
-        XCTAssertEqual(model.poolCount, model.countries.filter { $0.continent == .europe }.count * 3 + 20)
+        let seaCount = try SeaMapRepository.loadCatalog().filter { $0.mapRegion(for: .europe) != nil }.count
+        XCTAssertEqual(model.poolCount, model.countries.filter { $0.continent == .europe }.count * 3 + seaCount)
         XCTAssertEqual(GameSettings.questionCountTitle(-1, mode: .aroundWorld), "Všechny otázky")
         model.start()
         for index in 1...4 {

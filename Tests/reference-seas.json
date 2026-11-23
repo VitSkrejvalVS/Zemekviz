@@ -1,0 +1,858 @@
+{
+  "originals": [
+    {
+      "id": "sea-adriatic-sea",
+      "nameCs": "Jaderské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "87754af600658ec689c88d1658427a56f50796f982c58646a9eec82fbb40fd83"
+    },
+    {
+      "id": "sea-aegean-sea",
+      "nameCs": "Egejské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "92d46aae67fcb924ea8478a84243a5e0f465001efdd8437e8d6ca9ae61621db0"
+    },
+    {
+      "id": "sea-balearic-sea",
+      "nameCs": "Baleárské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "74d1be3008c54c46cc97b9ce4a1b533c10c9a795b9bdebfec5f259f85f40868b"
+    },
+    {
+      "id": "sea-baltic-sea",
+      "nameCs": "Baltské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "37175d7f340cace14bc1d6776a0c1b48f280ec2cd4fe6f68937beb457d409f4c"
+    },
+    {
+      "id": "sea-barents-sea",
+      "nameCs": "Barentsovo moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "7fc613d76cf02b166caacbcfb94f07ddf2c7e004782cf755b71a6337cd52c174"
+    },
+    {
+      "id": "sea-black-sea",
+      "nameCs": "Černé moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "649ba2936c67442a9d1f0f397a6a9b771f35ae5fc7078986492c54fd163bbf3e"
+    },
+    {
+      "id": "sea-celtic-sea",
+      "nameCs": "Keltské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "7c87a8f5af570f5e76cb7f265c3fce5c459fd75a7bf332e5cb8888cb7b9d8bf9"
+    },
+    {
+      "id": "sea-greenland-sea",
+      "nameCs": "Grónské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "276542d086ec78ba738f958c8596a577122a7721a3df5d7a8a48e5a1ff1abd3a"
+    },
+    {
+      "id": "sea-ionian-sea",
+      "nameCs": "Jónské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "66ee1685fac3bc9b31887d5cd5acfcbd3e01d99af599e442051874faf8d161f9"
+    },
+    {
+      "id": "sea-irish-sea",
+      "nameCs": "Irské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "975d76b89eef6e149ad8da3a0969139f2e729123a2fda4f528a2a72df94b62ea"
+    },
+    {
+      "id": "sea-ligurian-sea",
+      "nameCs": "Ligurské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "d6c68908d618419578db1a539e42cace037694f612633c30910c86052b6d4818"
+    },
+    {
+      "id": "sea-mediterranean-sea",
+      "nameCs": "Středozemní moře",
+      "regions": [
+        "europe",
+        "africa"
+      ],
+      "geometrySHA256": "dcaec93b901898f9fa53c2d43d14ea4ead3a9b2b77167913bbb24074bc26bf57"
+    },
+    {
+      "id": "sea-north-sea",
+      "nameCs": "Severní moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "f1c7b05a13891d5d9538c5ab83bc26c01c8f296db0c06e7ccd73a342489c4dd7"
+    },
+    {
+      "id": "sea-norwegian-sea",
+      "nameCs": "Norské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "0d1f53dab0ccc34c5e198bc2bc135174be182b670a7e9404670d7d29abce7827"
+    },
+    {
+      "id": "sea-sea-of-azov",
+      "nameCs": "Azovské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "4f9aa240b6b9a35a61bf874a93efda93e316ee9ec041920a599d6cb350d2b93b"
+    },
+    {
+      "id": "sea-sea-of-crete",
+      "nameCs": "Krétské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "d1d8714fbcd756d4f662ad89a1d8f83aad53a5d41cd2a7524a54c5c248bb46d5"
+    },
+    {
+      "id": "sea-sea-of-marmara",
+      "nameCs": "Marmarské moře",
+      "regions": [
+        "europe",
+        "asia"
+      ],
+      "geometrySHA256": "791ab27fade5d1f6931ed9d96db830493803e14982311666ebeb2096311cf2d6"
+    },
+    {
+      "id": "sea-tyrrhenian-sea",
+      "nameCs": "Tyrhénské moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "304d89457164c5d6d9e9525aab45b753c2327b3ea7f9f9b9098a11b40120f6be"
+    },
+    {
+      "id": "sea-white-sea",
+      "nameCs": "Bílé moře",
+      "regions": [
+        "europe"
+      ],
+      "geometrySHA256": "8fde53b5dc3a22c33ecb2ffcad1f11148ea0ed59db2e47cf94a4f6646a1ba112"
+    },
+    {
+      "id": "sea-andaman-sea",
+      "nameCs": "Andamanské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "8a1bf4245da451f426a309e86eeefa13a03161fb1a34e6b915082bc68e385f20"
+    },
+    {
+      "id": "sea-arabian-sea",
+      "nameCs": "Arabské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "6282cdb7320d6093e4b09bbad2f9b04da0da0d0c79ee8342ac192c1ba438c830"
+    },
+    {
+      "id": "sea-bali-sea",
+      "nameCs": "Balijské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "6282b9f00fcefdefee653a92e35aecd5d7119c2690c81121cb7792349633a038"
+    },
+    {
+      "id": "sea-bo-hai",
+      "nameCs": "Moře Po-chaj",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "eafd30a020ebe183d37fcc32ce4183e9d5c8f2a0179263f0903562e796e826f2"
+    },
+    {
+      "id": "sea-bohol-sea",
+      "nameCs": "Boholské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "9f9f0fbee3b9975f0a0564094244cfc7567719deec93f88166342246e51e0b57"
+    },
+    {
+      "id": "sea-caspian-sea",
+      "nameCs": "Kaspické moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "4583f71f6a615c5e155c562244048d95e2ddab33fcb1ab7e1d4322855e55428f"
+    },
+    {
+      "id": "sea-celebes-sea",
+      "nameCs": "Celebeské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "95fd253c836ac43b2e23b7bd44d0d523095d5cf496c28c8c3a27fb763c2de973"
+    },
+    {
+      "id": "sea-ceram-sea",
+      "nameCs": "Seramské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "edb19d2863db1c8580f25148a835307acb24c75881021d5e2f1e87c88cc9b686"
+    },
+    {
+      "id": "sea-east-china-sea",
+      "nameCs": "Východočínské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "0dd9a0d559b747def8a1cef7385ca13c3230c1aa42d92e74dbb1560bb5b96ac4"
+    },
+    {
+      "id": "sea-east-siberian-sea",
+      "nameCs": "Východosibiřské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "15d987b86b891183777229b240bc5e5ce3938ea37f46a058cf5aa415a12fa313"
+    },
+    {
+      "id": "sea-flores-sea",
+      "nameCs": "Floreské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "f39b445b601df7e25beb6a65a711030d0589284143c175d425b98401a77ec7ce"
+    },
+    {
+      "id": "sea-halmahera-sea",
+      "nameCs": "Halmaherské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "d0f2862ed5fe2e0c5fb1b0b42e2401d428a360d4f27dbd2d59c4a9671cce0ccc"
+    },
+    {
+      "id": "sea-java-sea",
+      "nameCs": "Jávské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "591676956f826e2fa4c8709a2e8ef0ab5a337c43fa4013112d223d60024644ca"
+    },
+    {
+      "id": "sea-kara-sea",
+      "nameCs": "Karské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "829dd5bd20fa60c9cc5210b221bb65005e83ae45004e0128f050fa08429f584c"
+    },
+    {
+      "id": "sea-laccadive-sea",
+      "nameCs": "Lakadivské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "d39e2adf99b065a90d563dfc8312224ea5cf2376a0f8fe33fde29e6a5daff154"
+    },
+    {
+      "id": "sea-laptev-sea",
+      "nameCs": "Moře Laptěvů",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "b494b954ca81f210797247012006696381a876dbb697bb9c99c0eac99e2d1872"
+    },
+    {
+      "id": "sea-molucca-sea",
+      "nameCs": "Molucké moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "31d172c8ba4955afc9b6f120e8aef55f999cce8da524ad3fe522319e43e73b84"
+    },
+    {
+      "id": "sea-philippine-sea",
+      "nameCs": "Filipínské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "090ede862cead196dac8f7752a055bd9d62c3ec91cbda11ea8d1ebc5915ebd7a"
+    },
+    {
+      "id": "sea-samar-sea",
+      "nameCs": "Samarské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "b9d3bf4174fa588225e0fb5ace3d7b1b56936851d4a94b91678202e25a21161a"
+    },
+    {
+      "id": "sea-savu-sea",
+      "nameCs": "Sawuské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "61cc7d6138e0b04b032b8cbceb1a0fa4dae0d27e0e905b9179fcac512420166a"
+    },
+    {
+      "id": "sea-sea-of-japan",
+      "nameCs": "Japonské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "3eb52c15a54a033a19048007d01eb2e190d9bc28814567dd1a3b29681f2758e8"
+    },
+    {
+      "id": "sea-sea-of-okhotsk",
+      "nameCs": "Ochotské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "6c334136a322ebb050be9cf39897a923c06e473fad343f4dc0b98056feedd258"
+    },
+    {
+      "id": "sea-sibuyan-sea",
+      "nameCs": "Sibuyanské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "54d3c50a53f62482f44124c8d40eb89d0df60f56a248c27dfd4c4080ddddf8b9"
+    },
+    {
+      "id": "sea-south-china-sea",
+      "nameCs": "Jihočínské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "3347e4f34f12aa6feab7be17e97bb3e5773d1fa5eeda0d022f85ee5674912d13"
+    },
+    {
+      "id": "sea-sulu-sea",
+      "nameCs": "Suluské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "68fdeaa310089e7a2207df0c73a7d9504e44c4ee57ed3b11a0fa3418977ede37"
+    },
+    {
+      "id": "sea-visayan-sea",
+      "nameCs": "Visayské moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "8c2a76f72f50c2515f19f9e78220152f0c12d343ded86bdfe650287fd7111bbb"
+    },
+    {
+      "id": "sea-yellow-sea",
+      "nameCs": "Žluté moře",
+      "regions": [
+        "asia"
+      ],
+      "geometrySHA256": "756046f634904045cd5a89a8b09f568fbf6895ec97e6e49b808e0cd698759820"
+    },
+    {
+      "id": "sea-alboran-sea",
+      "nameCs": "Alboránské moře",
+      "regions": [
+        "africa",
+        "europe"
+      ],
+      "geometrySHA256": "221ff623b6f7a40102a82916b1b6a824cf52cb37b97034d9644654168dec7acd"
+    },
+    {
+      "id": "sea-red-sea",
+      "nameCs": "Rudé moře",
+      "regions": [
+        "africa",
+        "asia"
+      ],
+      "geometrySHA256": "3416ae1af7f7a372a81a1a7cdd636015eb05e485edc1a0d3ce1e44b8526758a4"
+    },
+    {
+      "id": "sea-beaufort-sea",
+      "nameCs": "Beaufortovo moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "e98f31db293c50f2d347f0b6f35cec788c49eeb6c0982847062a3fe487599258"
+    },
+    {
+      "id": "sea-bering-sea",
+      "nameCs": "Beringovo moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "02a4ddca92add148772a975618d275e550b26afe2d2e4b3e94fbf714372029d7"
+    },
+    {
+      "id": "sea-caribbean-sea",
+      "nameCs": "Karibské moře",
+      "regions": [
+        "northAmerica",
+        "southAmerica"
+      ],
+      "geometrySHA256": "2c3b96d788498be445e6b097984ea5b6ffe6a2db5436595f259422fd34203381"
+    },
+    {
+      "id": "sea-chukchi-sea",
+      "nameCs": "Čukotské moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "5f2252db8caaf357a83d8d3f879c749b4c6321cb37bdb316193a64b89ffb1017"
+    },
+    {
+      "id": "sea-labrador-sea",
+      "nameCs": "Labradorské moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "457f2033e708fe37aa283fddc6c2913bee814b31dd487c4a00fdf5701de35b77"
+    },
+    {
+      "id": "sea-lincoln-sea",
+      "nameCs": "Lincolnovo moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "6db208c44f5437f0bc2ccf2202f42982ab2af1915c1b11426f4729a644928b9f"
+    },
+    {
+      "id": "sea-salish-sea",
+      "nameCs": "Sališské moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "1fb77625a917188e328015e8ef1ed83761f372bea41ad4520cbcadc91b34f0c4"
+    },
+    {
+      "id": "sea-sargasso-sea",
+      "nameCs": "Sargasové moře",
+      "regions": [
+        "northAmerica"
+      ],
+      "geometrySHA256": "1267f8e1f716deb3086c7fc40d2896ee6a8254c645084982cf55864e7f1b57b0"
+    },
+    {
+      "id": "sea-argentine-sea",
+      "nameCs": "Argentinské moře",
+      "regions": [
+        "southAmerica"
+      ],
+      "geometrySHA256": "26bfc57b17b856a519127859072a00c9ce1e41c00dc638ae2ee1ce30ae3075a5"
+    },
+    {
+      "id": "sea-scotia-sea",
+      "nameCs": "Moře Scotia",
+      "regions": [
+        "southAmerica"
+      ],
+      "geometrySHA256": "b4e95b9327102c933decee722277c871dd27fe8366a5ce824ca6693aeac2581b"
+    },
+    {
+      "id": "sea-arafura-sea",
+      "nameCs": "Arafurské moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "45eeb9461aa7407ce7c8334cef94391976264629277d591e49998502ad9a77b2"
+    },
+    {
+      "id": "sea-banda-sea",
+      "nameCs": "Bandské moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "93f3e905492870140da885587028e9fd6c4668b42c51bd8374c22c67e0654359"
+    },
+    {
+      "id": "sea-bismarck-sea",
+      "nameCs": "Bismarckovo moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "e86dee1037bdc9723d900979e8b0d6992b78a66beff6ea6d67ec8df0d28a5218"
+    },
+    {
+      "id": "sea-coral-sea",
+      "nameCs": "Korálové moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "21171d70fe756e3f4a9071c503400159c125261651933a4f6bfb0d4995e5ae8d"
+    },
+    {
+      "id": "sea-solomon-sea",
+      "nameCs": "Šalomounovo moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "2d9873b3f1ae61c6ca68e4b389bdab463b5a9f727972a9e03e0c4dbb4e4e5d1b"
+    },
+    {
+      "id": "sea-tasman-sea",
+      "nameCs": "Tasmanovo moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "4cbec5dd9d9680017d5aca1ffa0cad2d749914a9be9192ad422179e301ca27c3"
+    },
+    {
+      "id": "sea-timor-sea",
+      "nameCs": "Timorské moře",
+      "regions": [
+        "oceania"
+      ],
+      "geometrySHA256": "c17b2844e055330936c0720d45f47c87dd8f365f1f734b01cfd23cadbb602bc8"
+    }
+  ],
+  "additions": [
+    {
+      "id": "sea-gulf-of-mexico",
+      "nameCs": "Mexický záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -90,
+        25
+      ]
+    },
+    {
+      "id": "sea-hudson-bay",
+      "nameCs": "Hudsonův záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -85,
+        60
+      ]
+    },
+    {
+      "id": "sea-gulf-of-california",
+      "nameCs": "Kalifornský záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -111,
+        27
+      ]
+    },
+    {
+      "id": "sea-gulf-of-alaska",
+      "nameCs": "Aljašský záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -147.359781,
+        57.35908
+      ]
+    },
+    {
+      "id": "sea-baffin-bay",
+      "nameCs": "Baffinův záliv",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -65,
+        73
+      ]
+    },
+    {
+      "id": "sea-gulf-of-st-lawrence",
+      "nameCs": "Záliv svatého Vavřince",
+      "regions": [
+        "northAmerica"
+      ],
+      "coordinate": [
+        -62,
+        48.5
+      ]
+    },
+    {
+      "id": "sea-gulf-of-guayaquil",
+      "nameCs": "Guayaquilský záliv",
+      "regions": [
+        "southAmerica"
+      ],
+      "coordinate": [
+        -80.3,
+        -3
+      ]
+    },
+    {
+      "id": "sea-gulf-of-venezuela",
+      "nameCs": "Venezuelský záliv",
+      "regions": [
+        "southAmerica"
+      ],
+      "coordinate": [
+        -71.2,
+        11.5
+      ]
+    },
+    {
+      "id": "sea-bay-of-biscay",
+      "nameCs": "Biskajský záliv",
+      "regions": [
+        "europe"
+      ],
+      "coordinate": [
+        -5,
+        45
+      ]
+    },
+    {
+      "id": "sea-english-channel",
+      "nameCs": "Lamanšský průliv",
+      "regions": [
+        "europe"
+      ],
+      "coordinate": [
+        -2,
+        50
+      ]
+    },
+    {
+      "id": "sea-gulf-of-bothnia",
+      "nameCs": "Botnický záliv",
+      "regions": [
+        "europe"
+      ],
+      "coordinate": [
+        20,
+        63
+      ]
+    },
+    {
+      "id": "sea-gulf-of-finland",
+      "nameCs": "Finský záliv",
+      "regions": [
+        "europe"
+      ],
+      "coordinate": [
+        26,
+        60
+      ]
+    },
+    {
+      "id": "sea-gulf-of-guinea",
+      "nameCs": "Guinejský záliv",
+      "regions": [
+        "africa"
+      ],
+      "coordinate": [
+        4.062158,
+        2.614872
+      ]
+    },
+    {
+      "id": "sea-gulf-of-aden",
+      "nameCs": "Adenský záliv",
+      "regions": [
+        "africa",
+        "asia"
+      ],
+      "coordinate": [
+        47,
+        12
+      ]
+    },
+    {
+      "id": "sea-mozambique-channel",
+      "nameCs": "Mosambický průliv",
+      "regions": [
+        "africa"
+      ],
+      "coordinate": [
+        41,
+        -18
+      ]
+    },
+    {
+      "id": "sea-gulf-of-sidra",
+      "nameCs": "Velká Syrta",
+      "regions": [
+        "africa"
+      ],
+      "coordinate": [
+        18,
+        31
+      ]
+    },
+    {
+      "id": "sea-gulf-of-suez",
+      "nameCs": "Suezský záliv",
+      "regions": [
+        "africa",
+        "asia"
+      ],
+      "coordinate": [
+        33.5,
+        28
+      ]
+    },
+    {
+      "id": "sea-bay-of-bengal",
+      "nameCs": "Bengálský záliv",
+      "regions": [
+        "asia"
+      ],
+      "coordinate": [
+        88,
+        15
+      ]
+    },
+    {
+      "id": "sea-persian-gulf",
+      "nameCs": "Perský záliv",
+      "regions": [
+        "asia"
+      ],
+      "coordinate": [
+        51,
+        27
+      ]
+    },
+    {
+      "id": "sea-gulf-of-oman",
+      "nameCs": "Ománský záliv",
+      "regions": [
+        "asia"
+      ],
+      "coordinate": [
+        58,
+        24
+      ]
+    },
+    {
+      "id": "sea-gulf-of-thailand",
+      "nameCs": "Thajský záliv",
+      "regions": [
+        "asia"
+      ],
+      "coordinate": [
+        101,
+        10
+      ]
+    },
+    {
+      "id": "sea-gulf-of-tonkin",
+      "nameCs": "Tonkinský záliv",
+      "regions": [
+        "asia"
+      ],
+      "coordinate": [
+        107.5,
+        19.5
+      ]
+    },
+    {
+      "id": "sea-gulf-of-carpentaria",
+      "nameCs": "Carpentarský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "coordinate": [
+        139,
+        -14
+      ]
+    },
+    {
+      "id": "sea-great-australian-bight",
+      "nameCs": "Velký australský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "coordinate": [
+        130,
+        -34
+      ]
+    },
+    {
+      "id": "sea-gulf-of-papua",
+      "nameCs": "Papuánský záliv",
+      "regions": [
+        "oceania"
+      ],
+      "coordinate": [
+        144,
+        -8.5
+      ]
+    }
+  ],
+  "windows": {
+    "europe": [
+      -36,
+      73,
+      27,
+      85,
+      18,
+      55
+    ],
+    "asia": [
+      27,
+      184,
+      -14,
+      84,
+      105,
+      35
+    ],
+    "africa": [
+      -22,
+      56,
+      -30,
+      47,
+      17,
+      10
+    ],
+    "northAmerica": [
+      -202,
+      -35,
+      2,
+      86,
+      -120,
+      44
+    ],
+    "southAmerica": [
+      -97,
+      -23,
+      -67,
+      27,
+      -60,
+      -20
+    ],
+    "oceania": [
+      108,
+      187,
+      -55,
+      10,
+      148,
+      -23
+    ]
+  }
+}

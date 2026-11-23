@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "total": 90,
+  "added": 25,
+  "originalsPreserved": 65,
+  "regionalCounts": {
+    "europe": 24,
+    "africa": 8,
+    "asia": 36,
+    "northAmerica": 14,
+    "southAmerica": 5,
+    "oceania": 10
+  },
+  "mergedAmericas": 18,
+  "errors": [],
+  "geographicalLimitations": [
+    "Gulf of Venezuela uses a documented headland/coastal-arc derivation; Natural Earth coastline snaps are generalized by approximately 2.4/3.8 km.",
+    "Great Australian Bight and Gulf of Guinea follow the named Natural Earth marine-area conventions."
+  ],
+  "licensingBlockers": []
+}

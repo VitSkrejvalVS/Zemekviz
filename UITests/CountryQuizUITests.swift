@@ -248,7 +248,7 @@ final class CountryQuizUITests: XCTestCase {
         app.launch()
         tapMenuChoice("mode.seas")
         tapMenuChoice("region.picker")
-        XCTAssertTrue(app.buttons["continent.america"].label.contains("10 moří"))
+        XCTAssertTrue(app.buttons["continent.america"].label.contains("18 moří"))
         XCTAssertFalse(app.buttons["continent.northAmerica"].exists)
         XCTAssertFalse(app.buttons["continent.southAmerica"].exists)
         tapMenuChoice("continent.america")
@@ -257,7 +257,7 @@ final class CountryQuizUITests: XCTestCase {
 
         let submit = app.buttons["country.submit"]
         XCTAssertTrue(submit.waitForExistence(timeout: 10))
-        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 10")
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 18")
         XCTAssertTrue(element("country.map.northAmerica").exists || element("country.map.southAmerica").exists)
         assertLayout(landscape: isIPad)
         chooseMapAnswer("Argentinské moře")
@@ -265,7 +265,7 @@ final class CountryQuizUITests: XCTestCase {
         submit.tap()
         XCTAssertTrue(element("country.feedback").exists)
         app.buttons["next"].tap()
-        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 10")
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 18")
         XCTAssertEqual(app.staticTexts["country.zoomState"].label, "100 %")
     }
 
@@ -285,7 +285,7 @@ final class CountryQuizUITests: XCTestCase {
         XCTAssertFalse(submit.isEnabled)
         XCTAssertEqual(app.staticTexts["question.mode"].label, "Moře")
         XCTAssertTrue(app.staticTexts["Které moře je zvýrazněno na mapě?"].exists)
-        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 20")
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 1 z 24")
         assertLayout(landscape: isIPad)
 
         if isIPad {
@@ -304,7 +304,7 @@ final class CountryQuizUITests: XCTestCase {
         submit.tap()
         XCTAssertTrue(element("country.feedback").exists)
         app.buttons["next"].tap()
-        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 20")
+        XCTAssertEqual(app.staticTexts["progress"].label, "Otázka 2 z 24")
         XCTAssertFalse(submit.isEnabled)
         XCTAssertEqual(app.staticTexts["country.zoomState"].label, "100 %")
     }
@@ -684,6 +684,86 @@ extension CountryQuizUITests {
         }
     }
 
+    func testExpandedSeaStripesAndPolygonFeedbackAcrossRegions() throws {
+        struct Place: Decodable {
+            let id: String; let nameCs: String; let regions: [Continent]; let coordinate: [Double]
+            var sea: Sea { Sea(id: id, nameCs: nameCs, regions: regions) }
+        }
+        struct Reference: Decodable { let originals: [Sea]; let additions: [Place]; let windows: [String: [Double]] }
+        let url = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "reference-seas", withExtension: "json"))
+        let reference = try JSONDecoder().decode(Reference.self, from: Data(contentsOf: url))
+        let catalog = reference.originals + reference.additions.map(\.sea)
+        let cases: [(String, Continent)] = [("sea-bay-of-biscay", .europe), ("sea-gulf-of-suez", .asia),
+            ("sea-mozambique-channel", .africa), ("sea-hudson-bay", .northAmerica),
+            ("sea-gulf-of-venezuela", .southAmerica), ("sea-gulf-of-papua", .oceania)]
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
+        // Set the simulator appearance with simctl; UIKit ignores the macOS AppleInterfaceStyle launch flag.
+        let dark = UIScreen.main.traitCollection.userInterfaceStyle == .dark
+        for (id, region) in cases {
+            let place = try XCTUnwrap(reference.additions.first { $0.id == id })
+            let selection = region.seaSelection
+            var matchingSeed: UInt64?
+            for seed in 0..<2000 {
+                var engine = try QuizEngine(countries: [], seas: catalog,
+                    settings: GameSettings(continent: selection, mode: .seas, questionCount: -1), seed: UInt64(seed))
+                if try engine.nextQuestion().correctID == id { matchingSeed = UInt64(seed); break }
+            }
+            let seed = try XCTUnwrap(matchingSeed)
+            app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-seas", "--snapshot-all",
+                "--snapshot-region", selection.rawValue, "--quiz-seed", String(seed)]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+            XCTAssertEqual(app.staticTexts["mapTap.target"].label, place.nameCs)
+            let bounds = try XCTUnwrap(reference.windows[region.rawValue])
+            let projection = MapProjection(window: MapWindow(west: bounds[0], east: bounds[1], south: bounds[2], north: bounds[3],
+                centerLongitude: bounds[4], centerLatitude: bounds[5]))
+            let projected = try projection.project(.init(longitude: place.coordinate[0], latitude: place.coordinate[1]))
+            func focusMap() -> (XCUIElement, MapViewport) {
+                let map = tapMapElement()
+                app.buttons["country.zoomIn"].tap()
+                var camera = MapCamera(); camera.zoom(by: 1.6)
+                let before = MapViewport(bounds: projection.defaultBounds, size: map.frame.size, zoom: camera.zoom)
+                let p = before.screenPoint(projected)
+                camera.pan(by: .init(x: (map.frame.width / 2 - p.x) / map.frame.width,
+                                     y: (map.frame.height / 2 - p.y) / map.frame.height))
+                let steps = max(1, Int(ceil(max(abs(camera.offset.x), abs(camera.offset.y)) / 0.2)))
+                for _ in 0..<steps {
+                    map.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).press(forDuration: 0.05,
+                        thenDragTo: map.coordinate(withNormalizedOffset: CGVector(dx: 0.5 + camera.offset.x / Double(steps),
+                                                                                 dy: 0.5 + camera.offset.y / Double(steps))))
+                }
+                return (map, MapViewport(bounds: projection.defaultBounds, size: map.frame.size, zoom: camera.zoom, offset: camera.offset))
+            }
+            var (map, view) = focusMap()
+            if UIDevice.current.userInterfaceIdiom == .pad {
+                XCTAssertLessThan(map.frame.midX, app.staticTexts["mapTap.target"].frame.midX)
+            }
+            capture("Expanded seas · \(region.rawValue) · \(dark ? "dark" : "light") · stripes")
+            if region == .europe && !dark {
+                let other = try XCTUnwrap(reference.additions.first { $0.id == "sea-english-channel" })
+                let wrong = view.screenPoint(try projection.project(.init(longitude: other.coordinate[0], latitude: other.coordinate[1])))
+                map.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: wrong.x, dy: wrong.y)).tap()
+                XCTAssertTrue(element("mapTap.feedback").waitForExistence(timeout: 3))
+                XCTAssertTrue(app.staticTexts["score"].label.contains("0"))
+                capture("Expanded seas · wrong polygon")
+                app.terminate(); app.launch()
+                XCTAssertTrue(app.staticTexts["mapTap.target"].waitForExistence(timeout: 8))
+                (map, view) = focusMap()
+            }
+            let point = view.screenPoint(projected)
+            map.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: point.x, dy: point.y)).tap()
+            XCTAssertTrue(element("mapTap.feedback").waitForExistence(timeout: 3))
+            XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
+            capture("Expanded seas · \(region.rawValue) · correct")
+            if region == .europe {
+                app.buttons["next"].tap()
+                XCTAssertFalse(app.buttons["next"].isEnabled)
+                capture("Expanded seas · completed and pending polygons")
+            }
+            app.terminate()
+        }
+    }
+
     func testAmazonPinCanBeReachedAndSubmitted() {
         app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-rivers", "--snapshot-region", "southAmerica"]
         app.launch()
@@ -805,7 +885,17 @@ extension CountryQuizUITests {
     func testMapTapSeaIgnoresLandAndShowsWrongWaterAnswer() throws {
         guard UIDevice.current.userInterfaceIdiom == .phone else { throw XCTSkip("iPhone map coordinates") }
         XCUIDevice.shared.orientation = .portrait
-        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-seas", "--snapshot-region", "europe", "--snapshot-10"]
+        struct Reference: Decodable { let originals: [Sea]; let additions: [Sea] }
+        let fixture = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "reference-seas", withExtension: "json"))
+        let reference = try JSONDecoder().decode(Reference.self, from: Data(contentsOf: fixture))
+        var matchingSeed: UInt64?
+        for value in 0..<2000 {
+            var engine = try QuizEngine(countries: [], seas: reference.originals + reference.additions,
+                settings: GameSettings(continent: .europe, mode: .seas, questionCount: 10), seed: UInt64(value))
+            if try engine.nextQuestion().correctID == "sea-alboran-sea" { matchingSeed = UInt64(value); break }
+        }
+        let seed = try XCTUnwrap(matchingSeed)
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-seas", "--snapshot-region", "europe", "--snapshot-10", "--quiz-seed", String(seed)]
         app.launch()
 
         let target = app.staticTexts["mapTap.target"]

@@ -194,7 +194,7 @@ extension Continent {
         switch self {
         case .europe: return MapWindow(west: -36, east: 73, south: 27, north: 85, centerLongitude: 18, centerLatitude: 55)
         case .asia: return MapWindow(west: 27, east: 184, south: -14, north: 84, centerLongitude: 105, centerLatitude: 35)
-        case .africa: return MapWindow(west: -22, east: 56, south: -12, north: 47, centerLongitude: 17, centerLatitude: 22)
+        case .africa: return MapWindow(west: -22, east: 56, south: -30, north: 47, centerLongitude: 17, centerLatitude: 10)
         case .northAmerica: return MapWindow(west: -202, east: -35, south: 2, north: 86, centerLongitude: -120, centerLatitude: 44)
         case .southAmerica: return MapWindow(west: -97, east: -23, south: -67, north: 27, centerLongitude: -60, centerLatitude: -20)
         case .oceania: return MapWindow(west: 108, east: 187, south: -55, north: 10, centerLongitude: 148, centerLatitude: -23)
