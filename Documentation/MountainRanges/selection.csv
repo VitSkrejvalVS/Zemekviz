@@ -1,0 +1,179 @@
+sourceID,sourceName,proposedName,nameCs,regions,tier
+10001,European Alps,Alps,Alpy,europe,easy
+11201,Carpathian Mountains,Carpathians,Karpaty,europe,easy
+11756,Pyrenees,Pyrenees,Pyreneje,europe,easy
+11133,Apennine Mountains,Apennines,Apeniny,europe,easy
+12031,Ural Mountains,Ural Mountains,Ural,europe;asia,easy
+12686,Caucasus Mountains,Caucasus,Kavkaz,europe;asia,easy
+11820,Scandinavian Mountains,Scandinavian Mountains,Skandinávské pohoří,europe,easy
+11300,Dinaric Alps,Dinaric Alps,Dinárské hory,europe,easy
+11149,Balkan Mountains,Balkan Mountains,Stará planina,europe,easy
+12455,Sudetes,Sudetes,Sudety,europe,easy
+12456,Krkonoše,Krkonose,Krkonoše,europe,medium
+15479,Bohemian Forest,Sumava,Šumava,europe,medium
+12707,Tatras,Tatras,Tatry,europe,medium
+10047,Dolomites,Dolomites,Dolomity,europe,medium
+11736,Pindus Mountains,Pindus,Pindos,europe,medium
+11771,Rhodope Mountains,Rhodope Mountains,Rodopy,europe,medium
+11197,Cantabrian Mountains,Cantabrian Mountains,Kantaberské pohoří,europe,medium
+12229,Sierra Nevada (Spain),Sierra Nevada,Sierra Nevada (Španělsko),europe,medium
+11448,Jura Mountains,Jura,Jura,europe,medium
+11776,Rila,Rila,Rila,europe,medium
+11740,Pirin,Pirin,Pirin,europe,medium
+12258,Sierra Morena,Sierra Morena,Sierra Morena,europe,medium
+15359,High Tauern,High Tauern,Vysoké Taury,europe,medium
+14900,Western Beskids,Beskids,Západní Beskydy,europe,medium
+12964,Velebit,Velebit,Velebit,europe,medium
+12458,Ore Mountains,Ore Mountains,Krušné hory,europe,hard
+20218,Moravskoslezske Beskydy,Jizera Mountains,Moravskoslezské Beskydy,europe,hard
+12988,Eastern Sudetes,Jeseniky,Jesenická oblast,europe,hard
+12987,Central Sudetes,Orlicke Mountains,Orlická oblast,europe,hard
+12969,Harz,Harz,Harz,europe,hard
+11175,Black Forest,Black Forest,Schwarzwald,europe,hard
+12042,Vosges Mountains,Vosges,Vogézy,europe,hard
+11608,Massif Central,Massif Central,Francouzské středohoří,europe,hard
+15484,Cévennes,Cevennes,Cévenny,europe,hard
+11729,Pennines,Pennines,Penniny,europe,hard
+11360,Grampian Mountains (UK),Grampian Mountains,Grampiany,europe,hard
+19059,Scottish Highlands,Scottish Highlands,Skotská vysočina,europe,hard
+12907,Prokletije,Albanian Alps,Prokletije,europe,hard
+14920,Lesser Fatra,Mala Fatra,Malá Fatra,europe,hard
+12991,Greater Fatra,Velka Fatra,Velká Fatra,europe,hard
+11400,Himalaya,Himalaya,Himálaj,asia,easy
+11464,Karakoram,Karakoram,Karákóram,asia,easy
+11401,Hindu Kush,Hindu Kush,Hindúkuš,asia,easy
+11703,Pamir Mountains,Pamir,Pamír,asia,easy
+12174,Tian Shan,Tian Shan,Ťan-šan,asia,easy
+11123,Altai Mountains,Altai,Altaj,asia,easy
+12094,Zagros Mountains,Zagros,Zagros,asia,easy
+12052,Western Ghats,Western Ghats,Západní Ghát,asia,easy
+11312,Eastern Ghats,Eastern Ghats,Východní Ghát,asia,easy
+11435,Japanese Alps,Japanese Alps,Japonské Alpy,asia,easy
+12011,Annamite Range,Annamite Range,Annamské pohoří,asia,easy
+11154,Barisan Mountains,Barisan Mountains,Barisanské pohoří,asia,easy
+12162,Transhimalaya,Transhimalaya,Transhimálaj,asia,easy
+12823,Hindu Raj,Hindu Raj,Hindúradž,asia,medium
+11558,Kunlun Mountains,Kunlun Mountains,Kchun-lun,asia,medium
+12188,Qilian Mountains,Qilian Mountains,Čchi-lien-šan,asia,medium
+11116,Alborz Mountains,Alborz,Elborz,asia,medium
+11536,Kopet Dagh,Kopet Dag,Kopet Dag,asia,medium
+12111,Taurus Mountains,Taurus Mountains,Taurus,asia,medium
+11562,Pontic Mountains,Pontic Mountains,Pontské pohoří,asia,medium
+11438,Jebel Liban,Lebanon Mountains,Libanon,asia,medium
+11437,Anti-Lebanon Mountains,Anti-Lebanon Mountains,Antilibanon,asia,medium
+11136,Arakan Mountains,Arakan Mountains,Arakanské pohoří,asia,medium
+12238,Greater Khingan,Greater Khingan,Velký Chingan,asia,medium
+12074,Lesser Khingan,Lesser Khingan,Malý Chingan,asia,medium
+11227,Central Mountain Range (Taiwan),Central Mountain Range Taiwan,Centrální pohoří Tchaj-wanu,asia,medium
+11962,Suleiman Range,Sulaiman Mountains,Sulajmánské pohoří,asia,medium
+11391,Hijaz Mountains,Hejaz Mountains,Hidžáz,asia,medium
+12227,Sayan Mountains,Sayan Mountains,Sajany,asia,hard
+13954,Yablonoi Mountains,Yablonovy Mountains,Jabloňový hřbet,asia,hard
+11957,Stanovoy Range,Stanovoy Range,Stanové pohoří,asia,hard
+11481,Chersky Range,Chersky Range,Čerského pohoří,asia,hard
+12036,Verkhoyansk Range,Verkhoyansk Range,Verchojanské pohoří,asia,hard
+11475,Sikhote-Alin,Sikhote-Alin,Sichote-Aliň,asia,hard
+11486,Dzhugdzhur Mountains,Dzhugdzhur,Džugdžur,asia,hard
+11506,Suntar-Khayata Range,Suntar-Khayata,Suntar-Chajata,asia,hard
+11762,Qin Ling,Qinling,Čchin-ling,asia,hard
+11277,Daba Mountains,Daba Mountains,Ta-pa-šan,asia,hard
+11289,Daxue Shan,Daxue Mountains,Ta-süe-šan,asia,hard
+11394,Hengduan Shan,Hengduan Mountains,Cheng-tuan-šan,asia,hard
+11140,Asir Mountains,Asir Mountains,Asír,asia,hard
+11979,Tanggula Mountains,Tanggula Mountains,Thang-la,asia,hard
+11765,Qionglai Shan,Qionglai Mountains,Čchiung-laj-šan,asia,hard
+10076,Atlas Mountains,Atlas Mountains,Atlas,africa,easy
+11306,Drakensberg,Drakensberg,Dračí hory,africa,easy
+11785,Ruwenzori,Rwenzori Mountains,Ruwenzori,africa,easy
+11328,Ethiopian Highlands,Ethiopian Highlands,Etiopská vysočina,africa,easy
+12166,Cape Fold Mountains,Cape Fold Mountains,Kapské hory,africa,easy
+12703,Virunga Mountains,Virunga Mountains,Virunga,africa,easy
+11996,Tibesti,Tibesti Mountains,Tibesti,africa,medium
+19263,Cameroon Highlands,Cameroon Highlands,Kamerunská vysočina,africa,medium
+11399,High Atlas Range,High Atlas,Vysoký Atlas,africa,medium
+11625,Middle Atlas,Middle Atlas,Střední Atlas,africa,medium
+11131,Anti-Atlas Range,Anti-Atlas,Antiatlas,africa,medium
+11775,Rif,Rif Mountains,Ríf,africa,medium
+12149,Eastern Arc Mountains,Eastern Arc Mountains,Východní oblouk,africa,medium
+11406,Hoggar Mountains,Ahaggar Mountains,Ahaggar,africa,hard
+11107,Aïr Mountains,Air Mountains,Aïr,africa,hard
+14069,Ennedi Massif,Ennedi,Ennedi,africa,hard
+12397,Marrah Mountains,Marrah Mountains,Dárfúrské pohoří,africa,hard
+12398,Mitumba Mountains (South),Mitumba Mountains,Jižní Mitumba,africa,hard
+12025,Udzungwa,Udzungwa Mountains,Udzungwa,africa,hard
+12116,Semien Mountains,Simien Mountains,Simienské hory,africa,hard
+12105,Rocky Mountains,Rocky Mountains,Skalnaté hory,northAmerica,easy
+11134,Appalachian Mountains,Appalachian Mountains,Appalačské pohoří,northAmerica,easy
+11202,Cascade Range (North America),Cascade Range,Kaskádové pohoří,northAmerica,easy
+11928,Sierra Nevada (USA),Sierra Nevada,Sierra Nevada (USA),northAmerica,easy
+11924,Sierra Madre Occidental,Sierra Madre Occidental,Sierra Madre Occidental,northAmerica,easy
+11925,Sierra Madre Oriental,Sierra Madre Oriental,Sierra Madre Oriental,northAmerica,easy
+11113,Alaska Range,Alaska Range,Aljašské hory,northAmerica,easy
+11234,Coast Mountains,Coast Mountains,Pobřežní hory,northAmerica,easy
+11191,Brooks Range,Brooks Range,Brooksovo pohoří,northAmerica,easy
+12218,American Cordillera (North America),American Cordillera (North America),Severoamerické Kordillery,northAmerica,easy
+11789,Saint Elias Mountains,Saint Elias Mountains,Pohoří svatého Eliáše,northAmerica,medium
+11591,Mackenzie Mountains,Mackenzie Mountains,Mackenziovo pohoří,northAmerica,medium
+11922,Sierra Madre del Sur,Sierra Madre del Sur,Sierra Madre del Sur,northAmerica,medium
+11316,Trans-Mexican Volcanic Belt,Trans-Mexican Volcanic Belt,Transmexický vulkanický pás,northAmerica,medium
+11223,Chugach Mountains,Chugach Mountains,Chugach,northAmerica,medium
+11118,Aleutian Ranges,Aleutian Range,Aleutské pohoří,northAmerica,medium
+12550,Laurentian Mountains,Laurentian Mountains,Laurentinské pohoří,northAmerica,medium
+12198,Sierra Madre de Chiapas,Sierra Madre de Chiapas,Sierra Madre de Chiapas,northAmerica,medium
+12560,Ouachita Mountains,Ouachita Mountains,Ouachita,northAmerica,medium
+16920,Ozark Plateau,Ozark Highlands,Ozark,northAmerica,medium
+11174,Bitterroot Range,Bitterroot Range,Bitterroot,northAmerica,hard
+11818,Sawatch Range,Sawatch Range,Sawatch,northAmerica,hard
+11800,San Juan Mountains,San Juan Mountains,San Juan,northAmerica,hard
+12048,Wasatch Range,Wasatch Range,Wasatch,northAmerica,hard
+11688,Olympic Mountains,Olympic Mountains,Olympijské pohoří,northAmerica,hard
+12552,Adirondack Mountains,Adirondack Mountains,Adirondack,northAmerica,hard
+12337,Allegheny Mountains,Allegheny Mountains,Allegheny,northAmerica,hard
+12332,Green Mountains,Green Mountains,Zelené hory,northAmerica,hard
+12331,White Mountains (New Hampshire),White Mountains,Bílé hory (New Hampshire),northAmerica,hard
+12340,Blue Ridge Mountains,Blue Ridge Mountains,Blue Ridge,northAmerica,hard
+12120,Andes,Andes,Andy,southAmerica,easy
+12146,Brazilian Highlands,Brazilian Highlands,Brazilská vysočina,southAmerica,easy
+12143,Guiana Highlands,Guiana Highlands,Guyanská vysočina,southAmerica,easy
+13064,Patagonian Andes,Patagonian Andes,Patagonské Andy,southAmerica,easy
+11853,Serra do Mar,Serra do Mar,Serra do Mar,southAmerica,easy
+11844,Mantiqueira Mountains,Serra da Mantiqueira,Serra da Mantiqueira,southAmerica,easy
+12893,Sierras Pampeanas,Sierras Pampeanas,Sierras Pampeanas,southAmerica,easy
+12727,Cordillera Blanca (Peru),Cordillera Blanca,Cordillera Blanca,southAmerica,medium
+12575,Cordillera Negra (Peru),Cordillera Negra,Cordillera Negra,southAmerica,medium
+12437,Cordillera Real (Bolivia),Cordillera Real,Cordillera Real (Bolívie),southAmerica,medium
+11258,Cordillera de Mérida,Cordillera de Merida,Cordillera de Mérida,southAmerica,medium
+11929,Sierra Nevada de Santa Marta,Sierra Nevada de Santa Marta,Sierra Nevada de Santa Marta,southAmerica,medium
+11907,Sierra de Perijá,Serrania del Perija,Serranía del Perijá,southAmerica,medium
+11842,Serra do Espinhaço,Serra do Espinhaco,Serra do Espinhaço,southAmerica,medium
+13052,Serra dos Órgãos,Serra dos Orgaos,Serra dos Órgãos,southAmerica,medium
+12574,Cordillera Darwin,Cordillera Darwin,Darwinovo pohoří,southAmerica,medium
+12728,Cordillera Huayhuash,Cordillera Huayhuash,Cordillera Huayhuash,southAmerica,hard
+13111,Cordillera de Vilcanota,Cordillera Vilcanota,Cordillera Vilcanota,southAmerica,hard
+13041,Cordillera de Apolobamba,Cordillera Apolobamba,Cordillera Apolobamba,southAmerica,hard
+11249,Cordillera de Lípez,Cordillera de Lipez,Cordillera de Lípez,southAmerica,hard
+12561,Cordillera de la Costa (Chile),Chilean Coastal Range,Chilské pobřežní pohoří,southAmerica,hard
+14159,Sierra de la Macarena,Serrania de la Macarena,Serranía de la Macarena,southAmerica,hard
+11857,Serra Geral (Serra do Mar),Serra Geral,Serra Geral,southAmerica,hard
+11841,Serra da Canastra,Serra da Canastra,Serra da Canastra,southAmerica,hard
+11850,Serra do Caparaó,Serra do Caparao,Serra do Caparaó,southAmerica,hard
+12189,Great Dividing Range,Great Dividing Range,Velké předělové pohoří,oceania,easy
+12192,Australian Alps,Australian Alps,Australské Alpy,oceania,easy
+11178,Blue Mountains (Australia),Blue Mountains,Modré hory,oceania,easy
+12193,Southern Alps (New Zealand),Southern Alps,Jižní Alpy,oceania,easy
+11208,Central Range (Papua New Guinea),Central Range New Guinea,Centrální pohoří Nové Guineje,oceania,easy
+11943,Snowy Mountains,Snowy Mountains,Sněžné hory,oceania,easy
+12616,MacDonnell Ranges,MacDonnell Ranges,MacDonnellovo pohoří,oceania,medium
+11336,Flinders Range,Flinders Ranges,Flindersovo pohoří,oceania,medium
+14514,Grampians (Australia),Grampians,Grampiany (Austrálie),oceania,medium
+11697,Owen Stanley Range,Owen Stanley Range,Pohoří Owena Stanleyho,oceania,medium
+11717,Maoke Mountains,Maoke Mountains,Maoke,oceania,medium
+13166,Kaikoura Ranges,Kaikoura Ranges,Kaikoura,oceania,medium
+12510,West Coast Range (Tasmania),West Coast Range Tasmania,Západní pohoří Tasmánie,oceania,medium
+15190,Hamersley Range,Hamersley Range,Hamersleyovo pohoří,oceania,hard
+15189,Stirling Range (Western Australia),Stirling Range,Stirlingovo pohoří,oceania,hard
+12628,Mount Lofty Ranges,Darling Range,Mount Lofty,oceania,hard
+11173,Bismarck Range,Bismarck Range,Bismarckovo pohoří,oceania,hard
+11333,Finisterre Range,Finisterre Range,Finisterre,oceania,hard
+11982,Tararua Range,Tararua Range,Tararua,oceania,hard
+11780,Ruahine Range,Ruahine Range,Ruahine,oceania,hard

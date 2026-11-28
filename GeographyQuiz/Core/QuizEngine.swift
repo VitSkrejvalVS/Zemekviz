@@ -40,6 +40,8 @@ struct QuizEngine: QuizQuestionSource {
     private let seas: [Sea]
     private let rivers: [River]
     private let wonders: [NaturalWonder]
+    private let usStates: [USState]
+    private let mountainRanges: [MountainRange]
     private let strategy: any QuestionStrategy
     private var random: QuizRandom
     private var pool: [QuizSubject] = []
@@ -51,13 +53,23 @@ struct QuizEngine: QuizQuestionSource {
 
     var questionLimit: Int { settings.isAllCountries ? eligible.count : settings.questionCount }
 
-    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], wonders: [NaturalWonder] = [], settings: GameSettings, seed: UInt64 = .random(in: .min ... .max),
+    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], wonders: [NaturalWonder] = [], usStates: [USState] = [], mountainRanges: [MountainRange] = [], settings: GameSettings, seed: UInt64 = .random(in: .min ... .max),
          mergeAmericanSeas: Bool = true) throws {
         guard settings.mode != .aroundWorld, GameSettings.questionCountChoices.contains(settings.questionCount),
               settings.continent?.isPlayable != false else { throw QuizError.invalidSettings }
         let eligible: [QuizSubject]
         let poolError: QuizError
-        if settings.mode == .naturalWonders {
+        if settings.mode == .mountainRanges {
+            eligible = mountainRanges.compactMap { range in
+                guard range.matches(region: settings.continent, difficulty: settings.mountainDifficulty),
+                      let region = range.mapRegion(for: settings.continent) else { return nil }
+                return .mountainRange(range, region)
+            }
+            poolError = .insufficientQuestions
+        } else if settings.mode == .usStates {
+            eligible = usStates.map(QuizSubject.usState)
+            poolError = .insufficientQuestions
+        } else if settings.mode == .naturalWonders {
             eligible = wonders.filter { settings.continent == nil || $0.continent == settings.continent }.map(QuizSubject.wonder)
             poolError = .insufficientQuestions
         } else if settings.mode == .rivers {
@@ -81,6 +93,8 @@ struct QuizEngine: QuizQuestionSource {
         self.seas = seas
         self.rivers = rivers
         self.wonders = wonders
+        self.usStates = usStates
+        self.mountainRanges = mountainRanges
         self.eligible = eligible
         self.strategy = settings.mode == .capitals ? CapitalStrategy() : FlagStrategy()
         self.random = QuizRandom(seed: seed)
@@ -105,6 +119,13 @@ struct QuizEngine: QuizQuestionSource {
         if settings.mode.isMapQuiz {
             let options: [AnswerOption]
             switch subject {
+            case .mountainRange(let range, let region):
+                options = MountainRange.selectableLayer(catalog: mountainRanges, region: region, layer: range.layer)
+                    .map { AnswerOption(id: $0.id, text: $0.nameCs) }
+            case .usState:
+                options = usStates.map { AnswerOption(id: $0.id, text: $0.nameCs) }.sorted {
+                    $0.text.compare($1.text, locale: Locale(identifier: "cs_CZ")) == .orderedAscending
+                }
             case .country(let country):
                 options = countries.filter { $0.continent == country.continent }.sorted(by: Country.localizedOrder)
                     .map { AnswerOption(id: $0.id, text: $0.nameCs) }

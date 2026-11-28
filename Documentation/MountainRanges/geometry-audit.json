@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "mountain-gmba-10001",
+    "sourceName": "European Alps",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 13,
+    "polygons": 13,
+    "valid": true,
+    "sourceAreaDegrees": 20.250685781847192,
+    "processedAreaDegrees": 20.246098460514336
+  },
+  {
+    "id": "mountain-gmba-11201",
+    "sourceName": "Carpathian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 70,
+    "polygons": 70,
+    "valid": true,
+    "sourceAreaDegrees": 14.482910888651947,
+    "processedAreaDegrees": 14.465708900730164
+  },
+  {
+    "id": "mountain-gmba-11756",
+    "sourceName": "Pyrenees",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 9,
+    "polygons": 9,
+    "valid": true,
+    "sourceAreaDegrees": 4.381279114695966,
+    "processedAreaDegrees": 4.379001992408047
+  },
+  {
+    "id": "mountain-gmba-11133",
+    "sourceName": "Apennine Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 8,
+    "polygons": 8,
+    "valid": true,
+    "sourceAreaDegrees": 8.156046004167507,
+    "processedAreaDegrees": 8.149668833561723
+  },
+  {
+    "id": "mountain-gmba-12031",
+    "sourceName": "Ural Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 138,
+    "polygons": 138,
+    "valid": true,
+    "sourceAreaDegrees": 10.632959506942315,
+    "processedAreaDegrees": 10.601599667473765
+  },
+  {
+    "id": "mountain-gmba-12686",
+    "sourceName": "Caucasus Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 42,
+    "polygons": 42,
+    "valid": true,
+    "sourceAreaDegrees": 17.18875079454518,
+    "processedAreaDegrees": 17.176217784400784
+  },
+  {
+    "id": "mountain-gmba-11820",
+    "sourceName": "Scandinavian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 313,
+    "polygons": 313,
+    "valid": true,
+    "sourceAreaDegrees": 45.40655276226914,
+    "processedAreaDegrees": 45.32999633898592
+  },
+  {
+    "id": "mountain-gmba-11300",
+    "sourceName": "Dinaric Alps",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 37,
+    "polygons": 37,
+    "valid": true,
+    "sourceAreaDegrees": 9.256221963338117,
+    "processedAreaDegrees": 9.246649371474561
+  },
+  {
+    "id": "mountain-gmba-11149",
+    "sourceName": "Balkan Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 19,
+    "polygons": 19,
+    "valid": true,
+    "sourceAreaDegrees": 2.412218512184526,
+    "processedAreaDegrees": 2.4082715221444055
+  },
+  {
+    "id": "mountain-gmba-12455",
+    "sourceName": "Sudetes",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 18,
+    "polygons": 18,
+    "valid": true,
+    "sourceAreaDegrees": 0.6959198131144986,
+    "processedAreaDegrees": 0.6940881927239281
+  },
+  {
+    "id": "mountain-gmba-12456",
+    "sourceName": "Krkono\u0161e",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 0.23204544759370793,
+    "processedAreaDegrees": 0.23160494089475656
+  },
+  {
+    "id": "mountain-gmba-15479",
+    "sourceName": "Bohemian Forest",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 17,
+    "polygons": 17,
+    "valid": true,
+    "sourceAreaDegrees": 0.46341072044013665,
+    "processedAreaDegrees": 0.46081102050545175
+  },
+  {
+    "id": "mountain-gmba-12707",
+    "sourceName": "Tatras",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.1801931824484198,
+    "processedAreaDegrees": 0.18051965212798418
+  },
+  {
+    "id": "mountain-gmba-10047",
+    "sourceName": "Dolomites",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 0.7356229194127358,
+    "processedAreaDegrees": 0.7357753216092002
+  },
+  {
+    "id": "mountain-gmba-11736",
+    "sourceName": "Pindus Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 9,
+    "polygons": 9,
+    "valid": true,
+    "sourceAreaDegrees": 5.592420615936237,
+    "processedAreaDegrees": 5.589449568031973
+  },
+  {
+    "id": "mountain-gmba-11771",
+    "sourceName": "Rhodope Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 1.928207996743958,
+    "processedAreaDegrees": 1.9259390737671245
+  },
+  {
+    "id": "mountain-gmba-11197",
+    "sourceName": "Cantabrian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 7,
+    "polygons": 7,
+    "valid": true,
+    "sourceAreaDegrees": 3.444839751776567,
+    "processedAreaDegrees": 3.442207511973455
+  },
+  {
+    "id": "mountain-gmba-12229",
+    "sourceName": "Sierra Nevada (Spain)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.22975077590044365,
+    "processedAreaDegrees": 0.2295738699128157
+  },
+  {
+    "id": "mountain-gmba-11448",
+    "sourceName": "Jura Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 10,
+    "polygons": 10,
+    "valid": true,
+    "sourceAreaDegrees": 1.0154968972205847,
+    "processedAreaDegrees": 1.0128430774979518
+  },
+  {
+    "id": "mountain-gmba-11776",
+    "sourceName": "Rila",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.34304428846415513,
+    "processedAreaDegrees": 0.3430839262330336
+  },
+  {
+    "id": "mountain-gmba-11740",
+    "sourceName": "Pirin",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.17514680992868728,
+    "processedAreaDegrees": 0.1749000450063874
+  },
+  {
+    "id": "mountain-gmba-12258",
+    "sourceName": "Sierra Morena",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 48,
+    "polygons": 48,
+    "valid": true,
+    "sourceAreaDegrees": 0.7432740454285319,
+    "processedAreaDegrees": 0.7384386082676959
+  },
+  {
+    "id": "mountain-gmba-15359",
+    "sourceName": "High Tauern",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.5159343492629467,
+    "processedAreaDegrees": 0.516281046896762
+  },
+  {
+    "id": "mountain-gmba-14900",
+    "sourceName": "Western Beskids",
+    "sourceFeature": "Geographically-defined sub-range",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 0.8224254573400022,
+    "processedAreaDegrees": 0.8205859768879846
+  },
+  {
+    "id": "mountain-gmba-12964",
+    "sourceName": "Velebit",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.2633978941106518,
+    "processedAreaDegrees": 0.2633856190023854
+  },
+  {
+    "id": "mountain-gmba-12458",
+    "sourceName": "Ore Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 7,
+    "polygons": 7,
+    "valid": true,
+    "sourceAreaDegrees": 0.14885658556204678,
+    "processedAreaDegrees": 0.14808065949990898
+  },
+  {
+    "id": "mountain-gmba-20218",
+    "sourceName": "Moravskoslezske Beskydy",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.1096865267905603,
+    "processedAreaDegrees": 0.10967421876729767
+  },
+  {
+    "id": "mountain-gmba-12988",
+    "sourceName": "Eastern Sudetes",
+    "sourceFeature": "Geographically-defined sub-range",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.30268011300164843,
+    "processedAreaDegrees": 0.30256172522567687
+  },
+  {
+    "id": "mountain-gmba-12987",
+    "sourceName": "Central Sudetes",
+    "sourceFeature": "Geographically-defined sub-range",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 0.13470864801041715,
+    "processedAreaDegrees": 0.1337537948010428
+  },
+  {
+    "id": "mountain-gmba-12969",
+    "sourceName": "Harz",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 0.10839425299283058,
+    "processedAreaDegrees": 0.10826744626271137
+  },
+  {
+    "id": "mountain-gmba-11175",
+    "sourceName": "Black Forest",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 0.5247613671781255,
+    "processedAreaDegrees": 0.5243175297398042
+  },
+  {
+    "id": "mountain-gmba-12042",
+    "sourceName": "Vosges Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.4681362155018835,
+    "processedAreaDegrees": 0.4670382622085642
+  },
+  {
+    "id": "mountain-gmba-11608",
+    "sourceName": "Massif Central",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 35,
+    "polygons": 35,
+    "valid": true,
+    "sourceAreaDegrees": 3.0216781171124967,
+    "processedAreaDegrees": 3.0130362243973376
+  },
+  {
+    "id": "mountain-gmba-15484",
+    "sourceName": "C\u00e9vennes",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 0.5343727698625275,
+    "processedAreaDegrees": 0.5335770858120077
+  },
+  {
+    "id": "mountain-gmba-11729",
+    "sourceName": "Pennines",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 15,
+    "polygons": 15,
+    "valid": true,
+    "sourceAreaDegrees": 0.5335527753882054,
+    "processedAreaDegrees": 0.5319475314140596
+  },
+  {
+    "id": "mountain-gmba-11360",
+    "sourceName": "Grampian Mountains (UK)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 17,
+    "polygons": 17,
+    "valid": true,
+    "sourceAreaDegrees": 2.1374843754368245,
+    "processedAreaDegrees": 2.1340227025191814
+  },
+  {
+    "id": "mountain-gmba-19059",
+    "sourceName": "Scottish Highlands",
+    "sourceFeature": "Miscellaneous physical or political Feature",
+    "sourcePolygons": 36,
+    "polygons": 36,
+    "valid": true,
+    "sourceAreaDegrees": 4.143835691587578,
+    "processedAreaDegrees": 4.134848698890799
+  },
+  {
+    "id": "mountain-gmba-12907",
+    "sourceName": "Prokletije",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.46608275955727624,
+    "processedAreaDegrees": 0.4660437647235542
+  },
+  {
+    "id": "mountain-gmba-14920",
+    "sourceName": "Lesser Fatra",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.1450321181367674,
+    "processedAreaDegrees": 0.14466291442691792
+  },
+  {
+    "id": "mountain-gmba-12991",
+    "sourceName": "Greater Fatra",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.09754792430281435,
+    "processedAreaDegrees": 0.09753843186943023
+  },
+  {
+    "id": "mountain-gmba-11400",
+    "sourceName": "Himalaya",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 31,
+    "polygons": 31,
+    "valid": true,
+    "sourceAreaDegrees": 52.28272101835807,
+    "processedAreaDegrees": 52.27180491802129
+  },
+  {
+    "id": "mountain-gmba-11464",
+    "sourceName": "Karakoram",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 7.3993465349189265,
+    "processedAreaDegrees": 7.400094203141837
+  },
+  {
+    "id": "mountain-gmba-11401",
+    "sourceName": "Hindu Kush",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 112,
+    "polygons": 112,
+    "valid": true,
+    "sourceAreaDegrees": 30.388976158454387,
+    "processedAreaDegrees": 30.37036884759599
+  },
+  {
+    "id": "mountain-gmba-11703",
+    "sourceName": "Pamir Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 9.715081412462967,
+    "processedAreaDegrees": 9.714081456486054
+  },
+  {
+    "id": "mountain-gmba-12174",
+    "sourceName": "Tian Shan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 185,
+    "polygons": 185,
+    "valid": true,
+    "sourceAreaDegrees": 61.065891981306244,
+    "processedAreaDegrees": 61.014649597853435
+  },
+  {
+    "id": "mountain-gmba-11123",
+    "sourceName": "Altai Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 231,
+    "polygons": 231,
+    "valid": true,
+    "sourceAreaDegrees": 36.98059448006028,
+    "processedAreaDegrees": 36.940647400041385
+  },
+  {
+    "id": "mountain-gmba-12094",
+    "sourceName": "Zagros Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 157,
+    "polygons": 157,
+    "valid": true,
+    "sourceAreaDegrees": 26.431402149242526,
+    "processedAreaDegrees": 26.398217573497117
+  },
+  {
+    "id": "mountain-gmba-12052",
+    "sourceName": "Western Ghats",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 86,
+    "polygons": 86,
+    "valid": true,
+    "sourceAreaDegrees": 4.361320208275239,
+    "processedAreaDegrees": 4.348667682883709
+  },
+  {
+    "id": "mountain-gmba-11312",
+    "sourceName": "Eastern Ghats",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 181,
+    "polygons": 181,
+    "valid": true,
+    "sourceAreaDegrees": 5.956316167575203,
+    "processedAreaDegrees": 5.9352545350872825
+  },
+  {
+    "id": "mountain-gmba-11435",
+    "sourceName": "Japanese Alps",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 2.2922697831892793,
+    "processedAreaDegrees": 2.2912472726578126
+  },
+  {
+    "id": "mountain-gmba-12011",
+    "sourceName": "Annamite Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 105,
+    "polygons": 105,
+    "valid": true,
+    "sourceAreaDegrees": 9.800857668839893,
+    "processedAreaDegrees": 9.783629867249294
+  },
+  {
+    "id": "mountain-gmba-11154",
+    "sourceName": "Barisan Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 38,
+    "polygons": 38,
+    "valid": true,
+    "sourceAreaDegrees": 9.75694827500915,
+    "processedAreaDegrees": 9.747976147592402
+  },
+  {
+    "id": "mountain-gmba-12162",
+    "sourceName": "Transhimalaya",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 29,
+    "polygons": 29,
+    "valid": true,
+    "sourceAreaDegrees": 38.75535722481495,
+    "processedAreaDegrees": 38.73311623733311
+  },
+  {
+    "id": "mountain-gmba-12823",
+    "sourceName": "Hindu Raj",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.7947046527602877,
+    "processedAreaDegrees": 0.7943767572057281
+  },
+  {
+    "id": "mountain-gmba-11558",
+    "sourceName": "Kunlun Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 131,
+    "polygons": 131,
+    "valid": true,
+    "sourceAreaDegrees": 28.037234403306357,
+    "processedAreaDegrees": 28.0090506512187
+  },
+  {
+    "id": "mountain-gmba-12188",
+    "sourceName": "Qilian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 33,
+    "polygons": 33,
+    "valid": true,
+    "sourceAreaDegrees": 15.281063413376396,
+    "processedAreaDegrees": 15.26894812232235
+  },
+  {
+    "id": "mountain-gmba-11116",
+    "sourceName": "Alborz Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 11,
+    "polygons": 11,
+    "valid": true,
+    "sourceAreaDegrees": 7.388491925711353,
+    "processedAreaDegrees": 7.3834301803417945
+  },
+  {
+    "id": "mountain-gmba-11536",
+    "sourceName": "Kopet Dagh",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 24,
+    "polygons": 24,
+    "valid": true,
+    "sourceAreaDegrees": 2.9900204752459794,
+    "processedAreaDegrees": 2.984333638548196
+  },
+  {
+    "id": "mountain-gmba-12111",
+    "sourceName": "Taurus Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 21,
+    "polygons": 21,
+    "valid": true,
+    "sourceAreaDegrees": 12.034328907657123,
+    "processedAreaDegrees": 12.023732386539654
+  },
+  {
+    "id": "mountain-gmba-11562",
+    "sourceName": "Pontic Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 15,
+    "polygons": 15,
+    "valid": true,
+    "sourceAreaDegrees": 13.300438429105398,
+    "processedAreaDegrees": 13.293373163374268
+  },
+  {
+    "id": "mountain-gmba-11438",
+    "sourceName": "Jebel Liban",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.5158954543663591,
+    "processedAreaDegrees": 0.5158147621260796
+  },
+  {
+    "id": "mountain-gmba-11437",
+    "sourceName": "Anti-Lebanon Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 7,
+    "polygons": 7,
+    "valid": true,
+    "sourceAreaDegrees": 0.5294485254246531,
+    "processedAreaDegrees": 0.52894977898355
+  },
+  {
+    "id": "mountain-gmba-11136",
+    "sourceName": "Arakan Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 63,
+    "polygons": 63,
+    "valid": true,
+    "sourceAreaDegrees": 17.04215132059204,
+    "processedAreaDegrees": 17.03180560208046
+  },
+  {
+    "id": "mountain-gmba-12238",
+    "sourceName": "Greater Khingan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 467,
+    "polygons": 467,
+    "valid": true,
+    "sourceAreaDegrees": 12.542205775931912,
+    "processedAreaDegrees": 12.487575233616875
+  },
+  {
+    "id": "mountain-gmba-12074",
+    "sourceName": "Lesser Khingan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 33,
+    "polygons": 33,
+    "valid": true,
+    "sourceAreaDegrees": 1.9878424735846587,
+    "processedAreaDegrees": 1.9826430871263465
+  },
+  {
+    "id": "mountain-gmba-11227",
+    "sourceName": "Central Mountain Range (Taiwan)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 1.2272121955928517,
+    "processedAreaDegrees": 1.226474516541582
+  },
+  {
+    "id": "mountain-gmba-11962",
+    "sourceName": "Suleiman Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 74,
+    "polygons": 74,
+    "valid": true,
+    "sourceAreaDegrees": 4.083621443985078,
+    "processedAreaDegrees": 4.075633448309849
+  },
+  {
+    "id": "mountain-gmba-11391",
+    "sourceName": "Hijaz Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 109,
+    "polygons": 109,
+    "valid": true,
+    "sourceAreaDegrees": 3.1978823892260118,
+    "processedAreaDegrees": 3.1875337256829743
+  },
+  {
+    "id": "mountain-gmba-12227",
+    "sourceName": "Sayan Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 90,
+    "polygons": 90,
+    "valid": true,
+    "sourceAreaDegrees": 34.66099248902735,
+    "processedAreaDegrees": 34.63553271683241
+  },
+  {
+    "id": "mountain-gmba-13954",
+    "sourceName": "Yablonoi Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 106,
+    "polygons": 106,
+    "valid": true,
+    "sourceAreaDegrees": 2.8833437063826794,
+    "processedAreaDegrees": 2.8670075238060404
+  },
+  {
+    "id": "mountain-gmba-11957",
+    "sourceName": "Stanovoy Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 74,
+    "polygons": 74,
+    "valid": true,
+    "sourceAreaDegrees": 14.918414630651636,
+    "processedAreaDegrees": 14.897283056113626
+  },
+  {
+    "id": "mountain-gmba-11481",
+    "sourceName": "Chersky Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 136,
+    "polygons": 136,
+    "valid": true,
+    "sourceAreaDegrees": 47.597302103822145,
+    "processedAreaDegrees": 47.53364027269176
+  },
+  {
+    "id": "mountain-gmba-12036",
+    "sourceName": "Verkhoyansk Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 147,
+    "polygons": 147,
+    "valid": true,
+    "sourceAreaDegrees": 62.00812058040758,
+    "processedAreaDegrees": 61.95621043902482
+  },
+  {
+    "id": "mountain-gmba-11475",
+    "sourceName": "Sikhote-Alin",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 95,
+    "polygons": 95,
+    "valid": true,
+    "sourceAreaDegrees": 20.04059164631903,
+    "processedAreaDegrees": 20.013314957261183
+  },
+  {
+    "id": "mountain-gmba-11486",
+    "sourceName": "Dzhugdzhur Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 45,
+    "polygons": 45,
+    "valid": true,
+    "sourceAreaDegrees": 12.638352200934332,
+    "processedAreaDegrees": 12.621541105453787
+  },
+  {
+    "id": "mountain-gmba-11506",
+    "sourceName": "Suntar-Khayata Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 12,
+    "polygons": 12,
+    "valid": true,
+    "sourceAreaDegrees": 14.271765879651495,
+    "processedAreaDegrees": 14.262874571131638
+  },
+  {
+    "id": "mountain-gmba-11762",
+    "sourceName": "Qin Ling",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 55,
+    "polygons": 55,
+    "valid": true,
+    "sourceAreaDegrees": 13.985586533597997,
+    "processedAreaDegrees": 13.974245185924334
+  },
+  {
+    "id": "mountain-gmba-11277",
+    "sourceName": "Daba Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 17,
+    "polygons": 17,
+    "valid": true,
+    "sourceAreaDegrees": 9.917997914715109,
+    "processedAreaDegrees": 9.914541133350074
+  },
+  {
+    "id": "mountain-gmba-11289",
+    "sourceName": "Daxue Shan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 4.769871031607371,
+    "processedAreaDegrees": 4.7701381807142615
+  },
+  {
+    "id": "mountain-gmba-11394",
+    "sourceName": "Hengduan Shan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 35.92499764890408,
+    "processedAreaDegrees": 35.92135208135695
+  },
+  {
+    "id": "mountain-gmba-11140",
+    "sourceName": "Asir Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 66,
+    "polygons": 66,
+    "valid": true,
+    "sourceAreaDegrees": 3.6519305277503427,
+    "processedAreaDegrees": 3.6452259804813
+  },
+  {
+    "id": "mountain-gmba-11979",
+    "sourceName": "Tanggula Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 50,
+    "polygons": 50,
+    "valid": true,
+    "sourceAreaDegrees": 3.923708880492676,
+    "processedAreaDegrees": 3.914753695951339
+  },
+  {
+    "id": "mountain-gmba-11765",
+    "sourceName": "Qionglai Shan",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 5.044452830018004,
+    "processedAreaDegrees": 5.043719584756012
+  },
+  {
+    "id": "mountain-gmba-10076",
+    "sourceName": "Atlas Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 357,
+    "polygons": 357,
+    "valid": true,
+    "sourceAreaDegrees": 18.718079527334524,
+    "processedAreaDegrees": 18.676578984326706
+  },
+  {
+    "id": "mountain-gmba-11306",
+    "sourceName": "Drakensberg",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 86,
+    "polygons": 86,
+    "valid": true,
+    "sourceAreaDegrees": 7.690966846866941,
+    "processedAreaDegrees": 7.677165211722473
+  },
+  {
+    "id": "mountain-gmba-11785",
+    "sourceName": "Ruwenzori",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.2776383208989739,
+    "processedAreaDegrees": 0.2771109705310062
+  },
+  {
+    "id": "mountain-gmba-11328",
+    "sourceName": "Ethiopian Highlands",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 323,
+    "polygons": 323,
+    "valid": true,
+    "sourceAreaDegrees": 30.806072771027623,
+    "processedAreaDegrees": 30.76089390264562
+  },
+  {
+    "id": "mountain-gmba-12166",
+    "sourceName": "Cape Fold Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 48,
+    "polygons": 48,
+    "valid": true,
+    "sourceAreaDegrees": 4.80459407529567,
+    "processedAreaDegrees": 4.795190333259246
+  },
+  {
+    "id": "mountain-gmba-12703",
+    "sourceName": "Virunga Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 0.12911457590612782,
+    "processedAreaDegrees": 0.12922252279018376
+  },
+  {
+    "id": "mountain-gmba-11996",
+    "sourceName": "Tibesti",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 93,
+    "polygons": 93,
+    "valid": true,
+    "sourceAreaDegrees": 2.9140656070796025,
+    "processedAreaDegrees": 2.9077529373834934
+  },
+  {
+    "id": "mountain-gmba-19263",
+    "sourceName": "Cameroon Highlands",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 171,
+    "polygons": 171,
+    "valid": true,
+    "sourceAreaDegrees": 6.222829833254307,
+    "processedAreaDegrees": 6.207040363904854
+  },
+  {
+    "id": "mountain-gmba-11399",
+    "sourceName": "High Atlas Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 31,
+    "polygons": 31,
+    "valid": true,
+    "sourceAreaDegrees": 4.40676748250655,
+    "processedAreaDegrees": 4.401842709706822
+  },
+  {
+    "id": "mountain-gmba-11625",
+    "sourceName": "Middle Atlas",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 33,
+    "polygons": 33,
+    "valid": true,
+    "sourceAreaDegrees": 1.7643845271210552,
+    "processedAreaDegrees": 1.761779929491112
+  },
+  {
+    "id": "mountain-gmba-11131",
+    "sourceName": "Anti-Atlas Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 40,
+    "polygons": 40,
+    "valid": true,
+    "sourceAreaDegrees": 3.4982355712382973,
+    "processedAreaDegrees": 3.490637641718259
+  },
+  {
+    "id": "mountain-gmba-11775",
+    "sourceName": "Rif",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 28,
+    "polygons": 28,
+    "valid": true,
+    "sourceAreaDegrees": 2.121471677887926,
+    "processedAreaDegrees": 2.1173707370901784
+  },
+  {
+    "id": "mountain-gmba-12149",
+    "sourceName": "Eastern Arc Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 66,
+    "polygons": 66,
+    "valid": true,
+    "sourceAreaDegrees": 2.941444042976797,
+    "processedAreaDegrees": 2.9339899208323557
+  },
+  {
+    "id": "mountain-gmba-11406",
+    "sourceName": "Hoggar Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 159,
+    "polygons": 159,
+    "valid": true,
+    "sourceAreaDegrees": 1.7634355519374136,
+    "processedAreaDegrees": 1.7550460737355988
+  },
+  {
+    "id": "mountain-gmba-11107",
+    "sourceName": "A\u00efr Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 36,
+    "polygons": 36,
+    "valid": true,
+    "sourceAreaDegrees": 0.6019804874531518,
+    "processedAreaDegrees": 0.6000169300799055
+  },
+  {
+    "id": "mountain-gmba-14069",
+    "sourceName": "Ennedi Massif",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 14,
+    "polygons": 14,
+    "valid": true,
+    "sourceAreaDegrees": 0.031317642600094245,
+    "processedAreaDegrees": 0.030537336442673427
+  },
+  {
+    "id": "mountain-gmba-12397",
+    "sourceName": "Marrah Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 29,
+    "polygons": 29,
+    "valid": true,
+    "sourceAreaDegrees": 0.42935803239922843,
+    "processedAreaDegrees": 0.42816447739866115
+  },
+  {
+    "id": "mountain-gmba-12398",
+    "sourceName": "Mitumba Mountains (South)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 26,
+    "polygons": 26,
+    "valid": true,
+    "sourceAreaDegrees": 0.49326848477139484,
+    "processedAreaDegrees": 0.4913770603153557
+  },
+  {
+    "id": "mountain-gmba-12025",
+    "sourceName": "Udzungwa",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 18,
+    "polygons": 18,
+    "valid": true,
+    "sourceAreaDegrees": 0.9967024469233997,
+    "processedAreaDegrees": 0.995155152599012
+  },
+  {
+    "id": "mountain-gmba-12116",
+    "sourceName": "Semien Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 5,
+    "polygons": 5,
+    "valid": true,
+    "sourceAreaDegrees": 1.561217200176409,
+    "processedAreaDegrees": 1.5588976419475085
+  },
+  {
+    "id": "mountain-gmba-12105",
+    "sourceName": "Rocky Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 271,
+    "polygons": 271,
+    "valid": true,
+    "sourceAreaDegrees": 69.58743392385966,
+    "processedAreaDegrees": 69.53733528617124
+  },
+  {
+    "id": "mountain-gmba-11134",
+    "sourceName": "Appalachian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 375,
+    "polygons": 375,
+    "valid": true,
+    "sourceAreaDegrees": 13.913279831674462,
+    "processedAreaDegrees": 13.867209825465565
+  },
+  {
+    "id": "mountain-gmba-11202",
+    "sourceName": "Cascade Range (North America)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 21,
+    "polygons": 21,
+    "valid": true,
+    "sourceAreaDegrees": 13.317622020473243,
+    "processedAreaDegrees": 13.310367771454905
+  },
+  {
+    "id": "mountain-gmba-11928",
+    "sourceName": "Sierra Nevada (USA)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 15,
+    "polygons": 15,
+    "valid": true,
+    "sourceAreaDegrees": 6.363533993957052,
+    "processedAreaDegrees": 6.359917136474321
+  },
+  {
+    "id": "mountain-gmba-11924",
+    "sourceName": "Sierra Madre Occidental",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 161,
+    "polygons": 161,
+    "valid": true,
+    "sourceAreaDegrees": 21.356343091824662,
+    "processedAreaDegrees": 21.333342517960453
+  },
+  {
+    "id": "mountain-gmba-11925",
+    "sourceName": "Sierra Madre Oriental",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 153,
+    "polygons": 153,
+    "valid": true,
+    "sourceAreaDegrees": 10.94282425174486,
+    "processedAreaDegrees": 10.92125745106338
+  },
+  {
+    "id": "mountain-gmba-11113",
+    "sourceName": "Alaska Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 24,
+    "polygons": 24,
+    "valid": true,
+    "sourceAreaDegrees": 13.88525611401163,
+    "processedAreaDegrees": 13.871002989412712
+  },
+  {
+    "id": "mountain-gmba-11234",
+    "sourceName": "Coast Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 95,
+    "polygons": 95,
+    "valid": true,
+    "sourceAreaDegrees": 37.79567004234467,
+    "processedAreaDegrees": 37.774355372971456
+  },
+  {
+    "id": "mountain-gmba-11191",
+    "sourceName": "Brooks Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 165,
+    "polygons": 165,
+    "valid": true,
+    "sourceAreaDegrees": 34.64607733868838,
+    "processedAreaDegrees": 34.59299889152173
+  },
+  {
+    "id": "mountain-gmba-12218",
+    "sourceName": "American Cordillera (North America)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3275,
+    "polygons": 3275,
+    "valid": true,
+    "sourceAreaDegrees": 497.12770005134297,
+    "processedAreaDegrees": 496.54125979661484
+  },
+  {
+    "id": "mountain-gmba-11789",
+    "sourceName": "Saint Elias Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 16,
+    "polygons": 16,
+    "valid": true,
+    "sourceAreaDegrees": 10.40835285288087,
+    "processedAreaDegrees": 10.404979714292558
+  },
+  {
+    "id": "mountain-gmba-11591",
+    "sourceName": "Mackenzie Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 89,
+    "polygons": 89,
+    "valid": true,
+    "sourceAreaDegrees": 39.49831893601136,
+    "processedAreaDegrees": 39.475380226798045
+  },
+  {
+    "id": "mountain-gmba-11922",
+    "sourceName": "Sierra Madre del Sur",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 14,
+    "polygons": 14,
+    "valid": true,
+    "sourceAreaDegrees": 12.521196739621642,
+    "processedAreaDegrees": 12.514783216024602
+  },
+  {
+    "id": "mountain-gmba-11316",
+    "sourceName": "Trans-Mexican Volcanic Belt",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 140,
+    "polygons": 140,
+    "valid": true,
+    "sourceAreaDegrees": 10.1695547589016,
+    "processedAreaDegrees": 10.154660198559009
+  },
+  {
+    "id": "mountain-gmba-11223",
+    "sourceName": "Chugach Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 11,
+    "polygons": 11,
+    "valid": true,
+    "sourceAreaDegrees": 6.939950887188104,
+    "processedAreaDegrees": 6.931454180062612
+  },
+  {
+    "id": "mountain-gmba-11118",
+    "sourceName": "Aleutian Ranges",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 93,
+    "polygons": 93,
+    "valid": true,
+    "sourceAreaDegrees": 9.545150026076351,
+    "processedAreaDegrees": 9.526172356681858
+  },
+  {
+    "id": "mountain-gmba-12550",
+    "sourceName": "Laurentian Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 139,
+    "polygons": 139,
+    "valid": true,
+    "sourceAreaDegrees": 3.9208071709761825,
+    "processedAreaDegrees": 3.904635727370115
+  },
+  {
+    "id": "mountain-gmba-12198",
+    "sourceName": "Sierra Madre de Chiapas",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 27,
+    "polygons": 27,
+    "valid": true,
+    "sourceAreaDegrees": 4.195989100657122,
+    "processedAreaDegrees": 4.191315319989095
+  },
+  {
+    "id": "mountain-gmba-12560",
+    "sourceName": "Ouachita Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 15,
+    "polygons": 15,
+    "valid": true,
+    "sourceAreaDegrees": 0.2177895004903951,
+    "processedAreaDegrees": 0.21575620582555435
+  },
+  {
+    "id": "mountain-gmba-16920",
+    "sourceName": "Ozark Plateau",
+    "sourceFeature": "Highland or plateau",
+    "sourcePolygons": 9,
+    "polygons": 9,
+    "valid": true,
+    "sourceAreaDegrees": 0.16481959754268272,
+    "processedAreaDegrees": 0.163498131735725
+  },
+  {
+    "id": "mountain-gmba-11174",
+    "sourceName": "Bitterroot Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 7,
+    "polygons": 7,
+    "valid": true,
+    "sourceAreaDegrees": 3.5146038176080245,
+    "processedAreaDegrees": 3.5139813451182698
+  },
+  {
+    "id": "mountain-gmba-11818",
+    "sourceName": "Sawatch Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.9182158101766047,
+    "processedAreaDegrees": 0.9180682174605094
+  },
+  {
+    "id": "mountain-gmba-11800",
+    "sourceName": "San Juan Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 12,
+    "polygons": 12,
+    "valid": true,
+    "sourceAreaDegrees": 2.974237653666297,
+    "processedAreaDegrees": 2.9701367721751333
+  },
+  {
+    "id": "mountain-gmba-12048",
+    "sourceName": "Wasatch Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 1.4561773535790625,
+    "processedAreaDegrees": 1.455713949541096
+  },
+  {
+    "id": "mountain-gmba-11688",
+    "sourceName": "Olympic Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 1.008882049824395,
+    "processedAreaDegrees": 1.0072069188020267
+  },
+  {
+    "id": "mountain-gmba-12552",
+    "sourceName": "Adirondack Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 23,
+    "polygons": 23,
+    "valid": true,
+    "sourceAreaDegrees": 0.7191103383320727,
+    "processedAreaDegrees": 0.7159474728870466
+  },
+  {
+    "id": "mountain-gmba-12337",
+    "sourceName": "Allegheny Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 24,
+    "polygons": 24,
+    "valid": true,
+    "sourceAreaDegrees": 1.3520675516216676,
+    "processedAreaDegrees": 1.3469221300785739
+  },
+  {
+    "id": "mountain-gmba-12332",
+    "sourceName": "Green Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 8,
+    "polygons": 8,
+    "valid": true,
+    "sourceAreaDegrees": 0.8775901514897954,
+    "processedAreaDegrees": 0.8750667926745058
+  },
+  {
+    "id": "mountain-gmba-12331",
+    "sourceName": "White Mountains (New Hampshire)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 0.7093389943109154,
+    "processedAreaDegrees": 0.7076867277207937
+  },
+  {
+    "id": "mountain-gmba-12340",
+    "sourceName": "Blue Ridge Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 32,
+    "polygons": 32,
+    "valid": true,
+    "sourceAreaDegrees": 3.2313256890844477,
+    "processedAreaDegrees": 3.2259043793041187
+  },
+  {
+    "id": "mountain-gmba-12120",
+    "sourceName": "Andes",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 467,
+    "polygons": 467,
+    "valid": true,
+    "sourceAreaDegrees": 177.76663940868096,
+    "processedAreaDegrees": 177.63711168143192
+  },
+  {
+    "id": "mountain-gmba-12146",
+    "sourceName": "Brazilian Highlands",
+    "sourceFeature": "Highland or plateau",
+    "sourcePolygons": 1150,
+    "polygons": 1150,
+    "valid": true,
+    "sourceAreaDegrees": 29.173083470301687,
+    "processedAreaDegrees": 29.060936429272637
+  },
+  {
+    "id": "mountain-gmba-12143",
+    "sourceName": "Guiana Highlands",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 358,
+    "polygons": 358,
+    "valid": true,
+    "sourceAreaDegrees": 14.112784212565535,
+    "processedAreaDegrees": 14.069529505836972
+  },
+  {
+    "id": "mountain-gmba-13064",
+    "sourceName": "Patagonian Andes",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 187,
+    "polygons": 187,
+    "valid": true,
+    "sourceAreaDegrees": 35.58606717620007,
+    "processedAreaDegrees": 35.54775369046449
+  },
+  {
+    "id": "mountain-gmba-11853",
+    "sourceName": "Serra do Mar",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 83,
+    "polygons": 83,
+    "valid": true,
+    "sourceAreaDegrees": 6.829398043046903,
+    "processedAreaDegrees": 6.8125952523444
+  },
+  {
+    "id": "mountain-gmba-11844",
+    "sourceName": "Mantiqueira Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 79,
+    "polygons": 79,
+    "valid": true,
+    "sourceAreaDegrees": 4.784277071625349,
+    "processedAreaDegrees": 4.773577356430292
+  },
+  {
+    "id": "mountain-gmba-12893",
+    "sourceName": "Sierras Pampeanas",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 70,
+    "polygons": 70,
+    "valid": true,
+    "sourceAreaDegrees": 6.707732667036188,
+    "processedAreaDegrees": 6.6961076566133215
+  },
+  {
+    "id": "mountain-gmba-12727",
+    "sourceName": "Cordillera Blanca (Peru)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.5280603196106968,
+    "processedAreaDegrees": 0.5278716737643281
+  },
+  {
+    "id": "mountain-gmba-12575",
+    "sourceName": "Cordillera Negra (Peru)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 6,
+    "polygons": 6,
+    "valid": true,
+    "sourceAreaDegrees": 1.412165768347531,
+    "processedAreaDegrees": 1.411355115324759
+  },
+  {
+    "id": "mountain-gmba-12437",
+    "sourceName": "Cordillera Real (Bolivia)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 1.5078278608297713,
+    "processedAreaDegrees": 1.5067308820057774
+  },
+  {
+    "id": "mountain-gmba-11258",
+    "sourceName": "Cordillera de M\u00e9rida",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 2.746380137083982,
+    "processedAreaDegrees": 2.7450133900266818
+  },
+  {
+    "id": "mountain-gmba-11929",
+    "sourceName": "Sierra Nevada de Santa Marta",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 1.0434668733585182,
+    "processedAreaDegrees": 1.042153189150199
+  },
+  {
+    "id": "mountain-gmba-11907",
+    "sourceName": "Sierra de Perij\u00e1",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.9536275347547285,
+    "processedAreaDegrees": 0.953058091470379
+  },
+  {
+    "id": "mountain-gmba-11842",
+    "sourceName": "Serra do Espinha\u00e7o",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 172,
+    "polygons": 172,
+    "valid": true,
+    "sourceAreaDegrees": 4.82239287942748,
+    "processedAreaDegrees": 4.80481521152203
+  },
+  {
+    "id": "mountain-gmba-13052",
+    "sourceName": "Serra dos \u00d3rg\u00e3os",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 21,
+    "polygons": 21,
+    "valid": true,
+    "sourceAreaDegrees": 1.299326691718251,
+    "processedAreaDegrees": 1.2959141927792077
+  },
+  {
+    "id": "mountain-gmba-12574",
+    "sourceName": "Cordillera Darwin",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 10,
+    "polygons": 10,
+    "valid": true,
+    "sourceAreaDegrees": 1.2422171032798324,
+    "processedAreaDegrees": 1.2403716661074697
+  },
+  {
+    "id": "mountain-gmba-12728",
+    "sourceName": "Cordillera Huayhuash",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.08510908187782865,
+    "processedAreaDegrees": 0.08472705936622835
+  },
+  {
+    "id": "mountain-gmba-13111",
+    "sourceName": "Cordillera de Vilcanota",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.7976122290935693,
+    "processedAreaDegrees": 0.7971875009301159
+  },
+  {
+    "id": "mountain-gmba-13041",
+    "sourceName": "Cordillera de Apolobamba",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 0.8854979459841208,
+    "processedAreaDegrees": 0.8851007951572469
+  },
+  {
+    "id": "mountain-gmba-11249",
+    "sourceName": "Cordillera de L\u00edpez",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 8,
+    "polygons": 8,
+    "valid": true,
+    "sourceAreaDegrees": 1.2421236256826396,
+    "processedAreaDegrees": 1.240868288935254
+  },
+  {
+    "id": "mountain-gmba-12561",
+    "sourceName": "Cordillera de la Costa (Chile)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 221,
+    "polygons": 221,
+    "valid": true,
+    "sourceAreaDegrees": 12.41528583411991,
+    "processedAreaDegrees": 12.390572987076691
+  },
+  {
+    "id": "mountain-gmba-14159",
+    "sourceName": "Sierra de la Macarena",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 0.1786903580727048,
+    "processedAreaDegrees": 0.17813366607135753
+  },
+  {
+    "id": "mountain-gmba-11857",
+    "sourceName": "Serra Geral (Serra do Mar)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 27,
+    "polygons": 27,
+    "valid": true,
+    "sourceAreaDegrees": 3.3953711222623624,
+    "processedAreaDegrees": 3.3848813351081013
+  },
+  {
+    "id": "mountain-gmba-11841",
+    "sourceName": "Serra da Canastra",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 23,
+    "polygons": 23,
+    "valid": true,
+    "sourceAreaDegrees": 0.40493500594178333,
+    "processedAreaDegrees": 0.40279344893543473
+  },
+  {
+    "id": "mountain-gmba-11850",
+    "sourceName": "Serra do Capara\u00f3",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 21,
+    "polygons": 21,
+    "valid": true,
+    "sourceAreaDegrees": 2.70751274443925,
+    "processedAreaDegrees": 2.703615223586149
+  },
+  {
+    "id": "mountain-gmba-12189",
+    "sourceName": "Great Dividing Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 327,
+    "polygons": 327,
+    "valid": true,
+    "sourceAreaDegrees": 15.434934571237248,
+    "processedAreaDegrees": 15.393934531455455
+  },
+  {
+    "id": "mountain-gmba-12192",
+    "sourceName": "Australian Alps",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 22,
+    "polygons": 22,
+    "valid": true,
+    "sourceAreaDegrees": 4.579035616793576,
+    "processedAreaDegrees": 4.572751730268618
+  },
+  {
+    "id": "mountain-gmba-11178",
+    "sourceName": "Blue Mountains (Australia)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 18,
+    "polygons": 18,
+    "valid": true,
+    "sourceAreaDegrees": 0.6350884880185156,
+    "processedAreaDegrees": 0.6334391181965053
+  },
+  {
+    "id": "mountain-gmba-12193",
+    "sourceName": "Southern Alps (New Zealand)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 11,
+    "polygons": 11,
+    "valid": true,
+    "sourceAreaDegrees": 6.237774484310949,
+    "processedAreaDegrees": 6.23444814454803
+  },
+  {
+    "id": "mountain-gmba-11208",
+    "sourceName": "Central Range (Papua New Guinea)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 27,
+    "polygons": 27,
+    "valid": true,
+    "sourceAreaDegrees": 21.39424399875586,
+    "processedAreaDegrees": 21.383894951325793
+  },
+  {
+    "id": "mountain-gmba-11943",
+    "sourceName": "Snowy Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 13,
+    "polygons": 13,
+    "valid": true,
+    "sourceAreaDegrees": 1.0458231642270375,
+    "processedAreaDegrees": 1.041992650691061
+  },
+  {
+    "id": "mountain-gmba-12616",
+    "sourceName": "MacDonnell Ranges",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 26,
+    "polygons": 26,
+    "valid": true,
+    "sourceAreaDegrees": 0.15957744163896578,
+    "processedAreaDegrees": 0.15820907370017237
+  },
+  {
+    "id": "mountain-gmba-11336",
+    "sourceName": "Flinders Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 12,
+    "polygons": 12,
+    "valid": true,
+    "sourceAreaDegrees": 0.18918610015913245,
+    "processedAreaDegrees": 0.18796991487315545
+  },
+  {
+    "id": "mountain-gmba-14514",
+    "sourceName": "Grampians (Australia)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 2,
+    "polygons": 2,
+    "valid": true,
+    "sourceAreaDegrees": 0.12143502490978708,
+    "processedAreaDegrees": 0.12068248092950627
+  },
+  {
+    "id": "mountain-gmba-11697",
+    "sourceName": "Owen Stanley Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 5,
+    "polygons": 5,
+    "valid": true,
+    "sourceAreaDegrees": 3.679611780027407,
+    "processedAreaDegrees": 3.675272425941376
+  },
+  {
+    "id": "mountain-gmba-11717",
+    "sourceName": "Maoke Mountains",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 4,
+    "polygons": 4,
+    "valid": true,
+    "sourceAreaDegrees": 5.143257813078867,
+    "processedAreaDegrees": 5.142463815541116
+  },
+  {
+    "id": "mountain-gmba-13166",
+    "sourceName": "Kaikoura Ranges",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.4737234072128372,
+    "processedAreaDegrees": 0.47404897851830763
+  },
+  {
+    "id": "mountain-gmba-12510",
+    "sourceName": "West Coast Range (Tasmania)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 15,
+    "polygons": 15,
+    "valid": true,
+    "sourceAreaDegrees": 0.9082508972654727,
+    "processedAreaDegrees": 0.9052463217945996
+  },
+  {
+    "id": "mountain-gmba-15190",
+    "sourceName": "Hamersley Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 37,
+    "polygons": 37,
+    "valid": true,
+    "sourceAreaDegrees": 0.18015578538286056,
+    "processedAreaDegrees": 0.179249841623402
+  },
+  {
+    "id": "mountain-gmba-15189",
+    "sourceName": "Stirling Range (Western Australia)",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.03781250077659392,
+    "processedAreaDegrees": 0.03753153081488932
+  },
+  {
+    "id": "mountain-gmba-12628",
+    "sourceName": "Mount Lofty Ranges",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.018310286159964044,
+    "processedAreaDegrees": 0.018074847506565402
+  },
+  {
+    "id": "mountain-gmba-11173",
+    "sourceName": "Bismarck Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 10,
+    "polygons": 10,
+    "valid": true,
+    "sourceAreaDegrees": 3.6950040666946484,
+    "processedAreaDegrees": 3.6933862687785233
+  },
+  {
+    "id": "mountain-gmba-11333",
+    "sourceName": "Finisterre Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.6435605196811395,
+    "processedAreaDegrees": 0.6439333569218405
+  },
+  {
+    "id": "mountain-gmba-11982",
+    "sourceName": "Tararua Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 3,
+    "polygons": 3,
+    "valid": true,
+    "sourceAreaDegrees": 0.3001057935924937,
+    "processedAreaDegrees": 0.29929593023162254
+  },
+  {
+    "id": "mountain-gmba-11780",
+    "sourceName": "Ruahine Range",
+    "sourceFeature": "Mountain range with well-recognized name",
+    "sourcePolygons": 1,
+    "polygons": 1,
+    "valid": true,
+    "sourceAreaDegrees": 0.2182438175305466,
+    "processedAreaDegrees": 0.21820326188360778
+  }
+]

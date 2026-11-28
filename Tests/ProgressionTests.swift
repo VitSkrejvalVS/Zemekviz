@@ -388,8 +388,8 @@ private final class Fixture {
                style: GameplayStyle = .standard) throws -> QuizSession {
         let settings = GameSettings(continent: region, mode: mode, questionCount: length.rawValue)
         let clock = self.clock
-        let session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), wonders: try NaturalWonderRepository.loadCatalog(), settings: settings, seed: 42, now: { clock.now })
-        try coordinator.start(settings: settings, questionLimit: session.questionLimit, seed: 42, style: style)
+        let session = try QuizSession(countries: countries, seas: seas, rivers: try RiverRepository.loadCatalog(), wonders: try NaturalWonderRepository.loadCatalog(), usStates: try USStateRepository.loadCatalog(), mountainRanges: try MountainRangeRepository.loadCatalog(), settings: settings, seed: 42, now: { clock.now })
+        try coordinator.start(settings: session.settings, questionLimit: session.questionLimit, seed: 42, style: style)
         return session
     }
 

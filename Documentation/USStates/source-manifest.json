@@ -1,0 +1,10 @@
+{
+  "source": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_5m.zip",
+  "vintage": 2024,
+  "scale": "1:5,000,000",
+  "sha256": "c9db0e395c11a1f94a8017fde4f4c7cbee1dca6eb37ba8f1ccaab927df70885f",
+  "projection": "Spherical Lambert azimuthal equal-area; mainland (-96,38), Alaska (-154,64), Hawaii (-157,20.5)",
+  "simplification": "None beyond Census cartographic generalization; all source rings retained",
+  "count": 50,
+  "vertices": 90637
+}

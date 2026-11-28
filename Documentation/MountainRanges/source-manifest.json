@@ -1,0 +1,49 @@
+{
+  "source": "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+  "doi": "https://doi.org/10.48601/earthenv-t9k2-1407",
+  "version": "GMBA Mountain Inventory v2.0 standard (2022)",
+  "sha256": "3d67de8143beba5ce427cb2c3041194079fe070b371ac0a2bce91f3bc62d9d27",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Snethlage MA, Geschke J, Ranipeta A, et al. (2022). A hierarchical inventory of the world’s mountains for global comparative mountain science. Scientific Data 9, 149. https://doi.org/10.1038/s41597-022-01256-y",
+  "modifications": "Selected named ranges; normalized antimeridian; repaired invalid geometry; topology-preserving simplification at 0.004 degrees. GMBA boundaries are approximate.",
+  "uniqueRanges": 178,
+  "memberships": 180,
+  "layers": {
+    "0": 106,
+    "1": 62,
+    "2": 10
+  },
+  "continents": {
+    "europe": {
+      "easy": 10,
+      "medium": 15,
+      "hard": 15
+    },
+    "asia": {
+      "medium": 15,
+      "easy": 15,
+      "hard": 15
+    },
+    "africa": {
+      "easy": 6,
+      "hard": 7,
+      "medium": 7
+    },
+    "northAmerica": {
+      "easy": 10,
+      "medium": 10,
+      "hard": 10
+    },
+    "southAmerica": {
+      "hard": 9,
+      "medium": 9,
+      "easy": 7
+    },
+    "oceania": {
+      "hard": 7,
+      "easy": 6,
+      "medium": 7
+    }
+  }
+}

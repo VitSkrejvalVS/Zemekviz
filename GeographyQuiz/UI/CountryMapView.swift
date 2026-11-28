@@ -6,6 +6,7 @@ struct CountryMapView: View {
     @Binding var focused: Bool
     var tapFeedback: MapTapFeedback? = nil
     var onMapTap: ((String) -> Void)? = nil
+    var studySelection: String? = nil
     @GestureState private var magnification: MagnifyGesture.Value?
     @GestureState private var translation: CGSize = .zero
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -48,8 +49,8 @@ struct CountryMapView: View {
                     .accessibilityElement(children: .ignore)
                     .accessibilityDirectTouch(tapFeedback != nil)
                     .accessibilityLabel(tapFeedback == nil
-                        ? "Slepá mapa: \(context.region.title). Zvýrazněné území určuje otázku."
-                        : "Slepá mapa: \(context.region.title). Klepněte na hledané území.")
+                        ? "Slepá mapa: \((context.question.mode == .usStates ? "USA" : context.region.title)). Zvýrazněné území určuje otázku."
+                        : "Slepá mapa: \((context.question.mode == .usStates ? "USA" : context.region.title)). Klepněte na hledané území.")
                     .accessibilityIdentifier(tapFeedback == nil ? "country.map.\(context.region.rawValue)" : "mapTap.map")
                 if detail && !focused {
                     VStack(alignment:.leading,spacing:3) {
@@ -134,6 +135,10 @@ struct CountryMapView: View {
     }
 
     private func drawTapMap(_ map: CountryMapRegion, feedback: MapTapFeedback, in graphics: GraphicsContext, viewport: MapViewport) {
+        if context.question.mode == .mountainRanges {
+            drawMountainMap(map, feedback: feedback, in: graphics, viewport: viewport)
+            return
+        }
         let scale = viewport.scale
         let border = colorScheme == .light ? 1.2 : 0.7
         let stripes = isSea ? Self.seaStripes(in: viewport) : Path()
@@ -143,6 +148,7 @@ struct CountryMapView: View {
         for shape in map.selectableShapes.reversed() {
             let fill: Color?
             switch feedback.temporary {
+            case _ where context.question.mode == .usStates && feedback.completed.contains(shape.id): fill = Palette.correct.opacity(0.75)
             case .correct(let id) where id == shape.id: fill = Palette.correct
             case .incorrect(let selected, _) where selected == shape.id: fill = Palette.incorrect
             default:
@@ -174,11 +180,37 @@ struct CountryMapView: View {
             }
         case .incorrect(_, let correct):
             if let correct, let shape = map.shape(for: correct) {
+                if context.question.mode == .usStates {
+                    graphics.fill(Path(shape.path), with: .color(Palette.correct), style: FillStyle(eoFill: true))
+                }
                 graphics.stroke(Path(shape.path), with: .color(Palette.correct), lineWidth: 2.5 / scale)
             }
         case nil: break
         }
         if isSea { drawLand(map, in: graphics, scale: scale, border: border) }
+    }
+
+    private func drawMountainMap(_ map: CountryMapRegion, feedback: MapTapFeedback,
+                                 in graphics: GraphicsContext, viewport: MapViewport) {
+        drawLand(map, in: graphics, scale: viewport.scale, border: colorScheme == .light ? 1.2 : 0.7)
+        let waves = MountainWavePattern.path(in: viewport)
+        for shape in map.selectableShapes.reversed() {
+            let color: Color
+            switch feedback.temporary {
+            case .correct(let id) where id == shape.id: color = Palette.correct
+            case .incorrect(let selected, _) where selected == shape.id: color = Palette.incorrect
+            case .incorrect(_, let correct) where correct == shape.id: color = Palette.correct
+            default:
+                color = feedback.completed.contains(shape.id) ? Palette.correct
+                    : studySelection == shape.id ? Palette.mapHighlight : Palette.mapMountain
+            }
+            let polygon = Path(shape.path)
+            var clipped = graphics
+            clipped.clip(to: polygon, style: FillStyle(eoFill: true))
+            clipped.fill(polygon, with: .color(color.opacity(0.08)), style: FillStyle(eoFill: true))
+            clipped.stroke(waves, with: .color(color), lineWidth: MountainWavePattern.strokeWidth / viewport.scale)
+            graphics.stroke(polygon, with: .color(color), lineWidth: 1.2 / viewport.scale)
+        }
     }
 
     private func drawLand(_ map: CountryMapRegion, in graphics: GraphicsContext, scale: Double, border: Double) {

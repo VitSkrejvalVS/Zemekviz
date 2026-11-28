@@ -3,7 +3,7 @@ import Combine
 
 @MainActor
 final class AppViewModel: ObservableObject {
-    enum Screen: Equatable { case menu, quiz, results, profile }
+    enum Screen: Equatable { case menu, quiz, results, profile, mountainStudy }
     @Published var settings: GameSettings { didSet { settings.save() } }
     @Published private(set) var countries: [Country] = []
     @Published private(set) var session: QuizSession?
@@ -25,6 +25,33 @@ final class AppViewModel: ObservableObject {
         return profileState?.ledger.filter { $0.id.sessionID == id } ?? []
     }
 
+    private var mountainRepository: MountainRangeRepository?
+    @Published private(set) var mountainRanges: [MountainRange] = []
+    private var mountainTransition: Task<Void, Never>?
+    private var mountainTransitionGeneration = UUID()
+    private var mountainFeedbackPaused = false
+    private let mountainFeedbackDelay: (Bool) -> Duration
+    var mountainQuestion: CountryQuestionContext? {
+        guard let question = session?.question, question.mode == .mountainRanges else { return nil }
+        return try? mountainRepository?.context(for: question)
+    }
+    func mountainStudyContext(region: Continent, layer: Int) -> CountryQuestionContext? {
+        try? mountainRepository?.studyContext(region: region, layer: layer)
+    }
+    private func prepareMountains() throws {
+        if mapRepository == nil { mapRepository = try CountryMapRepository.load(countries: countries) }
+        if mountainRepository == nil, let mapRepository {
+            mountainRepository = try MountainRangeRepository.load(ranges: mountainRanges, land: mapRepository)
+        }
+    }
+    func openMountainStudy() {
+        do {
+            try prepareMountains()
+            screen = .mountainStudy
+        } catch { self.error = error.localizedDescription }
+    }
+    private var usStateRepository: USStateRepository?
+    @Published private(set) var usStates: [USState] = []
     private var mapRepository: CountryMapRepository?
     private var seaMapRepository: SeaMapRepository?
     private var riverRepository: RiverRepository?
@@ -45,7 +72,12 @@ final class AppViewModel: ObservableObject {
     var countryQuestion: CountryQuestionContext? {
         guard let question = session?.question, question.mode.isMapQuiz, !question.mode.isPinQuiz else { return nil }
         let region = question.subject.continent
-        let map = question.mode == .seas ? try? seaMapRepository?.region(for: region) : try? mapRepository?.region(for: region)
+        let map: CountryMapRegion?
+        switch question.mode {
+        case .usStates: map = usStateRepository?.map
+        case .seas: map = try? seaMapRepository?.region(for: region)
+        default: map = try? mapRepository?.region(for: region)
+        }
         guard let map else { return nil }
         return try? CountryQuestionContext(question:question,map:map)
     }
@@ -65,7 +97,9 @@ final class AppViewModel: ObservableObject {
     func submitMapTap(_ id: String, questionID: Int) {
         guard let session, session.mapInteraction == .tapMap, let question = session.question,
               question.id == questionID, question.options.contains(where: { $0.id == id }) else { return }
-        if question.mode == .naturalWonders {
+        if question.mode == .mountainRanges {
+            guard mountainQuestion?.map.countryIDs.contains(id) == true else { return }
+        } else if question.mode == .naturalWonders {
             guard wonderQuestion?.eligibleIDs.contains(id) == true else { return }
         } else if question.mode == .rivers {
             guard riverQuestion?.eligibleIDs.contains(id) == true else { return }
@@ -84,7 +118,9 @@ final class AppViewModel: ObservableObject {
         #endif
         return testing ? 42 : .random(in:.min ... .max)
     }
-    init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap) {
+    init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap,
+         mountainFeedbackDelay: @escaping (Bool) -> Duration = { $0 ? .milliseconds(900) : .milliseconds(1500) }) {
+        self.mountainFeedbackDelay = mountainFeedbackDelay
         #if DEBUG
         preferredMapInteraction = ProcessInfo.processInfo.arguments.contains("--legacy-map-answers") ? .chooseName : mapInteraction
         #else
@@ -99,9 +135,11 @@ final class AppViewModel: ObservableObject {
         prepareSnapshotIfRequested()
         #endif
     }
-    var showsMapTapSettings: Bool { settings.mode.isPinQuiz || (settings.mode.isMapQuiz && preferredMapInteraction == .tapMap) }
+    var showsMapTapSettings: Bool { settings.mode != .mountainRanges && settings.mode != .usStates && (settings.mode.isPinQuiz || (settings.mode.isMapQuiz && preferredMapInteraction == .tapMap)) }
     var poolCount: Int { count(for: settings.continent) }
     func count(for continent: Continent?) -> Int {
+        if settings.mode == .mountainRanges { return mountainRanges.filter { $0.matches(region: continent, difficulty: settings.mountainDifficulty) }.count }
+        if settings.mode == .usStates { return usStates.count }
         if settings.mode == .naturalWonders { return wonders.filter { continent == nil || $0.continent == continent }.count }
         if settings.mode == .rivers {
             return rivers.filter { (continent == nil || $0.continent == continent) && settings.riverDifficulty.includes($0) }.count
@@ -117,6 +155,7 @@ final class AppViewModel: ObservableObject {
     }
     func countLabel(for continent: Continent?) -> String {
         let count = count(for: continent)
+        if settings.mode == .mountainRanges { return "\(count) pohoří" }
         if settings.mode == .aroundWorld { return "\(count) otázek" }
         if settings.mode == .naturalWonders { return "\(count) \(count == 1 ? "přírodní div" : (2...4).contains(count) ? "přírodní divy" : "přírodních divů")" }
         if settings.mode == .rivers { return "\(count) \(count == 1 ? "řeka" : (2...4).contains(count) ? "řeky" : "řek")" }
@@ -126,6 +165,10 @@ final class AppViewModel: ObservableObject {
     func canUseCount(_ count: Int) -> Bool {
         let available = poolCount
         return GameSettings.questionCountChoices.contains(count) && available >= settings.mode.minimumPoolCount && count <= available
+    }
+    func selectMountainDifficulty(_ difficulty: RiverDifficulty) {
+        settings.mountainDifficulty = difficulty
+        normalizeQuestionCount()
     }
     func selectRiverDifficulty(_ difficulty: RiverDifficulty) {
         settings.riverDifficulty = difficulty
@@ -143,12 +186,13 @@ final class AppViewModel: ObservableObject {
         } else if updated.mode == .seas && updated.continent == .northAmerica {
             updated.continent = nil
         }
+        if mode == .usStates { updated.continent = nil }
         updated.mode = mode
         settings = updated
         normalizeQuestionCount()
     }
     func selectContinent(_ continent: Continent?) {
-        settings.continent = settings.mode == .seas ? continent?.seaSelection : continent
+        settings.continent = settings.mode == .usStates ? nil : settings.mode == .seas ? continent?.seaSelection : continent
         normalizeQuestionCount()
     }
     func reload() {
@@ -157,6 +201,8 @@ final class AppViewModel: ObservableObject {
             seas = try SeaMapRepository.loadCatalog()
             rivers = try RiverRepository.loadCatalog()
             wonders = try NaturalWonderRepository.loadCatalog()
+            usStates = try USStateRepository.loadCatalog()
+            mountainRanges = try MountainRangeRepository.loadCatalog()
             error = nil
         } catch { self.error = error.localizedDescription }
     }
@@ -193,12 +239,16 @@ final class AppViewModel: ObservableObject {
     }
 
     func sceneFocusChanged(active: Bool) {
+        setMountainFeedbackPaused(!active)
         do { try progression?.focusChanged(active: active) }
         catch { self.error = error.localizedDescription }
     }
 
     func start() {
+        cancelMountainTransition()
+        mountainFeedbackPaused = false
         do {
+            if settings.mode == .mountainRanges { try prepareMountains() }
             if (settings.mode == .country || settings.mode == .aroundWorld) && mapRepository == nil { mapRepository = try CountryMapRepository.load(countries:countries) }
             if (settings.mode == .seas || settings.mode == .aroundWorld) && seaMapRepository == nil { seaMapRepository = try SeaMapRepository.load() }
             if settings.mode == .rivers {
@@ -209,8 +259,9 @@ final class AppViewModel: ObservableObject {
                 if wonderRepository == nil { wonderRepository = try NaturalWonderRepository.load(countries: countries) }
                 try wonderRepository?.validate(selection: settings.continent)
             }
+            if settings.mode == .usStates, usStateRepository == nil { usStateRepository = try USStateRepository.load(states: usStates) }
             let seed = sessionSeed
-            let next = try QuizSession(countries: countries, seas: seas, rivers: rivers, wonders: wonders, settings: settings, seed: seed,
+            let next = try QuizSession(countries: countries, seas: seas, rivers: rivers, wonders: wonders, usStates: usStates, mountainRanges: mountainRanges, settings: settings, seed: seed,
                                        mapInteraction: preferredMapInteraction)
             try progression?.start(settings: next.settings, questionLimit: next.questionLimit, seed: seed)
             countrySelection = nil
@@ -231,9 +282,11 @@ final class AppViewModel: ObservableObject {
             try progression?.submit(question: question, selectedID: id, sequence: updated.answered,
                                     isLastQuestion: updated.isLastQuestion)
             session = updated
+            if question.mode == .mountainRanges { scheduleMountainTransition() }
         } catch { self.error = error.localizedDescription }
     }
     func advance() {
+        cancelMountainTransition()
         do {
             let previous=session?.question?.id
             try session?.advance()
@@ -242,16 +295,46 @@ final class AppViewModel: ObservableObject {
         } catch { self.error = error.localizedDescription }
     }
     func finish() {
+        cancelMountainTransition()
         guard screen == .quiz, closeRun() else { return }
         session?.finish()
         screen = .results
     }
 
     func home() {
+        cancelMountainTransition()
         guard screen != .quiz || closeRun() else { return }
         session = nil
         countrySelection = nil
         screen = .menu
+    }
+
+    private func cancelMountainTransition() {
+        mountainTransition?.cancel()
+        mountainTransition = nil
+        mountainTransitionGeneration = UUID()
+    }
+    func setMountainFeedbackPaused(_ paused: Bool) {
+        mountainFeedbackPaused = paused
+        if paused { cancelMountainTransition() }
+        else if session?.settings.mode == .mountainRanges, session?.selectedID != nil, screen == .quiz {
+            scheduleMountainTransition()
+        }
+    }
+    private func scheduleMountainTransition() {
+        cancelMountainTransition()
+        guard !mountainFeedbackPaused, screen == .quiz, let session,
+              session.settings.mode == .mountainRanges, let question = session.question,
+              let selectedID = session.selectedID else { return }
+        let generation = mountainTransitionGeneration
+        let delay = mountainFeedbackDelay(selectedID == question.correctID)
+        mountainTransition = Task { [weak self] in
+            do { try await Task.sleep(for: delay) } catch { return }
+            guard !Task.isCancelled, let self, self.screen == .quiz,
+                  self.mountainTransitionGeneration == generation,
+                  self.session?.question?.id == question.id, self.session?.selectedID == selectedID else { return }
+            self.advance()
+        }
     }
 
     private func closeRun() -> Bool {

@@ -1,152 +1,700 @@
 // !$*UTF8*$!
-{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
-C1D0A1B2C3D4E5F607182930 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/NaturalWonderTests.swift"; sourceTree = SOURCE_ROOT; };
-C1D0A1B2C3D4E5F607182931 = { isa = PBXBuildFile; fileRef = C1D0A1B2C3D4E5F607182930; };
-56D3C09D883D957F27C43AA9 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/natural-wonders.json"; sourceTree = SOURCE_ROOT; };
-81AEB3DB54631A7ED7054E9D = { isa = PBXBuildFile; fileRef = 56D3C09D883D957F27C43AA9; };
-1CD2A63DF2663155ACEA6E1B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/WonderPhotoCreditsView.swift"; sourceTree = SOURCE_ROOT; };
-7ACCBEDF6BFD980CDD5DFF37 = { isa = PBXBuildFile; fileRef = 1CD2A63DF2663155ACEA6E1B; };
-7CF691E3E830006D6CFA2242 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/NaturalWonderRepository.swift"; sourceTree = SOURCE_ROOT; };
-BAD794FDF2BBEC550409BEDF = { isa = PBXBuildFile; fileRef = 7CF691E3E830006D6CFA2242; };
-59DB8A4CEC17CDC5B6E1532A = { isa = PBXBuildFile; fileRef = 3FDF12F392001ACA4D3066D1; };
-3FDF12F392001ACA4D3066D1 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/NaturalWonder.swift"; sourceTree = SOURCE_ROOT; };
-175DB4C9AA2CB2D5DFEDC5F6 = { isa = PBXBuildFile; fileRef = 3FDF12F392001ACA4D3066D1; };
-FBE518821BC84954555DCEA9 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/MapPinLayout.swift"; sourceTree = SOURCE_ROOT; };
-D41BEAC0674636274E74A584 = { isa = PBXBuildFile; fileRef = FBE518821BC84954555DCEA9; };
-D5A23EA52600000000000001 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-seas.json"; sourceTree = SOURCE_ROOT; };
-D5A23EA52600000000000002 = { isa = PBXBuildFile; fileRef = D5A23EA52600000000000001; };
-D5A23EA52600000000000003 = { isa = PBXBuildFile; fileRef = D5A23EA52600000000000001; };
-63606498E29D9C545DB7DCDD = { isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-rivers.json"; sourceTree = SOURCE_ROOT; };
-0C341E83AB0953F52E7B2C40 = { isa = PBXBuildFile; fileRef = 63606498E29D9C545DB7DCDD; };
-89804E2254AC5BCC4C3AB081 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/RiverTests.swift"; sourceTree = SOURCE_ROOT; };
-41BDBBA64450C79B309E4FDE = { isa = PBXBuildFile; fileRef = 89804E2254AC5BCC4C3AB081; };
-B1D89205047A4CC285BC01FA = { isa = PBXBuildFile; fileRef = 19FC790DE550CBC0C3780DEF; };
-BD321E5D1E69F2DCA83577F8 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/river-maps.geojson"; sourceTree = SOURCE_ROOT; };
-34876DE1E1DB396ABEFE26C7 = { isa = PBXBuildFile; fileRef = BD321E5D1E69F2DCA83577F8; };
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
 
-FFA3750F34414B4CE6D93F44 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/rivers.json"; sourceTree = SOURCE_ROOT; };
-00737474B59B9FF6D883AA5C = { isa = PBXBuildFile; fileRef = FFA3750F34414B4CE6D93F44; };
+/* Begin PBXBuildFile section */
+		00737474B59B9FF6D883AA5C /* GeographyQuiz/Resources/rivers.json in Resources */ = {isa = PBXBuildFile; fileRef = FFA3750F34414B4CE6D93F44 /* GeographyQuiz/Resources/rivers.json */; };
+		0C341E83AB0953F52E7B2C40 /* Tests/reference-rivers.json in Resources */ = {isa = PBXBuildFile; fileRef = 63606498E29D9C545DB7DCDD /* Tests/reference-rivers.json */; };
+		172D49E2C46846CA571DE411 /* GeographyQuiz/UI/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB5DF390EBDB2798FDFD8C6 /* GeographyQuiz/UI/RootView.swift */; };
+		175DB4C9AA2CB2D5DFEDC5F6 /* GeographyQuiz/Core/NaturalWonder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDF12F392001ACA4D3066D1 /* GeographyQuiz/Core/NaturalWonder.swift */; };
+		1C212B68609229C85600DFF1 /* GeographyQuiz/Core/QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C3F349D485F658DBFB956F1 /* GeographyQuiz/Core/QuizEngine.swift */; };
+		1DF52121D237E7D9E7ED0031 /* GeographyQuiz/Core/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5B191A5C3474DDC7203A943 /* GeographyQuiz/Core/Models.swift */; };
+		20DB9342894936BA56C7B07D /* GeographyQuiz/Core/QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C3F349D485F658DBFB956F1 /* GeographyQuiz/Core/QuizEngine.swift */; };
+		33E701793B5AA024D2F5D8C0 /* GeographyQuiz/UI/DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4998CEEF432C49CEC97B7C9B /* GeographyQuiz/UI/DesignSystem.swift */; };
+		34876DE1E1DB396ABEFE26C7 /* GeographyQuiz/Resources/river-maps.geojson in Resources */ = {isa = PBXBuildFile; fileRef = BD321E5D1E69F2DCA83577F8 /* GeographyQuiz/Resources/river-maps.geojson */; };
+		3B443A84ADCABD7A0767F21B /* GeographyQuiz/Core/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5B191A5C3474DDC7203A943 /* GeographyQuiz/Core/Models.swift */; };
+		3CF1147E95C5773B536FC6AA /* GeographyQuiz/UI/MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45FD2B7E57BB16267B561141 /* GeographyQuiz/UI/MainMenuView.swift */; };
+		41BDBBA64450C79B309E4FDE /* Tests/RiverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89804E2254AC5BCC4C3AB081 /* Tests/RiverTests.swift */; };
+		4A9B5EF2F933BF7C59AFFD48 /* GeographyQuiz/State/AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAEE3F7D53357861CE66703 /* GeographyQuiz/State/AppViewModel.swift */; };
+		53972B3E9CF692CAC8F317B3 /* GeographyQuiz/Core/MapGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010EBEF3702A3612350CF1CC /* GeographyQuiz/Core/MapGeometry.swift */; };
+		59DB8A4CEC17CDC5B6E1532A /* GeographyQuiz/Core/NaturalWonder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDF12F392001ACA4D3066D1 /* GeographyQuiz/Core/NaturalWonder.swift */; };
+		61CE79F39BE4FE9BA41A10B7 /* Tests/QuizTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD41E372FF04BE95839C55A /* Tests/QuizTests.swift */; };
+		6C12FA449CFF8893768ECEA6 /* GeographyQuiz/UI/PinMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4F23F6C455D1E67B9249F2B /* GeographyQuiz/UI/PinMapView.swift */; };
+		7157D58FB9C1031D3CEA19BB /* GeographyQuiz/Resources/countries.json in Resources */ = {isa = PBXBuildFile; fileRef = 85CF1FD857DFC9B4A6ABBD67 /* GeographyQuiz/Resources/countries.json */; };
+		72E8A35877B82D96BFDD9657 /* GeographyQuiz/Core/CountryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232784C78AA3B3B9B8A32CF2 /* GeographyQuiz/Core/CountryRepository.swift */; };
+		76275EFDA5BC9981C2823BF0 /* GeographyQuiz/UI/CountryQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586D28916223ED0CFEBD0881 /* GeographyQuiz/UI/CountryQuizView.swift */; };
+		7ACCBEDF6BFD980CDD5DFF37 /* GeographyQuiz/UI/WonderPhotoCreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CD2A63DF2663155ACEA6E1B /* GeographyQuiz/UI/WonderPhotoCreditsView.swift */; };
+		7C06840FE4AF7B6A8A0D1C29 /* UITests/GeographyQuizUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D74DBB11B7AA24EFD97352 /* UITests/GeographyQuizUITests.swift */; };
+		7DA3F1262E5DE89B893B1EE1 /* Tests/CountryMapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B79A9AFF2575FBECF47F5785 /* Tests/CountryMapTests.swift */; };
+		81AEB3DB54631A7ED7054E9D /* GeographyQuiz/Resources/natural-wonders.json in Resources */ = {isa = PBXBuildFile; fileRef = 56D3C09D883D957F27C43AA9 /* GeographyQuiz/Resources/natural-wonders.json */; };
+		839F14FAB4E442E2BB4CB2A2 /* GeographyQuiz/Core/CountryMapRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4007682C867154813845392F /* GeographyQuiz/Core/CountryMapRepository.swift */; };
+		85565BD00E30F95693569DFA /* UITests/CountryQuizUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 412352130C82B6DDEBF4F6A6 /* UITests/CountryQuizUITests.swift */; };
+		8B145562646D6C5A377B0450 /* Tests/reference-inventory.json in Resources */ = {isa = PBXBuildFile; fileRef = 8342707F88F367515E25E80D /* Tests/reference-inventory.json */; };
+		8C0BC3D6341FFDC1467C9512 /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 434D1BCAAEB9739A639D13FA /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy */; };
+		952E6E1D344F47D88232A431 /* GeographyQuiz/Resources/sea-maps.geojson in Resources */ = {isa = PBXBuildFile; fileRef = 3C070AF339764F25B39B0186 /* GeographyQuiz/Resources/sea-maps.geojson */; };
+		9925105AA719DAE6A55BAF4D /* GeographyQuiz/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDF20A3FCB60E5C2DA6F7C3E /* GeographyQuiz/Resources/Assets.xcassets */; };
+		9C7E72C3867EACAC719750A4 /* GeographyQuiz/App/GeographyQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7052E50C250921263878D1FA /* GeographyQuiz/App/GeographyQuizApp.swift */; };
+		A084E7567572A0665A7FE295 /* GeographyQuiz/Core/RiverModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19FC790DE550CBC0C3780DEF /* GeographyQuiz/Core/RiverModels.swift */; };
+		A233834FF8B68205C6461544 /* GeographyQuiz/UI/CountryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C41DE37A5A69E0AC495C05 /* GeographyQuiz/UI/CountryMapView.swift */; };
+		A8DD01313BBD44E09EE0B001 /* GeographyQuiz/Core/Progression/ProgressionRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A001 /* GeographyQuiz/Core/Progression/ProgressionRules.swift */; };
+		A8DD01313BBD44E09EE0B002 /* GeographyQuiz/Core/Progression/ProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A002 /* GeographyQuiz/Core/Progression/ProfileRepository.swift */; };
+		A8DD01313BBD44E09EE0B003 /* GeographyQuiz/Core/Progression/PlayerStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A003 /* GeographyQuiz/Core/Progression/PlayerStatistics.swift */; };
+		A8DD01313BBD44E09EE0B004 /* GeographyQuiz/State/ProgressionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A004 /* GeographyQuiz/State/ProgressionCoordinator.swift */; };
+		A8DD01313BBD44E09EE0B005 /* GeographyQuiz/UI/ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A005 /* GeographyQuiz/UI/ProfileView.swift */; };
+		A8DD01313BBD44E09EE0B006 /* Tests/ProgressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A006 /* Tests/ProgressionTests.swift */; };
+		A8DD01313BBD44E09EE0D001 /* GeographyQuiz/UI/MapTapQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0C001 /* GeographyQuiz/UI/MapTapQuizView.swift */; };
+		A8DD01313BBD44E09EE0D002 /* Tests/MapTapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0C002 /* Tests/MapTapTests.swift */; };
+		A8DD01313BBD44E09EE0F001 /* GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0E001 /* GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf */; };
+		A8DD01313BBD44E09EE0F002 /* GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt in Resources */ = {isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0E002 /* GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt */; };
+		A8DD01313BBD44E09EE0F003 /* GeographyQuiz/Core/MapGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010EBEF3702A3612350CF1CC /* GeographyQuiz/Core/MapGeometry.swift */; };
+		B1D89205047A4CC285BC01FA /* GeographyQuiz/Core/RiverModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19FC790DE550CBC0C3780DEF /* GeographyQuiz/Core/RiverModels.swift */; };
+		B5B69D7A468632A4DD2248A3 /* GeographyQuiz/UI/QuizHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D37F5ECD73F668DAC3EB79 /* GeographyQuiz/UI/QuizHeaderView.swift */; };
+		BAD794FDF2BBEC550409BEDF /* GeographyQuiz/Core/NaturalWonderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF691E3E830006D6CFA2242 /* GeographyQuiz/Core/NaturalWonderRepository.swift */; };
+		BBE38C3C133180C87352B5F8 /* GeographyQuiz/Resources/countries.json in Resources */ = {isa = PBXBuildFile; fileRef = 85CF1FD857DFC9B4A6ABBD67 /* GeographyQuiz/Resources/countries.json */; };
+		C1D0A1B2C3D4E5F607182931 /* Tests/NaturalWonderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D0A1B2C3D4E5F607182930 /* Tests/NaturalWonderTests.swift */; };
+		CEC958146F0CA1F2D87EEEE1 /* GeographyQuiz/Core/QuizSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF7399FDF08532E2762BAB6 /* GeographyQuiz/Core/QuizSession.swift */; };
+		D41BEAC0674636274E74A584 /* GeographyQuiz/Core/MapPinLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBE518821BC84954555DCEA9 /* GeographyQuiz/Core/MapPinLayout.swift */; };
+		D5A23EA52600000000000002 /* Tests/reference-seas.json in Resources */ = {isa = PBXBuildFile; fileRef = D5A23EA52600000000000001 /* Tests/reference-seas.json */; };
+		D5A23EA52600000000000003 /* Tests/reference-seas.json in Resources */ = {isa = PBXBuildFile; fileRef = D5A23EA52600000000000001 /* Tests/reference-seas.json */; };
+		D5AD39D10CDEC5FBC00C96BE /* GeographyQuiz/Core/RiverGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = D793B9C75845F9F98724031C /* GeographyQuiz/Core/RiverGeometry.swift */; };
+		E7A860F83B05FAB9060CA668 /* GeographyQuiz/UI/ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A838085E6C4952C8958CC71 /* GeographyQuiz/UI/ResultsView.swift */; };
+		ECC22AF7E7DB144720A29618 /* GeographyQuiz/Core/RiverRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0EFE54DFB47E744ADF43687 /* GeographyQuiz/Core/RiverRepository.swift */; };
+		F1D5FEFF355A210B73EABDD4 /* GeographyQuiz/UI/QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8930BCA182DBE4429D7B6F4C /* GeographyQuiz/UI/QuizView.swift */; };
+		F8E8CE4039BEBBAF48782AA3 /* GeographyQuiz/Resources/country-maps.geojson in Resources */ = {isa = PBXBuildFile; fileRef = CB8DA22597D4F17BEC972D42 /* GeographyQuiz/Resources/country-maps.geojson */; };
+		BC49D3444D9B361C27C3D6C8 /* GeographyQuiz/Core/USState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318073AFC940406EA2D8E481; };
+		72ADD12E04EF518C095C32DF /* GeographyQuiz/Core/USState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318073AFC940406EA2D8E481; };
+		E450B8A5137D85189085D5B8 /* GeographyQuiz/Core/USStateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976B590F914548023B61A619; };
+		780495DE6A090E933F2E856D /* GeographyQuiz/Resources/us-states.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A85612DD2CBFE6024E5A64C; };
+		08C11A94B270485019EC4A2A /* GeographyQuiz/Resources/us-state-maps.json in Resources */ = {isa = PBXBuildFile; fileRef = B3676E6333653FD9B210AF8E; };
+		C71618E4A5793FC70233A2D8 /* Tests/USStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7EC839B44D8E6BEB4C67C40; };
+		863890B9F0B33D981D14DE7E = {isa = PBXBuildFile; fileRef = ABBDB57472E1170A7517A670; };
+		3DF4EF9F6EFC4C5753BBDF6E = {isa = PBXBuildFile; fileRef = 541D1552314718393276A6E7; };
+		2AB760254D90FC3AD7163AC4 = {isa = PBXBuildFile; fileRef = 541D1552314718393276A6E7; };
+		3327707948A420C861E29168 = {isa = PBXBuildFile; fileRef = B0CAA31E0225B352CD25BF36; };
+		62B9E8DC371E60AC64AC200F = {isa = PBXBuildFile; fileRef = 2AC73ACA05847A2544E08D1B; };
+		E3944BD2205F29D307B594BD = {isa = PBXBuildFile; fileRef = 273E0BFCD15C2BBF8F96DAFD; };
+		F7E01C14978AEF8917E5E271 = {isa = PBXBuildFile; fileRef = F163D1E1221509751D15ED84; };
+		4C7B8E89EA78B24A63924F82 = {isa = PBXBuildFile; fileRef = 0EAFC2687E4491698B2BBF1F; };
+		8C962F7FBABE0D7C900FF651 = {isa = PBXBuildFile; fileRef = FDC0988DFD28B87284B29447; };
+		F24B1DDA7519646E16FBC95B = {isa = PBXBuildFile; fileRef = FC3C474A4A3832EB5AA257CD; };
+		4BE3EEBB7ED9D98D72641FDA = {isa = PBXBuildFile; fileRef = F163D1E1221509751D15ED84; };
+		4F65A75C794EA7001CF58A35 = {isa = PBXBuildFile; fileRef = 0EAFC2687E4491698B2BBF1F; };
+/* End PBXBuildFile section */
 
-E4F23F6C455D1E67B9249F2B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/PinMapView.swift"; sourceTree = SOURCE_ROOT; };
-6C12FA449CFF8893768ECEA6 = { isa = PBXBuildFile; fileRef = E4F23F6C455D1E67B9249F2B; };
+/* Begin PBXContainerItemProxy section */
+		38B63ABE7FF590ED2A1E462D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C50344277C978192EB81B47F;
+			remoteInfo = GeographyQuiz;
+		};
+		71B5C85A2512573EFC1DC976 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C50344277C978192EB81B47F;
+			remoteInfo = GeographyQuiz;
+		};
+/* End PBXContainerItemProxy section */
 
-D0EFE54DFB47E744ADF43687 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/RiverRepository.swift"; sourceTree = SOURCE_ROOT; };
-ECC22AF7E7DB144720A29618 = { isa = PBXBuildFile; fileRef = D0EFE54DFB47E744ADF43687; };
+/* Begin PBXFileReference section */
+		010EBEF3702A3612350CF1CC /* GeographyQuiz/Core/MapGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/MapGeometry.swift; sourceTree = SOURCE_ROOT; };
+		19FC790DE550CBC0C3780DEF /* GeographyQuiz/Core/RiverModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/RiverModels.swift; sourceTree = SOURCE_ROOT; };
+		1B1E927A224E540DD750E6B0 /* GeographyQuizUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeographyQuizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CD2A63DF2663155ACEA6E1B /* GeographyQuiz/UI/WonderPhotoCreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/WonderPhotoCreditsView.swift; sourceTree = SOURCE_ROOT; };
+		232784C78AA3B3B9B8A32CF2 /* GeographyQuiz/Core/CountryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/CountryRepository.swift; sourceTree = SOURCE_ROOT; };
+		26C41DE37A5A69E0AC495C05 /* GeographyQuiz/UI/CountryMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/CountryMapView.swift; sourceTree = SOURCE_ROOT; };
+		3C070AF339764F25B39B0186 /* GeographyQuiz/Resources/sea-maps.geojson */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/sea-maps.geojson"; sourceTree = SOURCE_ROOT; };
+		3FDF12F392001ACA4D3066D1 /* GeographyQuiz/Core/NaturalWonder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/NaturalWonder.swift; sourceTree = SOURCE_ROOT; };
+		4007682C867154813845392F /* GeographyQuiz/Core/CountryMapRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/CountryMapRepository.swift; sourceTree = SOURCE_ROOT; };
+		412352130C82B6DDEBF4F6A6 /* UITests/CountryQuizUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/CountryQuizUITests.swift; sourceTree = SOURCE_ROOT; };
+		434D1BCAAEB9739A639D13FA /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = GeographyQuiz/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		45FD2B7E57BB16267B561141 /* GeographyQuiz/UI/MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/MainMenuView.swift; sourceTree = SOURCE_ROOT; };
+		4998CEEF432C49CEC97B7C9B /* GeographyQuiz/UI/DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/DesignSystem.swift; sourceTree = SOURCE_ROOT; };
+		4A838085E6C4952C8958CC71 /* GeographyQuiz/UI/ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/ResultsView.swift; sourceTree = SOURCE_ROOT; };
+		4BD41E372FF04BE95839C55A /* Tests/QuizTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/QuizTests.swift; sourceTree = SOURCE_ROOT; };
+		56D3C09D883D957F27C43AA9 /* GeographyQuiz/Resources/natural-wonders.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/natural-wonders.json"; sourceTree = SOURCE_ROOT; };
+		586D28916223ED0CFEBD0881 /* GeographyQuiz/UI/CountryQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/CountryQuizView.swift; sourceTree = SOURCE_ROOT; };
+		5AB5DF390EBDB2798FDFD8C6 /* GeographyQuiz/UI/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/RootView.swift; sourceTree = SOURCE_ROOT; };
+		63606498E29D9C545DB7DCDD /* Tests/reference-rivers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-rivers.json"; sourceTree = SOURCE_ROOT; };
+		69D37F5ECD73F668DAC3EB79 /* GeographyQuiz/UI/QuizHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/QuizHeaderView.swift; sourceTree = SOURCE_ROOT; };
+		6C3F349D485F658DBFB956F1 /* GeographyQuiz/Core/QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/QuizEngine.swift; sourceTree = SOURCE_ROOT; };
+		7052E50C250921263878D1FA /* GeographyQuiz/App/GeographyQuizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/App/GeographyQuizApp.swift; sourceTree = SOURCE_ROOT; };
+		7CF691E3E830006D6CFA2242 /* GeographyQuiz/Core/NaturalWonderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/NaturalWonderRepository.swift; sourceTree = SOURCE_ROOT; };
+		8342707F88F367515E25E80D /* Tests/reference-inventory.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-inventory.json"; sourceTree = SOURCE_ROOT; };
+		85CF1FD857DFC9B4A6ABBD67 /* GeographyQuiz/Resources/countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GeographyQuiz/Resources/countries.json; sourceTree = SOURCE_ROOT; };
+		8930BCA182DBE4429D7B6F4C /* GeographyQuiz/UI/QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/QuizView.swift; sourceTree = SOURCE_ROOT; };
+		89804E2254AC5BCC4C3AB081 /* Tests/RiverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/RiverTests.swift; sourceTree = SOURCE_ROOT; };
+		9AF7399FDF08532E2762BAB6 /* GeographyQuiz/Core/QuizSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/QuizSession.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A001 /* GeographyQuiz/Core/Progression/ProgressionRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/Progression/ProgressionRules.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A002 /* GeographyQuiz/Core/Progression/ProfileRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/Progression/ProfileRepository.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A003 /* GeographyQuiz/Core/Progression/PlayerStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/Progression/PlayerStatistics.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A004 /* GeographyQuiz/State/ProgressionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/State/ProgressionCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A005 /* GeographyQuiz/UI/ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/ProfileView.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0A006 /* Tests/ProgressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/ProgressionTests.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0C001 /* GeographyQuiz/UI/MapTapQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/MapTapQuizView.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0C002 /* Tests/MapTapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/MapTapTests.swift; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0E001 /* GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf"; sourceTree = SOURCE_ROOT; };
+		A8DD01313BBD44E09EE0E002 /* GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt"; sourceTree = SOURCE_ROOT; };
+		B2D74DBB11B7AA24EFD97352 /* UITests/GeographyQuizUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/GeographyQuizUITests.swift; sourceTree = SOURCE_ROOT; };
+		B79A9AFF2575FBECF47F5785 /* Tests/CountryMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/CountryMapTests.swift; sourceTree = SOURCE_ROOT; };
+		BD321E5D1E69F2DCA83577F8 /* GeographyQuiz/Resources/river-maps.geojson */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/river-maps.geojson"; sourceTree = SOURCE_ROOT; };
+		C1D0A1B2C3D4E5F607182930 /* Tests/NaturalWonderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/NaturalWonderTests.swift; sourceTree = SOURCE_ROOT; };
+		CAB9C76BAFE4E5FE702F3714 /* GeographyQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeographyQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB8DA22597D4F17BEC972D42 /* GeographyQuiz/Resources/country-maps.geojson */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/country-maps.geojson"; sourceTree = SOURCE_ROOT; };
+		D0EFE54DFB47E744ADF43687 /* GeographyQuiz/Core/RiverRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/RiverRepository.swift; sourceTree = SOURCE_ROOT; };
+		D5A23EA52600000000000001 /* Tests/reference-seas.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-seas.json"; sourceTree = SOURCE_ROOT; };
+		D5B191A5C3474DDC7203A943 /* GeographyQuiz/Core/Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/Models.swift; sourceTree = SOURCE_ROOT; };
+		D793B9C75845F9F98724031C /* GeographyQuiz/Core/RiverGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/RiverGeometry.swift; sourceTree = SOURCE_ROOT; };
+		DDF20A3FCB60E5C2DA6F7C3E /* GeographyQuiz/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = GeographyQuiz/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		E4F23F6C455D1E67B9249F2B /* GeographyQuiz/UI/PinMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/UI/PinMapView.swift; sourceTree = SOURCE_ROOT; };
+		EB5F60CDCA36C0B7F1F341EC /* GeographyQuizTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeographyQuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBAEE3F7D53357861CE66703 /* GeographyQuiz/State/AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/State/AppViewModel.swift; sourceTree = SOURCE_ROOT; };
+		FBE518821BC84954555DCEA9 /* GeographyQuiz/Core/MapPinLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyQuiz/Core/MapPinLayout.swift; sourceTree = SOURCE_ROOT; };
+		FFA3750F34414B4CE6D93F44 /* GeographyQuiz/Resources/rivers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GeographyQuiz/Resources/rivers.json; sourceTree = SOURCE_ROOT; };
+		318073AFC940406EA2D8E481 /* GeographyQuiz/Core/USState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/USState.swift"; sourceTree = SOURCE_ROOT; };
+		976B590F914548023B61A619 /* GeographyQuiz/Core/USStateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/USStateRepository.swift"; sourceTree = SOURCE_ROOT; };
+		8A85612DD2CBFE6024E5A64C /* GeographyQuiz/Resources/us-states.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/us-states.json"; sourceTree = SOURCE_ROOT; };
+		B3676E6333653FD9B210AF8E /* GeographyQuiz/Resources/us-state-maps.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/us-state-maps.json"; sourceTree = SOURCE_ROOT; };
+		A7EC839B44D8E6BEB4C67C40 /* Tests/USStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/USStateTests.swift"; sourceTree = SOURCE_ROOT; };
+		ABBDB57472E1170A7517A670 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/USStateQuizUITests.swift"; sourceTree = SOURCE_ROOT; };
+		541D1552314718393276A6E7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/MountainRange.swift"; sourceTree = SOURCE_ROOT; };
+		B0CAA31E0225B352CD25BF36 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/MountainRangeRepository.swift"; sourceTree = SOURCE_ROOT; };
+		2AC73ACA05847A2544E08D1B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/MountainWavePattern.swift"; sourceTree = SOURCE_ROOT; };
+		273E0BFCD15C2BBF8F96DAFD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/MountainStudyView.swift"; sourceTree = SOURCE_ROOT; };
+		F163D1E1221509751D15ED84 = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/mountain-ranges.json"; sourceTree = SOURCE_ROOT; };
+		0EAFC2687E4491698B2BBF1F = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/mountain-maps.geojson"; sourceTree = SOURCE_ROOT; };
+		FDC0988DFD28B87284B29447 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/MountainRangeTests.swift"; sourceTree = SOURCE_ROOT; };
+		FC3C474A4A3832EB5AA257CD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/MountainRangeUITests.swift"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
 
-D793B9C75845F9F98724031C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/RiverGeometry.swift"; sourceTree = SOURCE_ROOT; };
-D5AD39D10CDEC5FBC00C96BE = { isa = PBXBuildFile; fileRef = D793B9C75845F9F98724031C; };
+/* Begin PBXFrameworksBuildPhase section */
+		382DBD13DC70BA33D3ED04EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85C823060855F9691A79531 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5FBAC0E56A50B3A52AE945F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
-19FC790DE550CBC0C3780DEF = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/RiverModels.swift"; sourceTree = SOURCE_ROOT; };
-A084E7567572A0665A7FE295 = { isa = PBXBuildFile; fileRef = 19FC790DE550CBC0C3780DEF; };
+/* Begin PBXGroup section */
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				FC3C474A4A3832EB5AA257CD /* UITests/MountainRangeUITests.swift */,
+				FDC0988DFD28B87284B29447 /* Tests/MountainRangeTests.swift */,
+				0EAFC2687E4491698B2BBF1F /* GeographyQuiz/Resources/mountain-maps.geojson */,
+				F163D1E1221509751D15ED84 /* GeographyQuiz/Resources/mountain-ranges.json */,
+				273E0BFCD15C2BBF8F96DAFD /* GeographyQuiz/UI/MountainStudyView.swift */,
+				2AC73ACA05847A2544E08D1B /* GeographyQuiz/UI/MountainWavePattern.swift */,
+				B0CAA31E0225B352CD25BF36 /* GeographyQuiz/Core/MountainRangeRepository.swift */,
+				541D1552314718393276A6E7 /* GeographyQuiz/Core/MountainRange.swift */,
+				ABBDB57472E1170A7517A670 /* UITests/USStateQuizUITests.swift */,
+				A7EC839B44D8E6BEB4C67C40 /* Tests/USStateTests.swift */,
+				B3676E6333653FD9B210AF8E /* GeographyQuiz/Resources/us-state-maps.json */,
+				8A85612DD2CBFE6024E5A64C /* GeographyQuiz/Resources/us-states.json */,
+				976B590F914548023B61A619 /* GeographyQuiz/Core/USStateRepository.swift */,
+				318073AFC940406EA2D8E481 /* GeographyQuiz/Core/USState.swift */,
+				D5A23EA52600000000000001 /* Tests/reference-seas.json */,
+				C1D0A1B2C3D4E5F607182930 /* Tests/NaturalWonderTests.swift */,
+				56D3C09D883D957F27C43AA9 /* GeographyQuiz/Resources/natural-wonders.json */,
+				1CD2A63DF2663155ACEA6E1B /* GeographyQuiz/UI/WonderPhotoCreditsView.swift */,
+				7CF691E3E830006D6CFA2242 /* GeographyQuiz/Core/NaturalWonderRepository.swift */,
+				3FDF12F392001ACA4D3066D1 /* GeographyQuiz/Core/NaturalWonder.swift */,
+				FBE518821BC84954555DCEA9 /* GeographyQuiz/Core/MapPinLayout.swift */,
+				63606498E29D9C545DB7DCDD /* Tests/reference-rivers.json */,
+				89804E2254AC5BCC4C3AB081 /* Tests/RiverTests.swift */,
+				BD321E5D1E69F2DCA83577F8 /* GeographyQuiz/Resources/river-maps.geojson */,
+				FFA3750F34414B4CE6D93F44 /* GeographyQuiz/Resources/rivers.json */,
+				E4F23F6C455D1E67B9249F2B /* GeographyQuiz/UI/PinMapView.swift */,
+				D0EFE54DFB47E744ADF43687 /* GeographyQuiz/Core/RiverRepository.swift */,
+				D793B9C75845F9F98724031C /* GeographyQuiz/Core/RiverGeometry.swift */,
+				19FC790DE550CBC0C3780DEF /* GeographyQuiz/Core/RiverModels.swift */,
+				A8DD01313BBD44E09EE0E002 /* GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt */,
+				A8DD01313BBD44E09EE0E001 /* GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf */,
+				A8DD01313BBD44E09EE0C002 /* Tests/MapTapTests.swift */,
+				A8DD01313BBD44E09EE0C001 /* GeographyQuiz/UI/MapTapQuizView.swift */,
+				A8DD01313BBD44E09EE0A006 /* Tests/ProgressionTests.swift */,
+				A8DD01313BBD44E09EE0A005 /* GeographyQuiz/UI/ProfileView.swift */,
+				A8DD01313BBD44E09EE0A004 /* GeographyQuiz/State/ProgressionCoordinator.swift */,
+				A8DD01313BBD44E09EE0A003 /* GeographyQuiz/Core/Progression/PlayerStatistics.swift */,
+				A8DD01313BBD44E09EE0A002 /* GeographyQuiz/Core/Progression/ProfileRepository.swift */,
+				A8DD01313BBD44E09EE0A001 /* GeographyQuiz/Core/Progression/ProgressionRules.swift */,
+				412352130C82B6DDEBF4F6A6 /* UITests/CountryQuizUITests.swift */,
+				CB8DA22597D4F17BEC972D42 /* GeographyQuiz/Resources/country-maps.geojson */,
+				3C070AF339764F25B39B0186 /* GeographyQuiz/Resources/sea-maps.geojson */,
+				B79A9AFF2575FBECF47F5785 /* Tests/CountryMapTests.swift */,
+				69D37F5ECD73F668DAC3EB79 /* GeographyQuiz/UI/QuizHeaderView.swift */,
+				586D28916223ED0CFEBD0881 /* GeographyQuiz/UI/CountryQuizView.swift */,
+				26C41DE37A5A69E0AC495C05 /* GeographyQuiz/UI/CountryMapView.swift */,
+				010EBEF3702A3612350CF1CC /* GeographyQuiz/Core/MapGeometry.swift */,
+				4007682C867154813845392F /* GeographyQuiz/Core/CountryMapRepository.swift */,
+				7052E50C250921263878D1FA /* GeographyQuiz/App/GeographyQuizApp.swift */,
+				232784C78AA3B3B9B8A32CF2 /* GeographyQuiz/Core/CountryRepository.swift */,
+				D5B191A5C3474DDC7203A943 /* GeographyQuiz/Core/Models.swift */,
+				6C3F349D485F658DBFB956F1 /* GeographyQuiz/Core/QuizEngine.swift */,
+				9AF7399FDF08532E2762BAB6 /* GeographyQuiz/Core/QuizSession.swift */,
+				FBAEE3F7D53357861CE66703 /* GeographyQuiz/State/AppViewModel.swift */,
+				4998CEEF432C49CEC97B7C9B /* GeographyQuiz/UI/DesignSystem.swift */,
+				45FD2B7E57BB16267B561141 /* GeographyQuiz/UI/MainMenuView.swift */,
+				8930BCA182DBE4429D7B6F4C /* GeographyQuiz/UI/QuizView.swift */,
+				4A838085E6C4952C8958CC71 /* GeographyQuiz/UI/ResultsView.swift */,
+				5AB5DF390EBDB2798FDFD8C6 /* GeographyQuiz/UI/RootView.swift */,
+				4BD41E372FF04BE95839C55A /* Tests/QuizTests.swift */,
+				B2D74DBB11B7AA24EFD97352 /* UITests/GeographyQuizUITests.swift */,
+				85CF1FD857DFC9B4A6ABBD67 /* GeographyQuiz/Resources/countries.json */,
+				8342707F88F367515E25E80D /* Tests/reference-inventory.json */,
+				DDF20A3FCB60E5C2DA6F7C3E /* GeographyQuiz/Resources/Assets.xcassets */,
+				434D1BCAAEB9739A639D13FA /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CAB9C76BAFE4E5FE702F3714 /* GeographyQuiz.app */,
+				EB5F60CDCA36C0B7F1F341EC /* GeographyQuizTests.xctest */,
+				1B1E927A224E540DD750E6B0 /* GeographyQuizUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
 
-412352130C82B6DDEBF4F6A6 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/CountryQuizUITests.swift"; sourceTree = SOURCE_ROOT; };
-85565BD00E30F95693569DFA = { isa = PBXBuildFile; fileRef = 412352130C82B6DDEBF4F6A6; };
-4007682C867154813845392F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/CountryMapRepository.swift"; sourceTree = SOURCE_ROOT; };
-839F14FAB4E442E2BB4CB2A2 = { isa = PBXBuildFile; fileRef = 4007682C867154813845392F; };
-010EBEF3702A3612350CF1CC = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/MapGeometry.swift"; sourceTree = SOURCE_ROOT; };
-53972B3E9CF692CAC8F317B3 = { isa = PBXBuildFile; fileRef = 010EBEF3702A3612350CF1CC; };
-26C41DE37A5A69E0AC495C05 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/CountryMapView.swift"; sourceTree = SOURCE_ROOT; };
-A233834FF8B68205C6461544 = { isa = PBXBuildFile; fileRef = 26C41DE37A5A69E0AC495C05; };
-586D28916223ED0CFEBD0881 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/CountryQuizView.swift"; sourceTree = SOURCE_ROOT; };
-76275EFDA5BC9981C2823BF0 = { isa = PBXBuildFile; fileRef = 586D28916223ED0CFEBD0881; };
-69D37F5ECD73F668DAC3EB79 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/QuizHeaderView.swift"; sourceTree = SOURCE_ROOT; };
-B5B69D7A468632A4DD2248A3 = { isa = PBXBuildFile; fileRef = 69D37F5ECD73F668DAC3EB79; };
-B79A9AFF2575FBECF47F5785 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/CountryMapTests.swift"; sourceTree = SOURCE_ROOT; };
-7DA3F1262E5DE89B893B1EE1 = { isa = PBXBuildFile; fileRef = B79A9AFF2575FBECF47F5785; };
-CB8DA22597D4F17BEC972D42 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/country-maps.geojson"; sourceTree = SOURCE_ROOT; };
-F8E8CE4039BEBBAF48782AA3 = { isa = PBXBuildFile; fileRef = CB8DA22597D4F17BEC972D42; };
-3C070AF339764F25B39B0186 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/sea-maps.geojson"; sourceTree = SOURCE_ROOT; };
-952E6E1D344F47D88232A431 = { isa = PBXBuildFile; fileRef = 3C070AF339764F25B39B0186; };
-1DF52121D237E7D9E7ED0031 = { isa = PBXBuildFile; fileRef = D5B191A5C3474DDC7203A943; };
-1C212B68609229C85600DFF1 = { isa = PBXBuildFile; fileRef = 6C3F349D485F658DBFB956F1; };
-7052E50C250921263878D1FA = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/App/GeographyQuizApp.swift"; sourceTree = SOURCE_ROOT; };
-232784C78AA3B3B9B8A32CF2 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/CountryRepository.swift"; sourceTree = SOURCE_ROOT; };
-D5B191A5C3474DDC7203A943 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/Models.swift"; sourceTree = SOURCE_ROOT; };
-6C3F349D485F658DBFB956F1 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/QuizEngine.swift"; sourceTree = SOURCE_ROOT; };
-9AF7399FDF08532E2762BAB6 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/QuizSession.swift"; sourceTree = SOURCE_ROOT; };
-FBAEE3F7D53357861CE66703 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/State/AppViewModel.swift"; sourceTree = SOURCE_ROOT; };
-4998CEEF432C49CEC97B7C9B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/DesignSystem.swift"; sourceTree = SOURCE_ROOT; };
-45FD2B7E57BB16267B561141 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/MainMenuView.swift"; sourceTree = SOURCE_ROOT; };
-8930BCA182DBE4429D7B6F4C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/QuizView.swift"; sourceTree = SOURCE_ROOT; };
-4A838085E6C4952C8958CC71 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/ResultsView.swift"; sourceTree = SOURCE_ROOT; };
-5AB5DF390EBDB2798FDFD8C6 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/RootView.swift"; sourceTree = SOURCE_ROOT; };
-4BD41E372FF04BE95839C55A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/QuizTests.swift"; sourceTree = SOURCE_ROOT; };
-B2D74DBB11B7AA24EFD97352 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/GeographyQuizUITests.swift"; sourceTree = SOURCE_ROOT; };
-85CF1FD857DFC9B4A6ABBD67 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/countries.json"; sourceTree = SOURCE_ROOT; };
-8342707F88F367515E25E80D = { isa = PBXFileReference; lastKnownFileType = text.json; path = "Tests/reference-inventory.json"; sourceTree = SOURCE_ROOT; };
-DDF20A3FCB60E5C2DA6F7C3E = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "GeographyQuiz/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
-434D1BCAAEB9739A639D13FA = { isa = PBXFileReference; lastKnownFileType = text.xml; path = "GeographyQuiz/Resources/PrivacyInfo.xcprivacy"; sourceTree = SOURCE_ROOT; };
-CAB9C76BAFE4E5FE702F3714 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeographyQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
-EB5F60CDCA36C0B7F1F341EC = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeographyQuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-1B1E927A224E540DD750E6B0 = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeographyQuizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (CAB9C76BAFE4E5FE702F3714,EB5F60CDCA36C0B7F1F341EC,1B1E927A224E540DD750E6B0); name = Products; sourceTree = "<group>"; };
-A8DD01313BBD44E09EE0A001 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/Progression/ProgressionRules.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B001 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A001; };
-A8DD01313BBD44E09EE0A002 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/Progression/ProfileRepository.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B002 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A002; };
-A8DD01313BBD44E09EE0A003 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/Core/Progression/PlayerStatistics.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B003 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A003; };
-A8DD01313BBD44E09EE0A004 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/State/ProgressionCoordinator.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B004 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A004; };
-A8DD01313BBD44E09EE0A005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/ProfileView.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B005 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A005; };
-A8DD01313BBD44E09EE0A006 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/ProgressionTests.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0B006 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0A006; };
-A8DD01313BBD44E09EE0C001 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeographyQuiz/UI/MapTapQuizView.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0D001 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0C001; };
-A8DD01313BBD44E09EE0C002 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/MapTapTests.swift"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0D002 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0C002; };
-A8DD01313BBD44E09EE0E001 = { isa = PBXFileReference; lastKnownFileType = file; path = "GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0F001 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0E001; };
-A8DD01313BBD44E09EE0E002 = { isa = PBXFileReference; lastKnownFileType = text; path = "GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt"; sourceTree = SOURCE_ROOT; };
-A8DD01313BBD44E09EE0F002 = { isa = PBXBuildFile; fileRef = A8DD01313BBD44E09EE0E002; };
-B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (D5A23EA52600000000000001,C1D0A1B2C3D4E5F607182930,56D3C09D883D957F27C43AA9,1CD2A63DF2663155ACEA6E1B,7CF691E3E830006D6CFA2242,3FDF12F392001ACA4D3066D1,FBE518821BC84954555DCEA9,63606498E29D9C545DB7DCDD,89804E2254AC5BCC4C3AB081,BD321E5D1E69F2DCA83577F8,FFA3750F34414B4CE6D93F44,E4F23F6C455D1E67B9249F2B,D0EFE54DFB47E744ADF43687,D793B9C75845F9F98724031C,19FC790DE550CBC0C3780DEF,A8DD01313BBD44E09EE0E002,A8DD01313BBD44E09EE0E001,A8DD01313BBD44E09EE0C002,A8DD01313BBD44E09EE0C001,A8DD01313BBD44E09EE0A006,A8DD01313BBD44E09EE0A005,A8DD01313BBD44E09EE0A004,A8DD01313BBD44E09EE0A003,A8DD01313BBD44E09EE0A002,A8DD01313BBD44E09EE0A001,412352130C82B6DDEBF4F6A6,CB8DA22597D4F17BEC972D42,3C070AF339764F25B39B0186,B79A9AFF2575FBECF47F5785,69D37F5ECD73F668DAC3EB79,586D28916223ED0CFEBD0881,26C41DE37A5A69E0AC495C05,010EBEF3702A3612350CF1CC,4007682C867154813845392F,7052E50C250921263878D1FA,232784C78AA3B3B9B8A32CF2,D5B191A5C3474DDC7203A943,6C3F349D485F658DBFB956F1,9AF7399FDF08532E2762BAB6,FBAEE3F7D53357861CE66703,4998CEEF432C49CEC97B7C9B,45FD2B7E57BB16267B561141,8930BCA182DBE4429D7B6F4C,4A838085E6C4952C8958CC71,5AB5DF390EBDB2798FDFD8C6,4BD41E372FF04BE95839C55A,B2D74DBB11B7AA24EFD97352,85CF1FD857DFC9B4A6ABBD67,8342707F88F367515E25E80D,DDF20A3FCB60E5C2DA6F7C3E,434D1BCAAEB9739A639D13FA,FBDC4F23F93125BBEEAE800C); sourceTree = "<group>"; };
-9C7E72C3867EACAC719750A4 = { isa = PBXBuildFile; fileRef = 7052E50C250921263878D1FA; };
-72E8A35877B82D96BFDD9657 = { isa = PBXBuildFile; fileRef = 232784C78AA3B3B9B8A32CF2; };
-3B443A84ADCABD7A0767F21B = { isa = PBXBuildFile; fileRef = D5B191A5C3474DDC7203A943; };
-20DB9342894936BA56C7B07D = { isa = PBXBuildFile; fileRef = 6C3F349D485F658DBFB956F1; };
-CEC958146F0CA1F2D87EEEE1 = { isa = PBXBuildFile; fileRef = 9AF7399FDF08532E2762BAB6; };
-4A9B5EF2F933BF7C59AFFD48 = { isa = PBXBuildFile; fileRef = FBAEE3F7D53357861CE66703; };
-33E701793B5AA024D2F5D8C0 = { isa = PBXBuildFile; fileRef = 4998CEEF432C49CEC97B7C9B; };
-3CF1147E95C5773B536FC6AA = { isa = PBXBuildFile; fileRef = 45FD2B7E57BB16267B561141; };
-F1D5FEFF355A210B73EABDD4 = { isa = PBXBuildFile; fileRef = 8930BCA182DBE4429D7B6F4C; };
-E7A860F83B05FAB9060CA668 = { isa = PBXBuildFile; fileRef = 4A838085E6C4952C8958CC71; };
-172D49E2C46846CA571DE411 = { isa = PBXBuildFile; fileRef = 5AB5DF390EBDB2798FDFD8C6; };
-D4C770F39C5E4BD2741E7503 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (7ACCBEDF6BFD980CDD5DFF37,BAD794FDF2BBEC550409BEDF,175DB4C9AA2CB2D5DFEDC5F6,D41BEAC0674636274E74A584,6C12FA449CFF8893768ECEA6,ECC22AF7E7DB144720A29618,D5AD39D10CDEC5FBC00C96BE,A084E7567572A0665A7FE295,A8DD01313BBD44E09EE0D001,A8DD01313BBD44E09EE0B005,A8DD01313BBD44E09EE0B004,A8DD01313BBD44E09EE0B003,A8DD01313BBD44E09EE0B002,A8DD01313BBD44E09EE0B001,839F14FAB4E442E2BB4CB2A2,53972B3E9CF692CAC8F317B3,A233834FF8B68205C6461544,76275EFDA5BC9981C2823BF0,B5B69D7A468632A4DD2248A3,9C7E72C3867EACAC719750A4,72E8A35877B82D96BFDD9657,3B443A84ADCABD7A0767F21B,20DB9342894936BA56C7B07D,CEC958146F0CA1F2D87EEEE1,4A9B5EF2F933BF7C59AFFD48,33E701793B5AA024D2F5D8C0,3CF1147E95C5773B536FC6AA,F1D5FEFF355A210B73EABDD4,E7A860F83B05FAB9060CA668,172D49E2C46846CA571DE411); runOnlyForDeploymentPostprocessing = 0; };
-7157D58FB9C1031D3CEA19BB = { isa = PBXBuildFile; fileRef = 85CF1FD857DFC9B4A6ABBD67; };
-9925105AA719DAE6A55BAF4D = { isa = PBXBuildFile; fileRef = DDF20A3FCB60E5C2DA6F7C3E; };
-8C0BC3D6341FFDC1467C9512 = { isa = PBXBuildFile; fileRef = 434D1BCAAEB9739A639D13FA; };
-2BC9B0BBC9FE288591FC7D37 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (81AEB3DB54631A7ED7054E9D,34876DE1E1DB396ABEFE26C7,00737474B59B9FF6D883AA5C,A8DD01313BBD44E09EE0F002,A8DD01313BBD44E09EE0F001,F8E8CE4039BEBBAF48782AA3,952E6E1D344F47D88232A431,7157D58FB9C1031D3CEA19BB,9925105AA719DAE6A55BAF4D,8C0BC3D6341FFDC1467C9512); runOnlyForDeploymentPostprocessing = 0; };
-E5FBAC0E56A50B3A52AE945F = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-F82BA93870530E4311E38603 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; }; name = Debug; };
-DCC6EBBB2CDA240947F5FBF3 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; }; name = Release; };
-4F7489895690A6D691ADBDBE = { isa = XCConfigurationList; buildConfigurations = (F82BA93870530E4311E38603,DCC6EBBB2CDA240947F5FBF3); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-C50344277C978192EB81B47F = { isa = PBXNativeTarget; buildConfigurationList = 4F7489895690A6D691ADBDBE; buildPhases = (D4C770F39C5E4BD2741E7503,E5FBAC0E56A50B3A52AE945F,2BC9B0BBC9FE288591FC7D37); buildRules = (); dependencies = (); name = GeographyQuiz; productName = GeographyQuiz; productReference = CAB9C76BAFE4E5FE702F3714; productType = "com.apple.product-type.application"; };
-61CE79F39BE4FE9BA41A10B7 = { isa = PBXBuildFile; fileRef = 4BD41E372FF04BE95839C55A; };
-5F78C091FFE53D759BBD670C = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C1D0A1B2C3D4E5F607182931,41BDBBA64450C79B309E4FDE,A8DD01313BBD44E09EE0D002,A8DD01313BBD44E09EE0B006,7DA3F1262E5DE89B893B1EE1,61CE79F39BE4FE9BA41A10B7); runOnlyForDeploymentPostprocessing = 0; };
-8B145562646D6C5A377B0450 = { isa = PBXBuildFile; fileRef = 8342707F88F367515E25E80D; };
-936608599FF5FFE504C8E6EE = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (D5A23EA52600000000000002,0C341E83AB0953F52E7B2C40,8B145562646D6C5A377B0450); runOnlyForDeploymentPostprocessing = 0; };
-D85C823060855F9691A79531 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-71B5C85A2512573EFC1DC976 = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = C50344277C978192EB81B47F; remoteInfo = GeographyQuiz; };
-6A26382F61BDD3EBCFDB401D = { isa = PBXTargetDependency; target = C50344277C978192EB81B47F; targetProxy = 71B5C85A2512573EFC1DC976; };
-E085B4E7906840F7F0D0457D = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquiztests; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeographyQuiz.app/GeographyQuiz"; BUNDLE_LOADER = "$(TEST_HOST)"; }; name = Debug; };
-AFC61BB6397818FE3D7203DB = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquiztests; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeographyQuiz.app/GeographyQuiz"; BUNDLE_LOADER = "$(TEST_HOST)"; }; name = Release; };
-A86F01F3FA1F469E16F49FDE = { isa = XCConfigurationList; buildConfigurations = (E085B4E7906840F7F0D0457D,AFC61BB6397818FE3D7203DB); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-D6B07FFE787265EF9E7F126A = { isa = PBXNativeTarget; buildConfigurationList = A86F01F3FA1F469E16F49FDE; buildPhases = (5F78C091FFE53D759BBD670C,D85C823060855F9691A79531,936608599FF5FFE504C8E6EE); buildRules = (); dependencies = (6A26382F61BDD3EBCFDB401D); name = GeographyQuizTests; productName = GeographyQuizTests; productReference = EB5F60CDCA36C0B7F1F341EC; productType = "com.apple.product-type.bundle.unit-test"; };
-7C06840FE4AF7B6A8A0D1C29 = { isa = PBXBuildFile; fileRef = B2D74DBB11B7AA24EFD97352; };
-A8DD01313BBD44E09EE0F003 = { isa = PBXBuildFile; fileRef = 010EBEF3702A3612350CF1CC; };
-8FBEB0139D44D10CD4D6823D = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (59DB8A4CEC17CDC5B6E1532A,B1D89205047A4CC285BC01FA,A8DD01313BBD44E09EE0F003,85565BD00E30F95693569DFA,1C212B68609229C85600DFF1,1DF52121D237E7D9E7ED0031,7C06840FE4AF7B6A8A0D1C29); runOnlyForDeploymentPostprocessing = 0; };
-BBE38C3C133180C87352B5F8 = { isa = PBXBuildFile; fileRef = 85CF1FD857DFC9B4A6ABBD67; };
-05C2A400651F3D7D474C9744 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (D5A23EA52600000000000003,BBE38C3C133180C87352B5F8); runOnlyForDeploymentPostprocessing = 0; };
-382DBD13DC70BA33D3ED04EE = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-38B63ABE7FF590ED2A1E462D = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = C50344277C978192EB81B47F; remoteInfo = GeographyQuiz; };
-507F5E2D107C10C2C798BFE8 = { isa = PBXTargetDependency; target = C50344277C978192EB81B47F; targetProxy = 38B63ABE7FF590ED2A1E462D; };
-8D89544FA3B2829F0B5001EC = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquizuitests; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TEST_TARGET_NAME = GeographyQuiz; }; name = Debug; };
-5DE511A161381DEBD8B32815 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquizuitests; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TEST_TARGET_NAME = GeographyQuiz; }; name = Release; };
-820BF82036AD1FE11B980C11 = { isa = XCConfigurationList; buildConfigurations = (8D89544FA3B2829F0B5001EC,5DE511A161381DEBD8B32815); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-23DB74024C41CA298229D483 = { isa = PBXNativeTarget; buildConfigurationList = 820BF82036AD1FE11B980C11; buildPhases = (8FBEB0139D44D10CD4D6823D,382DBD13DC70BA33D3ED04EE,05C2A400651F3D7D474C9744); buildRules = (); dependencies = (507F5E2D107C10C2C798BFE8); name = GeographyQuizUITests; productName = GeographyQuizUITests; productReference = 1B1E927A224E540DD750E6B0; productType = "com.apple.product-type.bundle.ui-testing"; };
-89E1FD6268CC0F221A2BE178 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)"); }; name = Debug; };
-E6DE6C99132752C914FEF632 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
-862894B703A6DEDF96A9DD6C = { isa = XCConfigurationList; buildConfigurations = (89E1FD6268CC0F221A2BE178,E6DE6C99132752C914FEF632); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = YES; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = { 23DB74024C41CA298229D483 = { TestTargetID = C50344277C978192EB81B47F; }; }; }; buildConfigurationList = 862894B703A6DEDF96A9DD6C; compatibilityVersion = "Xcode 14.0"; developmentRegion = cs; hasScannedForEncodings = 0; knownRegions = (cs, Base); mainGroup = B28B7AF69320201D1CF206EB; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (C50344277C978192EB81B47F,D6B07FFE787265EF9E7F126A,23DB74024C41CA298229D483); };
-}; rootObject = 98F54143AB4E86B28C3AFEE0; }
+/* Begin PBXNativeTarget section */
+		23DB74024C41CA298229D483 /* GeographyQuizUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 820BF82036AD1FE11B980C11 /* Build configuration list for PBXNativeTarget "GeographyQuizUITests" */;
+			buildPhases = (
+				8FBEB0139D44D10CD4D6823D /* Sources */,
+				382DBD13DC70BA33D3ED04EE /* Frameworks */,
+				05C2A400651F3D7D474C9744 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				507F5E2D107C10C2C798BFE8 /* PBXTargetDependency */,
+			);
+			name = GeographyQuizUITests;
+			productName = GeographyQuizUITests;
+			productReference = 1B1E927A224E540DD750E6B0 /* GeographyQuizUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C50344277C978192EB81B47F /* GeographyQuiz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F7489895690A6D691ADBDBE /* Build configuration list for PBXNativeTarget "GeographyQuiz" */;
+			buildPhases = (
+				D4C770F39C5E4BD2741E7503 /* Sources */,
+				E5FBAC0E56A50B3A52AE945F /* Frameworks */,
+				2BC9B0BBC9FE288591FC7D37 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GeographyQuiz;
+			productName = GeographyQuiz;
+			productReference = CAB9C76BAFE4E5FE702F3714 /* GeographyQuiz.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D6B07FFE787265EF9E7F126A /* GeographyQuizTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A86F01F3FA1F469E16F49FDE /* Build configuration list for PBXNativeTarget "GeographyQuizTests" */;
+			buildPhases = (
+				5F78C091FFE53D759BBD670C /* Sources */,
+				D85C823060855F9691A79531 /* Frameworks */,
+				936608599FF5FFE504C8E6EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A26382F61BDD3EBCFDB401D /* PBXTargetDependency */,
+			);
+			name = GeographyQuizTests;
+			productName = GeographyQuizTests;
+			productReference = EB5F60CDCA36C0B7F1F341EC /* GeographyQuizTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					23DB74024C41CA298229D483 = {
+						TestTargetID = C50344277C978192EB81B47F;
+					};
+				};
+			};
+			buildConfigurationList = 862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "GeographyQuiz" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				cs,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C50344277C978192EB81B47F /* GeographyQuiz */,
+				D6B07FFE787265EF9E7F126A /* GeographyQuizTests */,
+				23DB74024C41CA298229D483 /* GeographyQuizUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		05C2A400651F3D7D474C9744 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F65A75C794EA7001CF58A35 /* GeographyQuiz/Resources/mountain-maps.geojson in Resources */,
+				4BE3EEBB7ED9D98D72641FDA /* GeographyQuiz/Resources/mountain-ranges.json in Resources */,
+				D5A23EA52600000000000003 /* Tests/reference-seas.json in Resources */,
+				BBE38C3C133180C87352B5F8 /* GeographyQuiz/Resources/countries.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BC9B0BBC9FE288591FC7D37 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C7B8E89EA78B24A63924F82 /* GeographyQuiz/Resources/mountain-maps.geojson in Resources */,
+				F7E01C14978AEF8917E5E271 /* GeographyQuiz/Resources/mountain-ranges.json in Resources */,
+				08C11A94B270485019EC4A2A /* GeographyQuiz/Resources/us-state-maps.json in Resources */,
+				780495DE6A090E933F2E856D /* GeographyQuiz/Resources/us-states.json in Resources */,
+				81AEB3DB54631A7ED7054E9D /* GeographyQuiz/Resources/natural-wonders.json in Resources */,
+				34876DE1E1DB396ABEFE26C7 /* GeographyQuiz/Resources/river-maps.geojson in Resources */,
+				00737474B59B9FF6D883AA5C /* GeographyQuiz/Resources/rivers.json in Resources */,
+				A8DD01313BBD44E09EE0F002 /* GeographyQuiz/Resources/Fonts/OFL-InstrumentSerif.txt in Resources */,
+				A8DD01313BBD44E09EE0F001 /* GeographyQuiz/Resources/Fonts/InstrumentSerif-Regular.ttf in Resources */,
+				F8E8CE4039BEBBAF48782AA3 /* GeographyQuiz/Resources/country-maps.geojson in Resources */,
+				952E6E1D344F47D88232A431 /* GeographyQuiz/Resources/sea-maps.geojson in Resources */,
+				7157D58FB9C1031D3CEA19BB /* GeographyQuiz/Resources/countries.json in Resources */,
+				9925105AA719DAE6A55BAF4D /* GeographyQuiz/Resources/Assets.xcassets in Resources */,
+				8C0BC3D6341FFDC1467C9512 /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		936608599FF5FFE504C8E6EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5A23EA52600000000000002 /* Tests/reference-seas.json in Resources */,
+				0C341E83AB0953F52E7B2C40 /* Tests/reference-rivers.json in Resources */,
+				8B145562646D6C5A377B0450 /* Tests/reference-inventory.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5F78C091FFE53D759BBD670C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C962F7FBABE0D7C900FF651 /* Tests/MountainRangeTests.swift in Sources */,
+				C71618E4A5793FC70233A2D8 /* Tests/USStateTests.swift in Sources */,
+				C1D0A1B2C3D4E5F607182931 /* Tests/NaturalWonderTests.swift in Sources */,
+				41BDBBA64450C79B309E4FDE /* Tests/RiverTests.swift in Sources */,
+				A8DD01313BBD44E09EE0D002 /* Tests/MapTapTests.swift in Sources */,
+				A8DD01313BBD44E09EE0B006 /* Tests/ProgressionTests.swift in Sources */,
+				7DA3F1262E5DE89B893B1EE1 /* Tests/CountryMapTests.swift in Sources */,
+				61CE79F39BE4FE9BA41A10B7 /* Tests/QuizTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FBEB0139D44D10CD4D6823D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F24B1DDA7519646E16FBC95B /* UITests/MountainRangeUITests.swift in Sources */,
+				2AB760254D90FC3AD7163AC4 /* GeographyQuiz/Core/MountainRange.swift in Sources */,
+				863890B9F0B33D981D14DE7E /* USStateQuizUITests.swift in Sources */,
+				72ADD12E04EF518C095C32DF /* GeographyQuiz/Core/USState.swift in Sources */,
+				59DB8A4CEC17CDC5B6E1532A /* GeographyQuiz/Core/NaturalWonder.swift in Sources */,
+				B1D89205047A4CC285BC01FA /* GeographyQuiz/Core/RiverModels.swift in Sources */,
+				A8DD01313BBD44E09EE0F003 /* GeographyQuiz/Core/MapGeometry.swift in Sources */,
+				85565BD00E30F95693569DFA /* UITests/CountryQuizUITests.swift in Sources */,
+				1C212B68609229C85600DFF1 /* GeographyQuiz/Core/QuizEngine.swift in Sources */,
+				1DF52121D237E7D9E7ED0031 /* GeographyQuiz/Core/Models.swift in Sources */,
+				7C06840FE4AF7B6A8A0D1C29 /* UITests/GeographyQuizUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4C770F39C5E4BD2741E7503 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3944BD2205F29D307B594BD /* GeographyQuiz/UI/MountainStudyView.swift in Sources */,
+				62B9E8DC371E60AC64AC200F /* GeographyQuiz/UI/MountainWavePattern.swift in Sources */,
+				3327707948A420C861E29168 /* GeographyQuiz/Core/MountainRangeRepository.swift in Sources */,
+				3DF4EF9F6EFC4C5753BBDF6E /* GeographyQuiz/Core/MountainRange.swift in Sources */,
+				E450B8A5137D85189085D5B8 /* GeographyQuiz/Core/USStateRepository.swift in Sources */,
+				BC49D3444D9B361C27C3D6C8 /* GeographyQuiz/Core/USState.swift in Sources */,
+				7ACCBEDF6BFD980CDD5DFF37 /* GeographyQuiz/UI/WonderPhotoCreditsView.swift in Sources */,
+				BAD794FDF2BBEC550409BEDF /* GeographyQuiz/Core/NaturalWonderRepository.swift in Sources */,
+				175DB4C9AA2CB2D5DFEDC5F6 /* GeographyQuiz/Core/NaturalWonder.swift in Sources */,
+				D41BEAC0674636274E74A584 /* GeographyQuiz/Core/MapPinLayout.swift in Sources */,
+				6C12FA449CFF8893768ECEA6 /* GeographyQuiz/UI/PinMapView.swift in Sources */,
+				ECC22AF7E7DB144720A29618 /* GeographyQuiz/Core/RiverRepository.swift in Sources */,
+				D5AD39D10CDEC5FBC00C96BE /* GeographyQuiz/Core/RiverGeometry.swift in Sources */,
+				A084E7567572A0665A7FE295 /* GeographyQuiz/Core/RiverModels.swift in Sources */,
+				A8DD01313BBD44E09EE0D001 /* GeographyQuiz/UI/MapTapQuizView.swift in Sources */,
+				A8DD01313BBD44E09EE0B005 /* GeographyQuiz/UI/ProfileView.swift in Sources */,
+				A8DD01313BBD44E09EE0B004 /* GeographyQuiz/State/ProgressionCoordinator.swift in Sources */,
+				A8DD01313BBD44E09EE0B003 /* GeographyQuiz/Core/Progression/PlayerStatistics.swift in Sources */,
+				A8DD01313BBD44E09EE0B002 /* GeographyQuiz/Core/Progression/ProfileRepository.swift in Sources */,
+				A8DD01313BBD44E09EE0B001 /* GeographyQuiz/Core/Progression/ProgressionRules.swift in Sources */,
+				839F14FAB4E442E2BB4CB2A2 /* GeographyQuiz/Core/CountryMapRepository.swift in Sources */,
+				53972B3E9CF692CAC8F317B3 /* GeographyQuiz/Core/MapGeometry.swift in Sources */,
+				A233834FF8B68205C6461544 /* GeographyQuiz/UI/CountryMapView.swift in Sources */,
+				76275EFDA5BC9981C2823BF0 /* GeographyQuiz/UI/CountryQuizView.swift in Sources */,
+				B5B69D7A468632A4DD2248A3 /* GeographyQuiz/UI/QuizHeaderView.swift in Sources */,
+				9C7E72C3867EACAC719750A4 /* GeographyQuiz/App/GeographyQuizApp.swift in Sources */,
+				72E8A35877B82D96BFDD9657 /* GeographyQuiz/Core/CountryRepository.swift in Sources */,
+				3B443A84ADCABD7A0767F21B /* GeographyQuiz/Core/Models.swift in Sources */,
+				20DB9342894936BA56C7B07D /* GeographyQuiz/Core/QuizEngine.swift in Sources */,
+				CEC958146F0CA1F2D87EEEE1 /* GeographyQuiz/Core/QuizSession.swift in Sources */,
+				4A9B5EF2F933BF7C59AFFD48 /* GeographyQuiz/State/AppViewModel.swift in Sources */,
+				33E701793B5AA024D2F5D8C0 /* GeographyQuiz/UI/DesignSystem.swift in Sources */,
+				3CF1147E95C5773B536FC6AA /* GeographyQuiz/UI/MainMenuView.swift in Sources */,
+				F1D5FEFF355A210B73EABDD4 /* GeographyQuiz/UI/QuizView.swift in Sources */,
+				E7A860F83B05FAB9060CA668 /* GeographyQuiz/UI/ResultsView.swift in Sources */,
+				172D49E2C46846CA571DE411 /* GeographyQuiz/UI/RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		507F5E2D107C10C2C798BFE8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C50344277C978192EB81B47F /* GeographyQuiz */;
+			targetProxy = 38B63ABE7FF590ED2A1E462D /* PBXContainerItemProxy */;
+		};
+		6A26382F61BDD3EBCFDB401D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C50344277C978192EB81B47F /* GeographyQuiz */;
+			targetProxy = 71B5C85A2512573EFC1DC976 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5DE511A161381DEBD8B32815 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquizuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GeographyQuiz;
+			};
+			name = Release;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8D89544FA3B2829F0B5001EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquizuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GeographyQuiz;
+			};
+			name = Debug;
+		};
+		AFC61BB6397818FE3D7203DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquiztests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeographyQuiz.app/GeographyQuiz";
+			};
+			name = Release;
+		};
+		DCC6EBBB2CDA240947F5FBF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64UN959GFD;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E085B4E7906840F7F0D0457D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.geographyquiztests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeographyQuiz.app/GeographyQuiz";
+			};
+			name = Debug;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F82BA93870530E4311E38603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64UN959GFD;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F7489895690A6D691ADBDBE /* Build configuration list for PBXNativeTarget "GeographyQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F82BA93870530E4311E38603 /* Debug */,
+				DCC6EBBB2CDA240947F5FBF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		820BF82036AD1FE11B980C11 /* Build configuration list for PBXNativeTarget "GeographyQuizUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D89544FA3B2829F0B5001EC /* Debug */,
+				5DE511A161381DEBD8B32815 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "GeographyQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A86F01F3FA1F469E16F49FDE /* Build configuration list for PBXNativeTarget "GeographyQuizTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E085B4E7906840F7F0D0457D /* Debug */,
+				AFC61BB6397818FE3D7203DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

@@ -98,6 +98,7 @@ struct RunConfiguration: Codable, Hashable, Sendable {
     let length: QuizLength
     let questionLimit: Int
     let riverDifficulty: RiverDifficulty?
+    var mountainDifficulty: RiverDifficulty? = nil
     let showsCountryName: Bool?
     let style: GameplayStyle
     let timingPolicy: TimingPolicy
@@ -107,6 +108,7 @@ struct RunConfiguration: Codable, Hashable, Sendable {
     let referenceVersion: Int
 
     var regionTitle: String {
+        if mode == .usStates { return "USA" }
         if mode == .seas && selectedRegion == .northAmerica { return "Amerika" }
         return selectedRegion?.title ?? "Všechny kontinenty"
     }

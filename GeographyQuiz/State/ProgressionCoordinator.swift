@@ -103,10 +103,11 @@ final class ProgressionCoordinator {
         let configuration = RunConfiguration(mode: settings.mode, selectedRegion: settings.continent, length: length,
                                              questionLimit: questionLimit,
                                              riverDifficulty: settings.mode == .rivers ? settings.riverDifficulty : nil,
+                                             mountainDifficulty: settings.mode == .mountainRanges ? settings.mountainDifficulty : nil,
                                              showsCountryName: settings.mode == .capitals || settings.mode == .aroundWorld
                                                  ? settings.showCountryName : nil,
                                              style: style, timingPolicy: style.timingPolicy,
-                                             rulesVersion: RunConfiguration.currentRules, datasetID: RunConfiguration.currentDataset,
+                                             rulesVersion: RunConfiguration.currentRules, datasetID: settings.mode == .mountainRanges ? "gmba-v2-standard-mountains-v1" : settings.mode == .usStates ? "us-states-census2024-v1" : RunConfiguration.currentDataset,
                                              xpPolicyVersion: XPPolicy.version, referenceVersion: references.version)
         let run = QuizSessionRecord(id: UUID(), configuration: configuration, seed: seed,
                                     createdAt: date, lastObservedAt: date,

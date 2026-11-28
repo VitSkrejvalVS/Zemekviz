@@ -11,7 +11,7 @@ struct MapTapQuizView: View {
     var body: some View {
         GeometryReader { geometry in
             if let session = model.session, let question = session.question, let feedback = session.mapFeedback,
-               model.countryQuestion != nil || model.riverQuestion != nil || model.wonderQuestion != nil {
+               model.mountainQuestion != nil || model.countryQuestion != nil || model.riverQuestion != nil || model.wonderQuestion != nil {
                 VStack(spacing: 8) {
                     QuizHeaderView(session: session, availableWidth: geometry.size.width) { confirmHome = true }
                     if sizeClass == .regular && geometry.size.width > geometry.size.height {
@@ -45,7 +45,16 @@ struct MapTapQuizView: View {
                 .padding(.horizontal, 22)
                 .padding(.vertical, 8)
                 .onChange(of: question.subject.continent) { _, _ in camera.reset() }
-                .onChange(of: question.id) { _, _ in showsPhoto = false }
+                .onChange(of: question.id) { _, _ in
+                    showsPhoto = false
+                    if question.mode == .usStates || question.mode == .mountainRanges { camera.reset() }
+                }
+                .sensoryFeedback(.success, trigger: session.selectedID) { _, selected in
+                    (question.mode == .usStates || question.mode == .mountainRanges) && selected == question.correctID
+                }
+                .sensoryFeedback(.error, trigger: session.selectedID) { _, selected in
+                    (question.mode == .usStates || question.mode == .mountainRanges) && selected != nil && selected != question.correctID
+                }
             } else {
                 VStack(spacing: 20) {
                     Text("Mapu se nepodařilo připravit.").font(.headline)
@@ -55,6 +64,7 @@ struct MapTapQuizView: View {
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("mapTap.quiz")
+        .onChange(of: confirmHome) { _, paused in model.setMountainFeedbackPaused(paused) }
         .alert("Opravdu chcete ukončit aktuální hru?", isPresented: $confirmHome) {
             Button("Pokračovat ve hře", role: .cancel) {}
             Button("Ukončit hru", role: .destructive) { model.home() }
@@ -72,14 +82,19 @@ struct MapTapQuizView: View {
 
     private func prompt(_ question: QuizQuestion) -> some View {
         VStack(alignment: .leading, spacing: 4) {
+            if question.mode == .usStates || question.mode == .mountainRanges {
+                Text(question.mode.prompt).font(.subheadline).foregroundStyle(Palette.muted)
+            }
             Text(question.subject.nameCs)
                 .font(AtlasTypography.display(sizeClass == .regular ? 60 : 54))
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("mapTap.target")
-            Text(question.mode == .naturalWonders ? "Klepněte na přírodní div na mapě." : question.mode == .rivers ? "Klepněte na řeku na mapě." : question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
-                .font(.subheadline).foregroundStyle(Palette.muted)
-                .fixedSize(horizontal: false, vertical: true)
+            if question.mode != .usStates && question.mode != .mountainRanges {
+                Text(question.mode == .naturalWonders ? "Klepněte na přírodní div na mapě." : question.mode == .rivers ? "Klepněte na řeku na mapě." : question.mode == .seas ? "Klepněte na moře na mapě." : "Klepněte na zemi na mapě.")
+                    .font(.subheadline).foregroundStyle(Palette.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -126,7 +141,11 @@ struct MapTapQuizView: View {
 
     @ViewBuilder
     private func mapContent(_ question: QuizQuestion, feedback: MapTapFeedback) -> some View {
-        if let context = model.wonderQuestion {
+        if let context = model.mountainQuestion {
+            CountryMapView(context: context, camera: $camera, focused: .constant(false), tapFeedback: feedback) { id in
+                model.submitMapTap(id, questionID: question.id)
+            }
+        } else if let context = model.wonderQuestion {
             PinMapView(land: context.map.land, rivers: [], pins: context.map.pins, eligibleIDs: context.eligibleIDs, mode: .naturalWonders, feedback: feedback, camera: $camera) { id in
                 model.submitMapTap(id, questionID: question.id)
             }
@@ -135,9 +154,9 @@ struct MapTapQuizView: View {
                 model.submitMapTap(id, questionID: question.id)
             }
         } else if let context = model.countryQuestion {
-            CountryMapView(context: context, camera: $camera, focused: .constant(false), tapFeedback: feedback) { id in
+            CountryMapView(context: context, camera: $camera, focused: .constant(false), tapFeedback: feedback, onMapTap: { id in
                 model.submitMapTap(id, questionID: question.id)
-            }
+            })
         }
     }
 
@@ -163,9 +182,17 @@ struct MapTapQuizView: View {
                 }
                 .frame(minHeight: typeSize.isAccessibilitySize ? 0 : 48)
             }
-            PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
-                .disabled(session.selectedID == nil)
-                .accessibilityIdentifier("next")
+            if session.settings.mode == .mountainRanges {
+                if session.selectedID != nil {
+                    Text(session.isLastQuestion ? "Zobrazuji výsledky…" : "Další otázka za okamžik…")
+                        .font(.footnote).foregroundStyle(Palette.muted)
+                        .accessibilityIdentifier("mountains.transition")
+                }
+            } else {
+                PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
+                    .disabled(session.selectedID == nil)
+                    .accessibilityIdentifier("next")
+            }
             if session.questionLimit == 0 {
                 Button("Ukončit a zobrazit výsledky") { model.finish() }
                     .font(.subheadline).frame(minHeight: 44).accessibilityIdentifier("finish")
@@ -175,11 +202,14 @@ struct MapTapQuizView: View {
     }
 
     private func answerFeedback(_ selected: AnswerOption, correct: Bool) -> some View {
-        let message = correct ? "Správně! \(selected.text)" : "Nesprávně. Vybráno: \(selected.text)"
+        let correctName = model.session?.question?.subject.nameCs ?? ""
+        let message = correct ? "Správně! \(selected.text)" : "Nesprávně. Vybráno: \(selected.text)" + ((model.session?.settings.mode == .usStates || model.session?.settings.mode == .mountainRanges) ? ". Správně: \(correctName)" : "")
         return Label(message, systemImage: correct ? "checkmark.circle.fill" : "xmark.circle.fill")
             .font(.headline)
             .foregroundStyle(correct ? Palette.correct : Palette.incorrect)
             .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(message)
             .accessibilityIdentifier("mapTap.feedback")
     }
 }

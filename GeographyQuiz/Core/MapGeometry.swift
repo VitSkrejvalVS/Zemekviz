@@ -206,6 +206,40 @@ struct ProjectedMapShape {
         return nearest
     }
 
+    init(featureID: String, projectedPolygons: [[[[Double]]]]) throws {
+        let path = CGMutablePath()
+        var points: [MapPoint] = []
+        var parts: [(path: CGPath, bounds: MapBounds)] = []
+        var largest: (area: Double, bounds: MapBounds)?
+        var totalArea = 0.0
+        for polygon in projectedPolygons {
+            guard !polygon.isEmpty else { throw CountryMapError.invalidGeometry(featureID) }
+            let part = CGMutablePath()
+            var outerBounds: MapBounds?
+            var netArea = 0.0
+            for (index, ring) in polygon.enumerated() {
+                guard ring.count >= 4, ring.first == ring.last,
+                      ring.allSatisfy({ $0.count == 2 && $0.allSatisfy(\.isFinite) }) else {
+                    throw CountryMapError.invalidGeometry(featureID)
+                }
+                let vertices = ring.map { MapPoint(x: $0[0], y: $0[1]) }
+                guard let box = MapBounds.enclosing(vertices) else { throw CountryMapError.invalidGeometry(featureID) }
+                let area = abs(zip(vertices, vertices.dropFirst()).reduce(0) { $0 + $1.0.x * $1.1.y - $1.1.x * $1.0.y }) / 2
+                netArea += index == 0 ? area : -area
+                if index == 0 { outerBounds = box }
+                part.addLines(between: vertices.map(\.cgPoint)); part.closeSubpath()
+                points.append(contentsOf: vertices)
+            }
+            guard let box = outerBounds, netArea > 0 else { throw CountryMapError.invalidGeometry(featureID) }
+            parts.append((part, box)); path.addPath(part)
+            totalArea += netArea
+            if netArea > (largest?.area ?? 0) { largest = (netArea, box) }
+        }
+        guard let box = MapBounds.enclosing(points), let largest else { throw CountryMapError.unrenderable(featureID) }
+        id = featureID; self.path = path; bounds = box; largestBounds = largest.bounds
+        tapPolygons = parts; area = totalArea
+    }
+
     init?(featureID: String, geometry: MapGeometry, window: MapWindow) throws {
         let projection=MapProjection(window:window)
         var tapPolygons: [(path: CGPath, bounds: MapBounds)] = []

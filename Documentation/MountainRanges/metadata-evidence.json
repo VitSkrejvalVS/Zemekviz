@@ -1,0 +1,2342 @@
+{
+  "mountain-gmba-10001": {
+    "wikidataID": "Q1286",
+    "nameCs": "Alpy",
+    "descriptionCs": "pohoří ve střední Evropě",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1286",
+      "https://www.wikidata.org/wiki/Q583"
+    ],
+    "highestPeak": "Mont Blanc",
+    "countriesCs": [
+      "Francie",
+      "Itálie",
+      "Lichtenštejnsko",
+      "Maďarsko",
+      "Monako",
+      "Německo",
+      "Rakousko",
+      "Slovinsko",
+      "Švýcarsko"
+    ]
+  },
+  "mountain-gmba-10047": {
+    "wikidataID": "Q1283",
+    "nameCs": "Dolomity",
+    "descriptionCs": "pohoří v Alpách",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1283",
+      "https://www.wikidata.org/wiki/Q203241"
+    ],
+    "highestPeak": "Marmolada",
+    "highestElevationMeters": 3343,
+    "countriesCs": [
+      "Itálie"
+    ]
+  },
+  "mountain-gmba-10076": {
+    "wikidataID": "Q130135",
+    "nameCs": "Atlas",
+    "descriptionCs": "pohoří v Maroku v severní Africe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q130135",
+      "https://www.wikidata.org/wiki/Q503433"
+    ],
+    "highestPeak": "Džabal Tubkal",
+    "highestElevationMeters": 4167,
+    "countriesCs": [
+      "Alžírsko",
+      "Maroko",
+      "Tunisko"
+    ]
+  },
+  "mountain-gmba-11107": {
+    "wikidataID": "Q170383",
+    "nameCs": "pohoří Aïr",
+    "descriptionCs": "vulkanické pohoří v Saharské poušti, v Nigeru",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q170383",
+      "https://www.wikidata.org/wiki/Q3042286"
+    ],
+    "highestPeak": "Mont Idoukal-n-Taghès",
+    "highestElevationMeters": 2022,
+    "countriesCs": [
+      "Niger"
+    ]
+  },
+  "mountain-gmba-11113": {
+    "wikidataID": "Q156684",
+    "nameCs": "Aljašské hory",
+    "descriptionCs": "pohoří na jihu Aljašky",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q156684",
+      "https://www.wikidata.org/wiki/Q130018"
+    ],
+    "highestPeak": "Denali",
+    "highestElevationMeters": 6190,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11116": {
+    "wikidataID": "Q484725",
+    "nameCs": "Alborz",
+    "descriptionCs": "pohoří v Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q484725",
+      "https://www.wikidata.org/wiki/Q40758"
+    ],
+    "highestPeak": "Damávand",
+    "countriesCs": [
+      "Írán"
+    ]
+  },
+  "mountain-gmba-11118": {
+    "wikidataID": "Q678687",
+    "nameCs": "Aleutské pohoří",
+    "descriptionCs": "Pohoří na Aljašském poloostrově",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q678687",
+      "https://www.wikidata.org/wiki/Q840735"
+    ],
+    "highestPeak": "Mount Redoubt",
+    "highestElevationMeters": 3108,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11123": {
+    "wikidataID": "Q5955",
+    "nameCs": "Altaj",
+    "descriptionCs": "pohoří v Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5955",
+      "https://www.wikidata.org/wiki/Q724367"
+    ],
+    "highestPeak": "Bělucha",
+    "highestElevationMeters": 4506,
+    "countriesCs": [
+      "Kazachstán",
+      "Mongolsko",
+      "Rusko",
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11131": {
+    "wikidataID": "Q574853",
+    "nameCs": "Antiatlas",
+    "descriptionCs": "pohoří v Africe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q574853",
+      "https://www.wikidata.org/wiki/Q3163385"
+    ],
+    "highestPeak": "Jbel Siroua",
+    "highestElevationMeters": 3304,
+    "countriesCs": [
+      "Maroko"
+    ]
+  },
+  "mountain-gmba-11133": {
+    "wikidataID": "Q1285",
+    "nameCs": "Apeniny",
+    "descriptionCs": "horské pásmo v Itálii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1285",
+      "https://www.wikidata.org/wiki/Q636540"
+    ],
+    "highestPeak": "Corno Grande",
+    "highestElevationMeters": 2912,
+    "countriesCs": [
+      "Itálie",
+      "San Marino"
+    ]
+  },
+  "mountain-gmba-11134": {
+    "wikidataID": "Q93332",
+    "nameCs": "Appalačské pohoří",
+    "descriptionCs": "pohoří na východě Severní Ameriky",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q93332",
+      "https://www.wikidata.org/wiki/Q615337"
+    ],
+    "highestPeak": "Mount Mitchell",
+    "highestElevationMeters": 2037,
+    "countriesCs": [
+      "Francie",
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11136": {
+    "wikidataID": "Q625425",
+    "nameCs": "Arakanské pohoří",
+    "descriptionCs": "myanmarské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q625425",
+      "https://www.wikidata.org/wiki/Q3495742"
+    ],
+    "highestPeak": "Nat Ma Taung",
+    "highestElevationMeters": 3070,
+    "countriesCs": [
+      "Myanmar"
+    ]
+  },
+  "mountain-gmba-11140": {
+    "wikidataID": "Q730673",
+    "nameCs": "Asír",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q730673",
+      "https://www.wikidata.org/wiki/Q1261892"
+    ],
+    "highestPeak": "džabal Saudá",
+    "highestElevationMeters": 3207,
+    "countriesCs": [
+      "Saúdská Arábie"
+    ]
+  },
+  "mountain-gmba-11149": {
+    "wikidataID": "Q170427",
+    "nameCs": "Stara planina",
+    "descriptionCs": "pohoří v jihovýchodní Evropě",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q170427",
+      "https://www.wikidata.org/wiki/Q894703"
+    ],
+    "highestPeak": "Botev",
+    "highestElevationMeters": 2376,
+    "countriesCs": [
+      "Bulharsko",
+      "Srbsko"
+    ]
+  },
+  "mountain-gmba-11154": {
+    "wikidataID": "Q649051",
+    "nameCs": "Barisanské pohoří",
+    "descriptionCs": "sopečné pohoří na ostrovĕ Sumatra",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q649051",
+      "https://www.wikidata.org/wiki/Q827728"
+    ],
+    "highestPeak": "Kerinci",
+    "highestElevationMeters": 3805,
+    "countriesCs": [
+      "Indonésie"
+    ]
+  },
+  "mountain-gmba-11173": {
+    "wikidataID": "Q866458",
+    "nameCs": "Bismarck Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q866458",
+      "https://www.wikidata.org/wiki/Q277441"
+    ],
+    "highestPeak": "Mount Wilhelm",
+    "highestElevationMeters": 4509,
+    "countriesCs": [
+      "Papua Nová Guinea"
+    ]
+  },
+  "mountain-gmba-11174": {
+    "wikidataID": "Q879014",
+    "nameCs": "Bitterroot Range",
+    "descriptionCs": "pohoří na hranicích amerických států Montana a Idaho",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q879014",
+      "https://www.wikidata.org/wiki/Q49072003"
+    ],
+    "highestPeak": "Scott Peak",
+    "highestElevationMeters": 3473,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11175": {
+    "wikidataID": "Q4204",
+    "nameCs": "Schwarzwald",
+    "descriptionCs": "pohoří v Německu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4204",
+      "https://www.wikidata.org/wiki/Q316401"
+    ],
+    "highestPeak": "Feldberg",
+    "highestElevationMeters": 1494,
+    "countriesCs": [
+      "Německo"
+    ]
+  },
+  "mountain-gmba-11178": {
+    "wikidataID": "Q667529",
+    "nameCs": "Modré hory",
+    "descriptionCs": "pohoří v Austrálii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q667529"
+    ],
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-11191": {
+    "wikidataID": "Q929910",
+    "nameCs": "Brooksovo pohoří",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q929910",
+      "https://www.wikidata.org/wiki/Q8529786"
+    ],
+    "highestPeak": "Mount Isto",
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11197": {
+    "wikidataID": "Q208076",
+    "nameCs": "Kantaberské pohoří",
+    "descriptionCs": "pohoří ve Španělsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208076",
+      "https://www.wikidata.org/wiki/Q1520376"
+    ],
+    "highestPeak": "Torre de Cerredo",
+    "highestElevationMeters": 2648,
+    "countriesCs": [
+      "Španělsko"
+    ]
+  },
+  "mountain-gmba-11201": {
+    "wikidataID": "Q1288",
+    "nameCs": "Karpaty",
+    "descriptionCs": "pohoří v Evropě",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1288",
+      "https://www.wikidata.org/wiki/Q81213"
+    ],
+    "highestPeak": "Gerlachovský štít",
+    "countriesCs": [
+      "Maďarsko",
+      "Polsko",
+      "Rakousko",
+      "Rumunsko",
+      "Slovensko",
+      "Srbsko",
+      "Ukrajina",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-11202": {
+    "wikidataID": "Q4558",
+    "nameCs": "Kaskádové pohoří",
+    "descriptionCs": "horské pásmo na západě Severní Ameriky",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4558",
+      "https://www.wikidata.org/wiki/Q194057"
+    ],
+    "highestPeak": "Mount Rainier",
+    "highestElevationMeters": 4389,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11208": {},
+  "mountain-gmba-11223": {
+    "wikidataID": "Q1089367",
+    "nameCs": "Chugach Mountains",
+    "descriptionCs": "aljašské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1089367",
+      "https://www.wikidata.org/wiki/Q829432"
+    ],
+    "highestPeak": "Mount Marcus Baker",
+    "highestElevationMeters": 4016,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11227": {
+    "wikidataID": "Q710305",
+    "nameCs": "Střední hory",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q710305",
+      "https://www.wikidata.org/wiki/Q1778890"
+    ],
+    "highestPeak": "Xiuguluan Mountain",
+    "countriesCs": [
+      "Tchaj-wan"
+    ]
+  },
+  "mountain-gmba-11234": {
+    "wikidataID": "Q920070",
+    "nameCs": "Pobřežní hory",
+    "descriptionCs": "kanadské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q920070",
+      "https://www.wikidata.org/wiki/Q1737059"
+    ],
+    "highestPeak": "Mount Waddington",
+    "highestElevationMeters": 4019,
+    "countriesCs": [
+      "Kanada"
+    ]
+  },
+  "mountain-gmba-11249": {
+    "wikidataID": "Q1132308",
+    "nameCs": "Cordillera de Lípez",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1132308",
+      "https://www.wikidata.org/wiki/Q639727"
+    ],
+    "highestPeak": "Uturuncu",
+    "highestElevationMeters": 6008,
+    "countriesCs": [
+      "Argentina",
+      "Bolívie"
+    ]
+  },
+  "mountain-gmba-11258": {
+    "wikidataID": "Q931210",
+    "nameCs": "Méridská Kordillera",
+    "descriptionCs": "pohoří ve Venezuele",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q931210",
+      "https://www.wikidata.org/wiki/Q213704"
+    ],
+    "highestPeak": "Pico Bolívar",
+    "highestElevationMeters": 4978,
+    "countriesCs": [
+      "Venezuela"
+    ]
+  },
+  "mountain-gmba-11277": {
+    "wikidataID": "Q1156502",
+    "nameCs": "Ta-pa-šan",
+    "descriptionCs": "pohoří v Číně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156502",
+      "https://www.wikidata.org/wiki/Q28541711"
+    ],
+    "highestPeak": "Shennong Peak",
+    "highestElevationMeters": 3105,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11289": {
+    "wikidataID": "Q1179025",
+    "nameCs": "Ta-süe-šan",
+    "descriptionCs": "pohoří v čínské provincii S’-čchuan",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179025",
+      "https://www.wikidata.org/wiki/Q1537157"
+    ],
+    "highestPeak": "Miňa Gangkar",
+    "highestElevationMeters": 7556,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11300": {
+    "wikidataID": "Q189915",
+    "nameCs": "Dinárské hory",
+    "descriptionCs": "pohoří na Balkáně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q189915",
+      "https://www.wikidata.org/wiki/Q1032440"
+    ],
+    "highestPeak": "Maja e Jezercës",
+    "highestElevationMeters": 2694,
+    "countriesCs": [
+      "Albánie",
+      "Bosna a Hercegovina",
+      "Chorvatsko",
+      "Kosovo",
+      "Slovinsko",
+      "Srbsko",
+      "Černá Hora"
+    ]
+  },
+  "mountain-gmba-11306": {
+    "wikidataID": "Q183295",
+    "nameCs": "Dračí hory",
+    "descriptionCs": "pohoří v jižní Africe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q183295",
+      "https://www.wikidata.org/wiki/Q733132"
+    ],
+    "highestPeak": "Thabana Ntlenyana",
+    "highestElevationMeters": 3482,
+    "countriesCs": [
+      "Jihoafrická republika",
+      "Lesotho"
+    ]
+  },
+  "mountain-gmba-11312": {
+    "wikidataID": "Q465055",
+    "nameCs": "Východní Ghát",
+    "descriptionCs": "pohoří v Indii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q465055",
+      "https://www.wikidata.org/wiki/Q24935574"
+    ],
+    "highestPeak": "Arma Konda",
+    "highestElevationMeters": 1680,
+    "countriesCs": [
+      "Indie"
+    ]
+  },
+  "mountain-gmba-11316": {
+    "wikidataID": "Q278070",
+    "nameCs": "Neovulkanické pohoří",
+    "descriptionCs": "pohoří v Mexiku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q278070",
+      "https://www.wikidata.org/wiki/Q238147"
+    ],
+    "highestPeak": "Pico de Orizaba",
+    "highestElevationMeters": 5636,
+    "countriesCs": [
+      "Mexiko"
+    ]
+  },
+  "mountain-gmba-11328": {
+    "wikidataID": "Q319288",
+    "nameCs": "Etiopská vysočina",
+    "descriptionCs": "pohoří v Africe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q319288",
+      "https://www.wikidata.org/wiki/Q275435"
+    ],
+    "highestPeak": "Ras Dašen",
+    "highestElevationMeters": 4533,
+    "countriesCs": [
+      "Etiopie"
+    ]
+  },
+  "mountain-gmba-11333": {
+    "wikidataID": "Q59585",
+    "nameCs": "Finisterre Range",
+    "descriptionCs": "pohoří na nové Guineji",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59585",
+      "https://www.wikidata.org/wiki/Q12096032"
+    ],
+    "highestPeak": "Mount Gladstone",
+    "highestElevationMeters": 4150,
+    "countriesCs": [
+      "Papua Nová Guinea"
+    ]
+  },
+  "mountain-gmba-11336": {
+    "wikidataID": "Q745846",
+    "nameCs": "Flindersovo pohoří",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q745846",
+      "https://www.wikidata.org/wiki/Q2612082"
+    ],
+    "highestPeak": "St Mary Peak",
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-11360": {
+    "wikidataID": "Q1124736",
+    "nameCs": "Grampiany",
+    "descriptionCs": "pohoří ve střední části Skotska",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1124736",
+      "https://www.wikidata.org/wiki/Q104674"
+    ],
+    "highestPeak": "Ben Nevis",
+    "countriesCs": [
+      "Spojené království"
+    ]
+  },
+  "mountain-gmba-11391": {
+    "wikidataID": "Q3634836",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3634836"
+    ]
+  },
+  "mountain-gmba-11394": {
+    "wikidataID": "Q172351",
+    "nameCs": "Cheng-tuan-šan",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q172351",
+      "https://www.wikidata.org/wiki/Q1537157"
+    ],
+    "highestPeak": "Miňa Gangkar",
+    "highestElevationMeters": 7556,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11399": {
+    "wikidataID": "Q584279",
+    "nameCs": "Vysoký Atlas",
+    "descriptionCs": "pohoří v Maroku jižně od Marrákéše, které se táhne ze západu na východ a odděluje středomořskou část Maroka od saharské",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q584279",
+      "https://www.wikidata.org/wiki/Q503433"
+    ],
+    "highestPeak": "Džabal Tubkal",
+    "highestElevationMeters": 4167,
+    "countriesCs": [
+      "Maroko"
+    ]
+  },
+  "mountain-gmba-11400": {
+    "wikidataID": "Q5451",
+    "nameCs": "Himálaj",
+    "descriptionCs": "Pohoří v Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5451",
+      "https://www.wikidata.org/wiki/Q513"
+    ],
+    "highestPeak": "Mount Everest",
+    "countriesCs": [
+      "Afghánistán",
+      "Indie",
+      "Myanmar",
+      "Nepál",
+      "Pákistán",
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11401": {
+    "wikidataID": "Q5472",
+    "nameCs": "Hindúkuš",
+    "descriptionCs": "pohoří v Afghánistánu a Pákistánu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5472",
+      "https://www.wikidata.org/wiki/Q207132"
+    ],
+    "highestPeak": "Tirič Mír",
+    "highestElevationMeters": 7708,
+    "countriesCs": [
+      "Afghánistán",
+      "Pákistán"
+    ]
+  },
+  "mountain-gmba-11406": {
+    "wikidataID": "Q26399",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26399"
+    ]
+  },
+  "mountain-gmba-11435": {
+    "wikidataID": "Q645773",
+    "nameCs": "Japonské Alpy",
+    "descriptionCs": "skupina pohoří v Japonsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q645773",
+      "https://www.wikidata.org/wiki/Q961873"
+    ],
+    "highestPeak": "Hora Kita",
+    "highestElevationMeters": 3193,
+    "countriesCs": [
+      "Japonsko"
+    ]
+  },
+  "mountain-gmba-11437": {
+    "wikidataID": "Q243276",
+    "nameCs": "Antilibanon",
+    "descriptionCs": "blízkovýchodní pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q243276",
+      "https://www.wikidata.org/wiki/Q215471"
+    ],
+    "highestPeak": "Hermon",
+    "highestElevationMeters": 2814,
+    "countriesCs": [
+      "Libanon"
+    ]
+  },
+  "mountain-gmba-11438": {
+    "wikidataID": "Q333711",
+    "nameCs": "Libanon",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q333711",
+      "https://www.wikidata.org/wiki/Q311330"
+    ],
+    "highestPeak": "Kurnat as-Saudá",
+    "highestElevationMeters": 3088,
+    "countriesCs": [
+      "Libanon"
+    ]
+  },
+  "mountain-gmba-11448": {
+    "wikidataID": "Q178611",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q178611"
+    ]
+  },
+  "mountain-gmba-11464": {
+    "wikidataID": "Q5469",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5469"
+    ]
+  },
+  "mountain-gmba-11475": {
+    "wikidataID": "Q155322",
+    "nameCs": "Sichote-Aliň",
+    "descriptionCs": "pohoří na Dálném východě v Rusku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q155322",
+      "https://www.wikidata.org/wiki/Q1092160"
+    ],
+    "highestPeak": "Tordoki-Jani",
+    "highestElevationMeters": 2090,
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-11481": {
+    "wikidataID": "Q683923",
+    "nameCs": "pohoří Čerského",
+    "descriptionCs": "ruské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683923",
+      "https://www.wikidata.org/wiki/Q745231"
+    ],
+    "highestPeak": "Pobeda",
+    "highestElevationMeters": 3003,
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-11486": {
+    "wikidataID": "Q913106",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q913106"
+    ]
+  },
+  "mountain-gmba-11506": {
+    "wikidataID": "Q733842",
+    "nameCs": "Suntar-Chajata",
+    "descriptionCs": "horský hřbet na východě Sibiře",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q733842",
+      "https://www.wikidata.org/wiki/Q1953957"
+    ],
+    "highestPeak": "Mus-Chaja",
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-11536": {
+    "wikidataID": "Q328072",
+    "nameCs": "Kopet Dag",
+    "descriptionCs": "pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q328072",
+      "https://www.wikidata.org/wiki/Q142260192"
+    ],
+    "highestPeak": "Kuh-e Quchan",
+    "highestElevationMeters": 3191,
+    "countriesCs": [
+      "Turkmenistán",
+      "Írán"
+    ]
+  },
+  "mountain-gmba-11558": {
+    "wikidataID": "Q187871",
+    "nameCs": "Kchun-lun-šan",
+    "descriptionCs": "pohoří v Číně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q187871",
+      "https://www.wikidata.org/wiki/Q6654097"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11562": {
+    "wikidataID": "Q519263",
+    "nameCs": "Pontské pohoří",
+    "descriptionCs": "turecké pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q519263",
+      "https://www.wikidata.org/wiki/Q1641126"
+    ],
+    "highestPeak": "Kačkar",
+    "highestElevationMeters": 3932,
+    "countriesCs": [
+      "Turecko"
+    ]
+  },
+  "mountain-gmba-11591": {
+    "wikidataID": "Q1817102",
+    "nameCs": "Mackenziovo pohoří",
+    "descriptionCs": "kanadské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1817102",
+      "https://www.wikidata.org/wiki/Q1737731"
+    ],
+    "highestPeak": "Keele Peak",
+    "highestElevationMeters": 2972,
+    "countriesCs": [
+      "Kanada"
+    ]
+  },
+  "mountain-gmba-11608": {
+    "wikidataID": "Q190695",
+    "nameCs": "Francouzské středohoří",
+    "descriptionCs": "český název pro pohoří Massif Central ve Francii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q190695",
+      "https://www.wikidata.org/wiki/Q778597"
+    ],
+    "highestPeak": "Puy de Sancy",
+    "highestElevationMeters": 1885,
+    "countriesCs": [
+      "Francie"
+    ]
+  },
+  "mountain-gmba-11625": {
+    "wikidataID": "Q1433137",
+    "nameCs": "Střední Atlas",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1433137",
+      "https://www.wikidata.org/wiki/Q3163381"
+    ],
+    "highestPeak": "džabal Bou Naceur",
+    "highestElevationMeters": 3356,
+    "countriesCs": [
+      "Maroko"
+    ]
+  },
+  "mountain-gmba-11688": {
+    "wikidataID": "Q255079",
+    "nameCs": "Olympijské pohoří",
+    "descriptionCs": "pohoří na Olympijském poloostrově na západě amerického státu Washington",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q255079",
+      "https://www.wikidata.org/wiki/Q522586"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11697": {
+    "wikidataID": "Q633771",
+    "nameCs": "Owen Stanley Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q633771",
+      "https://www.wikidata.org/wiki/Q2666968"
+    ],
+    "highestPeak": "Hora Victoria",
+    "highestElevationMeters": 4038,
+    "countriesCs": [
+      "Papua Nová Guinea"
+    ]
+  },
+  "mountain-gmba-11703": {
+    "wikidataID": "Q161750",
+    "nameCs": "Pamír",
+    "descriptionCs": "pohoří ve střední Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q161750",
+      "https://www.wikidata.org/wiki/Q646398"
+    ],
+    "highestPeak": "Kongur",
+    "highestElevationMeters": 7649,
+    "countriesCs": [
+      "Afghánistán",
+      "Indie",
+      "Kyrgyzstán",
+      "Pákistán",
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11717": {
+    "wikidataID": "Q1469703",
+    "nameCs": "Maoke",
+    "descriptionCs": "horské pásmo v centrální části ostrova Nová Guinea",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1469703",
+      "https://www.wikidata.org/wiki/Q1045888"
+    ],
+    "highestPeak": "Puncak Jaya",
+    "highestElevationMeters": 4884,
+    "countriesCs": [
+      "Indonésie"
+    ]
+  },
+  "mountain-gmba-11729": {
+    "wikidataID": "Q35647",
+    "nameCs": "Penniny",
+    "descriptionCs": "nízké pohoří na severu Anglie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q35647",
+      "https://www.wikidata.org/wiki/Q1141169"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Spojené království"
+    ]
+  },
+  "mountain-gmba-11736": {
+    "wikidataID": "Q201582",
+    "nameCs": "Pindos",
+    "descriptionCs": "pohoří v Řecku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q201582",
+      "https://www.wikidata.org/wiki/Q139362"
+    ],
+    "highestPeak": "Smolikas",
+    "highestElevationMeters": 2637
+  },
+  "mountain-gmba-11740": {
+    "wikidataID": "Q726158",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q726158"
+    ]
+  },
+  "mountain-gmba-11756": {
+    "wikidataID": "Q12431",
+    "nameCs": "Pyreneje",
+    "descriptionCs": "pohoří v Evropě",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q12431",
+      "https://www.wikidata.org/wiki/Q208081"
+    ],
+    "highestPeak": "Pico de Aneto",
+    "highestElevationMeters": 3404,
+    "countriesCs": [
+      "Andorra",
+      "Francie",
+      "Španělsko"
+    ]
+  },
+  "mountain-gmba-11762": {
+    "wikidataID": "Q863798",
+    "nameCs": "Čchin-ling",
+    "descriptionCs": "pohoří v Číně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q863798"
+    ],
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11765": {
+    "wikidataID": "Q252882",
+    "nameCs": "Qionglai Mountains",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q252882",
+      "https://www.wikidata.org/wiki/Q832362"
+    ],
+    "highestPeak": "Mount Siguniang",
+    "highestElevationMeters": 6250,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11771": {
+    "wikidataID": "Q6489",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6489"
+    ]
+  },
+  "mountain-gmba-11775": {
+    "wikidataID": "Q275491",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q275491"
+    ]
+  },
+  "mountain-gmba-11776": {
+    "wikidataID": "Q191795",
+    "nameCs": "Rila",
+    "descriptionCs": "pohoří v Bulharsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q191795",
+      "https://www.wikidata.org/wiki/Q209341"
+    ],
+    "highestPeak": "Musala",
+    "highestElevationMeters": 2925,
+    "countriesCs": [
+      "Bulharsko"
+    ]
+  },
+  "mountain-gmba-11780": {
+    "wikidataID": "Q543821",
+    "nameCs": "Ruahine Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q543821",
+      "https://www.wikidata.org/wiki/Q31476343"
+    ],
+    "highestPeak": "Mangaweka",
+    "highestElevationMeters": 1731,
+    "countriesCs": [
+      "Nový Zéland"
+    ]
+  },
+  "mountain-gmba-11785": {
+    "wikidataID": "Q106540",
+    "nameCs": "Ruwenzori",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q106540",
+      "https://www.wikidata.org/wiki/Q221666"
+    ],
+    "highestPeak": "Mount Stanley",
+    "highestElevationMeters": 5109,
+    "countriesCs": [
+      "Konžská demokratická republika",
+      "Uganda"
+    ]
+  },
+  "mountain-gmba-11789": {
+    "wikidataID": "Q48719",
+    "nameCs": "pohoří svatého Eliáše",
+    "descriptionCs": "pohoří v severozápadní části Severní Ameriky",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q48719",
+      "https://www.wikidata.org/wiki/Q120306"
+    ],
+    "highestPeak": "Mount Logan",
+    "highestElevationMeters": 5959,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11800": {
+    "wikidataID": "Q2165526",
+    "nameCs": "San Juan Mountains",
+    "descriptionCs": "pohoří v jihozápadní části Colorada",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2165526",
+      "https://www.wikidata.org/wiki/Q576184"
+    ],
+    "highestPeak": "Uncompahgre Peak",
+    "highestElevationMeters": 4361,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11818": {
+    "wikidataID": "Q1478903",
+    "nameCs": "Sawatch Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1478903",
+      "https://www.wikidata.org/wiki/Q657225"
+    ],
+    "highestPeak": "Mount Elbert",
+    "highestElevationMeters": 4401,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11820": {
+    "wikidataID": "Q186547",
+    "nameCs": "Skandinávské pohoří",
+    "descriptionCs": "pohoří ve Finsku, Norsku a Švédsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q186547",
+      "https://www.wikidata.org/wiki/Q203942"
+    ],
+    "highestPeak": null
+  },
+  "mountain-gmba-11841": {
+    "wikidataID": "Q679453",
+    "nameCs": "Serra da Canastra",
+    "descriptionCs": "pohoří na jihovýchodě Brazílie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q679453"
+    ],
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11842": {
+    "wikidataID": "Q958383",
+    "nameCs": "Espinhaço Mountains",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q958383"
+    ],
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11844": {
+    "wikidataID": "Q200635",
+    "nameCs": "Serra da Mantiqueira",
+    "descriptionCs": "pohoří v Brazílii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q200635",
+      "https://www.wikidata.org/wiki/Q2328821"
+    ],
+    "highestPeak": "Pedra da Mina",
+    "highestElevationMeters": 2798,
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11850": {
+    "wikidataID": "Q10370463",
+    "nameCs": "Caparaó Mountains",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10370463"
+    ],
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11853": {
+    "wikidataID": "Q559784",
+    "nameCs": "Serra do Mar",
+    "descriptionCs": "pohoří v Brazílii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q559784",
+      "https://www.wikidata.org/wiki/Q1558273"
+    ],
+    "highestPeak": "Pico Maior de Friburgo",
+    "highestElevationMeters": 2366,
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11857": {
+    "wikidataID": "Q1121658",
+    "nameCs": "Serra Geral",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1121658",
+      "https://www.wikidata.org/wiki/Q3099025"
+    ],
+    "highestPeak": "Morro da Igreja",
+    "highestElevationMeters": 1822,
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-11907": {
+    "wikidataID": "Q2015709",
+    "nameCs": "Serranía de Perijá",
+    "descriptionCs": "jihoamerické pohoří na pomezí Kolumbie a Venezuely",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2015709"
+    ],
+    "countriesCs": [
+      "Kolumbie",
+      "Venezuela"
+    ]
+  },
+  "mountain-gmba-11922": {
+    "wikidataID": "Q1029702",
+    "nameCs": "Sierra Madre del Sur",
+    "descriptionCs": "pohoří v Mexiku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1029702",
+      "https://www.wikidata.org/wiki/Q2946767"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Mexiko"
+    ]
+  },
+  "mountain-gmba-11924": {
+    "wikidataID": "Q1124584",
+    "nameCs": "Sierra Madre Occidental",
+    "descriptionCs": "Pohoří na západě Mexika.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1124584",
+      "https://www.wikidata.org/wiki/Q3701931"
+    ],
+    "highestPeak": "Cerro Mohinora",
+    "highestElevationMeters": 3308,
+    "countriesCs": [
+      "Mexiko"
+    ]
+  },
+  "mountain-gmba-11925": {
+    "wikidataID": "Q144040",
+    "nameCs": "Sierra Madre Oriental",
+    "descriptionCs": "pohoří v Mexiku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q144040",
+      "https://www.wikidata.org/wiki/Q1781656"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Mexiko"
+    ]
+  },
+  "mountain-gmba-11928": {
+    "wikidataID": "Q26777",
+    "nameCs": "Sierra Nevada",
+    "descriptionCs": "pohoří v Kalifornii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26777",
+      "https://www.wikidata.org/wiki/Q235539"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-11929": {
+    "wikidataID": "Q26728",
+    "nameCs": "Sierra Nevada de Santa Marta",
+    "descriptionCs": "hora v Kolumbii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26728",
+      "https://www.wikidata.org/wiki/Q578862"
+    ],
+    "highestPeak": "Pico Cristóbal Colón",
+    "highestElevationMeters": 5775,
+    "countriesCs": [
+      "Kolumbie"
+    ]
+  },
+  "mountain-gmba-11943": {
+    "wikidataID": "Q1577859",
+    "nameCs": "Sněžné hory",
+    "descriptionCs": "pohoří ve státě Nový Jižní Wales v Austrálii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1577859",
+      "https://www.wikidata.org/wiki/Q178167"
+    ],
+    "highestPeak": "Mount Kosciuszko",
+    "highestElevationMeters": 2228,
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-11957": {
+    "wikidataID": "Q214284",
+    "nameCs": "Stanové pohoří",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q214284"
+    ],
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-11962": {
+    "wikidataID": "Q784189",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q784189"
+    ]
+  },
+  "mountain-gmba-11979": {
+    "wikidataID": "Q620820",
+    "nameCs": "Tangla",
+    "descriptionCs": "čínské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q620820",
+      "https://www.wikidata.org/wiki/Q5530346"
+    ],
+    "highestPeak": "Ke-la-tan-tung",
+    "highestElevationMeters": 6621,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-11982": {
+    "wikidataID": "Q497196",
+    "nameCs": "Tararua Range",
+    "descriptionCs": "pohoří na Novém Zélandu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q497196"
+    ],
+    "countriesCs": [
+      "Nový Zéland"
+    ]
+  },
+  "mountain-gmba-11996": {
+    "wikidataID": "Q309104",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q309104"
+    ]
+  },
+  "mountain-gmba-12011": {
+    "wikidataID": "Q842139",
+    "nameCs": "Annamské pohoří",
+    "descriptionCs": "pohoří v Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q842139",
+      "https://www.wikidata.org/wiki/Q239485"
+    ],
+    "highestPeak": null
+  },
+  "mountain-gmba-12025": {
+    "wikidataID": "Q1955037",
+    "nameCs": "Udzungwa Mountains",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1955037"
+    ],
+    "countriesCs": [
+      "Tanzanie"
+    ]
+  },
+  "mountain-gmba-12031": {
+    "wikidataID": "Q35600",
+    "nameCs": "Ural",
+    "descriptionCs": "pohoří v Rusku oddělující Evropu a Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q35600",
+      "https://www.wikidata.org/wiki/Q1142817"
+    ],
+    "highestPeak": "Narodnaja",
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-12036": {
+    "wikidataID": "Q215917",
+    "nameCs": "Verchojanské pohoří",
+    "descriptionCs": "pohoří na Sibiři",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q215917",
+      "https://www.wikidata.org/wiki/Q1953957"
+    ],
+    "highestPeak": "Mus-Chaja",
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-12042": {
+    "wikidataID": "Q187843",
+    "nameCs": "Vogézy",
+    "descriptionCs": "pohoří ve Francii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q187843",
+      "https://www.wikidata.org/wiki/Q1397720"
+    ],
+    "highestPeak": "Grand Ballon",
+    "highestElevationMeters": 1424,
+    "countriesCs": [
+      "Francie"
+    ]
+  },
+  "mountain-gmba-12048": {
+    "wikidataID": "Q1544388",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1544388"
+    ]
+  },
+  "mountain-gmba-12052": {
+    "wikidataID": "Q4527",
+    "nameCs": "Západní Ghát",
+    "descriptionCs": "pohoří táhnoucí se podél západního pobřeží Indie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4527",
+      "https://www.wikidata.org/wiki/Q485550"
+    ],
+    "highestPeak": "Anamudi",
+    "highestElevationMeters": 2236,
+    "countriesCs": [
+      "Indie"
+    ]
+  },
+  "mountain-gmba-12074": {
+    "wikidataID": "Q404600",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q404600"
+    ]
+  },
+  "mountain-gmba-12094": {
+    "wikidataID": "Q167021",
+    "nameCs": "Zagros",
+    "descriptionCs": "pohoří v západní Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q167021",
+      "https://www.wikidata.org/wiki/Q147826"
+    ],
+    "highestPeak": "Zard Kuh",
+    "highestElevationMeters": 4221,
+    "countriesCs": [
+      "Turecko",
+      "Írán"
+    ]
+  },
+  "mountain-gmba-12105": {
+    "wikidataID": "Q5463",
+    "nameCs": "Skalnaté hory",
+    "descriptionCs": "pohoří v Severní Americe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5463",
+      "https://www.wikidata.org/wiki/Q657225"
+    ],
+    "highestPeak": "Mount Elbert",
+    "highestElevationMeters": 4401,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12111": {
+    "wikidataID": "Q172556",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q172556"
+    ]
+  },
+  "mountain-gmba-12116": {
+    "wikidataID": "Q1982017",
+    "nameCs": "Simienské hory",
+    "descriptionCs": "pohoří v severní Etiopii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1982017",
+      "https://www.wikidata.org/wiki/Q275435"
+    ],
+    "highestPeak": "Ras Dašen",
+    "highestElevationMeters": 4533,
+    "countriesCs": [
+      "Etiopie"
+    ]
+  },
+  "mountain-gmba-12120": {
+    "wikidataID": "Q5456",
+    "nameCs": "Andy",
+    "descriptionCs": "jihoamerické pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5456",
+      "https://www.wikidata.org/wiki/Q39739"
+    ],
+    "highestPeak": "Aconcagua",
+    "highestElevationMeters": 6962,
+    "countriesCs": [
+      "Argentina",
+      "Bolívie",
+      "Chile",
+      "Kolumbie",
+      "Peru",
+      "Venezuela"
+    ]
+  },
+  "mountain-gmba-12143": {
+    "wikidataID": "Q208807",
+    "nameCs": "Guyanská vysočina",
+    "descriptionCs": "vysočina v Jižní Americe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208807",
+      "https://www.wikidata.org/wiki/Q739484"
+    ],
+    "highestPeak": "Pico da Neblina",
+    "highestElevationMeters": 2994,
+    "countriesCs": [
+      "Brazílie",
+      "Francie",
+      "Guyana",
+      "Kolumbie",
+      "Surinam",
+      "Venezuela"
+    ]
+  },
+  "mountain-gmba-12146": {
+    "wikidataID": "Q118899",
+    "nameCs": "Brazilská vysočina",
+    "descriptionCs": "pohoří v Jižní Americe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q118899",
+      "https://www.wikidata.org/wiki/Q589546"
+    ],
+    "highestPeak": "Pico da Bandeira",
+    "highestElevationMeters": 2891,
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-12149": {
+    "wikidataID": "Q2569921",
+    "nameCs": "Eastern Arc Mountains",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2569921"
+    ],
+    "countriesCs": [
+      "Tanzanie"
+    ]
+  },
+  "mountain-gmba-12162": {
+    "wikidataID": "Q593003",
+    "nameCs": "Transhimálaj",
+    "descriptionCs": "horské pásmo táhnoucí se paralelně s Himálajem hlouběji v tibetském vnitrozemí",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q593003",
+      "https://www.wikidata.org/wiki/Q1322521"
+    ],
+    "highestPeak": "Gjalha Peri",
+    "highestElevationMeters": 7294,
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-12166": {
+    "wikidataID": "Q2334182",
+    "nameCs": "Kapské hory",
+    "descriptionCs": "pohoří na jihozápadě Jihoafrické republiky",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2334182",
+      "https://www.wikidata.org/wiki/Q3642884"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Jihoafrická republika"
+    ]
+  },
+  "mountain-gmba-12174": {
+    "wikidataID": "Q5474",
+    "nameCs": "Ťan-šan",
+    "descriptionCs": "pohoří ve střední Asii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5474",
+      "https://www.wikidata.org/wiki/Q332762"
+    ],
+    "highestPeak": "Džengiš čokusu",
+    "highestElevationMeters": 7439,
+    "countriesCs": [
+      "Kazachstán",
+      "Kyrgyzstán",
+      "Čína"
+    ]
+  },
+  "mountain-gmba-12188": {
+    "wikidataID": "Q1072879",
+    "nameCs": "Čchi-lien-šan",
+    "descriptionCs": "pohoří v Číně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1072879"
+    ],
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-12189": {
+    "wikidataID": "Q192583",
+    "nameCs": "Velké předělové pohoří",
+    "descriptionCs": "největší pohoří v Austrálii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q192583",
+      "https://www.wikidata.org/wiki/Q178167"
+    ],
+    "highestPeak": "Mount Kosciuszko",
+    "highestElevationMeters": 2228,
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-12192": {
+    "wikidataID": "Q390226",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q390226"
+    ]
+  },
+  "mountain-gmba-12193": {
+    "wikidataID": "Q206650",
+    "nameCs": "Jižní Alpy",
+    "descriptionCs": "pohoří na Jižním ostrově Nového Zélandu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q206650",
+      "https://www.wikidata.org/wiki/Q5059"
+    ],
+    "highestPeak": "Mount Cook",
+    "highestElevationMeters": 3724,
+    "countriesCs": [
+      "Nový Zéland"
+    ]
+  },
+  "mountain-gmba-12198": {
+    "wikidataID": "Q27036",
+    "nameCs": "Sierra Madre de Chiapas",
+    "descriptionCs": "pohoří ve Střední Americe",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27036",
+      "https://www.wikidata.org/wiki/Q818467"
+    ],
+    "highestPeak": "Tajumulco",
+    "countriesCs": [
+      "Mexiko"
+    ]
+  },
+  "mountain-gmba-12218": {
+    "wikidataID": "Q2263948",
+    "nameCs": "North American Cordillera",
+    "descriptionCs": "Pásemné pohoří na západě Severní Ameriky.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2263948",
+      "https://www.wikidata.org/wiki/Q130018"
+    ],
+    "highestPeak": "Denali",
+    "highestElevationMeters": 6190,
+    "countriesCs": [
+      "Kanada",
+      "Mexiko",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12227": {
+    "wikidataID": "Q203239",
+    "nameCs": "Sajany",
+    "descriptionCs": "pohoří na hranici Ruska a Mongolska",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q203239",
+      "https://www.wikidata.org/wiki/Q392246"
+    ],
+    "highestPeak": "Munku Sardyk",
+    "highestElevationMeters": 3491,
+    "countriesCs": [
+      "Mongolsko",
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-12229": {
+    "wikidataID": "Q26955",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26955"
+    ]
+  },
+  "mountain-gmba-12238": {
+    "wikidataID": "Q293713",
+    "nameCs": "Velký Chingan",
+    "descriptionCs": "pohoří v Číně",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q293713"
+    ],
+    "countriesCs": [
+      "Čína"
+    ]
+  },
+  "mountain-gmba-12258": {
+    "wikidataID": "Q686362",
+    "nameCs": "Sierra Morena",
+    "descriptionCs": "pohoří ve Španělsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q686362",
+      "https://www.wikidata.org/wiki/Q2602926"
+    ],
+    "highestPeak": "Sierra Madrona",
+    "highestElevationMeters": 1332,
+    "countriesCs": [
+      "Španělsko"
+    ]
+  },
+  "mountain-gmba-12331": {
+    "wikidataID": "Q1556007",
+    "nameCs": "White Mountains",
+    "descriptionCs": "Pohoří na severovýchodě USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1556007",
+      "https://www.wikidata.org/wiki/Q572801"
+    ],
+    "highestPeak": "Mount Washington",
+    "highestElevationMeters": 1917,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12332": {
+    "wikidataID": "Q41507",
+    "nameCs": "Green Mountains",
+    "descriptionCs": "pohoří na severovýchodě USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q41507",
+      "https://www.wikidata.org/wiki/Q573840"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12337": {
+    "wikidataID": "Q1141373",
+    "nameCs": "Allegheny Mountains",
+    "descriptionCs": "pohoří na severovýchodě USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1141373",
+      "https://www.wikidata.org/wiki/Q1815535"
+    ],
+    "highestPeak": "Spruce Knob",
+    "highestElevationMeters": 1482,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12340": {
+    "wikidataID": "Q166755",
+    "nameCs": "Blue Ridge Mountains",
+    "descriptionCs": "Pohoří ve východní části USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166755",
+      "https://www.wikidata.org/wiki/Q615337"
+    ],
+    "highestPeak": "Mount Mitchell",
+    "highestElevationMeters": 2037,
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12397": {
+    "wikidataID": "Q886772",
+    "nameCs": "Džabal Marra",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q886772",
+      "https://www.wikidata.org/wiki/Q2520348"
+    ],
+    "highestPeak": "Deriba",
+    "highestElevationMeters": 3042,
+    "countriesCs": [
+      "Súdán"
+    ]
+  },
+  "mountain-gmba-12398": {
+    "wikidataID": "Q182061",
+    "nameCs": "Mitumba",
+    "descriptionCs": "africké pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q182061",
+      "https://www.wikidata.org/wiki/Q3191907"
+    ],
+    "highestPeak": "Kahuzi",
+    "highestElevationMeters": 3308,
+    "countriesCs": [
+      "Burundi",
+      "Konžská demokratická republika"
+    ]
+  },
+  "mountain-gmba-12437": {
+    "wikidataID": "Q1132302",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1132302"
+    ]
+  },
+  "mountain-gmba-12455": {
+    "wikidataID": "Q152131",
+    "nameCs": "Krkonošsko-jesenická subprovincie",
+    "descriptionCs": "geomorfologická jednotka v Česku, Polsku a Německu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q152131",
+      "https://www.wikidata.org/wiki/Q617511"
+    ],
+    "highestPeak": "Sněžka",
+    "highestElevationMeters": 1603,
+    "countriesCs": [
+      "Německo",
+      "Polsko",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-12456": {
+    "wikidataID": "Q214644",
+    "nameCs": "Krkonoše",
+    "descriptionCs": "česko-polské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q214644",
+      "https://www.wikidata.org/wiki/Q617511"
+    ],
+    "highestPeak": "Sněžka",
+    "highestElevationMeters": 1603,
+    "countriesCs": [
+      "Polsko",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-12458": {
+    "wikidataID": "Q4198",
+    "nameCs": "Krušné hory",
+    "descriptionCs": "pohoří na pomezí severních Čech a Saska",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4198",
+      "https://www.wikidata.org/wiki/Q1569913"
+    ],
+    "highestPeak": "Klínovec",
+    "highestElevationMeters": 1244,
+    "countriesCs": [
+      "Německo",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-12510": {
+    "wikidataID": "Q2564191",
+    "nameCs": "West Coast Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2564191",
+      "https://www.wikidata.org/wiki/Q1950615"
+    ],
+    "highestPeak": "Mount Murchison",
+    "highestElevationMeters": 1275,
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-12550": {
+    "wikidataID": "Q75596",
+    "nameCs": "Laurentinská vysočina",
+    "descriptionCs": "jihoquebecké pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q75596",
+      "https://www.wikidata.org/wiki/Q2746234"
+    ],
+    "highestPeak": "Mont Raoul-Blanchard",
+    "highestElevationMeters": 1181,
+    "countriesCs": [
+      "Kanada"
+    ]
+  },
+  "mountain-gmba-12552": {
+    "wikidataID": "Q357546",
+    "nameCs": "Adirondacké pohoří",
+    "descriptionCs": "pohoří v USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q357546",
+      "https://www.wikidata.org/wiki/Q1858227"
+    ],
+    "highestPeak": "Mount Marcy",
+    "highestElevationMeters": 1629,
+    "countriesCs": [
+      "Kanada",
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-12560": {
+    "wikidataID": "Q2033447",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2033447"
+    ]
+  },
+  "mountain-gmba-12561": {
+    "wikidataID": "Q174761",
+    "nameCs": "Pobřežní pohoří",
+    "descriptionCs": "pohoří v Chile",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174761",
+      "https://www.wikidata.org/wiki/Q18208463"
+    ],
+    "highestPeak": "Cerro Vicuña Mackenna",
+    "highestElevationMeters": 3114,
+    "countriesCs": [
+      "Chile"
+    ]
+  },
+  "mountain-gmba-12574": {
+    "wikidataID": "Q288133",
+    "nameCs": "Darwinovo pohoří",
+    "descriptionCs": "pohoří v Chile",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q288133",
+      "https://www.wikidata.org/wiki/Q6022495"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Chile"
+    ]
+  },
+  "mountain-gmba-12575": {
+    "wikidataID": "Q1132260",
+    "nameCs": "Cordillera Negra",
+    "descriptionCs": "peruánské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1132260"
+    ],
+    "countriesCs": [
+      "Peru"
+    ]
+  },
+  "mountain-gmba-12616": {
+    "wikidataID": "Q1475441",
+    "nameCs": "MacDonnell Ranges",
+    "descriptionCs": "pohoří ve střední Austrálii",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1475441",
+      "https://www.wikidata.org/wiki/Q1950578"
+    ],
+    "highestPeak": "Mount Liebig",
+    "highestElevationMeters": 1524,
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-12628": {
+    "wikidataID": "Q2961829",
+    "nameCs": "Mount Lofty Ranges",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2961829"
+    ],
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-12686": {
+    "wikidataID": "Q5477",
+    "nameCs": "Kavkaz",
+    "descriptionCs": "pohoří na hranici Evropy a Asie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5477",
+      "https://www.wikidata.org/wiki/Q43105"
+    ],
+    "highestPeak": "Elbrus",
+    "highestElevationMeters": 5642,
+    "countriesCs": [
+      "Arménie",
+      "Rusko",
+      "Ázerbájdžán"
+    ]
+  },
+  "mountain-gmba-12703": {
+    "wikidataID": "Q751607",
+    "nameCs": "Virunga",
+    "descriptionCs": "východoafrické pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q751607",
+      "https://www.wikidata.org/wiki/Q737859"
+    ],
+    "highestPeak": "Karisimbi",
+    "highestElevationMeters": 4507,
+    "countriesCs": [
+      "Konžská demokratická republika",
+      "Rwanda",
+      "Uganda"
+    ]
+  },
+  "mountain-gmba-12707": {
+    "wikidataID": "Q194263",
+    "nameCs": "Tatry",
+    "descriptionCs": "pohoří na severu Slovenska a jihu Polska",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q194263",
+      "https://www.wikidata.org/wiki/Q81213"
+    ],
+    "highestPeak": "Gerlachovský štít",
+    "countriesCs": [
+      "Polsko",
+      "Slovensko"
+    ]
+  },
+  "mountain-gmba-12727": {
+    "wikidataID": "Q804330",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q804330"
+    ]
+  },
+  "mountain-gmba-12728": {
+    "wikidataID": "Q732567",
+    "nameCs": "Cordillera Huayhuash",
+    "descriptionCs": "pohoří v Peru",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q732567",
+      "https://www.wikidata.org/wiki/Q529797"
+    ],
+    "highestPeak": "Yerupajá",
+    "highestElevationMeters": 6635,
+    "countriesCs": [
+      "Peru"
+    ]
+  },
+  "mountain-gmba-12823": {
+    "wikidataID": "Q2433305",
+    "nameCs": "Hindúradž",
+    "descriptionCs": "asijské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2433305",
+      "https://www.wikidata.org/wiki/Q335211"
+    ],
+    "highestPeak": "Koyo Zom",
+    "highestElevationMeters": 6872,
+    "countriesCs": [
+      "Pákistán"
+    ]
+  },
+  "mountain-gmba-12893": {
+    "wikidataID": "Q1425938",
+    "nameCs": "Sierras Pampeanas",
+    "descriptionCs": "argentinské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1425938"
+    ],
+    "countriesCs": [
+      "Argentina"
+    ]
+  },
+  "mountain-gmba-12907": {
+    "wikidataID": "Q615771",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q615771"
+    ]
+  },
+  "mountain-gmba-12964": {
+    "wikidataID": "Q223275",
+    "nameCs": "Velebit",
+    "descriptionCs": "vápencové pohoří Dinárských hor při pobřeží Jaderského moře v Chorvatsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q223275",
+      "https://www.wikidata.org/wiki/Q1524307"
+    ],
+    "highestPeak": "Vaganski vrh",
+    "countriesCs": [
+      "Chorvatsko"
+    ]
+  },
+  "mountain-gmba-12969": {
+    "wikidataID": "Q4186",
+    "nameCs": "Harz",
+    "descriptionCs": "pohoří ve středním Německu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4186",
+      "https://www.wikidata.org/wiki/Q155721"
+    ],
+    "highestPeak": "Brocken",
+    "countriesCs": [
+      "Německo"
+    ]
+  },
+  "mountain-gmba-12987": {
+    "wikidataID": "Q3488922",
+    "nameCs": "Orlická oblast",
+    "descriptionCs": "geomorfologická oblast Krkonošsko-jesenické subprovincie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3488922",
+      "https://www.wikidata.org/wiki/Q1985685"
+    ],
+    "highestPeak": "Velká Deštná",
+    "highestElevationMeters": 1116,
+    "countriesCs": [
+      "Polsko",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-12988": {
+    "wikidataID": "Q3492552",
+    "nameCs": "Jesenická oblast",
+    "descriptionCs": "geomorfologická oblast Krkonošsko-jesenické subprovincie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3492552",
+      "https://www.wikidata.org/wiki/Q674016"
+    ],
+    "highestPeak": "Praděd",
+    "highestElevationMeters": 1491,
+    "countriesCs": [
+      "Česko"
+    ]
+  },
+  "mountain-gmba-12991": {
+    "wikidataID": "Q778954",
+    "nameCs": "Velká Fatra",
+    "descriptionCs": "pohoří na Slovensku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q778954",
+      "https://www.wikidata.org/wiki/Q2587548"
+    ],
+    "highestPeak": "Ostredok",
+    "highestElevationMeters": 1596,
+    "countriesCs": [
+      "Slovensko"
+    ]
+  },
+  "mountain-gmba-13041": {
+    "wikidataID": "Q1132209",
+    "nameCs": "Cordillera Apolobamba",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1132209",
+      "https://www.wikidata.org/wiki/Q1068427"
+    ],
+    "highestPeak": "Chaupi Orco",
+    "highestElevationMeters": 6044,
+    "countriesCs": [
+      "Bolívie",
+      "Peru"
+    ]
+  },
+  "mountain-gmba-13052": {
+    "wikidataID": "Q21288679",
+    "nameCs": "Serra dos Órgãos",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21288679"
+    ],
+    "countriesCs": [
+      "Brazílie"
+    ]
+  },
+  "mountain-gmba-13064": {
+    "wikidataID": "Q2608181",
+    "nameCs": "Patagonské Andy",
+    "descriptionCs": "nejjižnější část And",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2608181",
+      "https://www.wikidata.org/wiki/Q2092228"
+    ],
+    "highestPeak": "Monte San Valentín",
+    "highestElevationMeters": 4058,
+    "countriesCs": [
+      "Argentina",
+      "Chile"
+    ]
+  },
+  "mountain-gmba-13111": {
+    "wikidataID": "Q648502",
+    "nameCs": "Cordillera Vilcanota",
+    "descriptionCs": "peruánské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q648502",
+      "https://www.wikidata.org/wiki/Q777794"
+    ],
+    "highestPeak": "Ausangate",
+    "countriesCs": [
+      "Peru"
+    ]
+  },
+  "mountain-gmba-13166": {
+    "wikidataID": "Q497188",
+    "nameCs": "Pohoří Kaikōura",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q497188",
+      "https://www.wikidata.org/wiki/Q6924042"
+    ],
+    "highestPeak": "Tapuae-o-Uenuku",
+    "highestElevationMeters": 2885,
+    "countriesCs": [
+      "Nový Zéland"
+    ]
+  },
+  "mountain-gmba-13954": {
+    "wikidataID": "Q201678",
+    "nameCs": "Jabloňový hřbet",
+    "descriptionCs": "ruské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q201678"
+    ],
+    "countriesCs": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ]
+  },
+  "mountain-gmba-14069": {
+    "wikidataID": "Q1343339",
+    "nameCs": "Ennedi",
+    "descriptionCs": "africké pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1343339"
+    ],
+    "countriesCs": [
+      "Čad"
+    ]
+  },
+  "mountain-gmba-14159": {
+    "wikidataID": "Q368819",
+    "nameCs": "Serranía de la Macarena",
+    "descriptionCs": "kolumbijské pohoří",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q368819"
+    ],
+    "countriesCs": [
+      "Kolumbie"
+    ]
+  },
+  "mountain-gmba-14514": {
+    "wikidataID": "Q21912057",
+    "nameCs": "The Grampians",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21912057"
+    ],
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-14900": {
+    "wikidataID": "Q7987628",
+    "nameCs": "Beskidy Zachodnie",
+    "descriptionCs": "makroregion 513.4-5 Vnějších Západních Karpat v Polsku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7987628",
+      "https://www.wikidata.org/wiki/Q595780"
+    ],
+    "highestPeak": "Babia hora",
+    "highestElevationMeters": 1725,
+    "countriesCs": [
+      "Polsko",
+      "Slovensko",
+      "Česko"
+    ]
+  },
+  "mountain-gmba-14920": {
+    "wikidataID": "Q523671",
+    "nameCs": "Malá Fatra",
+    "descriptionCs": "pohoří na Slovensku",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q523671",
+      "https://www.wikidata.org/wiki/Q1421203"
+    ],
+    "highestPeak": null,
+    "countriesCs": [
+      "Slovensko"
+    ]
+  },
+  "mountain-gmba-15189": {
+    "wikidataID": "Q2038735",
+    "nameCs": "Stirling Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2038735",
+      "https://www.wikidata.org/wiki/Q2496852"
+    ],
+    "highestPeak": "Bluff Knoll",
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-15190": {
+    "wikidataID": "Q1573394",
+    "nameCs": "Hamersley Range",
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1573394",
+      "https://www.wikidata.org/wiki/Q1788401"
+    ],
+    "highestPeak": "Mount Meharry",
+    "highestElevationMeters": 1251,
+    "countriesCs": [
+      "Austrálie"
+    ]
+  },
+  "mountain-gmba-15359": {
+    "wikidataID": "Q679359",
+    "nameCs": "Vysoké Taury",
+    "descriptionCs": "pohoří v rakouské části Východních Alp",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q679359",
+      "https://www.wikidata.org/wiki/Q3388"
+    ],
+    "highestPeak": "Grossglockner",
+    "highestElevationMeters": 3798,
+    "countriesCs": [
+      "Itálie",
+      "Rakousko"
+    ]
+  },
+  "mountain-gmba-15479": {
+    "wikidataID": "Q157290",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q157290"
+    ]
+  },
+  "mountain-gmba-15484": {
+    "wikidataID": "Q626655",
+    "nameCs": null,
+    "descriptionCs": null,
+    "sources": [
+      "https://www.wikidata.org/wiki/Q626655"
+    ]
+  },
+  "mountain-gmba-16920": {
+    "wikidataID": "Q1321468",
+    "nameCs": "Ozark Plateau",
+    "descriptionCs": "tabulovitá plošina ve státech Missouri, Arkansas a Oklahoma v USA",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1321468"
+    ],
+    "countriesCs": [
+      "Spojené státy americké"
+    ]
+  },
+  "mountain-gmba-19059": {
+    "wikidataID": "Q106652",
+    "nameCs": "Skotská vysočina",
+    "descriptionCs": "pohoří na severu Velké Británie",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q106652",
+      "https://www.wikidata.org/wiki/Q104674"
+    ],
+    "highestPeak": "Ben Nevis",
+    "countriesCs": [
+      "Spojené království"
+    ]
+  },
+  "mountain-gmba-19263": {},
+  "mountain-gmba-20218": {
+    "wikidataID": "Q1365195",
+    "nameCs": "Moravskoslezské Beskydy",
+    "descriptionCs": "pohoří na východě Česka; geomorfologický celek Západních Beskyd",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1365195",
+      "https://www.wikidata.org/wiki/Q1573557"
+    ],
+    "highestPeak": "Lysá hora",
+    "highestElevationMeters": 1324,
+    "countriesCs": [
+      "Česko"
+    ]
+  }
+}

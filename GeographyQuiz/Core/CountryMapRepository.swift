@@ -31,14 +31,18 @@ final class CountryMapRegion {
         "MV", "NR", "NZ", "PG", "PH", "PW", "SB", "SC", "SG", "ST", "TL", "TO", "TT", "TV", "TW",
         "VC", "VU", "WS"
     ]
+    let strictPolygonHits: Bool
     private static let smallIslandTapTolerance = 30.0
-    fileprivate init(region: Continent, countryIDs: Set<String>, shapes: [ProjectedMapShape],
-                     targets: [ProjectedMapShape] = [], window: MapWindow? = nil, answerIDs: Set<String>? = nil) {
+    init(region: Continent, countryIDs: Set<String>, shapes: [ProjectedMapShape],
+                     targets: [ProjectedMapShape] = [], window: MapWindow? = nil, answerIDs: Set<String>? = nil, projectedBounds: MapBounds? = nil, strictPolygonHits: Bool = false) {
+        self.strictPolygonHits = strictPolygonHits
         self.region=region; self.countryIDs=countryIDs; self.shapes=shapes
         self.answerIDs = answerIDs ?? countryIDs
         let projection = MapProjection(window: window ?? region.mapWindow)
-        bounds = projection.defaultBounds
-        clipPath = projection.windowPath
+        bounds = projectedBounds ?? projection.defaultBounds
+        if let projectedBounds {
+            clipPath = CGPath(rect: CGRect(x: projectedBounds.minX, y: projectedBounds.minY, width: projectedBounds.width, height: projectedBounds.height), transform: nil)
+        } else { clipPath = projection.windowPath }
         index = Dictionary(uniqueKeysWithValues: (shapes + targets).map { ($0.id, $0) })
         // More specific shapes win where two marine regions (or enclaves) overlap.
         selectableShapes = (targets.isEmpty ? shapes : targets).filter { countryIDs.contains($0.id) }
@@ -48,7 +52,7 @@ final class CountryMapRegion {
     func hitID(at point: CGPoint, viewport: MapViewport, isSea: Bool) -> String? {
         guard let point = viewport.projectedPoint(point) else { return nil }
         if let exact = hitID(at: point, isSea: isSea) { return exact }
-        guard !isSea, clipPath.contains(point.cgPoint),
+        guard !strictPolygonHits, !isSea, clipPath.contains(point.cgPoint),
               !shapes.contains(where: { $0.contains(point) }) else { return nil }
         let tolerance = Self.smallIslandTapTolerance / viewport.scale
         var nearest: (id: String, distance: Double)?
@@ -83,7 +87,7 @@ final class CountryMapRegion {
 final class CountryMapRepository {
     let featureCount: Int
     private let regions: [Continent: CountryMapRegion]
-    fileprivate static func bundledData(named name: String) throws -> Data {
+    static func bundledData(named name: String) throws -> Data {
         #if SWIFT_PACKAGE
         let bundle=Bundle.module
         #else

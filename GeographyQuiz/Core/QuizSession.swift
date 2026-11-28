@@ -26,6 +26,11 @@ struct QuizSession {
     let questionLimit: Int
     let mapInteraction: MapAnswerInteraction
     private(set) var completedMapIDs: Set<String> = []
+    private var attemptedSubjectIDs: Set<String> = []
+    private(set) var firstAttemptCorrect = 0
+    var firstAttemptAccuracy: Int {
+        attemptedSubjectIDs.isEmpty ? 0 : Int((100 * Double(firstAttemptCorrect) / Double(attemptedSubjectIDs.count)).rounded())
+    }
     private var remainingFreshQuestions = 0
     private var retries: [QuizQuestion] = []
 
@@ -58,14 +63,24 @@ struct QuizSession {
         let visibleCompletedIDs = settings.keepCompletedMapAreasHighlighted ? completedMapIDs : []
         return MapTapFeedback(completed: visibleCompletedIDs, temporary: temporary)
     }
-    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], wonders: [NaturalWonder] = [], settings: GameSettings,
+    init(countries: [Country], seas: [Sea] = [], rivers: [River] = [], wonders: [NaturalWonder] = [], usStates: [USState] = [], mountainRanges: [MountainRange] = [], settings: GameSettings,
          seed: UInt64 = .random(in: .min ... .max), mapInteraction: MapAnswerInteraction = .chooseName, now: @escaping () -> ContinuousClock.Instant = { .now }) throws {
+        var settings = settings
+        if settings.mode == .usStates {
+            settings.continent = nil
+            settings.showMapAnswerAfterMiss = true
+            settings.keepCompletedMapAreasHighlighted = true
+        }
+        if settings.mode == .mountainRanges {
+            settings.showMapAnswerAfterMiss = true
+            settings.keepCompletedMapAreasHighlighted = true
+        }
         self.settings = settings
-        self.mapInteraction = settings.mode.isPinQuiz ? .tapMap : settings.mode.isMapQuiz ? mapInteraction : .chooseName
+        self.mapInteraction = (settings.mode == .mountainRanges || settings.mode == .usStates || settings.mode.isPinQuiz) ? .tapMap : settings.mode.isMapQuiz ? mapInteraction : .chooseName
         if settings.mode == .aroundWorld {
             self.engine = try MixedQuizEngine(countries: countries, seas: seas, settings: settings, seed: seed)
         } else {
-            self.engine = try QuizEngine(countries: countries, seas: seas, rivers: rivers, wonders: wonders, settings: settings, seed: seed)
+            self.engine = try QuizEngine(countries: countries, seas: seas, rivers: rivers, wonders: wonders, usStates: usStates, mountainRanges: mountainRanges, settings: settings, seed: seed)
         }
         self.questionLimit = engine.questionLimit
         self.question = try engine.nextQuestion()
@@ -75,8 +90,9 @@ struct QuizSession {
     }
     /// The only score mutation path. Invalid and duplicate submissions are ignored.
     @discardableResult mutating func submit(_ optionID: String) -> Bool {
-        guard !isFinished, selectedID == nil, !completedMapIDs.contains(optionID),
+        guard !isFinished, selectedID == nil, (settings.mode == .mountainRanges || settings.mode == .usStates || !completedMapIDs.contains(optionID)),
               let question, let option = question.options.first(where: { $0.id == optionID }) else { return false }
+        if attemptedSubjectIDs.insert(question.subject.id).inserted, optionID == question.correctID { firstAttemptCorrect += 1 }
         selectedID = optionID
         answered += 1
         if optionID == question.correctID {

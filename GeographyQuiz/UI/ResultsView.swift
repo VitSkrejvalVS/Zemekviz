@@ -33,6 +33,9 @@ struct ResultsView: View {
                     VStack(alignment: .leading, spacing: 12) {
                         AtlasRule()
                         resultRow("Úspěšnost", "\(result.accuracy) %")
+                        if session.settings.mode == .usStates || session.settings.mode == .mountainRanges {
+                            resultRow("Úspěšnost prvního pokusu", "\(session.firstAttemptAccuracy) %")
+                        }
                         if let elapsed = result.elapsedTime {
                             let time = elapsed.formatted(.time(pattern: elapsed >= .seconds(3600) ? .hourMinuteSecond : .minuteSecond))
                             resultRow("Čas hry", time)

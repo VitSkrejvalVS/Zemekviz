@@ -22,6 +22,14 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 - Persisted region, mode, question count and capital-mode country-name visibility. Všechny země is a distinct finite-length choice that recomputes its total from the selected region.
 - Adaptive layouts, iPad content limits and larger vertically stacked answers, light/dark appearance, Dynamic Type, VoiceOver labels, non-colour answer feedback and Reduce Motion support.
 
+## Pohoří
+
+**Pohoří** includes 178 unique GMBA mountain ranges across six continental catalogs, with Lehká/Střední/Těžká difficulty and 10/20/Všechny/Neomezeně lengths. Tap a wavy polygon to answer immediately; feedback lasts about 0.9 seconds for correct answers and 1.5 seconds for mistakes, then advances automatically. Parent systems and nested ranges use separate selectable layers. **Studovat pohoří** opens an independent exploration map with information cards. All maps and study data are offline. [Implementation, sources and focused tests](Documentation/MountainRanges/IMPLEMENTATION.md).
+
+## Státy USA
+
+Identify all 50 US states on an offline Census vector map, with Alaska and Hawaii insets. Tap a state to submit immediately and see the result; zoom and pan allow precise selection of small states. Choose 10, 20, Všechny or Neomezeně. Všechny keeps completed states green and retries missed states until all 50 are found. Results include first-attempt accuracy and total mistakes. This module always uses the USA, independently of the previously selected continent. [Implementation, data sources and preprocessing](Documentation/USStates/IMPLEMENTATION.md).
+
 ## Map-tap quizzes
 
 **Moře** includes 90 offline marine polygons: all 65 original seas plus 25 gulfs, bays and channels. Every selectable area inherits the existing striped fill and thicker borders. Americas remains one 18-area selection; Aden and Suez are available on both Africa and Asia maps. The Africa sea-only window now includes the full Mozambique Channel. [Sources, geography and validation](Documentation/SEAS-EXPANSION.md).

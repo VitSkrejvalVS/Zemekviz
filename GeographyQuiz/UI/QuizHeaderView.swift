@@ -33,7 +33,7 @@ struct QuizHeaderView: View {
                 .lineLimit(1).minimumScaleFactor(0.72)
                 .accessibilityIdentifier("question.mode")
             if let region = session.question?.subject.continent {
-                Text(region.title).font(.caption).foregroundStyle(Palette.muted)
+                Text(session.settings.mode == .usStates ? "USA" : region.title).font(.caption).foregroundStyle(Palette.muted)
                     .lineLimit(1).minimumScaleFactor(0.72)
             }
         }

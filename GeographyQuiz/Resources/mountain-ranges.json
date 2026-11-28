@@ -1,0 +1,5758 @@
+[
+  {
+    "id": "mountain-gmba-10001",
+    "geometryID": "mountain-gmba-10001",
+    "sourceID": "10001",
+    "nameCs": "Alpy",
+    "nameEn": "Alps",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12652",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > European Alps",
+    "countries": [
+      "Francie",
+      "Itálie",
+      "Lichtenštejnsko",
+      "Maďarsko",
+      "Monako",
+      "Německo",
+      "Rakousko",
+      "Slovinsko",
+      "Švýcarsko"
+    ],
+    "highestPeak": "Mont Blanc",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří ve střední Evropě",
+    "wikidataID": "Q1286",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1286",
+      "https://www.wikidata.org/wiki/Q1286",
+      "https://www.wikidata.org/wiki/Q583"
+    ]
+  },
+  {
+    "id": "mountain-gmba-10047",
+    "geometryID": "mountain-gmba-10047",
+    "sourceID": "10047",
+    "nameCs": "Dolomity",
+    "nameEn": "Dolomites",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-10001",
+    "ancestorIDs": [
+      "mountain-gmba-10001"
+    ],
+    "sourceParentID": "10030",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > European Alps > Eastern Alps > Southeastern Alps > Dolomites",
+    "countries": [
+      "Itálie"
+    ],
+    "highestPeak": "Marmolada",
+    "highestElevationMeters": 3343,
+    "descriptionCs": "pohoří v Alpách",
+    "wikidataID": "Q1283",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1283",
+      "https://www.wikidata.org/wiki/Q1283",
+      "https://www.wikidata.org/wiki/Q203241"
+    ]
+  },
+  {
+    "id": "mountain-gmba-10076",
+    "geometryID": "mountain-gmba-10076",
+    "sourceID": "10076",
+    "nameCs": "Atlas",
+    "nameEn": "Atlas Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19041",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Maghreb Mountains > Atlas Mountains",
+    "countries": [
+      "Alžírsko",
+      "Maroko",
+      "Tunisko"
+    ],
+    "highestPeak": "Džabal Tubkal",
+    "highestElevationMeters": 4167,
+    "descriptionCs": "pohoří v Maroku v severní Africe",
+    "wikidataID": "Q130135",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q130135",
+      "https://www.wikidata.org/wiki/Q130135",
+      "https://www.wikidata.org/wiki/Q503433"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11107",
+    "geometryID": "mountain-gmba-11107",
+    "sourceID": "11107",
+    "nameCs": "Aïr",
+    "nameEn": "Aïr Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19171",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Sahara Ranges > West Sahara Mountains > Aïr Mountains",
+    "countries": [
+      "Niger"
+    ],
+    "highestPeak": "Mont Idoukal-n-Taghès",
+    "highestElevationMeters": 2022,
+    "descriptionCs": "vulkanické pohoří v Saharské poušti, v Nigeru",
+    "wikidataID": "Q170383",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q170383",
+      "https://www.wikidata.org/wiki/Q170383",
+      "https://www.wikidata.org/wiki/Q3042286"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11113",
+    "geometryID": "mountain-gmba-11113",
+    "sourceID": "11113",
+    "nameCs": "Aljašské hory",
+    "nameEn": "Alaska Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "15783",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Alaska-Yukon Ranges > Alaska Range",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Denali",
+    "highestElevationMeters": 6190,
+    "descriptionCs": "pohoří na jihu Aljašky",
+    "wikidataID": "Q156684",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q156684",
+      "https://www.wikidata.org/wiki/Q156684",
+      "https://www.wikidata.org/wiki/Q130018"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11116",
+    "geometryID": "mountain-gmba-11116",
+    "sourceID": "11116",
+    "nameCs": "Elborz",
+    "nameEn": "Elburz",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12307",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Iranian Plateau > Alborz Mountains",
+    "countries": [
+      "Írán"
+    ],
+    "highestPeak": "Damávand",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Asii",
+    "wikidataID": "Q484725",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q484725",
+      "https://www.wikidata.org/wiki/Q484725",
+      "https://www.wikidata.org/wiki/Q40758"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11118",
+    "geometryID": "mountain-gmba-11118",
+    "sourceID": "11118",
+    "nameCs": "Aleutské pohoří",
+    "nameEn": "Aleutian Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "15783",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Alaska-Yukon Ranges > Aleutian Ranges",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Redoubt",
+    "highestElevationMeters": 3108,
+    "descriptionCs": "Pohoří na Aljašském poloostrově",
+    "wikidataID": "Q678687",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q678687",
+      "https://www.wikidata.org/wiki/Q678687",
+      "https://www.wikidata.org/wiki/Q840735"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11123",
+    "geometryID": "mountain-gmba-11123",
+    "sourceID": "11123",
+    "nameCs": "Altaj",
+    "nameEn": "Altai Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12228",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > South Siberian Mountains > Altai-Sayan region > Altai Mountains",
+    "countries": [
+      "Kazachstán",
+      "Mongolsko",
+      "Rusko",
+      "Čína"
+    ],
+    "highestPeak": "Bělucha",
+    "highestElevationMeters": 4506,
+    "descriptionCs": "pohoří v Asii",
+    "wikidataID": "Q5955",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5955",
+      "https://www.wikidata.org/wiki/Q5955",
+      "https://www.wikidata.org/wiki/Q724367"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11131",
+    "geometryID": "mountain-gmba-11131",
+    "sourceID": "11131",
+    "nameCs": "Antiatlas",
+    "nameEn": "Lesser Atlas",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-10076",
+    "ancestorIDs": [
+      "mountain-gmba-10076"
+    ],
+    "sourceParentID": "10076",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Maghreb Mountains > Atlas Mountains > Anti-Atlas Range",
+    "countries": [
+      "Maroko"
+    ],
+    "highestPeak": "Jbel Siroua",
+    "highestElevationMeters": 3304,
+    "descriptionCs": "pohoří v Africe",
+    "wikidataID": "Q574853",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q574853",
+      "https://www.wikidata.org/wiki/Q574853",
+      "https://www.wikidata.org/wiki/Q3163385"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11133",
+    "geometryID": "mountain-gmba-11133",
+    "sourceID": "11133",
+    "nameCs": "Apeniny",
+    "nameEn": "Apennine Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14301",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > South European Highlands > Apennine Mountains",
+    "countries": [
+      "Itálie",
+      "San Marino"
+    ],
+    "highestPeak": "Corno Grande",
+    "highestElevationMeters": 2912,
+    "descriptionCs": "horské pásmo v Itálii",
+    "wikidataID": "Q1285",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1285",
+      "https://www.wikidata.org/wiki/Q1285",
+      "https://www.wikidata.org/wiki/Q636540"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11134",
+    "geometryID": "mountain-gmba-11134",
+    "sourceID": "11134",
+    "nameCs": "Appalačské pohoří",
+    "nameEn": "Appalachian Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12159",
+    "hierarchyLevel": 2,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "North America > Appalachian Mountains",
+    "countries": [
+      "Francie",
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Mitchell",
+    "highestElevationMeters": 2037,
+    "descriptionCs": "pohoří na východě Severní Ameriky",
+    "wikidataID": "Q93332",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q93332",
+      "https://www.wikidata.org/wiki/Q93332",
+      "https://www.wikidata.org/wiki/Q615337"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11136",
+    "geometryID": "mountain-gmba-11136",
+    "sourceID": "11136",
+    "nameCs": "Arakanské pohoří",
+    "nameEn": "Arakan Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12535",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Indochinese Peninsula > Arakan Mountains",
+    "countries": [
+      "Myanmar"
+    ],
+    "highestPeak": "Nat Ma Taung",
+    "highestElevationMeters": 3070,
+    "descriptionCs": "myanmarské pohoří",
+    "wikidataID": "Q625425",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q625425",
+      "https://www.wikidata.org/wiki/Q625425",
+      "https://www.wikidata.org/wiki/Q3495742"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11140",
+    "geometryID": "mountain-gmba-11140",
+    "sourceID": "11140",
+    "nameCs": "Asír",
+    "nameEn": "Asir Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12588",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Arabian Peninsula > Sarawat Mountains > Asir Mountains",
+    "countries": [
+      "Saúdská Arábie"
+    ],
+    "highestPeak": "džabal Saudá",
+    "highestElevationMeters": 3207,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q730673",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q730673",
+      "https://www.wikidata.org/wiki/Q730673",
+      "https://www.wikidata.org/wiki/Q1261892"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11149",
+    "geometryID": "mountain-gmba-11149",
+    "sourceID": "11149",
+    "nameCs": "Stará planina",
+    "nameEn": "Balkan Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12509",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Balkan Mountains",
+    "countries": [
+      "Bulharsko",
+      "Srbsko"
+    ],
+    "highestPeak": "Botev",
+    "highestElevationMeters": 2376,
+    "descriptionCs": "pohoří v jihovýchodní Evropě",
+    "wikidataID": "Q170427",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q170427",
+      "https://www.wikidata.org/wiki/Q170427",
+      "https://www.wikidata.org/wiki/Q894703"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11154",
+    "geometryID": "mountain-gmba-11154",
+    "sourceID": "11154",
+    "nameCs": "Barisanské pohoří",
+    "nameEn": "Barisan Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12757",
+    "hierarchyLevel": 7,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > Sunda Islands > Greater Sunda Islands > Sumatra > Barisan Mountains",
+    "countries": [
+      "Indonésie"
+    ],
+    "highestPeak": "Kerinci",
+    "highestElevationMeters": 3805,
+    "descriptionCs": "sopečné pohoří na ostrovĕ Sumatra",
+    "wikidataID": "Q649051",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q649051",
+      "https://www.wikidata.org/wiki/Q649051",
+      "https://www.wikidata.org/wiki/Q827728"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11173",
+    "geometryID": "mountain-gmba-11173",
+    "sourceID": "11173",
+    "nameCs": "Bismarckovo pohoří",
+    "nameEn": "Bismarck Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11208",
+    "ancestorIDs": [
+      "mountain-gmba-11208"
+    ],
+    "sourceParentID": "18360",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > New Guinea > New Guinea Highlands > Central Range (Papua New Guinea) > Central Highlands (New Guinea) > Bismarck Range",
+    "countries": [
+      "Papua Nová Guinea"
+    ],
+    "highestPeak": "Mount Wilhelm",
+    "highestElevationMeters": 4509,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q866458",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q866458",
+      "https://www.wikidata.org/wiki/Q866458",
+      "https://www.wikidata.org/wiki/Q277441"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11174",
+    "geometryID": "mountain-gmba-11174",
+    "sourceID": "11174",
+    "nameCs": "Bitterroot",
+    "nameEn": "Bitterroot Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12105",
+    "ancestorIDs": [
+      "mountain-gmba-12218",
+      "mountain-gmba-12105"
+    ],
+    "sourceParentID": "17565",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Rocky Mountains > Idaho-Bitterroot Rocky Mountains > Bitterroot Range",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Scott Peak",
+    "highestElevationMeters": 3473,
+    "descriptionCs": "pohoří na hranicích amerických států Montana a Idaho",
+    "wikidataID": "Q879014",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q879014",
+      "https://www.wikidata.org/wiki/Q879014",
+      "https://www.wikidata.org/wiki/Q49072003"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11175",
+    "geometryID": "mountain-gmba-11175",
+    "sourceID": "11175",
+    "nameCs": "Schwarzwald",
+    "nameEn": "Black Forest",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "20019",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Central Uplands > South German Scarplands > Black Forest",
+    "countries": [
+      "Německo"
+    ],
+    "highestPeak": "Feldberg",
+    "highestElevationMeters": 1494,
+    "descriptionCs": "pohoří v Německu",
+    "wikidataID": "Q4204",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q4204",
+      "https://www.wikidata.org/wiki/Q4204",
+      "https://www.wikidata.org/wiki/Q316401"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11178",
+    "geometryID": "mountain-gmba-11178",
+    "sourceID": "11178",
+    "nameCs": "Modré hory",
+    "nameEn": "Blue Mountains",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12189",
+    "ancestorIDs": [
+      "mountain-gmba-12189"
+    ],
+    "sourceParentID": "14395",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Great Dividing Range > Southern Great Dividing Range > Central Tablelands > Blue Mountains (Australia)",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Austrálii",
+    "wikidataID": "Q667529",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q667529",
+      "https://www.wikidata.org/wiki/Q667529"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11191",
+    "geometryID": "mountain-gmba-11191",
+    "sourceID": "11191",
+    "nameCs": "Brooksovo pohoří",
+    "nameEn": "Brooks Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "15783",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Alaska-Yukon Ranges > Brooks Range",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Isto",
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Severní Amerika.",
+    "wikidataID": "Q929910",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q929910",
+      "https://www.wikidata.org/wiki/Q929910",
+      "https://www.wikidata.org/wiki/Q8529786"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11197",
+    "geometryID": "mountain-gmba-11197",
+    "sourceID": "11197",
+    "nameCs": "Kantaberské pohoří",
+    "nameEn": "Cantabrian Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12259",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southwest European Highlands > Cantabrian Mountains",
+    "countries": [
+      "Španělsko"
+    ],
+    "highestPeak": "Torre de Cerredo",
+    "highestElevationMeters": 2648,
+    "descriptionCs": "pohoří ve Španělsku",
+    "wikidataID": "Q208076",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q208076",
+      "https://www.wikidata.org/wiki/Q208076",
+      "https://www.wikidata.org/wiki/Q1520376"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11201",
+    "geometryID": "mountain-gmba-11201",
+    "sourceID": "11201",
+    "nameCs": "Karpaty",
+    "nameEn": "Carpathian Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14300",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains",
+    "countries": [
+      "Maďarsko",
+      "Polsko",
+      "Rakousko",
+      "Rumunsko",
+      "Slovensko",
+      "Srbsko",
+      "Ukrajina",
+      "Česko"
+    ],
+    "highestPeak": "Gerlachovský štít",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Evropě",
+    "wikidataID": "Q1288",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1288",
+      "https://www.wikidata.org/wiki/Q1288",
+      "https://www.wikidata.org/wiki/Q81213"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11202",
+    "geometryID": "mountain-gmba-11202",
+    "sourceID": "11202",
+    "nameCs": "Kaskádové pohoří",
+    "nameEn": "Cascade Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12385",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > Cascade Range (North America)",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Rainier",
+    "highestElevationMeters": 4389,
+    "descriptionCs": "horské pásmo na západě Severní Ameriky",
+    "wikidataID": "Q4558",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q4558",
+      "https://www.wikidata.org/wiki/Q4558",
+      "https://www.wikidata.org/wiki/Q194057"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11208",
+    "geometryID": "mountain-gmba-11208",
+    "sourceID": "11208",
+    "nameCs": "Centrální pohoří Nové Guineje",
+    "nameEn": "New Guinea Highlands",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12107",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > New Guinea > New Guinea Highlands > Central Range (Papua New Guinea)",
+    "countries": [
+      "Indonesia",
+      "Papua New Guinea"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": null,
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11223",
+    "geometryID": "mountain-gmba-11223",
+    "sourceID": "11223",
+    "nameCs": "Chugach",
+    "nameEn": "Chugach Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "15839",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > South-Central Alaska > Chugach Mountains",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Marcus Baker",
+    "highestElevationMeters": 4016,
+    "descriptionCs": "aljašské pohoří",
+    "wikidataID": "Q1089367",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1089367",
+      "https://www.wikidata.org/wiki/Q1089367",
+      "https://www.wikidata.org/wiki/Q829432"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11227",
+    "geometryID": "mountain-gmba-11227",
+    "sourceID": "11227",
+    "nameCs": "Centrální pohoří Tchaj-wanu",
+    "nameEn": "Central Mountain Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14466",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > South China Mountains > Taiwan > Central Mountain Range (Taiwan)",
+    "countries": [
+      "Tchaj-wan"
+    ],
+    "highestPeak": "Xiuguluan Mountain",
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q710305",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q710305",
+      "https://www.wikidata.org/wiki/Q710305",
+      "https://www.wikidata.org/wiki/Q1778890"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11234",
+    "geometryID": "mountain-gmba-11234",
+    "sourceID": "11234",
+    "nameCs": "Pobřežní hory",
+    "nameEn": "Coast Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12385",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > Coast Mountains",
+    "countries": [
+      "Kanada"
+    ],
+    "highestPeak": "Mount Waddington",
+    "highestElevationMeters": 4019,
+    "descriptionCs": "kanadské pohoří",
+    "wikidataID": "Q920070",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q920070",
+      "https://www.wikidata.org/wiki/Q920070",
+      "https://www.wikidata.org/wiki/Q1737059"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11249",
+    "geometryID": "mountain-gmba-11249",
+    "sourceID": "11249",
+    "nameCs": "Cordillera de Lípez",
+    "nameEn": "Lípez Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "12388",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Central (Central Andes) > Cordillera Central (Bolivia) > Cordillera de Lípez",
+    "countries": [
+      "Argentina",
+      "Bolívie"
+    ],
+    "highestPeak": "Uturuncu",
+    "highestElevationMeters": 6008,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q1132308",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1132308",
+      "https://www.wikidata.org/wiki/Q1132308",
+      "https://www.wikidata.org/wiki/Q639727"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11258",
+    "geometryID": "mountain-gmba-11258",
+    "sourceID": "11258",
+    "nameCs": "Cordillera de Mérida",
+    "nameEn": "Mérida Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "12123",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Northern Andes > Cordillera de Mérida",
+    "countries": [
+      "Venezuela"
+    ],
+    "highestPeak": "Pico Bolívar",
+    "highestElevationMeters": 4978,
+    "descriptionCs": "pohoří ve Venezuele",
+    "wikidataID": "Q931210",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q931210",
+      "https://www.wikidata.org/wiki/Q931210",
+      "https://www.wikidata.org/wiki/Q213704"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11277",
+    "geometryID": "mountain-gmba-11277",
+    "sourceID": "11277",
+    "nameCs": "Ta-pa-šan",
+    "nameEn": "Daba Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12508",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Central China Mountains > Daba Mountains",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Shennong Peak",
+    "highestElevationMeters": 3105,
+    "descriptionCs": "pohoří v Číně",
+    "wikidataID": "Q1156502",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1156502",
+      "https://www.wikidata.org/wiki/Q1156502",
+      "https://www.wikidata.org/wiki/Q28541711"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11289",
+    "geometryID": "mountain-gmba-11289",
+    "sourceID": "11289",
+    "nameCs": "Ta-süe-šan",
+    "nameEn": "Daxue Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11394",
+    "ancestorIDs": [
+      "mountain-gmba-11394"
+    ],
+    "sourceParentID": "11394",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Hengduan Shan > Daxue Shan",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Miňa Gangkar",
+    "highestElevationMeters": 7556,
+    "descriptionCs": "pohoří v čínské provincii S’-čchuan",
+    "wikidataID": "Q1179025",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1179025",
+      "https://www.wikidata.org/wiki/Q1179025",
+      "https://www.wikidata.org/wiki/Q1537157"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11300",
+    "geometryID": "mountain-gmba-11300",
+    "sourceID": "11300",
+    "nameCs": "Dinárské hory",
+    "nameEn": "Dinaric Alps",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12509",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Dinaric Alps",
+    "countries": [
+      "Albánie",
+      "Bosna a Hercegovina",
+      "Chorvatsko",
+      "Kosovo",
+      "Slovinsko",
+      "Srbsko",
+      "Černá Hora"
+    ],
+    "highestPeak": "Maja e Jezercës",
+    "highestElevationMeters": 2694,
+    "descriptionCs": "pohoří na Balkáně",
+    "wikidataID": "Q189915",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q189915",
+      "https://www.wikidata.org/wiki/Q189915",
+      "https://www.wikidata.org/wiki/Q1032440"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11306",
+    "geometryID": "mountain-gmba-11306",
+    "sourceID": "11306",
+    "nameCs": "Dračí hory",
+    "nameEn": "Drakensberg Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12165",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > Southern African Ranges > Great Escarpment > Drakensberg",
+    "countries": [
+      "Jihoafrická republika",
+      "Lesotho"
+    ],
+    "highestPeak": "Thabana Ntlenyana",
+    "highestElevationMeters": 3482,
+    "descriptionCs": "pohoří v jižní Africe",
+    "wikidataID": "Q183295",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q183295",
+      "https://www.wikidata.org/wiki/Q183295",
+      "https://www.wikidata.org/wiki/Q733132"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11312",
+    "geometryID": "mountain-gmba-11312",
+    "sourceID": "11312",
+    "nameCs": "Východní Ghát",
+    "nameEn": "Eastern Ghats",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12505",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > South Asia > Indian Subcontinent Ranges > Eastern Ghats",
+    "countries": [
+      "Indie"
+    ],
+    "highestPeak": "Arma Konda",
+    "highestElevationMeters": 1680,
+    "descriptionCs": "pohoří v Indii",
+    "wikidataID": "Q465055",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q465055",
+      "https://www.wikidata.org/wiki/Q465055",
+      "https://www.wikidata.org/wiki/Q24935574"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11316",
+    "geometryID": "mountain-gmba-11316",
+    "sourceID": "11316",
+    "nameCs": "Transmexický vulkanický pás",
+    "nameEn": "Trans-Mexican Volcanic Belt",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "21019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Mexican Highlands > Trans-Mexican Volcanic Belt",
+    "countries": [
+      "Mexiko"
+    ],
+    "highestPeak": "Pico de Orizaba",
+    "highestElevationMeters": 5636,
+    "descriptionCs": "pohoří v Mexiku",
+    "wikidataID": "Q278070",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q278070",
+      "https://www.wikidata.org/wiki/Q278070",
+      "https://www.wikidata.org/wiki/Q238147"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11328",
+    "geometryID": "mountain-gmba-11328",
+    "sourceID": "11328",
+    "nameCs": "Etiopská vysočina",
+    "nameEn": "Ethiopian Highlands",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14066",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "Africa > East African Highlands > Ethiopian Highlands",
+    "countries": [
+      "Etiopie"
+    ],
+    "highestPeak": "Ras Dašen",
+    "highestElevationMeters": 4533,
+    "descriptionCs": "pohoří v Africe",
+    "wikidataID": "Q319288",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q319288",
+      "https://www.wikidata.org/wiki/Q319288",
+      "https://www.wikidata.org/wiki/Q275435"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11333",
+    "geometryID": "mountain-gmba-11333",
+    "sourceID": "11333",
+    "nameCs": "Finisterre",
+    "nameEn": "Finisterre Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11208",
+    "ancestorIDs": [
+      "mountain-gmba-11208"
+    ],
+    "sourceParentID": "18361",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > New Guinea > New Guinea Highlands > Central Range (Papua New Guinea) > Eastern Highlands (New Guinea) > Finisterre Range",
+    "countries": [
+      "Papua Nová Guinea"
+    ],
+    "highestPeak": "Mount Gladstone",
+    "highestElevationMeters": 4150,
+    "descriptionCs": "pohoří na nové Guineji",
+    "wikidataID": "Q59585",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q59585",
+      "https://www.wikidata.org/wiki/Q59585",
+      "https://www.wikidata.org/wiki/Q12096032"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11336",
+    "geometryID": "mountain-gmba-11336",
+    "sourceID": "11336",
+    "nameCs": "Flindersovo pohoří",
+    "nameEn": "Flinders Ranges",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14423",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Flinders Lofty Block > Flinders Range",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "St Mary Peak",
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q745846",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q745846",
+      "https://www.wikidata.org/wiki/Q745846",
+      "https://www.wikidata.org/wiki/Q2612082"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11360",
+    "geometryID": "mountain-gmba-11360",
+    "sourceID": "11360",
+    "nameCs": "Grampiany",
+    "nameEn": "Grampian Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-19059",
+    "ancestorIDs": [
+      "mountain-gmba-19059"
+    ],
+    "sourceParentID": "19059",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Northwest European Highlands > British Isles > Great Britain > Scottish Highlands > Grampian Mountains (UK)",
+    "countries": [
+      "Spojené království"
+    ],
+    "highestPeak": "Ben Nevis",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří ve střední části Skotska",
+    "wikidataID": "Q1124736",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1124736",
+      "https://www.wikidata.org/wiki/Q1124736",
+      "https://www.wikidata.org/wiki/Q104674"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11391",
+    "geometryID": "mountain-gmba-11391",
+    "sourceID": "11391",
+    "nameCs": "Hidžáz",
+    "nameEn": "Hijaz Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12588",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Arabian Peninsula > Sarawat Mountains > Hijaz Mountains",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q3634836",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q3634836",
+      "https://www.wikidata.org/wiki/Q3634836"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11394",
+    "geometryID": "mountain-gmba-11394",
+    "sourceID": "11394",
+    "nameCs": "Cheng-tuan-šan",
+    "nameEn": "Hengduan Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11997",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Hengduan Shan",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Miňa Gangkar",
+    "highestElevationMeters": 7556,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q172351",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q172351",
+      "https://www.wikidata.org/wiki/Q172351",
+      "https://www.wikidata.org/wiki/Q1537157"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11399",
+    "geometryID": "mountain-gmba-11399",
+    "sourceID": "11399",
+    "nameCs": "Vysoký Atlas",
+    "nameEn": "High Atlas",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-10076",
+    "ancestorIDs": [
+      "mountain-gmba-10076"
+    ],
+    "sourceParentID": "10076",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Maghreb Mountains > Atlas Mountains > High Atlas Range",
+    "countries": [
+      "Maroko"
+    ],
+    "highestPeak": "Džabal Tubkal",
+    "highestElevationMeters": 4167,
+    "descriptionCs": "pohoří v Maroku jižně od Marrákéše, které se táhne ze západu na východ a odděluje středomořskou část Maroka od saharské",
+    "wikidataID": "Q584279",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q584279",
+      "https://www.wikidata.org/wiki/Q584279",
+      "https://www.wikidata.org/wiki/Q503433"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11400",
+    "geometryID": "mountain-gmba-11400",
+    "sourceID": "11400",
+    "nameCs": "Himálaj",
+    "nameEn": "Himalayas",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12540",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Central Asia > Himalaya",
+    "countries": [
+      "Afghánistán",
+      "Indie",
+      "Myanmar",
+      "Nepál",
+      "Pákistán",
+      "Čína"
+    ],
+    "highestPeak": "Mount Everest",
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v Asii",
+    "wikidataID": "Q5451",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5451",
+      "https://www.wikidata.org/wiki/Q5451",
+      "https://www.wikidata.org/wiki/Q513"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11401",
+    "geometryID": "mountain-gmba-11401",
+    "sourceID": "11401",
+    "nameCs": "Hindúkuš",
+    "nameEn": "Hindu Kush",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12540",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Hindu Kush",
+    "countries": [
+      "Afghánistán",
+      "Pákistán"
+    ],
+    "highestPeak": "Tirič Mír",
+    "highestElevationMeters": 7708,
+    "descriptionCs": "pohoří v Afghánistánu a Pákistánu",
+    "wikidataID": "Q5472",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5472",
+      "https://www.wikidata.org/wiki/Q5472",
+      "https://www.wikidata.org/wiki/Q207132"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11406",
+    "geometryID": "mountain-gmba-11406",
+    "sourceID": "11406",
+    "nameCs": "Ahaggar",
+    "nameEn": "Hoggar Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19171",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Sahara Ranges > West Sahara Mountains > Hoggar Mountains",
+    "countries": [
+      "Algeria"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q26399",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q26399",
+      "https://www.wikidata.org/wiki/Q26399"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11435",
+    "geometryID": "mountain-gmba-11435",
+    "sourceID": "11435",
+    "nameCs": "Japonské Alpy",
+    "nameEn": "Japanese Alps",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "20791",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Japanese Archipelago > Honshu > Japanese Alps",
+    "countries": [
+      "Japonsko"
+    ],
+    "highestPeak": "Hora Kita",
+    "highestElevationMeters": 3193,
+    "descriptionCs": "skupina pohoří v Japonsku",
+    "wikidataID": "Q645773",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q645773",
+      "https://www.wikidata.org/wiki/Q645773",
+      "https://www.wikidata.org/wiki/Q961873"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11437",
+    "geometryID": "mountain-gmba-11437",
+    "sourceID": "11437",
+    "nameCs": "Antilibanon",
+    "nameEn": "Anti-Lebanon Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12542",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Levant Ranges > Anti-Lebanon Mountains",
+    "countries": [
+      "Libanon"
+    ],
+    "highestPeak": "Hermon",
+    "highestElevationMeters": 2814,
+    "descriptionCs": "blízkovýchodní pohoří",
+    "wikidataID": "Q243276",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q243276",
+      "https://www.wikidata.org/wiki/Q243276",
+      "https://www.wikidata.org/wiki/Q215471"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11438",
+    "geometryID": "mountain-gmba-11438",
+    "sourceID": "11438",
+    "nameCs": "Libanon",
+    "nameEn": "Mount Lebanon",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12542",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Levant Ranges > Jebel Liban",
+    "countries": [
+      "Libanon"
+    ],
+    "highestPeak": "Kurnat as-Saudá",
+    "highestElevationMeters": 3088,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q333711",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q333711",
+      "https://www.wikidata.org/wiki/Q333711",
+      "https://www.wikidata.org/wiki/Q311330"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11448",
+    "geometryID": "mountain-gmba-11448",
+    "sourceID": "11448",
+    "nameCs": "Jura",
+    "nameEn": "Jura Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12652",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Jura Mountains",
+    "countries": [
+      "Switzerland",
+      "Germany",
+      "France"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q178611",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q178611",
+      "https://www.wikidata.org/wiki/Q178611"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11464",
+    "geometryID": "mountain-gmba-11464",
+    "sourceID": "11464",
+    "nameCs": "Karákóram",
+    "nameEn": "Karakoram",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12540",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Karakoram",
+    "countries": [
+      "Afghanistan",
+      "China",
+      "India",
+      "Pakistan"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q5469",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5469",
+      "https://www.wikidata.org/wiki/Q5469"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11475",
+    "geometryID": "mountain-gmba-11475",
+    "sourceID": "11475",
+    "nameCs": "Sichote-Aliň",
+    "nameEn": "Sikhote-Alin",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "21027",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Sikhote-Alin Area > Sikhote-Alin",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Tordoki-Jani",
+    "highestElevationMeters": 2090,
+    "descriptionCs": "pohoří na Dálném východě v Rusku",
+    "wikidataID": "Q155322",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q155322",
+      "https://www.wikidata.org/wiki/Q155322",
+      "https://www.wikidata.org/wiki/Q1092160"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11481",
+    "geometryID": "mountain-gmba-11481",
+    "sourceID": "11481",
+    "nameCs": "Čerského pohoří",
+    "nameEn": "Chersky Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12675",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Siberian Mountains > Verkhoyansk mountain system > Chersky Range",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Pobeda",
+    "highestElevationMeters": 3003,
+    "descriptionCs": "ruské pohoří",
+    "wikidataID": "Q683923",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q683923",
+      "https://www.wikidata.org/wiki/Q683923",
+      "https://www.wikidata.org/wiki/Q745231"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11486",
+    "geometryID": "mountain-gmba-11486",
+    "sourceID": "11486",
+    "nameCs": "Džugdžur",
+    "nameEn": "Dzhugdzhur Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12410",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Siberian Mountains > Dzhugdzhur Mountains",
+    "countries": [
+      "Russia"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q913106",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q913106",
+      "https://www.wikidata.org/wiki/Q913106"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11506",
+    "geometryID": "mountain-gmba-11506",
+    "sourceID": "11506",
+    "nameCs": "Suntar-Chajata",
+    "nameEn": "Suntar-Khayata Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12036",
+    "ancestorIDs": [
+      "mountain-gmba-12036"
+    ],
+    "sourceParentID": "18071",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Siberian Mountains > Verkhoyansk mountain system > Verkhoyansk Range > Southern Verkhoyansk Range > Suntar-Khayata Range",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Mus-Chaja",
+    "highestElevationMeters": null,
+    "descriptionCs": "horský hřbet na východě Sibiře",
+    "wikidataID": "Q733842",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q733842",
+      "https://www.wikidata.org/wiki/Q733842",
+      "https://www.wikidata.org/wiki/Q1953957"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11536",
+    "geometryID": "mountain-gmba-11536",
+    "sourceID": "11536",
+    "nameCs": "Kopet Dag",
+    "nameEn": "Kopet Dag",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15280",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Iranian Plateau > Eastern Iranian Ranges > North Eastern Iranian Ranges > Kopet Dagh",
+    "countries": [
+      "Turkmenistán",
+      "Írán"
+    ],
+    "highestPeak": "Kuh-e Quchan",
+    "highestElevationMeters": 3191,
+    "descriptionCs": "pohoří",
+    "wikidataID": "Q328072",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q328072",
+      "https://www.wikidata.org/wiki/Q328072",
+      "https://www.wikidata.org/wiki/Q142260192"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11558",
+    "geometryID": "mountain-gmba-11558",
+    "sourceID": "11558",
+    "nameCs": "Kchun-lun",
+    "nameEn": "Kunlun Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11997",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Kunlun Mountains",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Číně",
+    "wikidataID": "Q187871",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q187871",
+      "https://www.wikidata.org/wiki/Q187871",
+      "https://www.wikidata.org/wiki/Q6654097"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11562",
+    "geometryID": "mountain-gmba-11562",
+    "sourceID": "11562",
+    "nameCs": "Pontské pohoří",
+    "nameEn": "Pontic Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "21038",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Anatolian / Armenian Highlands > Pontic Mountains",
+    "countries": [
+      "Turecko"
+    ],
+    "highestPeak": "Kačkar",
+    "highestElevationMeters": 3932,
+    "descriptionCs": "turecké pohoří",
+    "wikidataID": "Q519263",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q519263",
+      "https://www.wikidata.org/wiki/Q519263",
+      "https://www.wikidata.org/wiki/Q1641126"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11591",
+    "geometryID": "mountain-gmba-11591",
+    "sourceID": "11591",
+    "nameCs": "Mackenziovo pohoří",
+    "nameEn": "Mackenzie Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "15783",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Alaska-Yukon Ranges > Mackenzie Mountains",
+    "countries": [
+      "Kanada"
+    ],
+    "highestPeak": "Keele Peak",
+    "highestElevationMeters": 2972,
+    "descriptionCs": "kanadské pohoří",
+    "wikidataID": "Q1817102",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1817102",
+      "https://www.wikidata.org/wiki/Q1817102",
+      "https://www.wikidata.org/wiki/Q1737731"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11608",
+    "geometryID": "mountain-gmba-11608",
+    "sourceID": "11608",
+    "nameCs": "Francouzské středohoří",
+    "nameEn": "Central Massif",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12652",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Massif Central",
+    "countries": [
+      "Francie"
+    ],
+    "highestPeak": "Puy de Sancy",
+    "highestElevationMeters": 1885,
+    "descriptionCs": "český název pro pohoří Massif Central ve Francii",
+    "wikidataID": "Q190695",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q190695",
+      "https://www.wikidata.org/wiki/Q190695",
+      "https://www.wikidata.org/wiki/Q778597"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11625",
+    "geometryID": "mountain-gmba-11625",
+    "sourceID": "11625",
+    "nameCs": "Střední Atlas",
+    "nameEn": "Middle Atlas",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-10076",
+    "ancestorIDs": [
+      "mountain-gmba-10076"
+    ],
+    "sourceParentID": "10076",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Maghreb Mountains > Atlas Mountains > Middle Atlas",
+    "countries": [
+      "Maroko"
+    ],
+    "highestPeak": "džabal Bou Naceur",
+    "highestElevationMeters": 3356,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q1433137",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1433137",
+      "https://www.wikidata.org/wiki/Q1433137",
+      "https://www.wikidata.org/wiki/Q3163381"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11688",
+    "geometryID": "mountain-gmba-11688",
+    "sourceID": "11688",
+    "nameCs": "Olympijské pohoří",
+    "nameEn": "Olympic Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12385",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > Olympic Mountains",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na Olympijském poloostrově na západě amerického státu Washington",
+    "wikidataID": "Q255079",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q255079",
+      "https://www.wikidata.org/wiki/Q255079",
+      "https://www.wikidata.org/wiki/Q522586"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11697",
+    "geometryID": "mountain-gmba-11697",
+    "sourceID": "11697",
+    "nameCs": "Pohoří Owena Stanleyho",
+    "nameEn": "Owen Stanley Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11208",
+    "ancestorIDs": [
+      "mountain-gmba-11208"
+    ],
+    "sourceParentID": "18361",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > New Guinea > New Guinea Highlands > Central Range (Papua New Guinea) > Eastern Highlands (New Guinea) > Owen Stanley Range",
+    "countries": [
+      "Papua Nová Guinea"
+    ],
+    "highestPeak": "Hora Victoria",
+    "highestElevationMeters": 4038,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q633771",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q633771",
+      "https://www.wikidata.org/wiki/Q633771",
+      "https://www.wikidata.org/wiki/Q2666968"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11703",
+    "geometryID": "mountain-gmba-11703",
+    "sourceID": "11703",
+    "nameCs": "Pamír",
+    "nameEn": "Pamir Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12540",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Pamir Mountains",
+    "countries": [
+      "Afghánistán",
+      "Indie",
+      "Kyrgyzstán",
+      "Pákistán",
+      "Čína"
+    ],
+    "highestPeak": "Kongur",
+    "highestElevationMeters": 7649,
+    "descriptionCs": "pohoří ve střední Asii",
+    "wikidataID": "Q161750",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q161750",
+      "https://www.wikidata.org/wiki/Q161750",
+      "https://www.wikidata.org/wiki/Q646398"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11717",
+    "geometryID": "mountain-gmba-11717",
+    "sourceID": "11717",
+    "nameCs": "Maoke",
+    "nameEn": "Maoke Mountains",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11208",
+    "ancestorIDs": [
+      "mountain-gmba-11208"
+    ],
+    "sourceParentID": "18359",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Malay Archipelago > New Guinea > New Guinea Highlands > Central Range (Papua New Guinea) > Western Highlands (New Guinea) > Maoke Mountains",
+    "countries": [
+      "Indonésie"
+    ],
+    "highestPeak": "Puncak Jaya",
+    "highestElevationMeters": 4884,
+    "descriptionCs": "horské pásmo v centrální části ostrova Nová Guinea",
+    "wikidataID": "Q1469703",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1469703",
+      "https://www.wikidata.org/wiki/Q1469703",
+      "https://www.wikidata.org/wiki/Q1045888"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11729",
+    "geometryID": "mountain-gmba-11729",
+    "sourceID": "11729",
+    "nameCs": "Penniny",
+    "nameEn": "Pennines",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19101",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Northwest European Highlands > British Isles > Great Britain > Pennines",
+    "countries": [
+      "Spojené království"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "nízké pohoří na severu Anglie",
+    "wikidataID": "Q35647",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q35647",
+      "https://www.wikidata.org/wiki/Q35647",
+      "https://www.wikidata.org/wiki/Q1141169"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11736",
+    "geometryID": "mountain-gmba-11736",
+    "sourceID": "11736",
+    "nameCs": "Pindos",
+    "nameEn": "Pindus",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14788",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Hellenides > Pindus Mountains",
+    "countries": [
+      "Albania",
+      "Greece",
+      "Macedonia",
+      "Kosovo"
+    ],
+    "highestPeak": "Smolikas",
+    "highestElevationMeters": 2637,
+    "descriptionCs": "pohoří v Řecku",
+    "wikidataID": "Q201582",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q201582",
+      "https://www.wikidata.org/wiki/Q201582",
+      "https://www.wikidata.org/wiki/Q139362"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11740",
+    "geometryID": "mountain-gmba-11740",
+    "sourceID": "11740",
+    "nameCs": "Pirin",
+    "nameEn": "Pirin",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15148",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Rila-Rhodope Massif > Pirin",
+    "countries": [
+      "Bulgaria"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q726158",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q726158",
+      "https://www.wikidata.org/wiki/Q726158"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11756",
+    "geometryID": "mountain-gmba-11756",
+    "sourceID": "11756",
+    "nameCs": "Pyreneje",
+    "nameEn": "Pyrenees",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12259",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southwest European Highlands > Pyrenees",
+    "countries": [
+      "Andorra",
+      "Francie",
+      "Španělsko"
+    ],
+    "highestPeak": "Pico de Aneto",
+    "highestElevationMeters": 3404,
+    "descriptionCs": "pohoří v Evropě",
+    "wikidataID": "Q12431",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q12431",
+      "https://www.wikidata.org/wiki/Q12431",
+      "https://www.wikidata.org/wiki/Q208081"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11762",
+    "geometryID": "mountain-gmba-11762",
+    "sourceID": "11762",
+    "nameCs": "Čchin-ling",
+    "nameEn": "Qin Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12508",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Central China Mountains > Qin Ling",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Číně",
+    "wikidataID": "Q863798",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q863798",
+      "https://www.wikidata.org/wiki/Q863798"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11765",
+    "geometryID": "mountain-gmba-11765",
+    "sourceID": "11765",
+    "nameCs": "Čchiung-laj-šan",
+    "nameEn": "Qionglai Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11997",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Qionglai Shan",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Mount Siguniang",
+    "highestElevationMeters": 6250,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q252882",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q252882",
+      "https://www.wikidata.org/wiki/Q252882",
+      "https://www.wikidata.org/wiki/Q832362"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11771",
+    "geometryID": "mountain-gmba-11771",
+    "sourceID": "11771",
+    "nameCs": "Rodopy",
+    "nameEn": "Rhodope Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15148",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Rila-Rhodope Massif > Rhodope Mountains",
+    "countries": [
+      "Bulgaria",
+      "Greece"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q6489",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q6489",
+      "https://www.wikidata.org/wiki/Q6489"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11775",
+    "geometryID": "mountain-gmba-11775",
+    "sourceID": "11775",
+    "nameCs": "Ríf",
+    "nameEn": "Rif",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19041",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Maghreb Mountains > Rif",
+    "countries": [
+      "Spain",
+      "Morocco"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q275491",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q275491",
+      "https://www.wikidata.org/wiki/Q275491"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11776",
+    "geometryID": "mountain-gmba-11776",
+    "sourceID": "11776",
+    "nameCs": "Rila",
+    "nameEn": "Rila",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15148",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Rila-Rhodope Massif > Rila",
+    "countries": [
+      "Bulharsko"
+    ],
+    "highestPeak": "Musala",
+    "highestElevationMeters": 2925,
+    "descriptionCs": "pohoří v Bulharsku",
+    "wikidataID": "Q191795",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q191795",
+      "https://www.wikidata.org/wiki/Q191795",
+      "https://www.wikidata.org/wiki/Q209341"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11780",
+    "geometryID": "mountain-gmba-11780",
+    "sourceID": "11780",
+    "nameCs": "Ruahine",
+    "nameEn": "Ruahine Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12886",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > New Zealand > North Island (New Zealand) > North Island Mountain Spine* > Ruahine Range",
+    "countries": [
+      "Nový Zéland"
+    ],
+    "highestPeak": "Mangaweka",
+    "highestElevationMeters": 1731,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q543821",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q543821",
+      "https://www.wikidata.org/wiki/Q543821",
+      "https://www.wikidata.org/wiki/Q31476343"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11785",
+    "geometryID": "mountain-gmba-11785",
+    "sourceID": "11785",
+    "nameCs": "Ruwenzori",
+    "nameEn": "Rwenzori Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12722",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > East African Highlands > Albertine Rift Mountains > Western Highlands (Uganda) > Ruwenzori",
+    "countries": [
+      "Konžská demokratická republika",
+      "Uganda"
+    ],
+    "highestPeak": "Mount Stanley",
+    "highestElevationMeters": 5109,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q106540",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q106540",
+      "https://www.wikidata.org/wiki/Q106540",
+      "https://www.wikidata.org/wiki/Q221666"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11789",
+    "geometryID": "mountain-gmba-11789",
+    "sourceID": "11789",
+    "nameCs": "Pohoří svatého Eliáše",
+    "nameEn": "Saint Elias Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12385",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > Saint Elias Mountains",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Logan",
+    "highestElevationMeters": 5959,
+    "descriptionCs": "pohoří v severozápadní části Severní Ameriky",
+    "wikidataID": "Q48719",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q48719",
+      "https://www.wikidata.org/wiki/Q48719",
+      "https://www.wikidata.org/wiki/Q120306"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11800",
+    "geometryID": "mountain-gmba-11800",
+    "sourceID": "11800",
+    "nameCs": "San Juan",
+    "nameEn": "San Juan Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12105",
+    "ancestorIDs": [
+      "mountain-gmba-12218",
+      "mountain-gmba-12105"
+    ],
+    "sourceParentID": "12208",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Rocky Mountains > Southern Rocky Mountains > San Juan Mountains",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Uncompahgre Peak",
+    "highestElevationMeters": 4361,
+    "descriptionCs": "pohoří v jihozápadní části Colorada",
+    "wikidataID": "Q2165526",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2165526",
+      "https://www.wikidata.org/wiki/Q2165526",
+      "https://www.wikidata.org/wiki/Q576184"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11818",
+    "geometryID": "mountain-gmba-11818",
+    "sourceID": "11818",
+    "nameCs": "Sawatch",
+    "nameEn": "Sawatch Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12105",
+    "ancestorIDs": [
+      "mountain-gmba-12218",
+      "mountain-gmba-12105"
+    ],
+    "sourceParentID": "12208",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Rocky Mountains > Southern Rocky Mountains > Sawatch Range",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Elbert",
+    "highestElevationMeters": 4401,
+    "descriptionCs": "Pohoří v oblasti Severní Amerika.",
+    "wikidataID": "Q1478903",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1478903",
+      "https://www.wikidata.org/wiki/Q1478903",
+      "https://www.wikidata.org/wiki/Q657225"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11820",
+    "geometryID": "mountain-gmba-11820",
+    "sourceID": "11820",
+    "nameCs": "Skandinávské pohoří",
+    "nameEn": "Scandinavian Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14137",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Europe > North European Highlands > Scandinavian Mountains",
+    "countries": [
+      "Finland",
+      "Norway",
+      "Sweden"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří ve Finsku, Norsku a Švédsku",
+    "wikidataID": "Q186547",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q186547",
+      "https://www.wikidata.org/wiki/Q186547",
+      "https://www.wikidata.org/wiki/Q203942"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11841",
+    "geometryID": "mountain-gmba-11841",
+    "sourceID": "11841",
+    "nameCs": "Serra da Canastra",
+    "nameEn": "Canastra Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12146",
+    "ancestorIDs": [
+      "mountain-gmba-12146"
+    ],
+    "sourceParentID": "12147",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Serra da Canastra",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na jihovýchodě Brazílie",
+    "wikidataID": "Q679453",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q679453",
+      "https://www.wikidata.org/wiki/Q679453"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11842",
+    "geometryID": "mountain-gmba-11842",
+    "sourceID": "11842",
+    "nameCs": "Serra do Espinhaço",
+    "nameEn": "Espinhaço Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12146",
+    "ancestorIDs": [
+      "mountain-gmba-12146"
+    ],
+    "sourceParentID": "12147",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Serra do Espinhaço",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q958383",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q958383",
+      "https://www.wikidata.org/wiki/Q958383"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11844",
+    "geometryID": "mountain-gmba-11844",
+    "sourceID": "11844",
+    "nameCs": "Serra da Mantiqueira",
+    "nameEn": "Mantiqueira Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12146",
+    "ancestorIDs": [
+      "mountain-gmba-12146"
+    ],
+    "sourceParentID": "12147",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Mantiqueira Mountains",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": "Pedra da Mina",
+    "highestElevationMeters": 2798,
+    "descriptionCs": "pohoří v Brazílii",
+    "wikidataID": "Q200635",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q200635",
+      "https://www.wikidata.org/wiki/Q200635",
+      "https://www.wikidata.org/wiki/Q2328821"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11850",
+    "geometryID": "mountain-gmba-11850",
+    "sourceID": "11850",
+    "nameCs": "Serra do Caparaó",
+    "nameEn": "Caparaó Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11844",
+    "ancestorIDs": [
+      "mountain-gmba-12146",
+      "mountain-gmba-11844"
+    ],
+    "sourceParentID": "11844",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Mantiqueira Mountains > Serra do Caparaó",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q10370463",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q10370463",
+      "https://www.wikidata.org/wiki/Q10370463"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11853",
+    "geometryID": "mountain-gmba-11853",
+    "sourceID": "11853",
+    "nameCs": "Serra do Mar",
+    "nameEn": "Serra do Mar",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12146",
+    "ancestorIDs": [
+      "mountain-gmba-12146"
+    ],
+    "sourceParentID": "12147",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Serra do Mar",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": "Pico Maior de Friburgo",
+    "highestElevationMeters": 2366,
+    "descriptionCs": "pohoří v Brazílii",
+    "wikidataID": "Q559784",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q559784",
+      "https://www.wikidata.org/wiki/Q559784",
+      "https://www.wikidata.org/wiki/Q1558273"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11857",
+    "geometryID": "mountain-gmba-11857",
+    "sourceID": "11857",
+    "nameCs": "Serra Geral",
+    "nameEn": "Geral Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11853",
+    "ancestorIDs": [
+      "mountain-gmba-12146",
+      "mountain-gmba-11853"
+    ],
+    "sourceParentID": "11853",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Serra do Mar > Serra Geral (Serra do Mar)",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": "Morro da Igreja",
+    "highestElevationMeters": 1822,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q1121658",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1121658",
+      "https://www.wikidata.org/wiki/Q1121658",
+      "https://www.wikidata.org/wiki/Q3099025"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11907",
+    "geometryID": "mountain-gmba-11907",
+    "sourceID": "11907",
+    "nameCs": "Serranía del Perijá",
+    "nameEn": "Perijá Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "11265",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Northern Andes > Cordillera Oriental (Northern Andes) > Cordillera Oriental (Colombia) > Sierra de Perijá",
+    "countries": [
+      "Kolumbie",
+      "Venezuela"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "jihoamerické pohoří na pomezí Kolumbie a Venezuely",
+    "wikidataID": "Q2015709",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2015709",
+      "https://www.wikidata.org/wiki/Q2015709"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11922",
+    "geometryID": "mountain-gmba-11922",
+    "sourceID": "11922",
+    "nameCs": "Sierra Madre del Sur",
+    "nameEn": "Sierra Madre del Sur",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "21019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Mexican Highlands > Sierra Madre del Sur",
+    "countries": [
+      "Mexiko"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Mexiku",
+    "wikidataID": "Q1029702",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1029702",
+      "https://www.wikidata.org/wiki/Q1029702",
+      "https://www.wikidata.org/wiki/Q2946767"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11924",
+    "geometryID": "mountain-gmba-11924",
+    "sourceID": "11924",
+    "nameCs": "Sierra Madre Occidental",
+    "nameEn": "Sierra Madre Occidental",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "21019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Mexican Highlands > Sierra Madre Occidental",
+    "countries": [
+      "Mexiko"
+    ],
+    "highestPeak": "Cerro Mohinora",
+    "highestElevationMeters": 3308,
+    "descriptionCs": "Pohoří na západě Mexika.",
+    "wikidataID": "Q1124584",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1124584",
+      "https://www.wikidata.org/wiki/Q1124584",
+      "https://www.wikidata.org/wiki/Q3701931"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11925",
+    "geometryID": "mountain-gmba-11925",
+    "sourceID": "11925",
+    "nameCs": "Sierra Madre Oriental",
+    "nameEn": "Sierra Madre Oriental",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "21019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Mexican Highlands > Sierra Madre Oriental",
+    "countries": [
+      "Mexiko"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Mexiku",
+    "wikidataID": "Q144040",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q144040",
+      "https://www.wikidata.org/wiki/Q144040",
+      "https://www.wikidata.org/wiki/Q1781656"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11928",
+    "geometryID": "mountain-gmba-11928",
+    "sourceID": "11928",
+    "nameCs": "Sierra Nevada (USA)",
+    "nameEn": "Sierra Nevada",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12385",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Pacific Coast Ranges > Sierra Nevada (USA)",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Kalifornii",
+    "wikidataID": "Q26777",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q26777",
+      "https://www.wikidata.org/wiki/Q26777",
+      "https://www.wikidata.org/wiki/Q235539"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11929",
+    "geometryID": "mountain-gmba-11929",
+    "sourceID": "11929",
+    "nameCs": "Sierra Nevada de Santa Marta",
+    "nameEn": "Sierra Nevada de Santa Marta",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14155",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > South American Coastal Ranges > Sistema periférico > Sierra Nevada de Santa Marta",
+    "countries": [
+      "Kolumbie"
+    ],
+    "highestPeak": "Pico Cristóbal Colón",
+    "highestElevationMeters": 5775,
+    "descriptionCs": "hora v Kolumbii",
+    "wikidataID": "Q26728",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q26728",
+      "https://www.wikidata.org/wiki/Q26728",
+      "https://www.wikidata.org/wiki/Q578862"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11943",
+    "geometryID": "mountain-gmba-11943",
+    "sourceID": "11943",
+    "nameCs": "Sněžné hory",
+    "nameEn": "Snowy Mountains",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12192",
+    "ancestorIDs": [
+      "mountain-gmba-12189",
+      "mountain-gmba-12192"
+    ],
+    "sourceParentID": "12192",
+    "hierarchyLevel": 7,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Great Dividing Range > Southern Great Dividing Range > South Eastern Highlands > Australian Alps > Snowy Mountains",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Mount Kosciuszko",
+    "highestElevationMeters": 2228,
+    "descriptionCs": "pohoří ve státě Nový Jižní Wales v Austrálii",
+    "wikidataID": "Q1577859",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1577859",
+      "https://www.wikidata.org/wiki/Q1577859",
+      "https://www.wikidata.org/wiki/Q178167"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11957",
+    "geometryID": "mountain-gmba-11957",
+    "sourceID": "11957",
+    "nameCs": "Stanové pohoří",
+    "nameEn": "Stanovoy Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12405",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > South Siberian Mountains > Stanovoy Range",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q214284",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q214284",
+      "https://www.wikidata.org/wiki/Q214284"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11962",
+    "geometryID": "mountain-gmba-11962",
+    "sourceID": "11962",
+    "nameCs": "Sulajmánské pohoří",
+    "nameEn": "Sulaiman Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "17803",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Balochistan Ranges > Eastern Balochistan Ranges > Suleiman Range",
+    "countries": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q784189",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q784189",
+      "https://www.wikidata.org/wiki/Q784189"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11979",
+    "geometryID": "mountain-gmba-11979",
+    "sourceID": "11979",
+    "nameCs": "Thang-la",
+    "nameEn": "Tanggula Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11997",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Tanggula Mountains",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Ke-la-tan-tung",
+    "highestElevationMeters": 6621,
+    "descriptionCs": "čínské pohoří",
+    "wikidataID": "Q620820",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q620820",
+      "https://www.wikidata.org/wiki/Q620820",
+      "https://www.wikidata.org/wiki/Q5530346"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11982",
+    "geometryID": "mountain-gmba-11982",
+    "sourceID": "11982",
+    "nameCs": "Tararua",
+    "nameEn": "Tararua Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12886",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > New Zealand > North Island (New Zealand) > North Island Mountain Spine* > Tararua Range",
+    "countries": [
+      "Nový Zéland"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na Novém Zélandu",
+    "wikidataID": "Q497196",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q497196",
+      "https://www.wikidata.org/wiki/Q497196"
+    ]
+  },
+  {
+    "id": "mountain-gmba-11996",
+    "geometryID": "mountain-gmba-11996",
+    "sourceID": "11996",
+    "nameCs": "Tibesti",
+    "nameEn": "Tibesti Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19172",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > North African Highlands > Sahara Ranges > East Sahara Mountains > Tibesti",
+    "countries": [
+      "Libya",
+      "Chad"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q309104",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q309104",
+      "https://www.wikidata.org/wiki/Q309104"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12011",
+    "geometryID": "mountain-gmba-12011",
+    "sourceID": "12011",
+    "nameCs": "Annamské pohoří",
+    "nameEn": "Annamite Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12535",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Southeast Asia > Indochinese Peninsula > Annamite Range",
+    "countries": [
+      "Cambodia",
+      "Laos",
+      "Thailand",
+      "Vietnam"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Asii",
+    "wikidataID": "Q842139",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q842139",
+      "https://www.wikidata.org/wiki/Q842139",
+      "https://www.wikidata.org/wiki/Q239485"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12025",
+    "geometryID": "mountain-gmba-12025",
+    "sourceID": "12025",
+    "nameCs": "Udzungwa",
+    "nameEn": "Udzungwa Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12149",
+    "ancestorIDs": [
+      "mountain-gmba-12149"
+    ],
+    "sourceParentID": "12149",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > East African Highlands > Eastern Arc Mountains > Udzungwa",
+    "countries": [
+      "Tanzanie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q1955037",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1955037",
+      "https://www.wikidata.org/wiki/Q1955037"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12031",
+    "geometryID": "mountain-gmba-12031",
+    "sourceID": "12031",
+    "nameCs": "Ural",
+    "nameEn": "Ural Mountains",
+    "regions": [
+      "europe",
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "18574",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Central and Northern Siberian Mountains > Ural Mountains",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Narodnaja",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Rusku oddělující Evropu a Asii",
+    "wikidataID": "Q35600",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q35600",
+      "https://www.wikidata.org/wiki/Q35600",
+      "https://www.wikidata.org/wiki/Q1142817"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12036",
+    "geometryID": "mountain-gmba-12036",
+    "sourceID": "12036",
+    "nameCs": "Verchojanské pohoří",
+    "nameEn": "Verkhoyansk Range",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12675",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Siberian Mountains > Verkhoyansk mountain system > Verkhoyansk Range",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Mus-Chaja",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na Sibiři",
+    "wikidataID": "Q215917",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q215917",
+      "https://www.wikidata.org/wiki/Q215917",
+      "https://www.wikidata.org/wiki/Q1953957"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12042",
+    "geometryID": "mountain-gmba-12042",
+    "sourceID": "12042",
+    "nameCs": "Vogézy",
+    "nameEn": "Vosges Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "20327",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Central Uplands > North French Scarplands > Vosges Mountains",
+    "countries": [
+      "Francie"
+    ],
+    "highestPeak": "Grand Ballon",
+    "highestElevationMeters": 1424,
+    "descriptionCs": "pohoří ve Francii",
+    "wikidataID": "Q187843",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q187843",
+      "https://www.wikidata.org/wiki/Q187843",
+      "https://www.wikidata.org/wiki/Q1397720"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12048",
+    "geometryID": "mountain-gmba-12048",
+    "sourceID": "12048",
+    "nameCs": "Wasatch",
+    "nameEn": "Wasatch Range",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12105",
+    "ancestorIDs": [
+      "mountain-gmba-12218",
+      "mountain-gmba-12105"
+    ],
+    "sourceParentID": "17682",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > American Cordillera (North America) > Rocky Mountains > Western Rocky Mountains > Wasatch Range",
+    "countries": [
+      "United States"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Severní Amerika.",
+    "wikidataID": "Q1544388",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1544388",
+      "https://www.wikidata.org/wiki/Q1544388"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12052",
+    "geometryID": "mountain-gmba-12052",
+    "sourceID": "12052",
+    "nameCs": "Západní Ghát",
+    "nameEn": "Western Ghats",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12505",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > South Asia > Indian Subcontinent Ranges > Western Ghats",
+    "countries": [
+      "Indie"
+    ],
+    "highestPeak": "Anamudi",
+    "highestElevationMeters": 2236,
+    "descriptionCs": "pohoří táhnoucí se podél západního pobřeží Indie",
+    "wikidataID": "Q4527",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q4527",
+      "https://www.wikidata.org/wiki/Q4527",
+      "https://www.wikidata.org/wiki/Q485550"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12074",
+    "geometryID": "mountain-gmba-12074",
+    "sourceID": "12074",
+    "nameCs": "Malý Chingan",
+    "nameEn": "Lesser Khingan",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12447",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Northeast China Mountains > Khingan Mountains > Lesser Khingan",
+    "countries": [
+      "China"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q404600",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q404600",
+      "https://www.wikidata.org/wiki/Q404600"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12094",
+    "geometryID": "mountain-gmba-12094",
+    "sourceID": "12094",
+    "nameCs": "Zagros",
+    "nameEn": "Zagros Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12307",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Iranian Plateau > Zagros Mountains",
+    "countries": [
+      "Turecko",
+      "Írán"
+    ],
+    "highestPeak": "Zard Kuh",
+    "highestElevationMeters": 4221,
+    "descriptionCs": "pohoří v západní Asii",
+    "wikidataID": "Q167021",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q167021",
+      "https://www.wikidata.org/wiki/Q167021",
+      "https://www.wikidata.org/wiki/Q147826"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12105",
+    "geometryID": "mountain-gmba-12105",
+    "sourceID": "12105",
+    "nameCs": "Skalnaté hory",
+    "nameEn": "Rocky Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12218",
+    "ancestorIDs": [
+      "mountain-gmba-12218"
+    ],
+    "sourceParentID": "12218",
+    "hierarchyLevel": 3,
+    "layer": 1,
+    "featureType": "mountainSystem",
+    "sourcePath": "North America > American Cordillera (North America) > Rocky Mountains",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Elbert",
+    "highestElevationMeters": 4401,
+    "descriptionCs": "pohoří v Severní Americe",
+    "wikidataID": "Q5463",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5463",
+      "https://www.wikidata.org/wiki/Q5463",
+      "https://www.wikidata.org/wiki/Q657225"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12111",
+    "geometryID": "mountain-gmba-12111",
+    "sourceID": "12111",
+    "nameCs": "Taurus",
+    "nameEn": "Taurus Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "21038",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Western Asia > Anatolian / Armenian Highlands > Taurus Mountains",
+    "countries": [
+      "Iran",
+      "Iraq",
+      "Turkey"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Asie.",
+    "wikidataID": "Q172556",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q172556",
+      "https://www.wikidata.org/wiki/Q172556"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12116",
+    "geometryID": "mountain-gmba-12116",
+    "sourceID": "12116",
+    "nameCs": "Simienské hory",
+    "nameEn": "Semien Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11328",
+    "ancestorIDs": [
+      "mountain-gmba-11328"
+    ],
+    "sourceParentID": "12114",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > East African Highlands > Ethiopian Highlands > Western Highlands (Ethiopia) > Northwest Ethiopian Highlands > Semien Mountains",
+    "countries": [
+      "Etiopie"
+    ],
+    "highestPeak": "Ras Dašen",
+    "highestElevationMeters": 4533,
+    "descriptionCs": "pohoří v severní Etiopii",
+    "wikidataID": "Q1982017",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1982017",
+      "https://www.wikidata.org/wiki/Q1982017",
+      "https://www.wikidata.org/wiki/Q275435"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12120",
+    "geometryID": "mountain-gmba-12120",
+    "sourceID": "12120",
+    "nameCs": "Andy",
+    "nameEn": "Andes",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12161",
+    "hierarchyLevel": 2,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "South America > Andes",
+    "countries": [
+      "Argentina",
+      "Bolívie",
+      "Chile",
+      "Kolumbie",
+      "Peru",
+      "Venezuela"
+    ],
+    "highestPeak": "Aconcagua",
+    "highestElevationMeters": 6962,
+    "descriptionCs": "jihoamerické pohoří",
+    "wikidataID": "Q5456",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5456",
+      "https://www.wikidata.org/wiki/Q5456",
+      "https://www.wikidata.org/wiki/Q39739"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12143",
+    "geometryID": "mountain-gmba-12143",
+    "sourceID": "12143",
+    "nameCs": "Guyanská vysočina",
+    "nameEn": "Guiana Highlands",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12142",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "South America > Guiana Shield > Guiana Highlands",
+    "countries": [
+      "Brazílie",
+      "Francie",
+      "Guyana",
+      "Kolumbie",
+      "Surinam",
+      "Venezuela"
+    ],
+    "highestPeak": "Pico da Neblina",
+    "highestElevationMeters": 2994,
+    "descriptionCs": "vysočina v Jižní Americe",
+    "wikidataID": "Q208807",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q208807",
+      "https://www.wikidata.org/wiki/Q208807",
+      "https://www.wikidata.org/wiki/Q739484"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12146",
+    "geometryID": "mountain-gmba-12146",
+    "sourceID": "12146",
+    "nameCs": "Brazilská vysočina",
+    "nameEn": "Brazilian Highlands",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12161",
+    "hierarchyLevel": 2,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "South America > Brazilian Highlands",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": "Pico da Bandeira",
+    "highestElevationMeters": 2891,
+    "descriptionCs": "pohoří v Jižní Americe",
+    "wikidataID": "Q118899",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q118899",
+      "https://www.wikidata.org/wiki/Q118899",
+      "https://www.wikidata.org/wiki/Q589546"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12149",
+    "geometryID": "mountain-gmba-12149",
+    "sourceID": "12149",
+    "nameCs": "Východní oblouk",
+    "nameEn": "Eastern Arc Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14066",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > East African Highlands > Eastern Arc Mountains",
+    "countries": [
+      "Tanzanie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q2569921",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2569921",
+      "https://www.wikidata.org/wiki/Q2569921"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12162",
+    "geometryID": "mountain-gmba-12162",
+    "sourceID": "12162",
+    "nameCs": "Transhimálaj",
+    "nameEn": "Transhimalaya",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11997",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Transhimalaya",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": "Gjalha Peri",
+    "highestElevationMeters": 7294,
+    "descriptionCs": "horské pásmo táhnoucí se paralelně s Himálajem hlouběji v tibetském vnitrozemí",
+    "wikidataID": "Q593003",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q593003",
+      "https://www.wikidata.org/wiki/Q593003",
+      "https://www.wikidata.org/wiki/Q1322521"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12166",
+    "geometryID": "mountain-gmba-12166",
+    "sourceID": "12166",
+    "nameCs": "Kapské hory",
+    "nameEn": "Cape Fold Belt",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "18573",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > Southern African Ranges > Coastal Belt (South Africa) > Cape Fold Mountains",
+    "countries": [
+      "Jihoafrická republika"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na jihozápadě Jihoafrické republiky",
+    "wikidataID": "Q2334182",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2334182",
+      "https://www.wikidata.org/wiki/Q2334182",
+      "https://www.wikidata.org/wiki/Q3642884"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12174",
+    "geometryID": "mountain-gmba-12174",
+    "sourceID": "12174",
+    "nameCs": "Ťan-šan",
+    "nameEn": "Tian Shan",
+    "regions": [
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12540",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Central Asia > Tian Shan",
+    "countries": [
+      "Kazachstán",
+      "Kyrgyzstán",
+      "Čína"
+    ],
+    "highestPeak": "Džengiš čokusu",
+    "highestElevationMeters": 7439,
+    "descriptionCs": "pohoří ve střední Asii",
+    "wikidataID": "Q5474",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5474",
+      "https://www.wikidata.org/wiki/Q5474",
+      "https://www.wikidata.org/wiki/Q332762"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12188",
+    "geometryID": "mountain-gmba-12188",
+    "sourceID": "12188",
+    "nameCs": "Čchi-lien-šan",
+    "nameEn": "Qilian Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "18428",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Tibetan Plateau > Nan Shan > Qilian Mountains",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Číně",
+    "wikidataID": "Q1072879",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1072879",
+      "https://www.wikidata.org/wiki/Q1072879"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12189",
+    "geometryID": "mountain-gmba-12189",
+    "sourceID": "12189",
+    "nameCs": "Velké předělové pohoří",
+    "nameEn": "Great Dividing Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12156",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Oceania > Australia > Great Dividing Range",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Mount Kosciuszko",
+    "highestElevationMeters": 2228,
+    "descriptionCs": "největší pohoří v Austrálii",
+    "wikidataID": "Q192583",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q192583",
+      "https://www.wikidata.org/wiki/Q192583",
+      "https://www.wikidata.org/wiki/Q178167"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12192",
+    "geometryID": "mountain-gmba-12192",
+    "sourceID": "12192",
+    "nameCs": "Australské Alpy",
+    "nameEn": "Australian Alps",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12189",
+    "ancestorIDs": [
+      "mountain-gmba-12189"
+    ],
+    "sourceParentID": "15210",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Great Dividing Range > Southern Great Dividing Range > South Eastern Highlands > Australian Alps",
+    "countries": [
+      "Australia"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q390226",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q390226",
+      "https://www.wikidata.org/wiki/Q390226"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12193",
+    "geometryID": "mountain-gmba-12193",
+    "sourceID": "12193",
+    "nameCs": "Jižní Alpy",
+    "nameEn": "Southern Alps",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "13155",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > New Zealand > South Island > Southern Alps (New Zealand)",
+    "countries": [
+      "Nový Zéland"
+    ],
+    "highestPeak": "Mount Cook",
+    "highestElevationMeters": 3724,
+    "descriptionCs": "pohoří na Jižním ostrově Nového Zélandu",
+    "wikidataID": "Q206650",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q206650",
+      "https://www.wikidata.org/wiki/Q206650",
+      "https://www.wikidata.org/wiki/Q5059"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12198",
+    "geometryID": "mountain-gmba-12198",
+    "sourceID": "12198",
+    "nameCs": "Sierra Madre de Chiapas",
+    "nameEn": "Sierra Madre de Chiapas",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12390",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > Cordillera Centroamericana > Sierra Madre de Chiapas",
+    "countries": [
+      "Mexiko"
+    ],
+    "highestPeak": "Tajumulco",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří ve Střední Americe",
+    "wikidataID": "Q27036",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q27036",
+      "https://www.wikidata.org/wiki/Q27036",
+      "https://www.wikidata.org/wiki/Q818467"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12218",
+    "geometryID": "mountain-gmba-12218",
+    "sourceID": "12218",
+    "nameCs": "Severoamerické Kordillery",
+    "nameEn": "North American Cordillera",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12159",
+    "hierarchyLevel": 2,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "North America > American Cordillera (North America)",
+    "countries": [
+      "Kanada",
+      "Mexiko",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Denali",
+    "highestElevationMeters": 6190,
+    "descriptionCs": "Pásemné pohoří na západě Severní Ameriky.",
+    "wikidataID": "Q2263948",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2263948",
+      "https://www.wikidata.org/wiki/Q2263948",
+      "https://www.wikidata.org/wiki/Q130018"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12227",
+    "geometryID": "mountain-gmba-12227",
+    "sourceID": "12227",
+    "nameCs": "Sajany",
+    "nameEn": "Sayan Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12228",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > South Siberian Mountains > Altai-Sayan region > Sayan Mountains",
+    "countries": [
+      "Mongolsko",
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": "Munku Sardyk",
+    "highestElevationMeters": 3491,
+    "descriptionCs": "pohoří na hranici Ruska a Mongolska",
+    "wikidataID": "Q203239",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q203239",
+      "https://www.wikidata.org/wiki/Q203239",
+      "https://www.wikidata.org/wiki/Q392246"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12229",
+    "geometryID": "mountain-gmba-12229",
+    "sourceID": "12229",
+    "nameCs": "Sierra Nevada (Španělsko)",
+    "nameEn": "Sierra Nevada",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12232",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southwest European Highlands > Baetic System > Penibaetic System > Sierra Nevada (Spain)",
+    "countries": [
+      "Spain"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q26955",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q26955",
+      "https://www.wikidata.org/wiki/Q26955"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12238",
+    "geometryID": "mountain-gmba-12238",
+    "sourceID": "12238",
+    "nameCs": "Velký Chingan",
+    "nameEn": "Greater Khingan",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12447",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > East Asia > Northeast China Mountains > Khingan Mountains > Greater Khingan",
+    "countries": [
+      "Čína"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Číně",
+    "wikidataID": "Q293713",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q293713",
+      "https://www.wikidata.org/wiki/Q293713"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12258",
+    "geometryID": "mountain-gmba-12258",
+    "sourceID": "12258",
+    "nameCs": "Sierra Morena",
+    "nameEn": "Morena Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12259",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southwest European Highlands > Sierra Morena",
+    "countries": [
+      "Španělsko"
+    ],
+    "highestPeak": "Sierra Madrona",
+    "highestElevationMeters": 1332,
+    "descriptionCs": "pohoří ve Španělsku",
+    "wikidataID": "Q686362",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q686362",
+      "https://www.wikidata.org/wiki/Q686362",
+      "https://www.wikidata.org/wiki/Q2602926"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12331",
+    "geometryID": "mountain-gmba-12331",
+    "sourceID": "12331",
+    "nameCs": "Bílé hory (New Hampshire)",
+    "nameEn": "White Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11134",
+    "ancestorIDs": [
+      "mountain-gmba-11134"
+    ],
+    "sourceParentID": "16019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > Appalachian Mountains > Northern U.S. Appalachians > White Mountains (New Hampshire)",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Washington",
+    "highestElevationMeters": 1917,
+    "descriptionCs": "Pohoří na severovýchodě USA",
+    "wikidataID": "Q1556007",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1556007",
+      "https://www.wikidata.org/wiki/Q1556007",
+      "https://www.wikidata.org/wiki/Q572801"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12332",
+    "geometryID": "mountain-gmba-12332",
+    "sourceID": "12332",
+    "nameCs": "Zelené hory",
+    "nameEn": "Green Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11134",
+    "ancestorIDs": [
+      "mountain-gmba-11134"
+    ],
+    "sourceParentID": "16019",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > Appalachian Mountains > Northern U.S. Appalachians > Green Mountains",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na severovýchodě USA",
+    "wikidataID": "Q41507",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q41507",
+      "https://www.wikidata.org/wiki/Q41507",
+      "https://www.wikidata.org/wiki/Q573840"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12337",
+    "geometryID": "mountain-gmba-12337",
+    "sourceID": "12337",
+    "nameCs": "Allegheny",
+    "nameEn": "Allegheny Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11134",
+    "ancestorIDs": [
+      "mountain-gmba-11134"
+    ],
+    "sourceParentID": "15869",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > Appalachian Mountains > Appalachian Plateaus > Allegheny Mountains",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Spruce Knob",
+    "highestElevationMeters": 1482,
+    "descriptionCs": "pohoří na severovýchodě USA",
+    "wikidataID": "Q1141373",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1141373",
+      "https://www.wikidata.org/wiki/Q1141373",
+      "https://www.wikidata.org/wiki/Q1815535"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12340",
+    "geometryID": "mountain-gmba-12340",
+    "sourceID": "12340",
+    "nameCs": "Blue Ridge",
+    "nameEn": "Blue Ridge Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11134",
+    "ancestorIDs": [
+      "mountain-gmba-11134"
+    ],
+    "sourceParentID": "11134",
+    "hierarchyLevel": 3,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > Appalachian Mountains > Blue Ridge Mountains",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Mitchell",
+    "highestElevationMeters": 2037,
+    "descriptionCs": "Pohoří ve východní části USA",
+    "wikidataID": "Q166755",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q166755",
+      "https://www.wikidata.org/wiki/Q166755",
+      "https://www.wikidata.org/wiki/Q615337"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12397",
+    "geometryID": "mountain-gmba-12397",
+    "sourceID": "12397",
+    "nameCs": "Dárfúrské pohoří",
+    "nameEn": "Marrah Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19223",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > Central African Highlands > Sudanese Highlands > Marrah Mountains",
+    "countries": [
+      "Súdán"
+    ],
+    "highestPeak": "Deriba",
+    "highestElevationMeters": 3042,
+    "descriptionCs": "Pohoří v oblasti Afrika.",
+    "wikidataID": "Q886772",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q886772",
+      "https://www.wikidata.org/wiki/Q886772",
+      "https://www.wikidata.org/wiki/Q2520348"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12398",
+    "geometryID": "mountain-gmba-12398",
+    "sourceID": "12398",
+    "nameCs": "Jižní Mitumba",
+    "nameEn": "Mitumba Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19945",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > Southern African Ranges > Central Plateau (Southern Africa) > Lunda Plateau > High Plateaux of Katanga > Mitumba Mountains (South)",
+    "countries": [
+      "Burundi",
+      "Konžská demokratická republika"
+    ],
+    "highestPeak": "Kahuzi",
+    "highestElevationMeters": 3308,
+    "descriptionCs": "africké pohoří",
+    "wikidataID": "Q182061",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q182061",
+      "https://www.wikidata.org/wiki/Q182061",
+      "https://www.wikidata.org/wiki/Q3191907"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12437",
+    "geometryID": "mountain-gmba-12437",
+    "sourceID": "12437",
+    "nameCs": "Cordillera Real (Bolívie)",
+    "nameEn": "Royal Cordillera",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15531",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Oriental (Central Andes) > Cordillera Oriental (Bolivia) > Cordillera Oriental (Bolivia) - Norte > Cordillera Real (Bolivia)",
+    "countries": [
+      "Bolivia"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q1132302",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1132302",
+      "https://www.wikidata.org/wiki/Q1132302"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12455",
+    "geometryID": "mountain-gmba-12455",
+    "sourceID": "12455",
+    "nameCs": "Sudety",
+    "nameEn": "Sudetes",
+    "regions": [
+      "europe"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12457",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Sudetes",
+    "countries": [
+      "Německo",
+      "Polsko",
+      "Česko"
+    ],
+    "highestPeak": "Sněžka",
+    "highestElevationMeters": 1603,
+    "descriptionCs": "geomorfologická jednotka v Česku, Polsku a Německu",
+    "wikidataID": "Q152131",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q152131",
+      "https://www.wikidata.org/wiki/Q152131",
+      "https://www.wikidata.org/wiki/Q617511"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12456",
+    "geometryID": "mountain-gmba-12456",
+    "sourceID": "12456",
+    "nameCs": "Krkonoše",
+    "nameEn": "Krkonoše",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12455",
+    "ancestorIDs": [
+      "mountain-gmba-12455"
+    ],
+    "sourceParentID": "12455",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Sudetes > Krkonoše",
+    "countries": [
+      "Polsko",
+      "Česko"
+    ],
+    "highestPeak": "Sněžka",
+    "highestElevationMeters": 1603,
+    "descriptionCs": "česko-polské pohoří",
+    "wikidataID": "Q214644",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q214644",
+      "https://www.wikidata.org/wiki/Q214644",
+      "https://www.wikidata.org/wiki/Q617511"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12458",
+    "geometryID": "mountain-gmba-12458",
+    "sourceID": "12458",
+    "nameCs": "Krušné hory",
+    "nameEn": "Ore Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12457",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Ore Mountains",
+    "countries": [
+      "Německo",
+      "Česko"
+    ],
+    "highestPeak": "Klínovec",
+    "highestElevationMeters": 1244,
+    "descriptionCs": "pohoří na pomezí severních Čech a Saska",
+    "wikidataID": "Q4198",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q4198",
+      "https://www.wikidata.org/wiki/Q4198",
+      "https://www.wikidata.org/wiki/Q1569913"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12510",
+    "geometryID": "mountain-gmba-12510",
+    "sourceID": "12510",
+    "nameCs": "Západní pohoří Tasmánie",
+    "nameEn": "West Coast Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "11983",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Tasmania > West Coast Range (Tasmania)",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Mount Murchison",
+    "highestElevationMeters": 1275,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q2564191",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2564191",
+      "https://www.wikidata.org/wiki/Q2564191",
+      "https://www.wikidata.org/wiki/Q1950615"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12550",
+    "geometryID": "mountain-gmba-12550",
+    "sourceID": "12550",
+    "nameCs": "Laurentinské pohoří",
+    "nameEn": "Laurentian Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12551",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > North America Plains > Canadian Shield > Laurentian Mountains",
+    "countries": [
+      "Kanada"
+    ],
+    "highestPeak": "Mont Raoul-Blanchard",
+    "highestElevationMeters": 1181,
+    "descriptionCs": "jihoquebecké pohoří",
+    "wikidataID": "Q75596",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q75596",
+      "https://www.wikidata.org/wiki/Q75596",
+      "https://www.wikidata.org/wiki/Q2746234"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12552",
+    "geometryID": "mountain-gmba-12552",
+    "sourceID": "12552",
+    "nameCs": "Adirondack",
+    "nameEn": "Adirondack Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12551",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > North America Plains > Canadian Shield > Adirondack Mountains",
+    "countries": [
+      "Kanada",
+      "Spojené státy americké"
+    ],
+    "highestPeak": "Mount Marcy",
+    "highestElevationMeters": 1629,
+    "descriptionCs": "pohoří v USA",
+    "wikidataID": "Q357546",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q357546",
+      "https://www.wikidata.org/wiki/Q357546",
+      "https://www.wikidata.org/wiki/Q1858227"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12560",
+    "geometryID": "mountain-gmba-12560",
+    "sourceID": "12560",
+    "nameCs": "Ouachita",
+    "nameEn": "Ouachita Mountains",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12558",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "North America > North America Plains > U.S. Interior Highlands > Ouachita Mountains",
+    "countries": [
+      "United States"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Severní Amerika.",
+    "wikidataID": "Q2033447",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2033447",
+      "https://www.wikidata.org/wiki/Q2033447"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12561",
+    "geometryID": "mountain-gmba-12561",
+    "sourceID": "12561",
+    "nameCs": "Chilské pobřežní pohoří",
+    "nameEn": "Coast Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14218",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > South American Coastal Ranges > Cordillera de la Costa (Chile)",
+    "countries": [
+      "Chile"
+    ],
+    "highestPeak": "Cerro Vicuña Mackenna",
+    "highestElevationMeters": 3114,
+    "descriptionCs": "pohoří v Chile",
+    "wikidataID": "Q174761",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q174761",
+      "https://www.wikidata.org/wiki/Q174761",
+      "https://www.wikidata.org/wiki/Q18208463"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12574",
+    "geometryID": "mountain-gmba-12574",
+    "sourceID": "12574",
+    "nameCs": "Darwinovo pohoří",
+    "nameEn": "Darwin Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-13064",
+    "ancestorIDs": [
+      "mountain-gmba-12120",
+      "mountain-gmba-13064"
+    ],
+    "sourceParentID": "18914",
+    "hierarchyLevel": 7,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Southern Andes > Patagonian Andes > Andes fueguinos > Isla Grande de Tierra del Fuego > Cordillera Darwin",
+    "countries": [
+      "Chile"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří v Chile",
+    "wikidataID": "Q288133",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q288133",
+      "https://www.wikidata.org/wiki/Q288133",
+      "https://www.wikidata.org/wiki/Q6022495"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12575",
+    "geometryID": "mountain-gmba-12575",
+    "sourceID": "12575",
+    "nameCs": "Cordillera Negra",
+    "nameEn": "Black Cordillera",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15526",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Occidental (Central Andes) > Cordillera Occidental (Peru) > Cordillera Occidental (Peru) - Norte > Cordillera Negra (Peru)",
+    "countries": [
+      "Peru"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "peruánské pohoří",
+    "wikidataID": "Q1132260",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1132260",
+      "https://www.wikidata.org/wiki/Q1132260"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12616",
+    "geometryID": "mountain-gmba-12616",
+    "sourceID": "12616",
+    "nameCs": "MacDonnellovo pohoří",
+    "nameEn": "Macdonnell Ranges",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15212",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Central Ranges > MacDonnell Ranges",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Mount Liebig",
+    "highestElevationMeters": 1524,
+    "descriptionCs": "pohoří ve střední Austrálii",
+    "wikidataID": "Q1475441",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1475441",
+      "https://www.wikidata.org/wiki/Q1475441",
+      "https://www.wikidata.org/wiki/Q1950578"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12628",
+    "geometryID": "mountain-gmba-12628",
+    "sourceID": "12628",
+    "nameCs": "Mount Lofty",
+    "nameEn": "Mount Lofty Ranges",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14423",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Flinders Lofty Block > Mount Lofty Ranges",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q2961829",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2961829",
+      "https://www.wikidata.org/wiki/Q2961829"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12686",
+    "geometryID": "mountain-gmba-12686",
+    "sourceID": "12686",
+    "nameCs": "Kavkaz",
+    "nameEn": "Caucasus Mountains",
+    "regions": [
+      "europe",
+      "asia"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12866",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainSystem",
+    "sourcePath": "Eurasia > Western Asia > Caucasus Mountains",
+    "countries": [
+      "Arménie",
+      "Rusko",
+      "Ázerbájdžán"
+    ],
+    "highestPeak": "Elbrus",
+    "highestElevationMeters": 5642,
+    "descriptionCs": "pohoří na hranici Evropy a Asie",
+    "wikidataID": "Q5477",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q5477",
+      "https://www.wikidata.org/wiki/Q5477",
+      "https://www.wikidata.org/wiki/Q43105"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12703",
+    "geometryID": "mountain-gmba-12703",
+    "sourceID": "12703",
+    "nameCs": "Virunga",
+    "nameEn": "Virunga Mountains",
+    "regions": [
+      "africa"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "13127",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > East African Highlands > Albertine Rift Mountains > Virunga Mountains",
+    "countries": [
+      "Konžská demokratická republika",
+      "Rwanda",
+      "Uganda"
+    ],
+    "highestPeak": "Karisimbi",
+    "highestElevationMeters": 4507,
+    "descriptionCs": "východoafrické pohoří",
+    "wikidataID": "Q751607",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q751607",
+      "https://www.wikidata.org/wiki/Q751607",
+      "https://www.wikidata.org/wiki/Q737859"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12707",
+    "geometryID": "mountain-gmba-12707",
+    "sourceID": "12707",
+    "nameCs": "Tatry",
+    "nameEn": "Tatra Mountains",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11201",
+    "ancestorIDs": [
+      "mountain-gmba-11201"
+    ],
+    "sourceParentID": "14906",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains > Western Carpathians > Inner Western Carpathians > Fatra-Tatra Area > Tatras",
+    "countries": [
+      "Polsko",
+      "Slovensko"
+    ],
+    "highestPeak": "Gerlachovský štít",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na severu Slovenska a jihu Polska",
+    "wikidataID": "Q194263",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q194263",
+      "https://www.wikidata.org/wiki/Q194263",
+      "https://www.wikidata.org/wiki/Q81213"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12727",
+    "geometryID": "mountain-gmba-12727",
+    "sourceID": "12727",
+    "nameCs": "Cordillera Blanca",
+    "nameEn": "White Cordillera",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15526",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Occidental (Central Andes) > Cordillera Occidental (Peru) > Cordillera Occidental (Peru) - Norte > Cordillera Blanca (Peru)",
+    "countries": [
+      "Peru"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q804330",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q804330",
+      "https://www.wikidata.org/wiki/Q804330"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12728",
+    "geometryID": "mountain-gmba-12728",
+    "sourceID": "12728",
+    "nameCs": "Cordillera Huayhuash",
+    "nameEn": "Huayhuash Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15526",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Occidental (Central Andes) > Cordillera Occidental (Peru) > Cordillera Occidental (Peru) - Norte > Cordillera Huayhuash",
+    "countries": [
+      "Peru"
+    ],
+    "highestPeak": "Yerupajá",
+    "highestElevationMeters": 6635,
+    "descriptionCs": "pohoří v Peru",
+    "wikidataID": "Q732567",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q732567",
+      "https://www.wikidata.org/wiki/Q732567",
+      "https://www.wikidata.org/wiki/Q529797"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12823",
+    "geometryID": "mountain-gmba-12823",
+    "sourceID": "12823",
+    "nameCs": "Hindúradž",
+    "nameEn": "Hindu Raj",
+    "regions": [
+      "asia"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11401",
+    "ancestorIDs": [
+      "mountain-gmba-11401"
+    ],
+    "sourceParentID": "14127",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Central Asia > Hindu Kush > Eastern Hindu Kush > Hindu Raj",
+    "countries": [
+      "Pákistán"
+    ],
+    "highestPeak": "Koyo Zom",
+    "highestElevationMeters": 6872,
+    "descriptionCs": "asijské pohoří",
+    "wikidataID": "Q2433305",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2433305",
+      "https://www.wikidata.org/wiki/Q2433305",
+      "https://www.wikidata.org/wiki/Q335211"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12893",
+    "geometryID": "mountain-gmba-12893",
+    "sourceID": "12893",
+    "nameCs": "Sierras Pampeanas",
+    "nameEn": "Pampa Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "14219",
+    "hierarchyLevel": 3,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > South American Interior Ranges > Sierras Pampeanas",
+    "countries": [
+      "Argentina"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "argentinské pohoří",
+    "wikidataID": "Q1425938",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1425938",
+      "https://www.wikidata.org/wiki/Q1425938"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12907",
+    "geometryID": "mountain-gmba-12907",
+    "sourceID": "12907",
+    "nameCs": "Prokletije",
+    "nameEn": "Prokletije",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11300",
+    "ancestorIDs": [
+      "mountain-gmba-11300"
+    ],
+    "sourceParentID": "14864",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Dinaric Alps > High Dinaric Alps > Montenegro Highlands and Prokletije > Prokletije",
+    "countries": [
+      "Albania",
+      "Montenegro",
+      "Serbia",
+      "Kosovo"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q615771",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q615771",
+      "https://www.wikidata.org/wiki/Q615771"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12964",
+    "geometryID": "mountain-gmba-12964",
+    "sourceID": "12964",
+    "nameCs": "Velebit",
+    "nameEn": "Velebit",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11300",
+    "ancestorIDs": [
+      "mountain-gmba-11300"
+    ],
+    "sourceParentID": "14845",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Southeast European Highlands > Dinaric Alps > High Dinaric Alps > Lika Highlands > Velebit",
+    "countries": [
+      "Chorvatsko"
+    ],
+    "highestPeak": "Vaganski vrh",
+    "highestElevationMeters": null,
+    "descriptionCs": "vápencové pohoří Dinárských hor při pobřeží Jaderského moře v Chorvatsku",
+    "wikidataID": "Q223275",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q223275",
+      "https://www.wikidata.org/wiki/Q223275",
+      "https://www.wikidata.org/wiki/Q1524307"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12969",
+    "geometryID": "mountain-gmba-12969",
+    "sourceID": "12969",
+    "nameCs": "Harz",
+    "nameEn": "Harz",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15490",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Central Uplands > Harz",
+    "countries": [
+      "Německo"
+    ],
+    "highestPeak": "Brocken",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří ve středním Německu",
+    "wikidataID": "Q4186",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q4186",
+      "https://www.wikidata.org/wiki/Q4186",
+      "https://www.wikidata.org/wiki/Q155721"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12987",
+    "geometryID": "mountain-gmba-12987",
+    "sourceID": "12987",
+    "nameCs": "Orlická oblast",
+    "nameEn": "Central Sudetes",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12455",
+    "ancestorIDs": [
+      "mountain-gmba-12455"
+    ],
+    "sourceParentID": "12455",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Sudetes > Central Sudetes",
+    "countries": [
+      "Polsko",
+      "Česko"
+    ],
+    "highestPeak": "Velká Deštná",
+    "highestElevationMeters": 1116,
+    "descriptionCs": "geomorfologická oblast Krkonošsko-jesenické subprovincie",
+    "wikidataID": "Q3488922",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q3488922",
+      "https://www.wikidata.org/wiki/Q3488922",
+      "https://www.wikidata.org/wiki/Q1985685"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12988",
+    "geometryID": "mountain-gmba-12988",
+    "sourceID": "12988",
+    "nameCs": "Jesenická oblast",
+    "nameEn": "Eastern Sudetes",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12455",
+    "ancestorIDs": [
+      "mountain-gmba-12455"
+    ],
+    "sourceParentID": "12455",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Sudetes > Eastern Sudetes",
+    "countries": [
+      "Česko"
+    ],
+    "highestPeak": "Praděd",
+    "highestElevationMeters": 1491,
+    "descriptionCs": "geomorfologická oblast Krkonošsko-jesenické subprovincie",
+    "wikidataID": "Q3492552",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q3492552",
+      "https://www.wikidata.org/wiki/Q3492552",
+      "https://www.wikidata.org/wiki/Q674016"
+    ]
+  },
+  {
+    "id": "mountain-gmba-12991",
+    "geometryID": "mountain-gmba-12991",
+    "sourceID": "12991",
+    "nameCs": "Velká Fatra",
+    "nameEn": "Greater Fatra",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11201",
+    "ancestorIDs": [
+      "mountain-gmba-11201"
+    ],
+    "sourceParentID": "14906",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains > Western Carpathians > Inner Western Carpathians > Fatra-Tatra Area > Greater Fatra",
+    "countries": [
+      "Slovensko"
+    ],
+    "highestPeak": "Ostredok",
+    "highestElevationMeters": 1596,
+    "descriptionCs": "pohoří na Slovensku",
+    "wikidataID": "Q778954",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q778954",
+      "https://www.wikidata.org/wiki/Q778954",
+      "https://www.wikidata.org/wiki/Q2587548"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13041",
+    "geometryID": "mountain-gmba-13041",
+    "sourceID": "13041",
+    "nameCs": "Cordillera Apolobamba",
+    "nameEn": "Apolobamba Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15531",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Oriental (Central Andes) > Cordillera Oriental (Bolivia) > Cordillera Oriental (Bolivia) - Norte > Cordillera de Apolobamba",
+    "countries": [
+      "Bolívie",
+      "Peru"
+    ],
+    "highestPeak": "Chaupi Orco",
+    "highestElevationMeters": 6044,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q1132209",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1132209",
+      "https://www.wikidata.org/wiki/Q1132209",
+      "https://www.wikidata.org/wiki/Q1068427"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13052",
+    "geometryID": "mountain-gmba-13052",
+    "sourceID": "13052",
+    "nameCs": "Serra dos Órgãos",
+    "nameEn": "Organ Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11853",
+    "ancestorIDs": [
+      "mountain-gmba-12146",
+      "mountain-gmba-11853"
+    ],
+    "sourceParentID": "11853",
+    "hierarchyLevel": 5,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Brazilian Highlands > Atlantic Plateau (Brazil) > Serra do Mar > Serra dos Órgãos",
+    "countries": [
+      "Brazílie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Jižní Amerika.",
+    "wikidataID": "Q21288679",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q21288679",
+      "https://www.wikidata.org/wiki/Q21288679"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13064",
+    "geometryID": "mountain-gmba-13064",
+    "sourceID": "13064",
+    "nameCs": "Patagonské Andy",
+    "nameEn": "Patagonian Andes",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "easy",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "12121",
+    "hierarchyLevel": 4,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Southern Andes > Patagonian Andes",
+    "countries": [
+      "Argentina",
+      "Chile"
+    ],
+    "highestPeak": "Monte San Valentín",
+    "highestElevationMeters": 4058,
+    "descriptionCs": "nejjižnější část And",
+    "wikidataID": "Q2608181",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2608181",
+      "https://www.wikidata.org/wiki/Q2608181",
+      "https://www.wikidata.org/wiki/Q2092228"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13111",
+    "geometryID": "mountain-gmba-13111",
+    "sourceID": "13111",
+    "nameCs": "Cordillera Vilcanota",
+    "nameEn": "Vilcanota Range",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12120",
+    "ancestorIDs": [
+      "mountain-gmba-12120"
+    ],
+    "sourceParentID": "15650",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Andes > Central Andes > Cordillera Oriental (Central Andes) > Cordillera Oriental (Peru) > Cordillera Oriental (Peru) - Sur > Cordillera de Vilcanota",
+    "countries": [
+      "Peru"
+    ],
+    "highestPeak": "Ausangate",
+    "highestElevationMeters": null,
+    "descriptionCs": "peruánské pohoří",
+    "wikidataID": "Q648502",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q648502",
+      "https://www.wikidata.org/wiki/Q648502",
+      "https://www.wikidata.org/wiki/Q777794"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13166",
+    "geometryID": "mountain-gmba-13166",
+    "sourceID": "13166",
+    "nameCs": "Kaikoura",
+    "nameEn": "Kaikoura Ranges",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "13155",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > New Zealand > South Island > Kaikoura Ranges",
+    "countries": [
+      "Nový Zéland"
+    ],
+    "highestPeak": "Tapuae-o-Uenuku",
+    "highestElevationMeters": 2885,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q497188",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q497188",
+      "https://www.wikidata.org/wiki/Q497188",
+      "https://www.wikidata.org/wiki/Q6924042"
+    ]
+  },
+  {
+    "id": "mountain-gmba-13954",
+    "geometryID": "mountain-gmba-13954",
+    "sourceID": "13954",
+    "nameCs": "Jabloňový hřbet",
+    "nameEn": "Yablonoi Mountains",
+    "regions": [
+      "asia"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "18501",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > South Siberian Mountains > Yablonov Mountain System* > Yablonoi Mountains",
+    "countries": [
+      "Rusko",
+      "Ruské impérium",
+      "Sovětský svaz"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "ruské pohoří",
+    "wikidataID": "Q201678",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q201678",
+      "https://www.wikidata.org/wiki/Q201678"
+    ]
+  },
+  {
+    "id": "mountain-gmba-14069",
+    "geometryID": "mountain-gmba-14069",
+    "sourceID": "14069",
+    "nameCs": "Ennedi",
+    "nameEn": "Ennedi Plateau",
+    "regions": [
+      "africa"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19223",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Africa > Central African Highlands > Sudanese Highlands > Ennedi Massif",
+    "countries": [
+      "Čad"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "africké pohoří",
+    "wikidataID": "Q1343339",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1343339",
+      "https://www.wikidata.org/wiki/Q1343339"
+    ]
+  },
+  {
+    "id": "mountain-gmba-14159",
+    "geometryID": "mountain-gmba-14159",
+    "sourceID": "14159",
+    "nameCs": "Serranía de la Macarena",
+    "nameEn": "La Macarena Mountains",
+    "regions": [
+      "southAmerica"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-12143",
+    "ancestorIDs": [
+      "mountain-gmba-12143"
+    ],
+    "sourceParentID": "15649",
+    "hierarchyLevel": 5,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "South America > Guiana Shield > Guiana Highlands > Chiribiquete Plateau > Sierra de la Macarena",
+    "countries": [
+      "Kolumbie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "kolumbijské pohoří",
+    "wikidataID": "Q368819",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q368819",
+      "https://www.wikidata.org/wiki/Q368819"
+    ]
+  },
+  {
+    "id": "mountain-gmba-14514",
+    "geometryID": "mountain-gmba-14514",
+    "sourceID": "14514",
+    "nameCs": "Grampiany (Austrálie)",
+    "nameEn": "The Grampians",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-12189",
+    "ancestorIDs": [
+      "mountain-gmba-12189"
+    ],
+    "sourceParentID": "12233",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > Great Dividing Range > Southern Great Dividing Range > Central Highlands (Victoria) > Grampians (Australia)",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q21912057",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q21912057",
+      "https://www.wikidata.org/wiki/Q21912057"
+    ]
+  },
+  {
+    "id": "mountain-gmba-14900",
+    "geometryID": "mountain-gmba-14900",
+    "sourceID": "14900",
+    "nameCs": "Západní Beskydy",
+    "nameEn": "Western Beskids",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-11201",
+    "ancestorIDs": [
+      "mountain-gmba-11201"
+    ],
+    "sourceParentID": "12375",
+    "hierarchyLevel": 7,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains > Western Carpathians > Outer Western Carpathians > Western Beskids",
+    "countries": [
+      "Polsko",
+      "Slovensko",
+      "Česko"
+    ],
+    "highestPeak": "Babia hora",
+    "highestElevationMeters": 1725,
+    "descriptionCs": "makroregion 513.4-5 Vnějších Západních Karpat v Polsku",
+    "wikidataID": "Q7987628",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q7987628",
+      "https://www.wikidata.org/wiki/Q7987628",
+      "https://www.wikidata.org/wiki/Q595780"
+    ]
+  },
+  {
+    "id": "mountain-gmba-14920",
+    "geometryID": "mountain-gmba-14920",
+    "sourceID": "14920",
+    "nameCs": "Malá Fatra",
+    "nameEn": "Lesser Fatra",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11201",
+    "ancestorIDs": [
+      "mountain-gmba-11201"
+    ],
+    "sourceParentID": "14906",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains > Western Carpathians > Inner Western Carpathians > Fatra-Tatra Area > Lesser Fatra",
+    "countries": [
+      "Slovensko"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na Slovensku",
+    "wikidataID": "Q523671",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q523671",
+      "https://www.wikidata.org/wiki/Q523671",
+      "https://www.wikidata.org/wiki/Q1421203"
+    ]
+  },
+  {
+    "id": "mountain-gmba-15189",
+    "geometryID": "mountain-gmba-15189",
+    "sourceID": "15189",
+    "nameCs": "Stirlingovo pohoří",
+    "nameEn": "Stirling Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15215",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > West Coast Ranges (Australia) > Stirling Range (Western Australia)",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Bluff Knoll",
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q2038735",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q2038735",
+      "https://www.wikidata.org/wiki/Q2038735",
+      "https://www.wikidata.org/wiki/Q2496852"
+    ]
+  },
+  {
+    "id": "mountain-gmba-15190",
+    "geometryID": "mountain-gmba-15190",
+    "sourceID": "15190",
+    "nameCs": "Hamersleyovo pohoří",
+    "nameEn": "Hamersley Range",
+    "regions": [
+      "oceania"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "15215",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Oceania > Australia > West Coast Ranges (Australia) > Hamersley Range",
+    "countries": [
+      "Austrálie"
+    ],
+    "highestPeak": "Mount Meharry",
+    "highestElevationMeters": 1251,
+    "descriptionCs": "Pohoří v oblasti Austrálie a Oceánie.",
+    "wikidataID": "Q1573394",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1573394",
+      "https://www.wikidata.org/wiki/Q1573394",
+      "https://www.wikidata.org/wiki/Q1788401"
+    ]
+  },
+  {
+    "id": "mountain-gmba-15359",
+    "geometryID": "mountain-gmba-15359",
+    "sourceID": "15359",
+    "nameCs": "Vysoké Taury",
+    "nameEn": "High Tauern",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": "mountain-gmba-10001",
+    "ancestorIDs": [
+      "mountain-gmba-10001"
+    ],
+    "sourceParentID": "10033",
+    "hierarchyLevel": 8,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > European Alps > Eastern Alps > Central-Eastern Alps > Western Tauern Alps > High Tauern",
+    "countries": [
+      "Itálie",
+      "Rakousko"
+    ],
+    "highestPeak": "Grossglockner",
+    "highestElevationMeters": 3798,
+    "descriptionCs": "pohoří v rakouské části Východních Alp",
+    "wikidataID": "Q679359",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q679359",
+      "https://www.wikidata.org/wiki/Q679359",
+      "https://www.wikidata.org/wiki/Q3388"
+    ]
+  },
+  {
+    "id": "mountain-gmba-15479",
+    "geometryID": "mountain-gmba-15479",
+    "sourceID": "15479",
+    "nameCs": "Šumava",
+    "nameEn": "Bohemian Forest",
+    "regions": [
+      "europe"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12457",
+    "hierarchyLevel": 5,
+    "layer": 0,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Bohemian Massif > Bohemian Forest",
+    "countries": [
+      "Austria",
+      "Czech Republic",
+      "Germany"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q157290",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q157290",
+      "https://www.wikidata.org/wiki/Q157290"
+    ]
+  },
+  {
+    "id": "mountain-gmba-15484",
+    "geometryID": "mountain-gmba-15484",
+    "sourceID": "15484",
+    "nameCs": "Cévenny",
+    "nameEn": "Cévennes",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-11608",
+    "ancestorIDs": [
+      "mountain-gmba-11608"
+    ],
+    "sourceParentID": "18673",
+    "hierarchyLevel": 6,
+    "layer": 1,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > Central European Highlands > Massif Central > Southeastern Massif Central > Cévennes",
+    "countries": [
+      "France"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Pohoří v oblasti Evropa.",
+    "wikidataID": "Q626655",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q626655",
+      "https://www.wikidata.org/wiki/Q626655"
+    ]
+  },
+  {
+    "id": "mountain-gmba-16920",
+    "geometryID": "mountain-gmba-16920",
+    "sourceID": "16920",
+    "nameCs": "Ozark",
+    "nameEn": "Ozarks",
+    "regions": [
+      "northAmerica"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12558",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "North America > North America Plains > U.S. Interior Highlands > Ozark Plateau",
+    "countries": [
+      "Spojené státy americké"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "tabulovitá plošina ve státech Missouri, Arkansas a Oklahoma v USA",
+    "wikidataID": "Q1321468",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1321468",
+      "https://www.wikidata.org/wiki/Q1321468"
+    ]
+  },
+  {
+    "id": "mountain-gmba-19059",
+    "geometryID": "mountain-gmba-19059",
+    "sourceID": "19059",
+    "nameCs": "Skotská vysočina",
+    "nameEn": "Scottish Highlands",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "19101",
+    "hierarchyLevel": 6,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "Eurasia > Europe > Northwest European Highlands > British Isles > Great Britain > Scottish Highlands",
+    "countries": [
+      "Spojené království"
+    ],
+    "highestPeak": "Ben Nevis",
+    "highestElevationMeters": null,
+    "descriptionCs": "pohoří na severu Velké Británie",
+    "wikidataID": "Q106652",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q106652",
+      "https://www.wikidata.org/wiki/Q106652",
+      "https://www.wikidata.org/wiki/Q104674"
+    ]
+  },
+  {
+    "id": "mountain-gmba-19263",
+    "geometryID": "mountain-gmba-19263",
+    "sourceID": "19263",
+    "nameCs": "Kamerunská vysočina",
+    "nameEn": "Cameroon Highlands",
+    "regions": [
+      "africa"
+    ],
+    "tier": "medium",
+    "parentID": null,
+    "ancestorIDs": [],
+    "sourceParentID": "12280",
+    "hierarchyLevel": 4,
+    "layer": 0,
+    "featureType": "highland",
+    "sourcePath": "Africa > Central African Highlands > Cameroon line > Cameroon Highlands",
+    "countries": [
+      "Central African Republic",
+      "Cameroon",
+      "Nigeria",
+      "Chad"
+    ],
+    "highestPeak": null,
+    "highestElevationMeters": null,
+    "descriptionCs": "Vysočina v oblasti Afrika.",
+    "wikidataID": null,
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip"
+    ]
+  },
+  {
+    "id": "mountain-gmba-20218",
+    "geometryID": "mountain-gmba-20218",
+    "sourceID": "20218",
+    "nameCs": "Moravskoslezské Beskydy",
+    "nameEn": "Moravian-Silesian Beskids",
+    "regions": [
+      "europe"
+    ],
+    "tier": "hard",
+    "parentID": "mountain-gmba-14900",
+    "ancestorIDs": [
+      "mountain-gmba-11201",
+      "mountain-gmba-14900"
+    ],
+    "sourceParentID": "14901",
+    "hierarchyLevel": 9,
+    "layer": 2,
+    "featureType": "mountainRange",
+    "sourcePath": "Eurasia > Europe > East European Highlands > Carpathian Mountains > Western Carpathians > Outer Western Carpathians > Western Beskids > Western section of the Western Beskids > Moravskoslezske Beskydy",
+    "countries": [
+      "Česko"
+    ],
+    "highestPeak": "Lysá hora",
+    "highestElevationMeters": 1324,
+    "descriptionCs": "pohoří na východě Česka; geomorfologický celek Západních Beskyd",
+    "wikidataID": "Q1365195",
+    "sources": [
+      "https://data.earthenv.org/mountains/standard/GMBA_Inventory_v2.0_standard.zip",
+      "https://www.wikidata.org/wiki/Q1365195",
+      "https://www.wikidata.org/wiki/Q1365195",
+      "https://www.wikidata.org/wiki/Q1573557"
+    ]
+  }
+]

@@ -20,8 +20,9 @@ struct MainMenuView: View {
                 Text("Hrát").font(AtlasTypography.display(56)).accessibilityAddTraits(.isHeader)
                 topicPicker
                 AtlasRule()
-                regionPicker
+                if model.settings.mode != .usStates { regionPicker }
                 if model.settings.mode == .rivers { riverDifficultyPicker }
+                if model.settings.mode == .mountainRanges { mountainDifficultyPicker }
                 AtlasRule()
                 lengthPicker
                 if model.showsMapTapSettings { mapHints }
@@ -33,6 +34,12 @@ struct MainMenuView: View {
                 PrimaryButton(title: "Hrát kvíz") { model.start() }
                     .accessibilityIdentifier("start")
                     .disabled(!model.canUseCount(model.settings.questionCount))
+                if model.settings.mode == .mountainRanges {
+                    Button { model.openMountainStudy() } label: {
+                        Label("Studovat pohoří", systemImage: "book")
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                    }.accessibilityIdentifier("mountains.study")
+                }
                 Text(model.countLabel(for: model.settings.continent))
                     .font(.footnote).foregroundStyle(Palette.muted)
                     .frame(maxWidth: .infinity)
@@ -43,6 +50,10 @@ struct MainMenuView: View {
                 DisclosureGroup("O datech a zdrojích") {
                     VStack(alignment: .leading, spacing: 10) {
                         Text("197 států: členové a pozorovatelé OSN, Kosovo a Tchaj-wan. Rusko řadíme k Evropě; Turecko, Kavkaz, Kazachstán a Kypr k Asii. Egypt patří do Afriky.")
+                        Text("Pohoří: GMBA Mountain Inventory v2.0 standard, Snethlage, Geschke, Ranipeta a kol. (2022), CC BY 4.0. Výběr a zjednodušení hranic pro Zeměkvíz; hranice jsou orientační.")
+                        Link("GMBA: data, autoři a licence", destination: URL(string: "https://doi.org/10.48601/earthenv-t9k2-1407")!)
+                        Text("Studijní údaje: Wikidata (CC0).")
+                        Text("Státy USA: US Census Bureau, Cartographic Boundary Files 2024, 1:5 000 000, veřejná doména. Aljaška a Havaj jsou zobrazeny ve výřezech s odlišným měřítkem.")
                         Text("Mapy: Natural Earth, veřejná doména. Názvy a metadata: mledoze/countries, ODbL 1.0. Vlajky: hampusborgos/country-flags, veřejná doména. Zvláštní případy hlavních měst vysvětlujeme po odpovědi.")
                         Link("Databáze a licence ODbL", destination: URL(string: "https://github.com/mledoze/countries")!)
                         Link("Keltské moře a moře Scotia: BODC, SeaVoX v19, CC BY 4.0", destination: URL(string: "https://doi.org/10.14284/590")!)
@@ -81,7 +92,11 @@ struct MainMenuView: View {
     private func modeButton(_ mode: GameMode) -> some View {
         let selected = model.settings.mode == mode
         return Button { model.selectMode(mode) } label: {
-            Text(mode.title).font(.body.weight(.semibold))
+            HStack(spacing: 7) {
+                if mode == .usStates || mode == .mountainRanges { Image(systemName: mode.icon).accessibilityHidden(true) }
+                Text(mode.title)
+            }
+                .font(.body.weight(.semibold))
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 10)
                 .padding(.vertical, 6)
@@ -140,11 +155,28 @@ struct MainMenuView: View {
     }
 
     private func regionTitle(_ continent: Continent?) -> String {
-        isCombinedAmericas(continent) ? "Amerika" : continent?.title ?? "Všechny kontinenty"
+        if model.settings.mode == .mountainRanges && continent == nil { return "Celý svět" }
+        return isCombinedAmericas(continent) ? "Amerika" : continent?.title ?? "Všechny kontinenty"
     }
 
     private func isCombinedAmericas(_ continent: Continent?) -> Bool {
         model.settings.mode == .seas && continent == .northAmerica
+    }
+
+    private var mountainDifficultyPicker: some View {
+        HStack {
+            Text("Obtížnost").font(.headline)
+            Spacer()
+            Menu {
+                ForEach(RiverDifficulty.allCases) { difficulty in
+                    Button(difficulty.mountainTitle) { model.selectMountainDifficulty(difficulty) }
+                        .accessibilityIdentifier("mountains.difficulty.\(difficulty.rawValue)")
+                }
+            } label: {
+                Label(model.settings.mountainDifficulty.mountainTitle, systemImage: "chevron.up.chevron.down")
+                    .frame(minHeight: 44)
+            }.accessibilityIdentifier("mountains.difficulty")
+        }
     }
 
     private var riverDifficultyPicker: some View {

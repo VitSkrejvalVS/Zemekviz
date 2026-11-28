@@ -21,6 +21,7 @@ struct RootView: View {
                 }
             case .results: ResultsView(model: model)
             case .profile: ProfileView(model: model)
+            case .mountainStudy: MountainStudyView(model: model)
             }
         }
         .animation(reduceMotion || model.screen == .quiz ? nil : .easeInOut(duration: 0.2), value: model.screen)
