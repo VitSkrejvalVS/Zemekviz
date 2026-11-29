@@ -27,10 +27,6 @@ final class AppViewModel: ObservableObject {
 
     private var mountainRepository: MountainRangeRepository?
     @Published private(set) var mountainRanges: [MountainRange] = []
-    private var mountainTransition: Task<Void, Never>?
-    private var mountainTransitionGeneration = UUID()
-    private var mountainFeedbackPaused = false
-    private let mountainFeedbackDelay: (Bool) -> Duration
     var mountainQuestion: CountryQuestionContext? {
         guard let question = session?.question, question.mode == .mountainRanges else { return nil }
         return try? mountainRepository?.context(for: question)
@@ -118,9 +114,7 @@ final class AppViewModel: ObservableObject {
         #endif
         return testing ? 42 : .random(in:.min ... .max)
     }
-    init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap,
-         mountainFeedbackDelay: @escaping (Bool) -> Duration = { $0 ? .milliseconds(900) : .milliseconds(1500) }) {
-        self.mountainFeedbackDelay = mountainFeedbackDelay
+    init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap) {
         #if DEBUG
         preferredMapInteraction = ProcessInfo.processInfo.arguments.contains("--legacy-map-answers") ? .chooseName : mapInteraction
         #else
@@ -239,14 +233,11 @@ final class AppViewModel: ObservableObject {
     }
 
     func sceneFocusChanged(active: Bool) {
-        setMountainFeedbackPaused(!active)
         do { try progression?.focusChanged(active: active) }
         catch { self.error = error.localizedDescription }
     }
 
     func start() {
-        cancelMountainTransition()
-        mountainFeedbackPaused = false
         do {
             if settings.mode == .mountainRanges { try prepareMountains() }
             if (settings.mode == .country || settings.mode == .aroundWorld) && mapRepository == nil { mapRepository = try CountryMapRepository.load(countries:countries) }
@@ -282,11 +273,9 @@ final class AppViewModel: ObservableObject {
             try progression?.submit(question: question, selectedID: id, sequence: updated.answered,
                                     isLastQuestion: updated.isLastQuestion)
             session = updated
-            if question.mode == .mountainRanges { scheduleMountainTransition() }
         } catch { self.error = error.localizedDescription }
     }
     func advance() {
-        cancelMountainTransition()
         do {
             let previous=session?.question?.id
             try session?.advance()
@@ -295,46 +284,16 @@ final class AppViewModel: ObservableObject {
         } catch { self.error = error.localizedDescription }
     }
     func finish() {
-        cancelMountainTransition()
         guard screen == .quiz, closeRun() else { return }
         session?.finish()
         screen = .results
     }
 
     func home() {
-        cancelMountainTransition()
         guard screen != .quiz || closeRun() else { return }
         session = nil
         countrySelection = nil
         screen = .menu
-    }
-
-    private func cancelMountainTransition() {
-        mountainTransition?.cancel()
-        mountainTransition = nil
-        mountainTransitionGeneration = UUID()
-    }
-    func setMountainFeedbackPaused(_ paused: Bool) {
-        mountainFeedbackPaused = paused
-        if paused { cancelMountainTransition() }
-        else if session?.settings.mode == .mountainRanges, session?.selectedID != nil, screen == .quiz {
-            scheduleMountainTransition()
-        }
-    }
-    private func scheduleMountainTransition() {
-        cancelMountainTransition()
-        guard !mountainFeedbackPaused, screen == .quiz, let session,
-              session.settings.mode == .mountainRanges, let question = session.question,
-              let selectedID = session.selectedID else { return }
-        let generation = mountainTransitionGeneration
-        let delay = mountainFeedbackDelay(selectedID == question.correctID)
-        mountainTransition = Task { [weak self] in
-            do { try await Task.sleep(for: delay) } catch { return }
-            guard !Task.isCancelled, let self, self.screen == .quiz,
-                  self.mountainTransitionGeneration == generation,
-                  self.session?.question?.id == question.id, self.session?.selectedID == selectedID else { return }
-            self.advance()
-        }
     }
 
     private func closeRun() -> Bool {

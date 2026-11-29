@@ -34,14 +34,13 @@ Background taps do nothing; mountain hit tests use exact polygons without the
 country renderer's island-water tolerance. Drag is exclusive with tap, pinch is
 separate, and controls sit above the canvas. There is no double-tap zoom gesture.
 
-AppViewModel schedules one cancellable Task after a durable accepted answer:
-900 ms for correct answers and 1500 ms for mistakes. Generation tokens and
-question IDs reject stale callbacks. Menu, finish, restart and manual advancement
-cancel pending work; losing scene focus or opening the exit alert pauses it.
-Resume starts a fresh feedback interval. Correct/incorrect haptics, accessible
-feedback text and existing success/error colours are used. No confirmation or
-manual next button appears in this module. Unlimited games retain an explicit
-finish action.
+Feedback stays visible until the player presses **Další otázka**, matching the
+Country/Sea flow. For Mountain Ranges and US States, that button appears after a
+valid answer; the final answer shows **Zobrazit výsledky**. Further taps cannot
+change the accepted answer. There are no automatic question transitions or
+transition timers. Scene changes and the exit alert preserve the current answer.
+Correct/incorrect haptics, accessible feedback text and existing success/error
+colours are reused. Unlimited games retain an explicit finish action.
 
 10/20 shuffle unique targets and clear temporary feedback. Všechny uses the
 shared fresh-deck/retry queue until every unique target is completed. Completion
@@ -162,10 +161,10 @@ source English names. Study cards contain text and the interactive map.
 Only MountainRangeTests and MountainRangeUITests are run for this implementation.
 They cover catalog counts, global de-duplication, difficulty and count filtering,
 finite uniqueness, hierarchy antichains, every range's exact hit accessibility,
-retry completion, unlimited repetition, timed advance, duplicate/stale input,
-exit/background cancellation, study isolation, all study layers and constant
+retry completion, unlimited repetition, manual next/results progression, duplicate/stale input,
+background feedback preservation, study isolation, all study layers and constant
 screen-space wave geometry through zoom/pan. Native journeys exercise study
-selection/cards, one-tap feedback, automatic advancement and iPad landscape.
+selection/cards, one-tap feedback, manual advancement and iPad landscape.
 
 ```sh
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
@@ -181,3 +180,8 @@ landscape. The module data validator passed for all 178 geometries. Wave screen 
 allowing SwiftUI Path's internal floating-point precision. No whole-app regression
 suite was executed. Shared all-mode test fixtures now supply the new catalogs;
 those unrelated suites were not run.
+
+On 2026-11-29, Mountain Ranges and US States were aligned to immediate tap
+evaluation with an explicit Next/Results button. The mountain timer was removed.
+Only those two modules were tested: 19 unit cases and three native UI journeys,
+including retained feedback, duplicate/stale tap protection and manual advancement.

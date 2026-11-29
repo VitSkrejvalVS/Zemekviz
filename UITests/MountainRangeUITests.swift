@@ -69,7 +69,7 @@ final class MountainRangeUITests: XCTestCase {
         app.buttons["mountains.study.home"].tap()
         XCTAssertTrue(app.buttons["mode.mountainRanges"].waitForExistence(timeout: 5))
     }
-    func testSingleTapFeedbackAutomaticallyAdvancesAndLandscapeWorks() throws {
+    func testSingleTapFeedbackWaitsForNextAndLandscapeWorks() throws {
         let app = launch()
         defer { XCUIDevice.shared.orientation = .portrait }
         app.buttons["region.picker"].tap()
@@ -93,10 +93,16 @@ final class MountainRangeUITests: XCTestCase {
         let feedback = app.descendants(matching: .any).matching(identifier: "mapTap.feedback").firstMatch
         XCTAssertTrue(feedback.exists)
         XCTAssertTrue(feedback.label.contains(first.subject.nameCs))
+        let next = app.buttons["next"]
+        XCTAssertTrue(next.waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["mapTap.target"].label, first.subject.nameCs)
+        XCTAssertTrue(next.isEnabled)
+        next.tap()
         let changed = NSPredicate { _, _ in app.staticTexts["mapTap.target"].label == second.subject.nameCs }
         expectation(for: changed, evaluatedWith: nil)
         waitForExpectations(timeout: 6)
         XCTAssertFalse(feedback.exists)
+        XCTAssertFalse(next.exists)
         if app.windows.firstMatch.frame.width > 700 {
             XCUIDevice.shared.orientation = .landscapeLeft
             let landscape = NSPredicate { _, _ in app.windows.firstMatch.frame.width > app.windows.firstMatch.frame.height }

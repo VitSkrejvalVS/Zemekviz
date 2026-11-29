@@ -24,7 +24,7 @@ Ten questions, Všechny země and unlimited play work for all six regions. Všec
 
 ## Pohoří
 
-**Pohoří** includes 178 unique GMBA mountain ranges across six continental catalogs, with Lehká/Střední/Těžká difficulty and 10/20/Všechny/Neomezeně lengths. Tap a wavy polygon to answer immediately; feedback lasts about 0.9 seconds for correct answers and 1.5 seconds for mistakes, then advances automatically. Parent systems and nested ranges use separate selectable layers. **Studovat pohoří** opens an independent exploration map with information cards. All maps and study data are offline. [Implementation, sources and focused tests](Documentation/MountainRanges/IMPLEMENTATION.md).
+**Pohoří** includes 178 unique GMBA mountain ranges across six continental catalogs, with Lehká/Střední/Těžká difficulty and 10/20/Všechny/Neomezeně lengths. Tap a wavy polygon to answer immediately, review the result, then press **Další otázka** to continue. Parent systems and nested ranges use separate selectable layers. **Studovat pohoří** opens an independent exploration map with information cards. All maps and study data are offline. [Implementation, sources and focused tests](Documentation/MountainRanges/IMPLEMENTATION.md).
 
 ## Státy USA
 

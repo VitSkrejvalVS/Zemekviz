@@ -162,8 +162,8 @@ final class MountainRangeTests: XCTestCase {
         XCTAssertTrue(tested)
     }
 
-    @MainActor func testAutomaticFinalAnswerCompletesRunAndPersistsDifficulty() async throws {
-        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mountainFeedbackDelay: { _ in .milliseconds(10) })
+    @MainActor func testFinalAnswerWaitsForResultsButtonAndPersistsDifficulty() throws {
+        let model = AppViewModel(profileRepository: MemoryProfileRepository())
         model.selectMode(.mountainRanges)
         model.selectContinent(.europe)
         model.selectMountainDifficulty(.easy)
@@ -172,11 +172,12 @@ final class MountainRangeTests: XCTestCase {
         for sequence in 1...10 {
             let q = try XCTUnwrap(model.session?.question)
             model.submitMapTap(q.correctID, questionID: q.id)
-            for _ in 0..<100 {
-                if model.screen == .results || model.session?.question?.id != q.id { break }
-                try await Task.sleep(for: .milliseconds(5))
-            }
+            XCTAssertEqual(model.screen, .quiz)
+            XCTAssertEqual(model.session?.question?.id, q.id)
             XCTAssertEqual(model.session?.answered, sequence)
+            XCTAssertNotNil(model.session?.selectedID)
+            if sequence == 10 { XCTAssertTrue(model.session?.isLastQuestion == true) }
+            model.advance()
         }
         XCTAssertEqual(model.screen, .results)
         XCTAssertEqual(model.session?.score, 10)
@@ -186,35 +187,37 @@ final class MountainRangeTests: XCTestCase {
         XCTAssertEqual(model.recordedRun?.configuration.datasetID, "gmba-v2-standard-mountains-v1")
     }
 
-    @MainActor func testImmediateEvaluationAutomaticAdvanceAndExitCancellation() async throws {
-        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mountainFeedbackDelay: { _ in .milliseconds(50) })
-        model.selectMode(.mountainRanges)
-        model.selectContinent(.europe)
-        model.settings.questionCount = 10
-        model.start()
-        XCTAssertNil(model.error)
-        let first = try XCTUnwrap(model.session?.question)
-        model.submitMapTap("invalid", questionID: first.id)
-        XCTAssertEqual(model.session?.answered, 0)
-        model.submitMapTap(first.correctID, questionID: first.id)
-        model.submitMapTap(first.correctID, questionID: first.id)
-        XCTAssertEqual(model.session?.answered, 1)
-        XCTAssertEqual(model.session?.selectedID, first.correctID)
-        XCTAssertEqual(model.recordedRun?.attempts.count, 1)
-        for _ in 0..<100 {
-            if model.session?.question?.id != first.id { break }
-            try await Task.sleep(for: .milliseconds(10))
+    @MainActor func testBothAreaModulesEvaluateImmediatelyAndWaitForManualNext() async throws {
+        for mode in [GameMode.mountainRanges, .usStates] {
+            let model = AppViewModel(profileRepository: MemoryProfileRepository())
+            model.selectMode(mode)
+            model.selectContinent(.europe)
+            model.selectMountainDifficulty(.all)
+            model.settings.questionCount = 10
+            model.start()
+            XCTAssertNil(model.error)
+            let first = try XCTUnwrap(model.session?.question)
+            model.submitMapTap("invalid", questionID: first.id)
+            XCTAssertEqual(model.session?.answered, 0)
+            model.submitMapTap(first.correctID, questionID: first.id)
+            let wrong = try XCTUnwrap(first.options.first { $0.id != first.correctID })
+            model.submitMapTap(wrong.id, questionID: first.id)
+            XCTAssertEqual(model.session?.answered, 1)
+            XCTAssertEqual(model.session?.mapFeedback?.temporary, .correct(first.correctID))
+            XCTAssertEqual(model.recordedRun?.attempts.count, 1)
+            // Longer than either former automatic transition interval.
+            try await Task.sleep(for: .milliseconds(1700))
+            XCTAssertEqual(model.session?.question?.id, first.id)
+            XCTAssertEqual(model.session?.selectedID, first.correctID)
+            model.advance()
+            XCTAssertEqual(model.session?.question?.id, 2)
+            XCTAssertNil(model.session?.selectedID)
+            model.submitMapTap(first.correctID, questionID: first.id)
+            XCTAssertEqual(model.session?.answered, 1)
+            model.home()
+            XCTAssertEqual(model.screen, .menu)
+            XCTAssertNil(model.session)
         }
-        XCTAssertEqual(model.session?.question?.id, 2)
-        XCTAssertNil(model.session?.selectedID)
-        model.submitMapTap(first.correctID, questionID: first.id)
-        XCTAssertEqual(model.session?.answered, 1)
-        let next = try XCTUnwrap(model.session?.question)
-        model.submitMapTap(next.correctID, questionID: next.id)
-        model.home()
-        try await Task.sleep(for: .milliseconds(100))
-        XCTAssertEqual(model.screen, .menu)
-        XCTAssertNil(model.session)
     }
 
     @MainActor func testStudyDoesNotCreateAttemptOrAwardXPAndDifficultyNormalizesCount() throws {
@@ -239,22 +242,22 @@ final class MountainRangeTests: XCTestCase {
         XCTAssertNil(model.recordedRun)
     }
 
-    @MainActor func testPausedFeedbackDoesNotAdvanceUntilResumed() async throws {
-        let model = AppViewModel(profileRepository: MemoryProfileRepository(), mountainFeedbackDelay: { _ in .milliseconds(40) })
+    @MainActor func testFeedbackSurvivesBackgroundUntilNextQuestion() throws {
+        let model = AppViewModel(profileRepository: MemoryProfileRepository())
         model.selectMode(.mountainRanges)
+        model.selectContinent(.europe)
+        model.selectMountainDifficulty(.all)
         model.settings.questionCount = 10
         model.start()
         let q = try XCTUnwrap(model.session?.question)
         model.submitMapTap(q.correctID, questionID: q.id)
-        model.setMountainFeedbackPaused(true)
-        try await Task.sleep(for: .milliseconds(100))
+        model.sceneFocusChanged(active: false)
+        model.sceneFocusChanged(active: true)
         XCTAssertEqual(model.session?.question?.id, q.id)
-        model.setMountainFeedbackPaused(false)
-        for _ in 0..<100 {
-            if model.session?.question?.id != q.id { break }
-            try await Task.sleep(for: .milliseconds(10))
-        }
+        XCTAssertEqual(model.session?.mapFeedback?.temporary, .correct(q.correctID))
+        model.advance()
         XCTAssertEqual(model.session?.question?.id, 2)
+        XCTAssertNil(model.session?.mapFeedback?.temporary)
         model.home()
     }
 

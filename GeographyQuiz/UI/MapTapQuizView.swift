@@ -64,7 +64,6 @@ struct MapTapQuizView: View {
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("mapTap.quiz")
-        .onChange(of: confirmHome) { _, paused in model.setMountainFeedbackPaused(paused) }
         .alert("Opravdu chcete ukončit aktuální hru?", isPresented: $confirmHome) {
             Button("Pokračovat ve hře", role: .cancel) {}
             Button("Ukončit hru", role: .destructive) { model.home() }
@@ -182,13 +181,8 @@ struct MapTapQuizView: View {
                 }
                 .frame(minHeight: typeSize.isAccessibilitySize ? 0 : 48)
             }
-            if session.settings.mode == .mountainRanges {
-                if session.selectedID != nil {
-                    Text(session.isLastQuestion ? "Zobrazuji výsledky…" : "Další otázka za okamžik…")
-                        .font(.footnote).foregroundStyle(Palette.muted)
-                        .accessibilityIdentifier("mountains.transition")
-                }
-            } else {
+            let showsNextAfterAnswer = session.settings.mode == .mountainRanges || session.settings.mode == .usStates
+            if !showsNextAfterAnswer || session.selectedID != nil {
                 PrimaryButton(title: session.isLastQuestion ? "Zobrazit výsledky" : "Další otázka") { model.advance() }
                     .disabled(session.selectedID == nil)
                     .accessibilityIdentifier("next")

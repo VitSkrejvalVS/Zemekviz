@@ -14,8 +14,8 @@ final class USStateQuizUITests: XCTestCase {
         app.buttons["count.10"].tap()
         app.buttons["start"].tap()
         let next = app.buttons["next"]
-        XCTAssertTrue(next.waitForExistence(timeout: 10))
-        XCTAssertFalse(next.isEnabled)
+        XCTAssertTrue(app.otherElements["mapTap.map"].waitForExistence(timeout: 10))
+        XCTAssertFalse(next.exists)
         XCTAssertFalse(app.buttons["usStates.confirm"].exists)
         let map = app.otherElements["mapTap.map"]
         let feedback = app.descendants(matching: .any).matching(identifier: "mapTap.feedback").firstMatch
@@ -25,7 +25,7 @@ final class USStateQuizUITests: XCTestCase {
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.01, dy: 0.01)).tap()
         map.swipeLeft()
         app.buttons["country.zoomIn"].tap()
-        XCTAssertFalse(next.isEnabled)
+        XCTAssertFalse(next.exists)
         XCTAssertFalse(feedback.exists)
         app.buttons["country.resetMap"].tap()
         // One mainland tap displays feedback immediately.
@@ -36,19 +36,18 @@ final class USStateQuizUITests: XCTestCase {
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.65, dy: 0.43)).tap()
         XCTAssertEqual(feedback.label, firstFeedback)
         next.tap()
-        XCTAssertFalse(next.isEnabled)
+        XCTAssertFalse(next.exists)
         XCTAssertFalse(feedback.exists)
         if app.windows.firstMatch.frame.width > 700 {
             let target = app.staticTexts["mapTap.target"].label
             XCUIDevice.shared.orientation = .landscapeLeft
             let landscape = NSPredicate { _, _ in
-                map.frame.maxX <= next.frame.minX + 2 && app.windows.firstMatch.frame.width > app.windows.firstMatch.frame.height
+                map.frame.maxX <= app.staticTexts["mapTap.target"].frame.minX + 2 && app.windows.firstMatch.frame.width > app.windows.firstMatch.frame.height
             }
             expectation(for: landscape, evaluatedWith: nil)
             waitForExpectations(timeout: 10)
             XCTAssertEqual(app.staticTexts["mapTap.target"].label, target)
-            XCTAssertTrue(next.isHittable)
-            XCTAssertFalse(next.isEnabled)
+            XCTAssertFalse(next.exists)
         }
         let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         attachment.name = "US States single tap feedback"

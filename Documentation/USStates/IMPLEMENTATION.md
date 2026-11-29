@@ -6,7 +6,8 @@ MapTapQuizView, results and the existing durable progression/XP pipeline.
 The existing application has no separate study mode or achievement subsystem.
 
 A single state tap submits the answer and displays feedback immediately. Further
-taps cannot change the submitted answer; **Další otázka** advances. Taps use exact polygon containment;
+taps cannot change the submitted answer; **Další otázka** appears after the answer
+and advances when pressed. Taps use exact polygon containment;
 background taps do nothing. Drag and tap are exclusive gestures; pinch retains the
 shared camera behavior. Zoom reaches 96× for small northeastern states. Reset and
 next question fit the entire mainland plus both insets. Map labels expose no
