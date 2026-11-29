@@ -92,10 +92,7 @@ struct MainMenuView: View {
     private func modeButton(_ mode: GameMode) -> some View {
         let selected = model.settings.mode == mode
         return Button { model.selectMode(mode) } label: {
-            HStack(spacing: 7) {
-                if mode == .usStates || mode == .mountainRanges { Image(systemName: mode.icon).accessibilityHidden(true) }
-                Text(mode.title)
-            }
+            Text(mode.title)
                 .font(.body.weight(.semibold))
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 10)
