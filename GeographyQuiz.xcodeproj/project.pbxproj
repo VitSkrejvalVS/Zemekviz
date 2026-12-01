@@ -83,6 +83,7 @@
 		F24B1DDA7519646E16FBC95B = {isa = PBXBuildFile; fileRef = FC3C474A4A3832EB5AA257CD; };
 		4BE3EEBB7ED9D98D72641FDA = {isa = PBXBuildFile; fileRef = F163D1E1221509751D15ED84; };
 		4F65A75C794EA7001CF58A35 = {isa = PBXBuildFile; fileRef = 0EAFC2687E4491698B2BBF1F; };
+		A20261201000000000000001 /* PrivacyPolicy.txt in Resources */ = {isa = PBXBuildFile; fileRef = A20261201000000000000002 /* PrivacyPolicy.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -171,6 +172,7 @@
 		0EAFC2687E4491698B2BBF1F = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GeographyQuiz/Resources/mountain-maps.geojson"; sourceTree = SOURCE_ROOT; };
 		FDC0988DFD28B87284B29447 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/MountainRangeTests.swift"; sourceTree = SOURCE_ROOT; };
 		FC3C474A4A3832EB5AA257CD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/MountainRangeUITests.swift"; sourceTree = SOURCE_ROOT; };
+		A20261201000000000000002 /* PrivacyPolicy.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = GeographyQuiz/Resources/PrivacyPolicy.txt; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -218,6 +220,7 @@
 				D5A23EA52600000000000001 /* Tests/reference-seas.json */,
 				C1D0A1B2C3D4E5F607182930 /* Tests/NaturalWonderTests.swift */,
 				56D3C09D883D957F27C43AA9 /* GeographyQuiz/Resources/natural-wonders.json */,
+				A20261201000000000000002 /* PrivacyPolicy.txt */,
 				1CD2A63DF2663155ACEA6E1B /* GeographyQuiz/UI/WonderPhotoCreditsView.swift */,
 				7CF691E3E830006D6CFA2242 /* GeographyQuiz/Core/NaturalWonderRepository.swift */,
 				3FDF12F392001ACA4D3066D1 /* GeographyQuiz/Core/NaturalWonder.swift */,
@@ -400,6 +403,7 @@
 				952E6E1D344F47D88232A431 /* GeographyQuiz/Resources/sea-maps.geojson in Resources */,
 				7157D58FB9C1031D3CEA19BB /* GeographyQuiz/Resources/countries.json in Resources */,
 				9925105AA719DAE6A55BAF4D /* GeographyQuiz/Resources/Assets.xcassets in Resources */,
+				A20261201000000000000001 /* PrivacyPolicy.txt in Resources */,
 				8C0BC3D6341FFDC1467C9512 /* GeographyQuiz/Resources/PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -582,10 +586,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 64UN959GFD;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -596,6 +600,9 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -636,10 +643,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 64UN959GFD;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz C";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zeměkvíz";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -650,6 +657,9 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = cz.geographyquiz.mapfocus.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};

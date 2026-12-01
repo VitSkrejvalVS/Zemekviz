@@ -105,14 +105,30 @@ final class AppViewModel: ObservableObject {
         accept(id)
     }
 
-    private let testing = ProcessInfo.processInfo.arguments.contains("--ui-testing")
+    private let testing: Bool = {
+        #if DEBUG
+        return ProcessInfo.processInfo.arguments.contains("--ui-testing")
+        #else
+        return false
+        #endif
+    }()
+
+    private var usesTemporaryProfile: Bool {
+        #if DEBUG
+        let args = ProcessInfo.processInfo.arguments
+        return testing || args.contains("--snapshot-game") || args.contains("--snapshot-results")
+        #else
+        return false
+        #endif
+    }
 
     private var sessionSeed: UInt64 {
         #if DEBUG
         let args=ProcessInfo.processInfo.arguments
         if testing, let index=args.firstIndex(of:"--quiz-seed"), args.indices.contains(index+1), let seed=UInt64(args[index+1]) { return seed }
+        if testing { return 42 }
         #endif
-        return testing ? 42 : .random(in:.min ... .max)
+        return .random(in:.min ... .max)
     }
     init(profileRepository: (any ProfileRepository)? = nil, mapInteraction: MapAnswerInteraction = .tapMap) {
         #if DEBUG
@@ -121,7 +137,7 @@ final class AppViewModel: ObservableObject {
         preferredMapInteraction = mapInteraction
         #endif
         injectedProfileRepository = profileRepository
-        settings = ProcessInfo.processInfo.arguments.contains("--ui-testing") ? GameSettings() : GameSettings.restore()
+        settings = testing ? GameSettings() : GameSettings.restore()
         reload()
         normalizeQuestionCount()
         loadProfile()
@@ -206,8 +222,7 @@ final class AppViewModel: ObservableObject {
             let coordinator: ProgressionCoordinator
             if let injectedProfileRepository {
                 coordinator = try ProgressionCoordinator(repository: injectedProfileRepository)
-            } else if testing || ProcessInfo.processInfo.arguments.contains("--snapshot-game")
-                        || ProcessInfo.processInfo.arguments.contains("--snapshot-results") {
+            } else if usesTemporaryProfile {
                 coordinator = try ProgressionCoordinator(repository: MemoryProfileRepository())
             } else {
                 coordinator = try ProgressionCoordinator.applicationSupport()

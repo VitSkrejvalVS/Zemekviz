@@ -21,6 +21,42 @@ final class GeographyQuizUITests: XCTestCase {
         }
         XCTFail("Button not hittable: \(identifier)")
     }
+    func testPrivacyPolicyAvailableOffline() {
+        tap("privacy.open")
+        let policy = app.staticTexts["privacy.content"]
+        XCTAssertTrue(policy.waitForExistence(timeout: 5))
+        XCTAssertTrue(policy.label.contains("Zeměkvíz – zásady ochrany soukromí"))
+        XCTAssertTrue(policy.label.contains("Odstranit aplikaci"))
+        XCTAssertTrue(policy.label.contains("TestFlight"))
+        tap("privacy.close")
+        XCTAssertTrue(app.scrollViews["mainMenu"].exists)
+    }
+    func testReleaseIgnoresTestingArgumentsForProfileStorage() throws {
+        #if DEBUG
+        throw XCTSkip("Checks production launch behavior in the Release configuration.")
+        #else
+        app.terminate()
+        app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-results"]
+        app.launch()
+        tap("profile.open")
+        let originalName = app.staticTexts["profile.name"].label
+        let savedName = "Release-" + UUID().uuidString.prefix(8)
+        tap("profile.edit")
+        let field = app.textFields["profile.edit.name"]
+        field.tap()
+        field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: originalName.count) + savedName)
+        tap("profile.edit.save")
+        app.terminate()
+        app.launch()
+        tap("profile.open")
+        XCTAssertEqual(app.staticTexts["profile.name"].label, savedName)
+        tap("profile.edit")
+        let restoredField = app.textFields["profile.edit.name"]
+        restoredField.tap()
+        restoredField.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: savedName.count) + originalName)
+        tap("profile.edit.save")
+        #endif
+    }
     func testUnlimitedGameplayAndResults() {
         tap("mode.flags"); tap("start")
         XCTAssertFalse(app.staticTexts["question.countryName"].exists)

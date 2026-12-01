@@ -4,6 +4,7 @@ struct MainMenuView: View {
     @ObservedObject var model: AppViewModel
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var mapHintsExpanded = true
+    @State private var showsPrivacyPolicy = false
 
     var body: some View {
         ScrollView {
@@ -67,6 +68,9 @@ struct MainMenuView: View {
                         Link("Zdroj vlajek", destination: URL(string: "https://github.com/hampusborgos/country-flags")!)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.top, 12)
                 }.font(.subheadline).quizCard()
+                Button("Zásady ochrany soukromí") { showsPrivacyPolicy = true }
+                    .frame(minHeight: 44)
+                    .accessibilityIdentifier("privacy.open")
             }
             .padding(.horizontal, 22)
             .padding(.bottom, 24)
@@ -74,6 +78,7 @@ struct MainMenuView: View {
             .frame(maxWidth: .infinity)
         }
         .accessibilityIdentifier("mainMenu")
+        .sheet(isPresented: $showsPrivacyPolicy) { PrivacyPolicyView() }
     }
 
     private var topicPicker: some View {
@@ -263,6 +268,40 @@ struct MainMenuView: View {
             }
             .font(.subheadline)
             .padding(.top, 8)
+        }
+    }
+}
+
+private struct PrivacyPolicyView: View {
+    @Environment(\.dismiss) private var dismiss
+
+    private var policy: String? {
+        guard let url = Bundle.main.url(forResource: "PrivacyPolicy", withExtension: "txt") else { return nil }
+        return try? String(contentsOf: url, encoding: .utf8)
+    }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 20) {
+                    Text(policy ?? "Zásady ochrany soukromí se nepodařilo načíst. Zkuste aplikaci znovu otevřít.")
+                        .textSelection(.enabled)
+                        .accessibilityIdentifier("privacy.content")
+                    Link("Zásady ochrany soukromí na webu", destination: URL(string: "https://vitskrejvalvs.github.io/Zemekviz/")!)
+                        .frame(minHeight: 44)
+                }
+                    .frame(maxWidth: 630, alignment: .leading)
+                    .padding(24)
+                    .frame(maxWidth: .infinity)
+            }
+            .background(Palette.background)
+            .navigationTitle("Soukromí")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Hotovo") { dismiss() }.accessibilityIdentifier("privacy.close")
+                }
+            }
         }
     }
 }

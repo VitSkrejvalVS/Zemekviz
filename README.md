@@ -109,3 +109,9 @@ Country metadata attribution: mledoze/countries, ODbL 1.0. Adapted database rema
 ## Distribution
 
 The project is ready for local builds and simulator use. App Store distribution requires your Apple signing team, provisioning, store listing and submission. No distribution credentials are embedded.
+
+## Privacy and App Review
+
+The full Czech privacy policy is bundled in `GeographyQuiz/Resources/PrivacyPolicy.txt` and opens offline from **Zásady ochrany soukromí** at the bottom of the main menu. The public policy is hosted at https://vitskrejvalvs.github.io/Zemekviz/; contact: vitekskrejval@icloud.com. Keep `docs/index.html` synchronized with the bundled policy.
+
+The iOS app targets iPhone and iPad; Mac Catalyst and Designed for iPad on Mac destinations are disabled. App Store Connect availability is a separate setting. Prepared review notes and the remaining metadata steps are in `Documentation/AppReview/REVIEW-NOTES.md`. No App Store Connect changes were made for this update.
