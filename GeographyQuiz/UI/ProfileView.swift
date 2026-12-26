@@ -14,6 +14,7 @@ struct ProfileView: View {
     @State private var filter = StatisticsFilter()
     @State private var details: QuizSessionRecord?
     @State private var editing = false
+    @State private var confirmsNewProfile = false
 
     var body: some View {
         ScrollView {
@@ -39,6 +40,11 @@ struct ProfileView: View {
                 } else {
                     Text(model.profileError ?? ProfileStoreError.unavailable.localizedDescription).quizCard()
                     PrimaryButton(title: "Zkusit znovu", icon: "arrow.clockwise") { model.loadProfile() }
+                    if model.canReplaceDamagedProfile {
+                        Button("Začít s novým profilem") { confirmsNewProfile = true }
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .accessibilityIdentifier("profile.replaceDamaged")
+                    }
                 }
             }
             .padding(24)
@@ -47,6 +53,12 @@ struct ProfileView: View {
         }
         .tint(Palette.highlight)
         .accessibilityIdentifier("profile.screen")
+        .alert("Začít s novým profilem?", isPresented: $confirmsNewProfile) {
+            Button("Zrušit", role: .cancel) {}
+            Button("Začít znovu", role: .destructive) { model.replaceDamagedProfile() }
+        } message: {
+            Text("Historie a XP začnou od nuly. Poškozený soubor zůstane uložený v zařízení.")
+        }
         .sheet(isPresented: $editing) {
             if let player = model.profileState?.player {
                 ProfileEditor(player: player, save: model.editProfile)
@@ -136,6 +148,7 @@ struct ProfileView: View {
                 Label(config.mode.title, systemImage: config.mode.icon).font(.headline)
                 Text("\(config.regionTitle) · \(config.length.title(mode: config.mode))").foregroundStyle(.secondary)
                 if let difficulty = config.riverDifficulty { Text("Obtížnost · \(difficulty.title)").font(.footnote) }
+                if let difficulty = config.mountainDifficulty { Text("Obtížnost · \(difficulty.mountainTitle)").font(.footnote) }
                 if config.length == .allEligible { Text("Délka sady · \(config.questionLimit)").font(.footnote) }
                 if let showsCountryName = config.showsCountryName {
                     Text(showsCountryName ? "S názvy států" : "Bez názvů států").font(.footnote)

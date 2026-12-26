@@ -254,6 +254,68 @@ extension ProgressionTests {
     }
 
     @MainActor
+    func testDamagedProfileIsSetAsideOnlyOnRequest() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let repository = JSONProfileRepository(url: directory.appendingPathComponent("profile.json"))
+        let damaged = Data("{\"schemaVersion\":1,\"player\":".utf8)
+        try damaged.write(to: repository.url)
+
+        let model = AppViewModel(profileRepository: repository)
+        XCTAssertNil(model.profileState)
+        XCTAssertTrue(model.canReplaceDamagedProfile)
+        XCTAssertEqual(try Data(contentsOf: repository.url), damaged)
+
+        model.replaceDamagedProfile()
+        XCTAssertNotNil(model.profileState)
+        XCTAssertNil(model.profileError)
+        XCTAssertFalse(model.canReplaceDamagedProfile)
+        let backups = try FileManager.default.contentsOfDirectory(at: directory, includingPropertiesForKeys: nil)
+            .filter { $0.lastPathComponent != "profile.json" }
+        XCTAssertEqual(try backups.map { try Data(contentsOf: $0) }, [damaged])
+
+        // A healthy profile is never moved.
+        try repository.setAsideDamagedProfile()
+        XCTAssertNotNil(try repository.load())
+    }
+
+    @MainActor
+    func testProfileFromAnotherVersionCannotBeReplaced() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let repository = JSONProfileRepository(url: directory.appendingPathComponent("profile.json"))
+        let newer = Data("{\"schemaVersion\":99}".utf8)
+        try newer.write(to: repository.url)
+        let model = AppViewModel(profileRepository: repository)
+        XCTAssertFalse(model.canReplaceDamagedProfile)
+        model.replaceDamagedProfile()
+        XCTAssertNil(model.profileState)
+        XCTAssertEqual(try Data(contentsOf: repository.url), newer)
+    }
+
+    @MainActor
+    func testReplayKeepsMapHintPreferences() {
+        let defaults = UserDefaults.standard, previous = defaults.object(forKey: "gameSettings")
+        defer {
+            if let previous { defaults.set(previous, forKey: "gameSettings") }
+            else { defaults.removeObject(forKey: "gameSettings") }
+        }
+        for mode in [GameMode.usStates, .mountainRanges] {
+            let model = AppViewModel(profileRepository: MemoryProfileRepository())
+            model.settings = GameSettings(mode: mode, questionCount: 10, showMapAnswerAfterMiss: false,
+                                          keepCompletedMapAreasHighlighted: false)
+            model.start()
+            XCTAssertEqual(model.screen, .quiz)
+            model.playAgain()
+            XCTAssertEqual(model.settings.mode, mode)
+            XCTAssertFalse(model.settings.showMapAnswerAfterMiss, mode.rawValue)
+            XCTAssertFalse(model.settings.keepCompletedMapAreasHighlighted, mode.rawValue)
+        }
+    }
+
+    @MainActor
     func testAbandonmentAndWeightedModeRegionStatistics() throws {
         let fixture = try Fixture()
         var flags = try fixture.start(.flags, .ten)

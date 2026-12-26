@@ -74,9 +74,9 @@ struct MountainStudyView: View {
                 DisclosureGroup("Zdroje a vymezení") {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("Hranice pohoří jsou orientační. GMBA Mountain Inventory v2.0, Snethlage a kol. (2022), CC BY 4.0. Výběr a zjednodušení pro Zeměkvíz.")
-                        Link("GMBA – data a autoři", destination: URL(string: "https://doi.org/10.48601/earthenv-t9k2-1407")!)
+                        SourceLink("GMBA – data a autoři", destination: URL(string: "https://doi.org/10.48601/earthenv-t9k2-1407")!)
                         if let q = range.wikidataID {
-                            Link("Studijní údaje – Wikidata (CC0)", destination: URL(string: "https://www.wikidata.org/wiki/\(q)")!)
+                            SourceLink("Studijní údaje – Wikidata (CC0)", destination: URL(string: "https://www.wikidata.org/wiki/\(q)")!)
                         }
                         Text("Typ ve zdroji: \(range.featureType == "highland" ? "vysočina" : range.featureType == "mountainSystem" ? "horský systém" : "pohoří")")
                     }.font(.footnote)

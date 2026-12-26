@@ -196,6 +196,12 @@ struct ProfileState: Codable, Sendable {
 protocol ProfileRepository {
     func load() throws -> ProfileState?
     func save(_ state: ProfileState) throws
+    /// Moves an unreadable profile out of the way without deleting it. Healthy profiles stay put.
+    func setAsideDamagedProfile() throws
+}
+
+extension ProfileRepository {
+    func setAsideDamagedProfile() throws {}
 }
 
 struct JSONProfileRepository: ProfileRepository {
@@ -215,10 +221,22 @@ struct JSONProfileRepository: ProfileRepository {
         }
         struct Header: Decodable { let schemaVersion: Int }
         let decoder = JSONDecoder()
-        guard try decoder.decode(Header.self, from: data).schemaVersion == ProfileState.currentSchema else {
-            throw ProfileStoreError.unsupportedVersion
+        do {
+            guard try decoder.decode(Header.self, from: data).schemaVersion == ProfileState.currentSchema else {
+                throw ProfileStoreError.unsupportedVersion
+            }
+            return try decoder.decode(ProfileState.self, from: data)
+        } catch is DecodingError {
+            throw ProfileStoreError.damaged
         }
-        return try decoder.decode(ProfileState.self, from: data)
+    }
+
+    func setAsideDamagedProfile() throws {
+        do { _ = try load() }
+        catch ProfileStoreError.damaged {
+            let backup = url.deletingLastPathComponent().appendingPathComponent("profile-damaged-\(UUID().uuidString).json")
+            try FileManager.default.moveItem(at: url, to: backup)
+        }
     }
 
     func save(_ state: ProfileState) throws {
@@ -235,11 +253,12 @@ final class MemoryProfileRepository: ProfileRepository {
 }
 
 enum ProfileStoreError: LocalizedError {
-    case unsupportedVersion, unavailable, invalidSession, invalidName
+    case unsupportedVersion, damaged, unavailable, invalidSession, invalidName
 
     var errorDescription: String? {
         switch self {
         case .unsupportedVersion: return "Profil vyžaduje jinou verzi aplikace."
+        case .damaged: return "Uložený profil je poškozený a nelze ho načíst."
         case .unavailable: return "Profil se nepodařilo načíst nebo uložit."
         case .invalidSession: return "Postup v této hře se nepodařilo uložit."
         case .invalidName: return "Zadejte jméno o délce 1 až 32 znaků."

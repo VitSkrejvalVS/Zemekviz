@@ -64,6 +64,27 @@ struct AtlasRule: View {
     }
 }
 
+/// An external source or licence link that reads as a link and has a full-size tap area.
+struct SourceLink: View {
+    let title: String
+    let destination: URL
+
+    init(_ title: String, destination: URL) {
+        self.title = title
+        self.destination = destination
+    }
+
+    var body: some View {
+        Link(destination: destination) {
+            Text(title).underline()
+                .multilineTextAlignment(.leading)
+                .frame(minWidth: 44, minHeight: 44, alignment: .leading)
+                .contentShape(Rectangle())
+        }
+        .foregroundStyle(Palette.highlight)
+    }
+}
+
 struct PrimaryButton: View {
     let title: String
     var icon: String? = nil

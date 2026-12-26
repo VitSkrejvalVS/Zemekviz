@@ -12,6 +12,7 @@ final class AppViewModel: ObservableObject {
     @Published private(set) var countrySelection: String?
     @Published private(set) var profileState: ProfileState?
     @Published private(set) var profileError: String?
+    @Published private(set) var canReplaceDamagedProfile = false
     private let preferredMapInteraction: MapAnswerInteraction
     private let injectedProfileRepository: (any ProfileRepository)?
     private var progression: ProgressionCoordinator?
@@ -230,8 +231,22 @@ final class AppViewModel: ObservableObject {
             progression = coordinator
             profileUpdates = coordinator.updates.sink { [weak self] value in self?.profileState = value }
             profileError = nil
+            canReplaceDamagedProfile = false
         } catch {
+            canReplaceDamagedProfile = (error as? ProfileStoreError) == .damaged
             profileError = (error as? ProfileStoreError)?.localizedDescription ?? ProfileStoreError.unavailable.localizedDescription
+        }
+    }
+
+    /// Starts a new profile after the player confirms. The damaged file is kept beside it.
+    func replaceDamagedProfile() {
+        guard canReplaceDamagedProfile else { return }
+        do {
+            let repository = try injectedProfileRepository ?? JSONProfileRepository.applicationSupport()
+            try repository.setAsideDamagedProfile()
+            loadProfile()
+        } catch {
+            profileError = ProfileStoreError.unavailable.localizedDescription
         }
     }
 
@@ -321,7 +336,13 @@ final class AppViewModel: ObservableObject {
         }
     }
     func playAgain() {
-        if let session { settings = session.settings }
+        if let session {
+            var replay = session.settings
+            // Some modules force map hints on for the session; keep the player's own choices.
+            replay.showMapAnswerAfterMiss = settings.showMapAnswerAfterMiss
+            replay.keepCompletedMapAreasHighlighted = settings.keepCompletedMapAreasHighlighted
+            settings = replay
+        }
         start()
     }
     #if DEBUG && !SWIFT_PACKAGE
