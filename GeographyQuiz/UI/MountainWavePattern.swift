@@ -7,10 +7,16 @@ enum MountainWavePattern {
     static let amplitude = 2.4
     static let spacing = 10.0
     static let strokeWidth = 1.1
-    private static var cached: [CGSize: Path] = [:]
+    /// CGSize itself is Hashable only from iOS 18; the app supports iOS 17.
+    private struct SizeKey: Hashable {
+        let width: CGFloat
+        let height: CGFloat
+    }
+    private static var cached: [SizeKey: Path] = [:]
 
     static func screenPath(size: CGSize) -> Path {
-        if let path = cached[size] { return path }
+        let key = SizeKey(width: size.width, height: size.height)
+        if let path = cached[key] { return path }
         let angle = -25.0 * Double.pi / 180
         let c = cos(angle), s = sin(angle)
         let radius = hypot(size.width, size.height)
@@ -33,7 +39,7 @@ enum MountainWavePattern {
             }
         }
         if cached.count >= 4 { cached.removeAll(keepingCapacity: true) }
-        cached[size] = path
+        cached[key] = path
         return path
     }
     static func path(in viewport: MapViewport) -> Path {

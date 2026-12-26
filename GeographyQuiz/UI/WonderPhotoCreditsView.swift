@@ -14,8 +14,8 @@ struct WonderPhotoCreditsView: View {
                         if let attribution = photo.attribution, !attribution.isEmpty { Text(attribution) }
                         Text(photo.changes)
                         if let source = URL(string: photo.sourcePage), let license = URL(string: photo.licenseUrl) {
-                            Link("Původní fotografie", destination: source)
-                            Link(photo.licenseName, destination: license)
+                            SourceLink("Původní fotografie", destination: source)
+                            SourceLink(photo.licenseName, destination: license)
                                 .accessibilityIdentifier("wonder.license.\(wonder.id)")
                         }
                     }

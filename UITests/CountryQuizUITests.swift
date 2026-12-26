@@ -519,7 +519,7 @@ extension CountryQuizUITests {
         XCTAssertTrue(app.staticTexts["score"].label.contains("1"))
         app.buttons["next"].tap()
         XCTAssertFalse(app.buttons["next"].isEnabled)
-        XCTAssertFalse(app.staticTexts["mapTap.feedback"].exists)
+        XCTAssertFalse(element("mapTap.feedback").exists)
         XCTAssertNotEqual(target.label, "Spojené království")
     }
 
@@ -539,8 +539,8 @@ extension CountryQuizUITests {
                 let offset = name == "Tuvalu" ? CGVector(dx: local.x, dy: local.y - 8)
                     : CGVector(dx: local.x - 16, dy: local.y)
                 map.coordinate(withNormalizedOffset: .zero).withOffset(offset).tap()
-                XCTAssertTrue(app.buttons["next"].isEnabled, name)
-                XCTAssertTrue(app.staticTexts["mapTap.feedback"].label.contains(name), "\(name): \(app.staticTexts["mapTap.feedback"].label)")
+                assertNextBecomesEnabled(name)
+                XCTAssertTrue(element("mapTap.feedback").label.contains(name), "\(name): \(element("mapTap.feedback").label)")
                 app.buttons["next"].tap()
                 XCTAssertFalse(app.buttons["next"].isEnabled)
             }
@@ -564,8 +564,8 @@ extension CountryQuizUITests {
             let point = try projection.project(.init(longitude: longitude, latitude: latitude))
             let local = MapViewport(bounds: projection.defaultBounds, size: map.frame.size).screenPoint(point)
             map.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: local.x, dy: local.y)).tap()
-            XCTAssertTrue(app.buttons["next"].isEnabled, name)
-            XCTAssertTrue(app.staticTexts["mapTap.feedback"].label.contains(name), "\(name): \(app.staticTexts["mapTap.feedback"].label)")
+            assertNextBecomesEnabled(name)
+            XCTAssertTrue(element("mapTap.feedback").label.contains(name), "\(name): \(element("mapTap.feedback").label)")
         }
     }
 
@@ -635,13 +635,24 @@ extension CountryQuizUITests {
         XCTAssertTrue(credits.isHittable)
         credits.tap()
         let author = app.staticTexts["Autor: Michael Gäbler"]
-        for _ in 0..<5 where !author.isHittable { app.swipeUp() }
-        XCTAssertTrue(author.exists)
-        let license = element("wonder.license.europe-alps")
-        for _ in 0..<4 where !license.isHittable { app.swipeUp() }
-        XCTAssertTrue(license.isHittable)
+        XCTAssertTrue(author.waitForExistence(timeout: 5))
+        let license = app.buttons["wonder.license.europe-alps"].firstMatch
+        // Short drags: a full swipe can jump past a single credit in this long list.
+        let visible = app.windows.firstMatch.frame.insetBy(dx: 0, dy: 100)
+        for _ in 0..<12 where !visible.contains(license.frame) {
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
+                .press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.45)))
+        }
+        XCTAssertGreaterThanOrEqual(license.frame.height, 44)
+        XCTAssertTrue(visible.contains(license.frame))
         XCTAssertEqual(license.label, "CC BY 3.0")
         capture("Natural wonders · offline photo credits")
+        // isHittable is unreliable inside this long list, so check that a real tap opens the licence.
+        app.coordinate(withNormalizedOffset: .zero)
+            .withOffset(CGVector(dx: license.frame.midX, dy: license.frame.midY)).tap()
+        let safari = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari")
+        XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 15))
+        safari.terminate()
         app.terminate()
         app.launchArguments = ["--ui-testing", "--snapshot-game", "--snapshot-wonders", "--snapshot-region", "europe", "--quiz-seed", "0",
                                "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
@@ -907,7 +918,7 @@ extension CountryQuizUITests {
         map.coordinate(withNormalizedOffset: CGVector(dx: 0.51, dy: 0.49)).tap() // Baltic Sea
         XCTAssertTrue(app.buttons["next"].isEnabled)
         XCTAssertTrue(app.staticTexts["score"].label.contains("0"))
-        XCTAssertEqual(app.staticTexts["mapTap.feedback"].label, "Nesprávně. Vybráno: Baltské moře")
+        XCTAssertEqual(element("mapTap.feedback").label, "Nesprávně. Vybráno: Baltské moře")
         capture("Seas map tap · wrong")
         app.buttons["next"].tap()
         XCTAssertFalse(app.buttons["next"].isEnabled)
@@ -979,7 +990,7 @@ extension CountryQuizUITests {
         let map = tapMapElement()
         try countryCoordinate(on: map, longitude: 2.4, latitude: 46.6).tap()
         XCTAssertTrue(app.buttons["next"].isEnabled)
-        XCTAssertEqual(app.staticTexts["mapTap.feedback"].label, "Nesprávně. Vybráno: Francie")
+        XCTAssertEqual(element("mapTap.feedback").label, "Nesprávně. Vybráno: Francie")
     }
 
     func testMapTapIPadKeepsMapLeftInLandscape() throws {
@@ -1004,6 +1015,12 @@ extension CountryQuizUITests {
         let local = MapViewport(bounds: projection.defaultBounds, size: size).screenPoint(point)
         return map.coordinate(withNormalizedOffset: .zero)
             .withOffset(CGVector(dx: local.x, dy: local.y))
+    }
+
+    /// The first tap after a cold launch can take a moment to reach the accessibility tree.
+    private func assertNextBecomesEnabled(_ message: String) {
+        let enabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: app.buttons["next"])
+        XCTAssertEqual(XCTWaiter.wait(for: [enabled], timeout: 5), .completed, message)
     }
 
     private func tapMapElement() -> XCUIElement {
