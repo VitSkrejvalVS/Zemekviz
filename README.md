@@ -115,3 +115,9 @@ The project is ready for local builds and simulator use. App Store distribution 
 The full Czech privacy policy is bundled in `GeographyQuiz/Resources/PrivacyPolicy.txt` and opens offline from **Zásady ochrany soukromí** at the bottom of the main menu. The public policy is hosted at https://vitskrejvalvs.github.io/Zemekviz/; contact: vitekskrejval@icloud.com. Keep `docs/index.html` synchronized with the bundled policy.
 
 The iOS app targets iPhone and iPad; Mac Catalyst and Designed for iPad on Mac destinations are disabled. App Store Connect availability is a separate setting. Prepared review notes and the remaining metadata steps are in `Documentation/AppReview/REVIEW-NOTES.md`. No App Store Connect changes were made for this update.
+
+## License
+
+The original application source code is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+Bundled data, illustrations, flags, maps, and other third-party materials retain their respective licenses and attribution requirements; the code license does not replace those terms. See the data and licensing section above and the license and attribution notices under `Documentation/`.
